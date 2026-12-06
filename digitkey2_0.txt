@@ -1,0 +1,18 @@
+  5 / 22 streams  [93s]
+  10 / 22 streams  [149s]
+  15 / 22 streams  [204s]
+  20 / 22 streams  [259s]
+base-29 digits of one number per word, part 0/3 (section 0 = sections 7-15 as one text): 3,564,000 tests in 27 cells; largest standardised scores:
+     7.82  section 12 law A test minus  digits of 59^n mod 29^5, low first  offset 85
+     6.82  section  0 law A test plus   digits of 12^n mod 29^5, low first  offset 2462
+     6.78  section  7 law A test plus   digits of p_n^7, high first  offset 1635
+     6.78  section 12 law A test plus   digits of 9^n mod 29^5, low first  offset 2125
+     6.75  section 11 law A test minus  digits of p_n^7, high first  offset 2557
+     6.62  section 12 law A test plus   digits of 10^n mod 29^5, high first  offset 108
+     6.51  section  0 law A test minus  digits of 23^n mod 29^5, low first  offset 1018
+     6.34  section 14 law A test minus  digits of p_n^4, high first  offset 2654
+     6.28  section 12 law A test minus  digits of p_n * (p_n - 1), high first  offset 610
+     6.26  section  8 law A test minus  digits of p_n^7, high first  offset 1390
+     6.25  section 15 law A test minus  digits of 10^n mod 29^5, high first  offset 322
+     6.16  section  0 law A test plus   digits of p_n^7, low first  offset 2870
+[279s]

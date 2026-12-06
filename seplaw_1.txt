@@ -1,0 +1,17 @@
+  25 / 75 streams  [649s]
+  50 / 75 streams  [1020s]
+  75 / 75 streams  [1252s]
+separator laws W, V, X; main and one-level streams part 1/2, offsets 0-3000 (section 0 = sections 7-15 as one text): 16,988,553 tests in 81 cells; largest standardised scores:
+    10.15  section  7 law X test tab    L1 tau(semiprime_n)  offset 1945
+     9.87  section 14 law X test tab    L1 tau(semiprime_n)  offset 2072
+     9.12  section  7 law V test tab    L1 tau(semiprime_n)  offset 2477
+     9.07  section 12 law W test tab    L1 tau(semiprime_n)  offset 2934
+     9.01  section  9 law X test tab    L1 tau(semiprime_n)  offset 2152
+     8.60  section  9 law W test tab    L1 tau(semiprime_n)  offset 2419
+     8.13  section 12 law X test tab    L1 tau(semiprime_n)  offset 2153
+     8.09  section  7 law W test minus  L1 phi(composite_n)  offset 241
+     7.93  section 15 law W test plus   L1 x div 2(squarefree_n)  offset 2016
+     7.58  section  7 law W test tab    L1 tau(semiprime_n)  offset 521
+     7.33  section 12 law V test tab    L1 tau(semiprime_n)  offset 843
+     7.31  section 13 law V test tab    L1 tau(semiprime_n)  offset 2035
+[1252s]

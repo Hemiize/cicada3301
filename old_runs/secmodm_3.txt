@@ -1,0 +1,21 @@
+  5 / 37 streams  [485s]
+  10 / 37 streams  [773s]
+  15 / 37 streams  [1140s]
+  20 / 37 streams  [1403s]
+  25 / 37 streams  [1766s]
+  30 / 37 streams  [2093s]
+  35 / 37 streams  [2369s]
+key classes mod [26, 28, 30, 31, 58, 59, 109], part 3/4, offsets 0-2000 (section 0 = sections 7-15 as one text): 21,907,298 tests in 315 cells; largest standardised scores:
+    10.69  section  8 law R test step mod 30  L1 gpf(n)  offset 202
+     9.79  section 11 law R test step mod 58  L1 Omega(n)  offset 1591
+     9.78  section 11 law R test step mod 30  L1 Omega(n)  offset 1591
+     9.71  section 11 law R test step mod 109  L1 Omega(n)  offset 1591
+     9.69  section 11 law R test step mod 31  L1 Omega(n)  offset 1591
+     9.67  section 11 law R test step mod 26  L1 Omega(n)  offset 1591
+     9.66  section 11 law R test step mod 28  L1 Omega(n)  offset 1591
+     9.50  section 11 law R test step mod 59  L1 Omega(n)  offset 1591
+     9.01  section  7 law R test step mod 28  L1 lpf(composite_n)  offset 911
+     8.98  section 11 law R test step mod 26  L1 lpf(composite_n)  offset 1874
+     8.97  section  7 law R test step mod 31  L1 lpf(composite_n)  offset 911
+     8.96  section  9 law R test step mod 30  L1 gpf(n)  offset 1895
+[2426s]

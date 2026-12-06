@@ -1,0 +1,9 @@
+control section 12 (1021 runes), key L1 2x+1(composite_n) mod 28 at offset 777, 10 % fillers, tested mod 28: 20.2 at offset 777, other offsets at most 16.6
+control section 12 (1021 runes), key L1 2x+1(composite_n) mod 28 at offset 777, 10 % fillers, tested mod 29: 3.0 at offset 446, other offsets at most 2.9
+control section 15 (3316 runes), key L1 2x+1(composite_n) mod 28 at offset 777, 10 % fillers, tested mod 28: 72.5 at offset 777, other offsets at most 57.7
+control section 15 (3316 runes), key L1 2x+1(composite_n) mod 28 at offset 777, 10 % fillers, tested mod 29: 2.8 at offset 223, other offsets at most 2.2
+control section 0 (12956 runes), key L1 2x+1(composite_n) mod 28 at offset 777, 10 % fillers, tested mod 28: 296.6 at offset 777, other offsets at most 232.2
+control section 0 (12956 runes), key L1 2x+1(composite_n) mod 28 at offset 777, 10 % fillers, tested mod 29: 2.9 at offset 846, other offsets at most 2.7
+control section 12 (1021 runes), key L1 2x+1(composite_n) mod 109 at offset 777, 10 % fillers, tested mod 109: 5.9 at offset 777, other offsets at most 5.1
+control section 12 (1021 runes), key L1 2x+1(composite_n) mod 109 at offset 777, 10 % fillers, tested mod 29: 3.6 at offset 1162, other offsets at most 2.5
+[215s]

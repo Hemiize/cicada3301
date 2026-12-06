@@ -1,0 +1,21 @@
+  5 / 38 streams  [416s]
+  10 / 38 streams  [666s]
+  15 / 38 streams  [1024s]
+  20 / 38 streams  [1378s]
+  25 / 38 streams  [1740s]
+  30 / 38 streams  [2025s]
+  35 / 38 streams  [2358s]
+key classes mod [26, 28, 30, 31, 58, 59, 109], part 0/4, offsets 0-2000 (section 0 = sections 7-15 as one text): 22,866,088 tests in 315 cells; largest standardised scores:
+    12.22  section 12 law R test step mod 58  L1 tau(squarefree_n)  offset 1085
+    11.90  section 12 law R test step mod 26  L1 tau(squarefree_n)  offset 1085
+    11.87  section 12 law R test step mod 59  L1 tau(squarefree_n)  offset 1085
+    11.72  section 12 law R test step mod 31  L1 tau(squarefree_n)  offset 1085
+    11.56  section 12 law R test step mod 109  L1 tau(squarefree_n)  offset 1085
+    11.06  section  9 law R test step mod 109  prime gaps  offset 1172
+    10.98  section  9 law R test step mod 59  prime gaps  offset 1172
+    10.96  section  9 law R test step mod 58  prime gaps  offset 1172
+    10.93  section  9 law R test step mod 26  prime gaps  offset 1172
+    10.84  section  9 law R test step mod 28  prime gaps  offset 1172
+    10.73  section  9 law R test step mod 30  prime gaps  offset 1172
+    10.45  section  9 law R test step mod 31  prime gaps  offset 1172
+[2525s]

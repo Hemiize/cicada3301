@@ -1,0 +1,17 @@
+  25 / 76 streams  [634s]
+  50 / 76 streams  [1003s]
+  75 / 76 streams  [1266s]
+separator laws W, V, X; main and one-level streams part 0/2, offsets 0-3000 (section 0 = sections 7-15 as one text): 17,391,792 tests in 81 cells; largest standardised scores:
+     7.83  section 13 law X test plus   L1 pi(composite_n)  offset 776
+     7.75  section  8 law W test plus   L1 Omega(composite_n)  offset 170
+     7.39  section  9 law W test minus  partitions p(n)  offset 192
+     7.24  section 12 law X test plus   L1 gpf(composite_n)  offset 2553
+     7.06  section 15 law X test minus  L1 Omega(squarefree_n)  offset 1668
+     6.97  section  9 law W test minus  Bell numbers  offset 2840
+     6.88  section 14 law V test plus   L1 x div 2(semiprime_n)  offset 2242
+     6.86  section 12 law W test tab    L1 tau(squarefree_n)  offset 524
+     6.86  section 12 law W test tab    L1 Omega(squarefree_n)  offset 524
+     6.83  section 15 law X test plus   L1 x(x+1)/2(squarefree_n)  offset 2789
+     6.81  section 14 law V test plus   L1 prevprime(semiprime_n)  offset 1968
+     6.79  section 14 law W test plus   L1 sopfr(composite_n)  offset 2601
+[1271s]

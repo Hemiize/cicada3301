@@ -1,0 +1,25 @@
+  5 / 59 streams  [325s]
+  10 / 59 streams  [375s]
+  15 / 59 streams  [426s]
+  20 / 59 streams  [476s]
+  25 / 59 streams  [520s]
+  30 / 59 streams  [564s]
+  35 / 59 streams  [615s]
+  40 / 59 streams  [670s]
+  45 / 59 streams  [721s]
+  50 / 59 streams  [776s]
+  55 / 59 streams  [832s]
+base-29 digits of one number per word, part 1/3 (section 0 = sections 7-15 as one text): 9,524,442 tests in 27 cells; largest standardised scores:
+     9.07  section 15 law A test plus   digits of p_n * p_n reversed digits, low first  offset 641
+     8.41  section 15 law A test minus  digits of 3^n mod 29^5, low first  offset 2376
+     8.35  section  7 law A test minus  digits of Fibonacci mod 29^5, high first  offset 1705
+     8.26  section 13 law A test minus  digits of L1 x(x+1)/2(p_n), high first  offset 1363
+     8.18  section  0 law A test plus   digits of L1 phi(composite_n), high first  offset 2007
+     8.08  section 12 law A test plus   digits of (p_n - 1)^2, low first  offset 643
+     7.85  section  0 law A test plus   digits of 1033^n mod 29^5, low first  offset 349
+     7.66  section  0 law A test plus   digits of L1 phi(semiprime_n), high first  offset 2412
+     7.54  section 15 law A test plus   digits of sum of primes squared, high first  offset 1138
+     7.52  section 13 law A test minus  digits of 2^n mod 29^5, high first  offset 551
+     7.40  section 13 law A test minus  digits of 1033^n mod 29^5, low first  offset 1002
+     7.39  section  0 law A test plus   digits of L1 prime(squarefree_n), high first  offset 2927
+[869s]

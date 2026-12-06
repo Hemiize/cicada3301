@@ -1,0 +1,35 @@
+  25 / 534 streams  [290s]
+  50 / 534 streams  [329s]
+  75 / 534 streams  [363s]
+  100 / 534 streams  [396s]
+  125 / 534 streams  [429s]
+  150 / 534 streams  [466s]
+  175 / 534 streams  [498s]
+  200 / 534 streams  [531s]
+  225 / 534 streams  [564s]
+  250 / 534 streams  [596s]
+  275 / 534 streams  [628s]
+  300 / 534 streams  [660s]
+  325 / 534 streams  [692s]
+  350 / 534 streams  [728s]
+  375 / 534 streams  [764s]
+  400 / 534 streams  [793s]
+  425 / 534 streams  [821s]
+  450 / 534 streams  [851s]
+  475 / 534 streams  [878s]
+  500 / 534 streams  [905s]
+  525 / 534 streams  [931s]
+separator laws W, V, X; two-level sequences part 1/3, offsets 0-300: 13,019,454 tests in 81 cells; largest standardised scores:
+     8.49  section 14 law X test minus  sigma(sigma(squarefree_n))  offset 255
+     7.80  section 12 law X test plus   x(x+1)/2(gpf(n))  offset 5
+     7.68  section  8 law W test plus   digsum(Omega(composite_n))  offset 170
+     7.68  section  8 law W test plus   digrev(Omega(composite_n))  offset 170
+     7.64  section 14 law X test plus   x+1(rad(composite_n))  offset 107
+     7.64  section 14 law X test plus   x-1(rad(composite_n))  offset 107
+     7.61  section  0 law X test plus   x div 2(x-1(squarefree_n))  offset 218
+     7.56  section  7 law W test minus  2x+1(digsum(squarefree_n))  offset 233
+     7.35  section 11 law V test plus   rad(sigma(semiprime_n))  offset 175
+     7.22  section 15 law V test minus  2x+1(x+1(squarefree_n))  offset 37
+     7.22  section 15 law V test minus  2x+1(rad(squarefree_n))  offset 37
+     7.01  section  7 law X test tab    x^2(tau(semiprime_n))  offset 71
+[940s]

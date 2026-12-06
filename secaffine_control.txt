@@ -1,0 +1,4 @@
+control section 7 (729 runes), L1 2x+1(semiprime_n), law A, taps 2n / 2n+1, offset 777, 10 % fillers: z = 59 at offset 777; other offsets at most 3.8; wrong form at most 4.0
+control section 12 (1021 runes), L1 2x+1(semiprime_n), law A, taps 2n / 2n+1, offset 777, 10 % fillers: z = 85 at offset 777; other offsets at most 4.8; wrong form at most 4.6
+control section 15 (3316 runes), L1 2x+1(semiprime_n), law A, taps 2n / 2n+1, offset 777, 10 % fillers: z = 279 at offset 777; other offsets at most 4.4; wrong form at most 3.9
+[172s]

@@ -1,0 +1,13 @@
+control section 12, L1 2x+1(semiprime_n) at offset 900 under law W, any tableau, 10 % fillers; tested with law W: 16.7 at offset 900, next 3.7
+control section 12, L1 2x+1(semiprime_n) at offset 900 under law W, any tableau, 10 % fillers; tested with law V: 3.8 at offset 1895, next 3.5
+control section 12, L1 2x+1(semiprime_n) at offset 900 under law W, any tableau, 10 % fillers; tested with law X: 4.8 at offset 1270, next 4.3
+control section 12, L1 2x+1(semiprime_n) at offset 900 under law X, any tableau, 10 % fillers; tested with law W: 3.5 at offset 1309, next 3.5
+control section 12, L1 2x+1(semiprime_n) at offset 900 under law X, any tableau, 10 % fillers; tested with law V: 3.4 at offset 1867, next 3.1
+control section 12, L1 2x+1(semiprime_n) at offset 900 under law X, any tableau, 10 % fillers; tested with law X: 17.9 at offset 900, next 4.1
+control section 0, L1 2x+1(semiprime_n) at offset 900 under law W, any tableau, 10 % fillers; tested with law W: 218.9 at offset 900, next 27.1
+control section 0, L1 2x+1(semiprime_n) at offset 900 under law W, any tableau, 10 % fillers; tested with law V: 3.6 at offset 811, next 3.4
+control section 0, L1 2x+1(semiprime_n) at offset 900 under law W, any tableau, 10 % fillers; tested with law X: 3.6 at offset 1285, next 3.5
+control section 0, L1 2x+1(semiprime_n) at offset 900 under law X, any tableau, 10 % fillers; tested with law W: 3.6 at offset 1006, next 3.5
+control section 0, L1 2x+1(semiprime_n) at offset 900 under law X, any tableau, 10 % fillers; tested with law V: 4.0 at offset 120, next 3.8
+control section 0, L1 2x+1(semiprime_n) at offset 900 under law X, any tableau, 10 % fillers; tested with law X: 206.0 at offset 900, next 22.6
+[281s]

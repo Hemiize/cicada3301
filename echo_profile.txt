@@ -1,0 +1,85 @@
+2896 cipher words, 77909 English words (Emerson, rune spelling)
+1. share of the English within-word pair profile in the cipher pair histogram (1 = pure English profile)
+  difference c_b - c_a
+    distance 1: 10060 pairs; echo value left out -0.007 +- 0.025 (z -0.3); all values +0.027 +- 0.025 (z +1.1)
+    distance 2:  7247 pairs; echo value left out +0.009 +- 0.051 (z +0.2); all values +0.010 +- 0.051 (z +0.2)
+    distance 3:  4882 pairs; echo value left out -0.159 +- 0.063 (z -2.5); all values -0.103 +- 0.057 (z -1.8)
+    distance 4:  3237 pairs; echo value left out -0.121 +- 0.068 (z -1.8); all values -0.055 +- 0.063 (z -0.9)
+    distance 5:  2105 pairs; echo value left out +0.033 +- 0.104 (z +0.3); all values +0.218 +- 0.082 (z +2.6)
+    distance 6:  1290 pairs; echo value left out +0.021 +- 0.110 (z +0.2); all values -0.091 +- 0.092 (z -1.0)
+    distance 7:   731 pairs; echo value left out +0.065 +- 0.138 (z +0.5); all values +0.110 +- 0.116 (z +0.9)
+    distance 8:   388 pairs; echo value left out -0.206 +- 0.167 (z -1.2); all values -0.223 +- 0.145 (z -1.5)
+    distance 9:   201 pairs; echo value left out +0.023 +- 0.226 (z +0.1); all values -0.079 +- 0.159 (z -0.5)
+  negated difference
+    distance 1: 10060 pairs; echo value left out -0.007 +- 0.025 (z -0.3); all values +0.027 +- 0.025 (z +1.1)
+    distance 2:  7247 pairs; echo value left out +0.009 +- 0.051 (z +0.2); all values +0.010 +- 0.050 (z +0.2)
+    distance 3:  4882 pairs; echo value left out -0.159 +- 0.063 (z -2.5); all values -0.103 +- 0.058 (z -1.8)
+    distance 4:  3237 pairs; echo value left out -0.121 +- 0.069 (z -1.8); all values -0.055 +- 0.063 (z -0.9)
+    distance 5:  2105 pairs; echo value left out +0.033 +- 0.105 (z +0.3); all values +0.218 +- 0.084 (z +2.6)
+    distance 6:  1290 pairs; echo value left out +0.021 +- 0.110 (z +0.2); all values -0.091 +- 0.092 (z -1.0)
+    distance 7:   731 pairs; echo value left out +0.065 +- 0.137 (z +0.5); all values +0.110 +- 0.119 (z +0.9)
+    distance 8:   388 pairs; echo value left out -0.206 +- 0.163 (z -1.3); all values -0.223 +- 0.145 (z -1.5)
+    distance 9:   201 pairs; echo value left out +0.023 +- 0.229 (z +0.1); all values -0.079 +- 0.155 (z -0.5)
+  sum
+    distance 1: 10060 pairs; echo value left out -0.002 +- 0.024 (z -0.1); all values -0.002 +- 0.024 (z -0.1)
+    distance 2:  7247 pairs; echo value left out +0.038 +- 0.031 (z +1.2); all values +0.038 +- 0.030 (z +1.3)
+    distance 3:  4882 pairs; echo value left out -0.030 +- 0.050 (z -0.6); all values -0.030 +- 0.048 (z -0.6)
+    distance 4:  3237 pairs; echo value left out +0.094 +- 0.069 (z +1.4); all values +0.094 +- 0.067 (z +1.4)
+    distance 5:  2105 pairs; echo value left out +0.007 +- 0.084 (z +0.1); all values +0.007 +- 0.083 (z +0.1)
+    distance 6:  1290 pairs; echo value left out -0.078 +- 0.112 (z -0.7); all values -0.078 +- 0.113 (z -0.7)
+    distance 7:   731 pairs; echo value left out +0.021 +- 0.115 (z +0.2); all values +0.021 +- 0.118 (z +0.2)
+    distance 8:   388 pairs; echo value left out -0.046 +- 0.171 (z -0.3); all values -0.046 +- 0.167 (z -0.3)
+    distance 9:   201 pairs; echo value left out +0.070 +- 0.199 (z +0.3); all values +0.070 +- 0.195 (z +0.4)
+  ratio (c_b + 1) / (c_a + 1), pairs with index 28 left out
+    distance 1:  9363 pairs; echo value left out +0.014 +- 0.026 (z +0.5); all values +0.050 +- 0.025 (z +2.0)
+    distance 2:  6737 pairs; echo value left out +0.022 +- 0.041 (z +0.5); all values +0.022 +- 0.041 (z +0.5)
+    distance 3:  4535 pairs; echo value left out +0.033 +- 0.060 (z +0.5); all values +0.051 +- 0.055 (z +0.9)
+    distance 4:  3016 pairs; echo value left out +0.020 +- 0.084 (z +0.2); all values +0.069 +- 0.075 (z +0.9)
+    distance 5:  1971 pairs; echo value left out +0.190 +- 0.099 (z +1.9); all values +0.296 +- 0.082 (z +3.6)
+    distance 6:  1201 pairs; echo value left out -0.000 +- 0.116 (z -0.0); all values -0.094 +- 0.096 (z -1.0)
+    distance 7:   678 pairs; echo value left out +0.093 +- 0.146 (z +0.6); all values +0.106 +- 0.126 (z +0.8)
+    distance 8:   359 pairs; echo value left out +0.066 +- 0.201 (z +0.3); all values -0.038 +- 0.166 (z -0.2)
+    distance 9:   188 pairs; echo value left out +0.079 +- 0.227 (z +0.3); all values -0.044 +- 0.163 (z -0.3)
+  control (English, five fresh additive alphabets per word, 10 % fillers), difference:
+    distance 4:  3073 pairs; echo value left out -0.052 +- 0.070 (z -0.7); all values -0.026 +- 0.067 (z -0.4)
+    distance 5:  2010 pairs; echo value left out +0.840 +- 0.107 (z +7.8); all values +0.831 +- 0.085 (z +9.8)
+    distance 6:  1249 pairs; echo value left out +0.103 +- 0.115 (z +0.9); all values +0.138 +- 0.094 (z +1.5)
+2. place pairs (a, b) inside a word: z of the chi-square of the difference histogram / of the sum histogram / of the joint table
+   places 0,1:  2813 words; difference z -0.24, sum z -0.59, joint table z +0.83
+   places 0,2:  2365 words; difference z -0.55, sum z +0.96, joint table z -0.72
+   places 0,3:  1645 words; difference z -0.20, sum z +0.11, joint table z -1.40
+   places 0,4:  1132 words; difference z -1.38, sum z -2.29, joint table z -1.15
+   places 0,5:   815 words; difference z -0.67, sum z +1.29, joint table z -0.08
+   places 0,6:   559 words; difference z +1.17, sum z -0.89, joint table z +1.20
+   places 0,7:   343 words; difference z +0.15, sum z -0.92, joint table z +0.24
+   places 0,8:   187 words; difference z -0.65, sum z +0.10, joint table z -2.18
+   places 1,2:  2365 words; difference z +2.37, sum z -0.61, joint table z +0.59
+   places 1,3:  1645 words; difference z +1.80, sum z +0.17, joint table z -0.31
+   places 1,4:  1132 words; difference z +0.36, sum z -0.53, joint table z -0.04
+   places 1,5:   815 words; difference z -0.73, sum z -1.00, joint table z -0.54
+   places 1,6:   559 words; difference z +0.29, sum z -0.61, joint table z +1.01
+   places 1,7:   343 words; difference z +0.17, sum z +0.28, joint table z -0.26
+   places 1,8:   187 words; difference z -0.73, sum z -0.28, joint table z -0.93
+   places 2,3:  1645 words; difference z -0.19, sum z -0.10, joint table z +0.19
+   places 2,4:  1132 words; difference z -0.31, sum z -0.11, joint table z +0.24
+   places 2,5:   815 words; difference z -0.28, sum z -0.37, joint table z -0.39
+   places 2,6:   559 words; difference z +0.56, sum z +1.01, joint table z +0.93
+   places 2,7:   343 words; difference z -0.06, sum z -1.25, joint table z -0.61
+   places 2,8:   187 words; difference z +0.43, sum z +0.47, joint table z -0.52
+   places 3,4:  1132 words; difference z -0.34, sum z +0.68, joint table z +0.65
+   places 3,5:   815 words; difference z -0.53, sum z +2.29, joint table z +1.45
+   places 3,6:   559 words; difference z -1.15, sum z -0.72, joint table z -0.06
+   places 3,7:   343 words; difference z -0.78, sum z -0.58, joint table z -0.66
+   places 3,8:   187 words; difference z -0.57, sum z -0.69, joint table z +0.44
+   places 4,5:   815 words; difference z +1.69, sum z -1.69, joint table z +0.09
+   places 4,6:   559 words; difference z -0.17, sum z +0.61, joint table z +0.12
+   places 4,7:   343 words; difference z -1.44, sum z -0.51, joint table z -0.63
+   places 4,8:   187 words; difference z +0.47, sum z -0.48, joint table z +1.11
+   places 5,6:   559 words; difference z -0.15, sum z -0.44, joint table z -0.99
+   places 5,7:   343 words; difference z +0.71, sum z +0.37, joint table z -0.37
+   places 5,8:   187 words; difference z -1.11, sum z -0.19, joint table z -0.57
+   places 6,7:   343 words; difference z -1.48, sum z +0.55, joint table z -1.83
+   places 6,8:   187 words; difference z +0.22, sum z -1.89, joint table z +0.35
+   places 7,8:   187 words; difference z +0.29, sum z -1.06, joint table z +0.28
+   36 place pairs: mean z difference -0.08, sum -0.25, joint -0.13; largest 2.37
+   control (five fixed mixed alphabets + one shift per word, 10 % fillers): difference z for places below 5: 72.3 36.7 13.9 10.5 69.9 28.5 7.7 18.8 10.4 16.4

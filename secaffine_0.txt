@@ -1,0 +1,15 @@
+  10 / 38 streams  largest z so far 7.49  [353s]
+  20 / 38 streams  largest z so far 7.49  [519s]
+  30 / 38 streams  largest z so far 7.67  [679s]
+affine key, each section alone, part 0/4: 38 streams, 14,415,580 tests, offsets 0-1000; largest z:
+   z =   7.67  section 12  cumsum primes  law C  taps n, n+1  offset 167  (c-b)/a
+   z =   7.49  section 15  Collatz steps  law A  taps 2n, 2n+1  offset 505  (c-b)/a
+   z =   7.39  section 14  1/3301 b29  law R  taps n, n+5  offset 471  (c-b)/a
+   z =   7.37  section 15  phi(n)  law C  taps n, n+1  offset 934  (c-b)/a
+   z =   7.37  section 15  L1 phi(n)  law C  taps n, n+1  offset 934  (c-b)/a
+   z =   7.35  section 14  n! mod p_n  law R  taps n, n+2  offset 356  c/a-b
+   z =   7.27  section  8  n! mod p_n  law B  taps n, n+2  offset 52  (c-b)/a
+   z =   7.20  section  9  cumsum gaps^2  law C  taps n, n+5  offset 315  (c-b)/a
+   z =   7.18  section 13  p_n^2 mod p_(n+1)  law C  taps n, n+3  offset 947  (c-b)/a
+   z =   7.05  section 13  L1 digrev(squarefree_n)  law A  taps n, n+5  offset 651  c/a-b
+[816s]

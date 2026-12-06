@@ -1,0 +1,15 @@
+  10 / 38 streams  largest z so far 7.08  [355s]
+  20 / 38 streams  largest z so far 7.42  [521s]
+  30 / 38 streams  largest z so far 7.42  [676s]
+affine key, each section alone, part 2/4: 38 streams, 14,180,084 tests, offsets 0-1000; largest z:
+   z =   7.55  section  8  sigma_2(n)  law C  taps n, n+2  offset 438  c/a-b
+   z =   7.42  section 13  L1 sopfr(composite_n)  law R  taps n, n+5  offset 474  c/a-b
+   z =   7.36  section  8  L1 x-1(p_n)  law A  taps n, n+1  offset 517  c/a-b
+   z =   7.08  section  7  Bell numbers  law C  taps n, n+1  offset 345  c/a-b
+   z =   7.01  section 15  L1 gpf(composite_n)  law B  taps 2n, 2n+1  offset 604  (c-b)/a
+   z =   6.92  section 11  L1 phi(semiprime_n)  law A  taps n, n+2  offset 538  (c-b)/a
+   z =   6.88  section 12  L1 digrev(p_n)  law C  taps n, n+3  offset 94  (c-b)/a
+   z =   6.88  section  7  L1 sopfr(squarefree_n)  law A  taps n, n+5  offset 842  c/a-b
+   z =   6.86  section  8  L1 prime(squarefree_n)  law C  taps n, n+3  offset 313  (c-b)/a
+   z =   6.72  section  9  L1 prevprime(semiprime_n)  law B  taps 2n+1, 2n  offset 469  c/a-b
+[802s]

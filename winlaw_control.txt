@@ -1,0 +1,5 @@
+control section 12: key L1 2x+1(semiprime_n) at offset 900 under law E1, any tableau, 10 % fillers; tested with law E1 s[w+j]: 14.6 at offset 900, next 4.0
+control section 12: key L1 2x+1(semiprime_n) at offset 900 under law E1, any tableau, 10 % fillers; tested with law A' s[5w+4-j]: 3.4 at offset 1743, next 3.4
+control section 0: key L1 2x+1(semiprime_n) at offset 900 under law E1, any tableau, 10 % fillers; tested with law E1 s[w+j]: 201.9 at offset 900, next 24.7
+control section 0: key L1 2x+1(semiprime_n) at offset 900 under law E1, any tableau, 10 % fillers; tested with law A' s[5w+4-j]: 4.0 at offset 200, next 3.2
+[282s]

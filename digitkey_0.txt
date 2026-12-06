@@ -1,0 +1,25 @@
+  5 / 59 streams  [324s]
+  10 / 59 streams  [375s]
+  15 / 59 streams  [426s]
+  20 / 59 streams  [476s]
+  25 / 59 streams  [520s]
+  30 / 59 streams  [564s]
+  35 / 59 streams  [615s]
+  40 / 59 streams  [670s]
+  45 / 59 streams  [721s]
+  50 / 59 streams  [765s]
+  55 / 59 streams  [821s]
+base-29 digits of one number per word, part 0/3 (section 0 = sections 7-15 as one text): 9,372,264 tests in 27 cells; largest standardised scores:
+     7.91  section 12 law A test minus  digits of 28^n mod 29^5, high first  offset 1851
+     7.70  section  7 law A test minus  digits of 7^n mod 29^5, low first  offset 415
+     7.63  section 15 law A test minus  digits of 3301^n mod 29^5, low first  offset 63
+     7.51  section  0 law A test minus  digits of L1 x(x+1)/2(n), low first  offset 1841
+     7.49  section 14 law A test plus   digits of L1 x(x+1)/2(squarefree_n), high first  offset 601
+     7.42  section 13 law A test plus   digits of n^4, low first  offset 419
+     7.34  section 13 law A test minus  digits of (p_n - 1) * (p_(n+1) - 1), low first  offset 2804
+     7.32  section 14 law A test plus   digits of L1 x-1(composite_n), high first  offset 788
+     7.28  section  7 law A test minus  digits of L1 x^2(squarefree_n), low first  offset 2664
+     7.24  section  0 law A test minus  digits of n^2, low first  offset 2265
+     7.24  section  0 law A test minus  digits of L1 x^2(n), low first  offset 2265
+     7.18  section 13 law A test minus  digits of 1033 * p_n, low first  offset 2331
+[861s]

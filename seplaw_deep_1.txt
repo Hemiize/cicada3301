@@ -1,0 +1,3 @@
+0 streams of length >= 30,000: []
+separator laws W, V, X; long main streams part 1/2, offsets 0-20000: 0 tests in 0 cells; largest standardised scores:
+[276s]

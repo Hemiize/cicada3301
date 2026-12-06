@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Deep per-section sweep running in the background: 1,603 two-level number sequences, key offsets 0-3,000, each section alone (about 70 minutes).",
-  "since": 1796583068.0846539
+  "text": "Rerunning the mod-28 family without the doubles artifact; word keys from overlapping windows s[w+j]; deep per-section sweep (last quarter).",
+  "since": 1796587074.7608812
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -358,7 +358,12 @@
   {
    "n": 13,
    "title": "One section at a time",
-   "outcome": "Each section tested alone, neighbouring text and line starts checked. In progress."
+   "outcome": "Each section tested alone (about 110 million tests), neighbouring text and line starts checked: nothing; the line-start oddity is typesetting."
+  },
+  {
+   "n": 14,
+   "title": "The key used in another way",
+   "outcome": "Hidden-message walks: nothing. Running: multiplier-and-shift keys per section, keys taken mod 28 and other moduli, one number per word read as five base-29 digits."
   }
  ],
  "excluded": [
@@ -429,7 +434,62 @@
    "t": 1796583025.8467853,
    "kind": "info",
    "text": "Section 10: reading its first word as KNOW gives the key 5, 8, 12, 17, but the pattern does not continue and no polynomial key yields two real words. Coincidence."
+  },
+  {
+   "t": 1796583215.7473757,
+   "kind": "info",
+   "text": "The surviving doubles are as rare across word breaks (0.80 %) as inside words (0.63 %): the no-doubles rule works on the rune stream and ignores words, unlike the echo."
+  },
+  {
+   "t": 1796583322.8646533,
+   "kind": "neg",
+   "text": "Chain-cipher reading of the echo (equal steps five apart): 3.8 % against 3.5 % chance once plain repeats are removed. The echo is about equal runes, not equal steps."
+  },
+  {
+   "t": 1796584232.916123,
+   "kind": "neg",
+   "text": "Hidden-message readings (walks steered by rune or word numbers, every k-th rune, j-th rune of words, real words in clear): all at the level of shuffled text."
+  },
+  {
+   "t": 1796584495.9243703,
+   "kind": "info",
+   "text": "Echo distance does not drift along the text: five apart from the first words to the last (a growing digit count would move it from 3 to 4 to 5)."
+  },
+  {
+   "t": 1796584639.377699,
+   "kind": "neg",
+   "text": "Multiplier-and-shift keys, each section deciphered alone: 151 streams, 55 million tests, largest score 8.1 where English gives 59 to 279."
+  },
+  {
+   "t": 1796585357.2869797,
+   "kind": "neg",
+   "text": "Five key symbols per word from the base-29 digits of a running total of the text before it: 3,205 tables, largest 3.5 (planted control 61)."
+  },
+  {
+   "t": 1796585701.6649127,
+   "kind": "neg",
+   "text": "One number per word read as five base-29 digits (176 functions, 28 million tests): top scores 9.9 and 9.1 decode to noise; a planted key scores 94 to 1,190."
+  },
+  {
+   "t": 1796586305.2430327,
+   "kind": "neg",
+   "text": "Key index that also steps on word breaks, full stops and line ends: 34 million tests, nothing (a planted key scores 17 to 219 and is invisible to all earlier index laws)."
+  },
+  {
+   "t": 1796586809.7896912,
+   "kind": "neg",
+   "text": "Echo profile: if runes five apart in a word shared an additive alphabet (Vigenere-type, gematria order), the whole difference histogram of such pairs would look English (control share 0.84, z 7.8). Real text: 0.03 +- 0.10. Only the value 'same rune' is raised. Five fixed alphabets with one shift per word: z at most 2.4 against 8-72 in the control."
+  },
+  {
+   "t": 1796587072.7377915,
+   "kind": "neg",
+   "text": "Key index that steps on separators, 1,603 two-level sequences: 39,082,743 tests, largest score 8.49 (noise level for that many tests). Negative."
+  },
+  {
+   "t": 1796587073.6557622,
+   "kind": "info",
+   "text": "Keys mod 26/28/30/31/58/59/109: first run showed scores up to 15 on step tables; checked by hand - each comes from one or two doubles falling into a key class of size 1 (expected count 0.005). Rerunning with the doubles left out."
   }
  ],
- "updated": 1796583068.0846546
+ "updated": 1796587074.7608838
 }

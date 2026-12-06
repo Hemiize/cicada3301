@@ -1,0 +1,30 @@
+real text: 3205 tables (total x multiplier x digit x place); mean z +0.13, sd 0.97; largest:
+   digit = place: 641 tables, mean z +0.143 (standard error 0.041); other pairs: 2564 tables, mean z +0.121
+   digit 0: mean z by place -0.07 +0.20 -0.23 +0.10 +0.14
+   digit 1: mean z by place +0.39 +0.47 -0.05 +0.10 +0.11
+   digit 2: mean z by place -0.13 +0.31 +0.06 +0.12 +0.18
+   digit 3: mean z by place +0.15 +0.08 +0.16 +0.08 +0.26
+   digit 4: mean z by place +0.15 +0.12 +0.18 +0.11 +0.18
+   z   3.46  product of rune primes mod 29^5, section, multiplier 842, digit 2, place 2
+   z   3.16  sum of squared word prime sums, whole book, multiplier 1033, digit 3, place 3
+   z   2.98  sum of prime^2, whole book, multiplier 842, digit 1, place 1
+   z   2.98  sum of prime^2, whole book, multiplier 1, digit 1, place 1
+   z   2.95  product of word prime sums mod 29^5, sections 7-15, multiplier 842, digit 1, place 1
+   z   2.95  product of word prime sums mod 29^5, sections 7-15, multiplier 1, digit 1, place 1
+   z   2.90  product of rune primes mod 29^5, whole book, multiplier 1033, digit 2, place 2
+   z   2.86  sum of cubed word prime sums, whole book, multiplier 1, digit 3, place 1
+control (digits of 'sum of prime^2, whole book', digit j at place j): 3205 tables (total x multiplier x digit x place); mean z +0.41, sd 3.71; largest:
+   digit = place: 641 tables, mean z +1.402 (standard error 0.316); other pairs: 2564 tables, mean z +0.162
+   digit 0: mean z by place +3.84 +0.18 -0.07 +0.28 +0.21
+   digit 1: mean z by place +0.11 +1.48 +0.10 +0.29 +0.12
+   digit 2: mean z by place +0.34 +0.28 +0.50 +0.07 +0.17
+   digit 3: mean z by place +0.24 +0.23 +0.01 +0.50 +0.23
+   digit 4: mean z by place +0.05 +0.31 -0.02 +0.09 +0.56
+   z  60.71  sum of prime^2, whole book, multiplier 3301, digit 0, place 0
+   z  60.71  sum of prime^2, whole book, multiplier 1033, digit 0, place 0
+   z  60.71  sum of prime^2, whole book, multiplier 842, digit 0, place 0
+   z  60.71  sum of prime^2, whole book, multiplier 1, digit 0, place 0
+   z  60.71  sum of prime^2, sections 7-15, multiplier 3301, digit 0, place 0
+   z  60.71  sum of prime^2, sections 7-15, multiplier 1033, digit 0, place 0
+   z  60.71  sum of prime^2, sections 7-15, multiplier 842, digit 0, place 0
+   z  60.71  sum of prime^2, sections 7-15, multiplier 1, digit 0, place 0

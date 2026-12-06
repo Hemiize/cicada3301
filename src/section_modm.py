@@ -60,6 +60,7 @@ def tab(sm, m, c, n, noff, B=200):
 
 def steps(c):
     d = np.full(len(c), -1); d[1:] = (c[1:] - c[:-1]) % N
+    d[d == 0] = -1      # the rare doubles are left out: a column of 86 counts against a thin key class blows the chi-square up
     return d
 
 
@@ -88,7 +89,7 @@ if __name__ == "__main__":
     part, parts = int(sys.argv[1]), int(sys.argv[2])
     noff = int(sys.argv[3]) if len(sys.argv) > 3 else 2001
     names = sorted(st)[part::parts]
-    acc = SS.Acc()
+    acc = SS.Acc(); acc2 = SS.Acc()
     D = {k: steps(DATA[k][0]) for k in DATA}
     for i, name in enumerate(names):
         raw = np.asarray(st[name])
@@ -103,8 +104,9 @@ if __name__ == "__main__":
                         continue
                     acc.add((k, law, f"rune mod {m}"), tab(sm, m, c, n, mm), name)
                     if law == "R":
-                        acc.add((k, law, f"step mod {m}"), tab(sm, m, D[k], n, mm), name)
+                        acc2.add((k, law, f"step mod {m}"), tab(sm, m, D[k], n, mm), name)
         if (i + 1) % 5 == 0:
             print(f"  {i + 1} / {len(names)} streams  [{time.time() - t0:.0f}s]"); sys.stdout.flush()
     acc.report(f"key classes mod {MODS}, part {part}/{parts}, offsets 0-{noff - 1} (section 0 = sections 7-15 as one text)")
+    acc2.report(f"the same for the non-zero steps c_i - c_(i-1), law R")
     print(f"[{time.time() - t0:.0f}s]")

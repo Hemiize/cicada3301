@@ -1,0 +1,13 @@
+control section 12, digits of p_n^2 at word offset 300, any tableau, 10 % fillers, test tab: 18.4 at stream offset 1500 (expected 1500), next 4.3
+control section 12, digits of p_n^2 at word offset 300, any tableau, 10 % fillers, test minus: 4.9 at stream offset 2945 (expected 1500), next 4.6
+control section 12, digits of p_n^2 at word offset 300, any tableau, 10 % fillers, test plus: 4.2 at stream offset 1476 (expected 1500), next 4.2
+control section 12, digits of p_n^2 at word offset 300, added key, 10 % fillers, test tab: 17.5 at stream offset 1500 (expected 1500), next 3.9
+control section 12, digits of p_n^2 at word offset 300, added key, 10 % fillers, test minus: 94.4 at stream offset 1500 (expected 1500), next 4.9
+control section 12, digits of p_n^2 at word offset 300, added key, 10 % fillers, test plus: 4.4 at stream offset 2435 (expected 1500), next 4.4
+control section 0, digits of p_n^2 at word offset 300, any tableau, 10 % fillers, test tab: 209.6 at stream offset 1500 (expected 1500), next 3.5
+control section 0, digits of p_n^2 at word offset 300, any tableau, 10 % fillers, test minus: 48.1 at stream offset 1500 (expected 1500), next 4.7
+control section 0, digits of p_n^2 at word offset 300, any tableau, 10 % fillers, test plus: 36.2 at stream offset 1500 (expected 1500), next 4.6
+control section 0, digits of p_n^2 at word offset 300, added key, 10 % fillers, test tab: 218.8 at stream offset 1500 (expected 1500), next 5.5
+control section 0, digits of p_n^2 at word offset 300, added key, 10 % fillers, test minus: 1190.2 at stream offset 1500 (expected 1500), next 8.0
+control section 0, digits of p_n^2 at word offset 300, added key, 10 % fillers, test plus: 4.0 at stream offset 1085 (expected 1500), next 3.9
+[272s]
