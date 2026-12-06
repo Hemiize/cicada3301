@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Building the live progress page; per-section key sweeps are finishing in the background.",
-  "since": 1796582858.7362287
+  "text": "Section 10: testing whether its nine runes open with KNOW (the word that stands before the number squares on the solved pages).",
+  "since": 1796582970.7937484
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -419,7 +419,12 @@
    "t": 1796582862.6709692,
    "kind": "neg",
    "text": "Cipher word, clause, line and page sums are not prime more often than chance."
+  },
+  {
+   "t": 1796582971.596447,
+   "kind": "neg",
+   "text": "Two-level number sequences on each section alone (1,603 sequences, 54 million tests): largest score 8.0, a real key would give 13-48."
   }
  ],
- "updated": 1796582862.6709714
+ "updated": 1796582971.5964496
 }
