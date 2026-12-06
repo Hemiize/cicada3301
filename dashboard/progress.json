@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Section 10: testing whether its nine runes open with KNOW (the word that stands before the number squares on the solved pages).",
-  "since": 1796582970.7937484
+  "text": "Deep per-section sweep running in the background: 1,603 two-level number sequences, key offsets 0-3,000, each section alone (about 70 minutes).",
+  "since": 1796583068.0846539
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -424,7 +424,12 @@
    "t": 1796582971.596447,
    "kind": "neg",
    "text": "Two-level number sequences on each section alone (1,603 sequences, 54 million tests): largest score 8.0, a real key would give 13-48."
+  },
+  {
+   "t": 1796583025.8467853,
+   "kind": "info",
+   "text": "Section 10: reading its first word as KNOW gives the key 5, 8, 12, 17, but the pattern does not continue and no polynomial key yields two real words. Coincidence."
   }
  ],
- "updated": 1796582971.5964496
+ "updated": 1796583068.0846546
 }

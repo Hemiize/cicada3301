@@ -166,5 +166,6 @@ if __name__ == "__main__":
         part, parts = int(sys.argv[2]), int(sys.argv[3])
         l2 = e.gen_level2(l1)
         names = sorted(l2)[part::parts]
-        sweep({k: l2[k] for k in names}, 301, f"two-level sequences part {part}/{parts}, offsets 0-300", t0)
+        noff = int(sys.argv[4]) if len(sys.argv) > 4 else 301
+        sweep({k: l2[k] for k in names}, noff, f"two-level sequences part {part}/{parts}, offsets 0-{noff - 1}", t0)
     print(f"[{time.time() - t0:.0f}s]")
