@@ -1,0 +1,10 @@
+46 streams, key offsets 0-20000, first 121 runes of every section, largest gap 2  [109s]
+control shape A (English, chain cipher, 10 % nulls, key primes from offset 77): -352.4 variant ('A', 1, -1) t=0 end 180
+   [Y]INH[C]ISMINDWHOIS[U]THEFIRSTDRAWIN[J]GMASTER[EO]WI[NG]THOUT[EA]INSTRUCTIONWECNOWUERYWELLTHEIDE[D]ALOFTHE[J]ED[E]U[G]STATULMT[D]A[I]L[T]REPO[C]UNL[H]OFAN
+control shape M (English, chain cipher, 10 % nulls, key primes from offset 77): -326.2 variant ('M', 1, -1) t=28 end 188
+   INHISMINDW[R]EURST[U]HEFIRSTDR[EA]AWINGMASTERWIT[EO]HOUTINST[L]RUCTIONWECNOWUERYWELLTH[S]EIDEALOFTHEHUMA[S]LTOR[AE]MACHILDCNOWSIFANARMORALE
+noise (random key): -399.3, -400.0, -397.0
+  1 streams (1/3301 b29), best so far -406.3  [248s]
+  2 streams (Collatz steps), best so far -395.3  [452s]
+  3 streams (cumsum phi(n)), best so far -395.3  [665s]
+  4 streams (lucky numbers), best so far -395.3  [880s]

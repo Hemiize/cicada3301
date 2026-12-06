@@ -1,0 +1,6 @@
+46 streams, key offsets 0-20000, first 121 runes of every section, largest gap 2  [110s]
+  1 streams (2^n mod p_n), best so far -395.7  [315s]
+  2 streams (Ulam numbers), best so far -395.7  [323s]
+  3 streams (cumsum primes), best so far -393.6  [532s]
+  4 streams (n! mod p_n), best so far -393.6  [538s]
+  5 streams (p_(n+1)^2 - p_n^2), best so far -393.4  [752s]

@@ -1,0 +1,5 @@
+46 streams, key offsets 0-20000, first 121 runes of every section, largest gap 2  [110s]
+  1 streams (Carmichael lambda(n)), best so far -394.2  [317s]
+  2 streams (cumsum gaps^2), best so far -394.2  [528s]
+  3 streams (ln2 b29), best so far -394.2  [537s]
+  4 streams (n-th prime of form 29k+r order), best so far -394.2  [753s]

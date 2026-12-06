@@ -91,3 +91,24 @@ noise (random key of the same length): interrupt runes -399.7, differences -404.
   book primes - 1, sec 7: interrupt runes -406.2, interrupt differences -405.5, chain ('A', -1, 1) -395.8, chain ('W', -1, -1) -396.4  [3886s]
   book primes - 1, sec 8: interrupt runes -404.2, interrupt differences -407.0, chain ('A', -1, 1) -402.8, chain ('W', -1, 1) -398.0  [3933s]
   book primes - 1, sec 9: interrupt runes -400.6, interrupt differences -396.7, chain ('A', 1, 1) -400.6, chain ('W', -1, -1) -397.1  [3981s]
+  book primes - 1, sec 11: interrupt runes -403.9, interrupt differences -409.3, chain ('A', 1, 1) -402.1, chain ('W', 1, 1) -396.5  [4029s]
+  book primes - 1, sec 12: interrupt runes -398.9, interrupt differences -404.9, chain ('A', 1, -1) -403.2, chain ('W', -1, -1) -395.7  [4080s]
+  book primes - 1, sec 13: interrupt runes -405.2, interrupt differences -403.7, chain ('A', -1, 1) -404.8, chain ('W', 1, 1) -403.4  [4131s]
+  book primes - 1, sec 14: interrupt runes -405.9, interrupt differences -406.7, chain ('A', 1, -1) -397.2, chain ('W', -1, 1) -395.8  [4175s]
+  book primes - 1, sec 15: interrupt runes -403.2, interrupt differences -404.6, chain ('A', -1, -1) -401.8, chain ('W', 1, -1) -395.3  [4215s]
+  book running prime sum, sec 7: interrupt runes -403.1, interrupt differences -404.5, chain ('A', -1, 1) -401.3, chain ('W', -1, -1) -395.3  [4279s]
+  book running prime sum, sec 8: interrupt runes -408.3, interrupt differences -408.2, chain ('A', -1, 1) -400.1, chain ('W', 1, -1) -396.4  [4343s]
+  book running prime sum, sec 9: interrupt runes -407.1, interrupt differences -401.1, chain ('A', 1, -1) -403.4, chain ('W', 1, 1) -395.7  [4406s]
+  book running prime sum, sec 11: interrupt runes -405.8, interrupt differences -407.3, chain ('A', -1, 1) -398.4, chain ('W', 1, 1) -386.1  [4469s]
+  book running prime sum, sec 12: interrupt runes -399.5, interrupt differences -408.1, chain ('M', 1, -1) -400.9, chain ('W', 1, 1) -396.6  [4533s]
+  book running prime sum, sec 13: interrupt runes -409.1, interrupt differences -406.1, chain ('A', -1, 1) -403.8, chain ('W', -1, 1) -403.2  [4598s]
+  book running prime sum, sec 14: interrupt runes -406.4, interrupt differences -400.0, chain ('A', 1, 1) -399.8, chain ('W', -1, 1) -400.9  [4662s]
+  book running prime sum, sec 15: interrupt runes -399.9, interrupt differences -405.1, chain ('A', -1, -1) -403.2, chain ('W', 1, 1) -390.5  [4728s]
+  book index + 1, sec 7: interrupt runes -314.9, interrupt differences -405.7, chain ('A', -1, 1) -402.5, chain ('W', -1, -1) -397.1  [4794s]
+     candidate interrupt runes -314.9: SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS
+  book index + 1, sec 8: interrupt runes -314.9, interrupt differences -401.6, chain ('A', -1, -1) -400.8, chain ('W', -1, 1) -399.0  [4860s]
+     candidate interrupt runes -314.9: SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS
+  book index + 1, sec 9: interrupt runes -314.9, interrupt differences -404.5, chain ('A', 1, 1) -400.0, chain ('W', 1, -1) -400.6  [4927s]
+     candidate interrupt runes -314.9: SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS
+  book index + 1, sec 11: interrupt runes -314.9, interrupt differences -403.5, chain ('A', 1, 1) -403.8, chain ('W', -1, -1) -395.8  [4993s]
+     candidate interrupt runes -314.9: SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS

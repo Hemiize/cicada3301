@@ -13,3 +13,17 @@ singles done: 1531 streams  [3857s]
   pair 4000/5151: 4500 streams, best z 6.74 ('lpf(digrev(squarefree_n))', 'V3', 144)  [9913s]
   pair 4400/5151: 4800 streams, best z 6.74 ('lpf(digrev(squarefree_n))', 'V3', 144)  [10233s]
   pair 4800/5151: 5099 streams, best z 6.74 ('lpf(digrev(squarefree_n))', 'V3', 144)  [10515s]
+
+5357 streams tested on the whole text, offsets 0-4000. Largest z (a hit would be far above 20):
+  z =  6.74  lpf(digrev(squarefree_n))  V3  offset 144
+  z =  5.88  digsum(2x+1(squarefree_n))  V1  offset 416
+  z =  5.71  sigma(squarefree_n) - gpf(squarefree_n)  V3  offset 1350
+  z =  5.54  lpf(n) + prevprime(composite_n)  V3  offset 3004
+  z =  5.51  lpf(digrev(composite_n))  V3  offset 2526
+  z =  5.48  gpf(n) * Omega(composite_n)  V3  offset 77
+  z =  5.43  Omega(digrev(n))  V3  offset 335
+  z =  5.43  tau(x+1(semiprime_n))  V3  offset 2686
+  z =  5.39  phi(squarefree_n) - x-1(squarefree_n)  V3  offset 3719
+  z =  5.39  lpf(n) * lpf(squarefree_n)  V3  offset 3112
+  z =  5.38  x div 2(lpf(semiprime_n))  V3  offset 2101
+  z =  5.35  gpf(x+1(p_n))  V3  offset 3445

@@ -1,0 +1,6 @@
+46 streams, key offsets 0-20000, first 121 runes of every section, largest gap 2  [110s]
+  1 streams (Bell numbers), best so far -400.7  [128s]
+  2 streams (composites), best so far -393.0  [335s]
+  3 streams (e b29), best so far -393.0  [344s]
+  4 streams (n*phi(n)), best so far -393.0  [556s]
+  5 streams (p_n * n), best so far -393.0  [771s]
