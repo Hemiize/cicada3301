@@ -1,0 +1,15 @@
+31 streams, 465 ordered pairs in this part
+  100/465 pairs, largest z so far 6.15  [263s]
+  200/465 pairs, largest z so far 6.40  [359s]
+  300/465 pairs, largest z so far 6.69  [454s]
+  400/465 pairs, largest z so far 6.69  [545s]
+affine pairs part 0/2: 465 pairs x 5 laws x 2 forms, offsets 0-300; largest z:
+   z =   6.69  a: p_n^2 mod p_(n+1)  b: cumsum primes (shift +0)  law A all  offset 39  (c-b)/a
+   z =   6.49  a: phi(p_n - 1)  b: partitions p(n) (shift +0)  law A all  offset 287  (c-b)/a
+   z =   6.40  a: p_n * n  b: sigma_2(n) (shift +0)  law R sec  offset 19  c/a-b
+   z =   6.33  a: lucky numbers  b: p_(n+1)^2 - p_n^2 (shift +0)  law A sec  offset 121  (c-b)/a
+   z =   6.15  a: Carmichael lambda(n)  b: phi(p_n - 1) (shift +0)  law A sec  offset 148  (c-b)/a
+   z =   6.04  a: prime gaps  b: cumsum primes (shift +0)  law A sec  offset 36  c/a-b
+   z =   6.00  a: p_n + n  b: p_n * n (shift +0)  law B sec  offset 261  (c-b)/a
+   z =   5.99  a: partitions p(n)  b: phi(p_n - 1) (shift +0)  law A sec  offset 234  c/a-b
+[587s]

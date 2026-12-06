@@ -1,0 +1,14 @@
+  10/49 streams, largest z so far 7.27  [360s]
+  20/49 streams, largest z so far 7.27  [557s]
+  30/49 streams, largest z so far 7.27  [751s]
+  40/49 streams, largest z so far 7.27  [949s]
+affine sweep part 2/3: 49 streams x 8 index laws x 6 tap pairs x 2 forms, offsets 0-1000; largest z:
+   z =   7.27  digrev(semiprime_n)  law B sec  taps n, n+1  offset 964  (c-b)/a
+   z =   7.10  p_n^2 mod p_(n+1)  law A sec  taps 2n+1, 2n  offset 354  c/a-b
+   z =   6.81  sopfr(composite_n)  law R all  taps n, n+3  offset 47  (c-b)/a
+   z =   6.53  digrev(composite_n)  law A all  taps n, n+5  offset 508  (c-b)/a
+   z =   6.49  Omega(squarefree_n)  law R sec  taps 2n, 2n+1  offset 301  c/a-b
+   z =   6.46  rad(squarefree_n)  law B sec  taps n, n+3  offset 593  c/a-b
+   z =   6.45  sqrt2 b29  law C sec  taps n, n+5  offset 435  c/a-b
+   z =   6.36  x(x+1)/2(composite_n)  law R sec  taps 2n, 2n+1  offset 985  (c-b)/a
+[1187s]

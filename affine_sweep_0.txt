@@ -1,0 +1,16 @@
+control (phi(n), law A sec, taps 2n / 2n+1, offset 777, 10 % nulls): z = 1136 at offset 777; other offsets at most 5.7; wrong form at most 5.4
+  10/50 streams, largest z so far 6.70  [348s]
+  20/50 streams, largest z so far 6.70  [514s]
+  30/50 streams, largest z so far 7.18  [723s]
+  40/50 streams, largest z so far 7.18  [931s]
+  50/50 streams, largest z so far 7.18  [1217s]
+affine sweep part 0/3: 50 streams x 8 index laws x 6 tap pairs x 2 forms, offsets 0-1000; largest z:
+   z =   7.18  phi(composite_n)  law R all  taps n, n+2  offset 929  c/a-b
+   z =   7.12  sopfr(n)  law A all  taps n, n+3  offset 851  (c-b)/a
+   z =   6.93  sigma(n)  law R sec  taps n, n+3  offset 148  (c-b)/a
+   z =   6.70  digrev(squarefree_n)  law B all  taps n, n+1  offset 892  (c-b)/a
+   z =   6.58  digrev(n)  law C all  taps 2n, 2n+1  offset 201  (c-b)/a
+   z =   6.47  x^2(squarefree_n)  law B sec  taps 2n+1, 2n  offset 525  (c-b)/a
+   z =   6.46  squarefree  law B sec  taps n, n+3  offset 593  c/a-b
+   z =   6.32  digrev(squarefree_n)  law R all  taps n, n+1  offset 78  c/a-b
+[1217s]
