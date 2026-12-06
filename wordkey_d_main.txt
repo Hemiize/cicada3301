@@ -1,0 +1,26 @@
+control (gpf(n), one key value per word, offset 777, 10 % nulls): z = 92.0 at offset 777; other offsets: median 5.23, second 10.71
+periodic key per word sec, periods 1-367: mean z -0.33, sd 1.10; largest 2.57 (P = 132), 1.87 (P = 187), 1.80 (P = 217), 1.67 (P = 87), 1.67 (P = 275)  [67s]
+periodic key per word all, periods 1-1447: mean z +0.68, sd 1.24; largest 4.11 (P = 1061), 3.82 (P = 1306), 3.65 (P = 1346), 3.64 (P = 1066), 3.50 (P = 631)  [67s]
+periodic key per clause sec, periods 1-21: mean z -2.51, sd 1.64; largest 0.00 (P = 0), -0.97 (P = 11), -1.12 (P = 18), -1.17 (P = 21), -1.28 (P = 16)  [67s]
+periodic key per clause all, periods 1-87: mean z -0.78, sd 1.57; largest 1.67 (P = 78), 1.24 (P = 76), 1.18 (P = 56), 0.97 (P = 62), 0.94 (P = 66)  [67s]
+periodic key per line sec, periods 1-100: mean z -0.91, sd 1.46; largest 1.10 (P = 56), 1.02 (P = 21), 0.80 (P = 100), 0.77 (P = 28), 0.74 (P = 84)  [67s]
+periodic key per line all, periods 1-358: mean z -0.08, sd 1.18; largest 2.48 (P = 309), 2.47 (P = 285), 2.46 (P = 234), 2.33 (P = 296), 2.23 (P = 81)  [67s]
+main streams, offsets 0-3000: 50 streams x 6 units; largest z:
+   z =  5.43  ln2 b29  key per clause all  offset 1611 (of 3001)
+   z =  5.09  cumsum primes  key per line all  offset 482 (of 3001)
+   z =  4.80  pi b29  key per word sec  offset 694 (of 3001)
+   z =  4.80  sophie germain  key per clause all  offset 1233 (of 1882)
+   z =  4.67  n-th prime of form 29k+r order  key per clause all  offset 542 (of 3001)
+   z =  4.63  p_(2n)  key per line all  offset 750 (of 3001)
+   z =  4.56  p_n * p_(n+1)  key per line all  offset 1900 (of 3001)
+   z =  4.47  p_n^2  key per line all  offset 2151 (of 3001)
+one-level sequences, offsets 0-3000: 101 streams x 6 units; largest z:
+   z =  5.62  x(x+1)/2(semiprime_n)  key per line sec  offset 244 (of 3001)
+   z =  5.30  prevprime(semiprime_n)  key per line all  offset 1742 (of 3001)
+   z =  4.81  x(x+1)/2(semiprime_n)  key per clause all  offset 463 (of 3001)
+   z =  4.81  nextprime(composite_n)  key per line sec  offset 2559 (of 3001)
+   z =  4.77  nextprime(n)  key per clause sec  offset 1658 (of 3001)
+   z =  4.77  pi(n)  key per clause sec  offset 1658 (of 3001)
+   z =  4.77  gpf(squarefree_n)  key per word all  offset 2712 (of 3001)
+   z =  4.75  pi(composite_n)  key per word all  offset 2655 (of 3001)
+[543s]

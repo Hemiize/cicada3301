@@ -9,3 +9,13 @@ main streams, offsets 0-3000: 50 streams x 6 index laws; largest z:
    z =  4.54  n-th prime of form 29k+r order  law B all  offset 2536 (of 3001)
    z =  4.54  cumsum phi(n)  law B all  offset 1674 (of 3001)
    z =  4.47  sigma_2(n)  law A sec  offset 809 (of 3001)
+one-level sequences, offsets 0-3000: 101 streams x 6 index laws; largest z:
+   z =  5.69  tau(semiprime_n)  law A all  offset 2297 (of 3001)
+   z =  5.50  tau(semiprime_n)  law A sec  offset 134 (of 3001)
+   z =  5.36  digsum(squarefree_n)  law C all  offset 1970 (of 3001)
+   z =  5.21  tau(semiprime_n)  law C sec  offset 2260 (of 3001)
+   z =  5.21  tau(semiprime_n)  law B sec  offset 1787 (of 3001)
+   z =  5.15  tau(semiprime_n)  law C all  offset 145 (of 3001)
+   z =  5.02  digrev(squarefree_n)  law C all  offset 2413 (of 3001)
+   z =  4.93  digrev(composite_n)  law A all  offset 1238 (of 3001)
+[473s]

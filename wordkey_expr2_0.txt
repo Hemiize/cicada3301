@@ -1,0 +1,13 @@
+control (tau(n), law A sec, offset 777, 10 % nulls): z = 187.0 at offset 777; other offsets: median 6.82, max 34.63
+  200 streams, largest z so far 5.52  [123s]
+  400 streams, largest z so far 5.52  [180s]
+two-level sequences part 0/3, offsets 0-300: 535 streams x 6 index laws; largest z:
+   z =  5.52  lpf(tau(n))  law C sec  offset 104 (of 301)
+   z =  5.50  rad(tau(semiprime_n))  law A sec  offset 134 (of 301)
+   z =  5.50  gpf(tau(semiprime_n))  law A sec  offset 134 (of 301)
+   z =  5.50  prime(tau(semiprime_n))  law A sec  offset 134 (of 301)
+   z =  5.50  Omega(rad(semiprime_n))  law A sec  offset 134 (of 301)
+   z =  5.50  2x+1(tau(semiprime_n))  law A sec  offset 134 (of 301)
+   z =  5.50  tau(tau(semiprime_n))  law A sec  offset 134 (of 301)
+   z =  5.50  prevprime(tau(semiprime_n))  law A sec  offset 134 (of 301)
+[218s]

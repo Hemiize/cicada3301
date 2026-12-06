@@ -1,0 +1,12 @@
+control (gpf(n), one key value per word, offset 777, 10 % nulls): z = 92.0 at offset 777; other offsets: median 5.23, second 10.71
+  300 streams, largest z so far 4.84  [161s]
+two-level sequences part 0/3, offsets 0-300: 535 streams x 6 units; largest z:
+   z =  5.27  x(x+1)/2(digrev(squarefree_n))  key per line all  offset 66 (of 301)
+   z =  4.84  digsum(nextprime(n))  key per clause sec  offset 188 (of 301)
+   z =  4.81  x(x+1)/2(lpf(squarefree_n))  key per clause all  offset 201 (of 301)
+   z =  4.79  nextprime(rad(semiprime_n))  key per word all  offset 40 (of 301)
+   z =  4.77  x div 2(sopfr(squarefree_n))  key per clause all  offset 228 (of 301)
+   z =  4.73  x div 2(pi(n))  key per line sec  offset 140 (of 301)
+   z =  4.69  x-1(digsum(p_n))  key per clause all  offset 211 (of 301)
+   z =  4.69  digsum(x-1(p_n))  key per clause all  offset 211 (of 301)
+[237s]
