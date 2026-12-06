@@ -1,0 +1,8 @@
+672 hash streams
+sec  7 first page:   6/80 = 8%  md5 ctr byte%29 seed=b'36367763ab73' off=0 sign=+1: SSTNGBIMAE FDALNG AEIACNG PTG OFX REOIEASJSEIT IANGABX WLEAN JGOE DEC XTHNGIA AIAU HIMEUF 
+sec  8 first page:   6/79 = 8%  md5 ctr byte%29 seed=b'DIVINITY' off=1 sign=-1: TO EAGIPSUNGIAYOIA MIH TNUX XAEXDSOO DBWCNGSL ROERFAES R IALFA WIACPMAE HSSWRFSFIF IS Y WT
+sec  9 first page:   7/78 = 9%  sha3_512 ctr byte%29 seed=b'liber primus' off=0 sign=+1: WCBW NGPWYGOEPH TNGY AN MCB JFHBTHESGB BAENGN CDP THPDOE IAEO IN UXLHUW MOEG HHRARLOE SOEJ
+Traceback (most recent call last):
+  File "C:\Claude\cicada3301\src\hash_sweep.py", line 49, in <module>
+    pg = next(p for p in S[k].split("%") if len(lp.idx(p)) > 20)
+StopIteration
