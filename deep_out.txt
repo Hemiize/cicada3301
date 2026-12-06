@@ -1,0 +1,58 @@
+English 60-rune score: -151 ± 12;  12 streams x 2 directions x 4 variants x 20000 offsets
+sec 16 page  1: best  -166.1  primes-1 (totient) dir=+1 off=0 sign=+1 atb=0: ANENDWITHINTHEDEEPWEBTHEREEXISTSA
+sec  7 page  1: best  -207.4  cumsum primes dir=+1 off=12393 sign=+1 atb=1: XTCNGSSNSIPUPRFTHLEIUAEIDJLINLMSU
+sec  7 page  2: best  -208.3  cumsum primes dir=+1 off=2791 sign=+1 atb=1: NGIDARNDIFEAIAEOJUMPETHOTURBEDOELEARIA
+sec  7 page  3: best  -207.2  composites dir=-1 off=14775 sign=+1 atb=0: LEUNELTAEUTYFITUAACHYRTXONAEEOONL
+sec  8 page  1: best  -208.5  p_n + n dir=-1 off=1036 sign=+1 atb=0: UCPSHONCIAIATFMSWEEMRMAEAEENLIOLLU
+sec  8 page  2: best  -198.3  primes+1 dir=+1 off=1340 sign=-1 atb=0: EONGODUBEOUASOWEJNCUARREREFRDNTHO
+sec  8 page  3: best  -208.8  p_n - n dir=-1 off=13141 sign=-1 atb=1: FTHEETCEEAOEJEOFTIGNTHHNGPALWNGMBJEYS
+sec  8 page  4: best  -211.4  primes-1 (totient) dir=-1 off=1368 sign=-1 atb=1: ERUPETTBLIAYNAEHMOYYIXTFEPDJRBOM
+sec  8 page  5: best  -208.3  primes-1 (totient) dir=+1 off=1150 sign=+1 atb=0: AELJEMPULTHDRLEAANGFRCOSPCEUCPSDND
+sec  9 page  1: best  -211.0  cumsum primes dir=-1 off=8844 sign=-1 atb=0: YXTFRTNTBDETTDOFEAMOTHESTEHECEOEOC
+sec  9 page  2: best  -210.1  primes+1 dir=-1 off=1089 sign=-1 atb=1: YNEAFNNBLRHCONSODCOHCWRSSTOTBES
+sec  9 page  3: best  -201.6  primes-1 (totient) dir=-1 off=4893 sign=-1 atb=0: ISITOUHPHIANGIFLDIECABLNTHACUESEE
+sec  9 page  4: best  -202.0  p_n^2 dir=-1 off=18561 sign=+1 atb=1: DEOTAEIAEARFREPCWFTHSBASSHIETOUBOF
+sec  9 page  5: best  -210.4  primes dir=-1 off=19713 sign=-1 atb=0: DYTSPYDWTORICRBELNAUSPIAAEBPEXDA
+sec  9 page  6: best  -206.7  primes-1 (totient) dir=+1 off=917 sign=+1 atb=1: TYPGPLERUREONBORSLTHBXTODSNREONGD
+sec  9 page  7: best  -205.5  p_n - n dir=-1 off=9343 sign=+1 atb=1: BWJCIRJNIOTDWAADOUDTREBPIROTHEN
+sec 11 page  0: best  -207.3  p_n^2 dir=+1 off=14958 sign=-1 atb=0: NGAEATENGTTORYYBTXSEIUTAECINGWWISPR
+sec 11 page  1: best  -204.4  prime gaps dir=-1 off=13255 sign=+1 atb=1: UBIPATITTHEFOUGWEOEOEOEOEAMMYLFRWTTHP
+sec 11 page  2: best  -209.2  cumsum primes dir=-1 off=18510 sign=+1 atb=0: OLFRFSDEWSDCITHTHATGAUSMMGSROHTS
+sec 11 page  3: best  -212.2  p_n^2 dir=-1 off=774 sign=-1 atb=1: EAHANUPRTHEBTCCWXBNGENREFAAEDRGUCIA
+sec 11 page  4: best  -208.4  primes+1 dir=+1 off=15605 sign=-1 atb=0: EAUPGSULDPFESNMCINESGFFTHAMUEMING
+sec 11 page  5: best  -206.5  p_n * n dir=+1 off=12044 sign=-1 atb=0: OIASWLFCHUSUNDMULPXIAABNEDGDFDDE
+sec 11 page  6: best  -204.3  p_n - n dir=-1 off=18256 sign=-1 atb=0: EAHIFFWIXCYEATRWOERELGTHDHNGJEXTEC
+sec 11 page  7: best  -209.2  primes+1 dir=+1 off=17102 sign=-1 atb=0: ISIOESEAINAXGDHSDCFEHBPOXPYEAAL
+sec 12 page  1: best  -211.9  primes+1 dir=-1 off=4184 sign=-1 atb=0: EOFTHITENGDSRALFAEOYOEJIETHMPLFROSFF
+sec 12 page  2: best  -208.4  primes-1 (totient) dir=-1 off=17250 sign=+1 atb=1: EONGDEDYOUSHLTALMUIACPAUAHTFGOEAENGF
+sec 12 page  3: best  -205.0  primes dir=+1 off=16564 sign=-1 atb=0: AGJULBWICNDBUEEWFNMPABAEBIFSAMA
+sec 12 page  4: best  -204.5  cumsum primes dir=+1 off=14667 sign=-1 atb=1: BNDEODARNSWEIOTCOMBJEOIANFWATEWUJ
+sec 13 page  1: best  -206.9  p_n - n dir=-1 off=6173 sign=-1 atb=1: BALIMONNABLFSBHNMDEGEDIXILSTTHM
+sec 13 page  2: best  -210.7  primes+1 dir=+1 off=12673 sign=-1 atb=1: EOHNEOTHASAYTHECSBEISDSPFCTTLETHCCC
+sec 13 page  3: best  -209.1  prime gaps dir=+1 off=16440 sign=+1 atb=1: DSAHAYURNNCTEANGEGCUAINNGTUHIASUP
+sec 13 page  4: best  -207.4  p_n - n dir=+1 off=9993 sign=+1 atb=0: HTHSBPONBYBLDIONINGNGEEAJGFMSTPSDO
+sec 13 page  5: best  -208.8  p_n^2 dir=-1 off=4351 sign=-1 atb=0: ENDBNURWINGEODETHOEGURBEOOCLAHOFOIS
+sec 13 page  6: best  -211.3  prime gaps dir=+1 off=5503 sign=-1 atb=1: AETHPOEWOAJNOGNTRAIAFEOEOIABERYALGTHY
+sec 13 page  7: best  -211.1  prime gaps dir=+1 off=1878 sign=+1 atb=1: ELTIADAIDNYUEOIAUAEOITOMCOGDONNFOR
+sec 14 page  0: best  -208.7  primes+1 dir=+1 off=8462 sign=-1 atb=0: YNEEXXEORXIDSECWRUNHTHBIAELFPYEDI
+sec 14 page  1: best  -208.6  phi(n) dir=+1 off=4503 sign=-1 atb=1: DEIANARSRSUSRAJEREOEASCTGLFINGXIAN
+sec 14 page  2: best  -210.1  primes-1 (totient) dir=-1 off=7408 sign=-1 atb=1: DOEASSDYFNGDIAEOAEOEEAEFABJXRFTCOWRUA
+sec 14 page  3: best  -204.4  prime gaps dir=+1 off=14408 sign=+1 atb=0: OEUEONFFIUTHTHORUSUIATYDHIUTTMTHYD
+sec 14 page  4: best  -213.8  primes dir=-1 off=3937 sign=+1 atb=1: AULFYUNOSDLTFXTEAFGPNGEROIXNABAN
+sec 14 page  5: best  -205.5  p_n^2 dir=+1 off=9794 sign=-1 atb=1: YWINGEGTHTWUMOEFAMBJUPEHOFWENCLYP
+sec 14 page  6: best  -205.2  composites dir=+1 off=17875 sign=+1 atb=1: SAUALYFNGAEEOLAEPADBIMLLCUBCREGGNM
+sec 15 page  1: best  -204.1  primes+1 dir=-1 off=16658 sign=-1 atb=1: NGLTMAPBNCEFRAYYEASIDPAEEOHNGAEIPNFO
+sec 15 page  2: best  -212.9  primes-1 (totient) dir=+1 off=14991 sign=+1 atb=0: URGHNDCFAENGNGOPEOGALTENMSPNINGTHIRN
+sec 15 page  3: best  -212.4  cumsum primes dir=+1 off=6271 sign=+1 atb=1: RABNOWSHARTUITISBEWFBBLYWTHIMAG
+sec 15 page  4: best  -207.0  p_n + n dir=+1 off=4066 sign=-1 atb=1: RIANMHDIALLYDEENGTWEROEEACGNARCIAOEN
+sec 15 page  5: best  -207.1  cumsum primes dir=+1 off=17245 sign=-1 atb=0: NSUPOPITHAINYUIGMTIEDERNFRGDSHC
+sec 15 page  6: best  -213.3  composites dir=-1 off=11392 sign=-1 atb=0: PNYYDPUWUPYCAERULDLONNGPOWOUREAC
+sec 15 page  7: best  -209.3  primes-1 (totient) dir=+1 off=2830 sign=+1 atb=0: FDCHTCLCEIGWNFEOSSDGIATHSSFREAPRLN
+sec 15 page  8: best  -206.8  cumsum primes dir=+1 off=3722 sign=-1 atb=0: JELOBOEHSNTHXCINTOBINUCHANGLYBAX
+sec 15 page  9: best  -207.3  p_n - n dir=-1 off=5166 sign=-1 atb=0: UGRTERAENGRIAYBINCORBOEFNMEGGITECI
+sec 15 page 10: best  -205.9  p_n - n dir=+1 off=13318 sign=-1 atb=0: EOXEXXFDFIULDTSYBJTCRTXHRRSSCNB
+sec 15 page 12: best  -211.3  p_n - n dir=-1 off=18370 sign=-1 atb=0: ABLTHEIUOPFOBANTUBGIUIAOEMNTECLDAE
+sec 15 page 13: best  -206.3  primes dir=+1 off=14842 sign=+1 atb=0: NSOIOHOIEWUNTHPTADEEFIEOPITHORGIS
+sec 15 page 14: best  -203.9  prime gaps dir=-1 off=2368 sign=-1 atb=1: IALDANGUCOFXXBMTHBEOLLALCOTHEEXSSXT
+sec 15 page 15: best  -213.1  primes-1 (totient) dir=+1 off=5906 sign=-1 atb=1: MLTRBJEXEAITHINGINBNGIAPINGCOULBYCIR
+sec 15 page 16: best  -204.9  p_n + n dir=+1 off=3122 sign=-1 atb=0: OERBMDJYUFEAOIBUINGAPPEDCJENDSESI
