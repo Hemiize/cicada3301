@@ -1,0 +1,2 @@
+  1191 sequences tested, 26 skipped  [600s]
+  2386 sequences tested, 46 skipped  [1200s]

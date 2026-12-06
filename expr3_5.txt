@@ -2,3 +2,22 @@
   1930 sequences tested, 41 skipped  [1200s]
   2998 sequences tested, 360 skipped  [1801s]
   4117 sequences tested, 1235 skipped  [2401s]
+  5256 sequences tested, 2065 skipped  [3001s]
+  6363 sequences tested, 2079 skipped  [3602s]
+  7467 sequences tested, 2095 skipped  [4202s]
+  8621 sequences tested, 2105 skipped  [4802s]
+  9812 sequences tested, 2121 skipped  [5403s]
+three-level, triple and pair sequences part 5/6: 10989 sequences (2134 skipped as too uneven or too short), laws R, A, E, D on sections 7-15 as one text, offsets 0-300: 13,230,756 tests in 4 cells; largest standardised scores:
+     5.57  section  0 law R test tab    lpf(squarefree_n) - sopfr(semiprime_n)[n+1]  offset 198
+     5.42  section  0 law E test tab    x^2(composite_n) - digrev(p_n)[n+1]  offset 103
+     5.39  section  0 law D test tab    nextprime(digrev(pi(composite_n)))  offset 200
+     5.30  section  0 law E test tab    phi(squarefree_n) + nextprime(squarefree_n)[n+1]  offset 102
+     5.26  section  0 law D test tab    nextprime(2x+1(2x+1(n)))  offset 79
+     5.10  section  0 law E test tab    x div 2(semiprime_n) - phi(p_n)[n+1]  offset 130
+     5.08  section  0 law D test tab    pi(p_n) - phi(semiprime_n)  offset 121
+     5.08  section  0 law D test tab    phi(semiprime_n) - x+1(n)[n+1]  offset 121
+     5.07  section  0 law E test tab    nextprime(n) - digrev(semiprime_n)[n+1]  offset 207
+     5.05  section  0 law D test tab    rad(n) + digrev(semiprime_n)[n+1]  offset 267
+     5.02  section  0 law R test tab    x(x+1)/2(n) + x div 2(semiprime_n)[n+1]  offset 78
+     5.02  section  0 law E test tab    phi(digsum(gpf(squarefree_n)))  offset 71
+[5992s]

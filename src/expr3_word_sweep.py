@@ -8,7 +8,7 @@ text, with the index laws
    D  one value per word (place classes kept apart)
 key offsets 0-300.  Statistic: chi-square of the table 'key value mod 29 x rune', standardised per
 law over all sequences and offsets.  A true key gives about 200 (control).
-Usage: expr3_word_sweep.py control | part parts"""
+Usage: expr3_word_sweep.py control | part parts | sec part parts | steps part parts   (steps: the non-zero cipher steps instead of the runes; sec: each section alone, key index restarting)"""
 import sys, os, time, itertools
 import numpy as np
 sys.stdout.reconfigure(encoding="utf-8")
@@ -39,6 +39,17 @@ def build():
 
 
 C, IDX, PLACE = build()
+
+
+def build_sections():
+    out = {}
+    for k in SS.SECS:
+        c = np.array(lp.idx(S[k])); idx = {x: [] for x in "RAED"}; place = []
+        for w, (a, b) in enumerate(word_spans2(S[k])):
+            j = np.arange(b - a) % 5
+            idx["R"].append(np.arange(a, b)); idx["A"].append(5 * w + j); idx["E"].append(w + j); idx["D"].append(np.full(b - a, w)); place.append(j)
+        out[k] = (c, {x: np.concatenate(v) for x, v in idx.items()}, np.concatenate(place))
+    return out
 NEED = int(IDX["A"].max()) + NOFF + 3
 
 
@@ -109,6 +120,13 @@ if __name__ == "__main__":
                 z = tab(s0, ctl, IDX[tl], NOFF, PLACE if tl == "D" else None)
                 print(f"control: key phi(p_n) * sigma(n+1) at offset 123 under law {law}, any tableau, 10 % fillers; tested with law {tl}: raw {z.max():.1f} at offset {int(z.argmax())}, other offsets at most {np.sort(z)[-2]:.1f}")
         print(f"[{time.time() - t0:.0f}s]"); sys.exit()
+    stepmode = sys.argv[1] == "steps"
+    if stepmode:      # chain view: the non-zero step c_i - c_(i-1) is the enciphered symbol (first rune of the text and the 86 doubles left out)
+        sys.argv.pop(1); d = np.full(len(C), 0); d[1:] = (C[1:] - C[:-1]) % N; ok = d > 0
+        C = d[ok]; IDX = {x: v[ok] for x, v in IDX.items()}; PLACE = PLACE[ok]
+    persec = sys.argv[1] == "sec"
+    if persec:
+        sys.argv.pop(1); SEC = build_sections()
     part, parts = int(sys.argv[1]), int(sys.argv[2])
     acc = SS.Acc(); count = 0; skipped = 0; last = time.time()
     for name, raw in streams(part, parts):
@@ -116,10 +134,15 @@ if __name__ == "__main__":
         h = np.bincount(s, minlength=N)
         if len(s) < NEED or h.max() > 0.2 * len(s) or (h > 0).sum() < 12:
             skipped += 1; continue
-        for law in "RAED":
-            acc.add((0, law, "tab"), tab(s, C, IDX[law], NOFF, PLACE if law == "D" else None), name)
+        if persec:
+            for k, (ck, ik, pk) in SEC.items():
+                for law in "RAED":
+                    acc.add((k, law, "tab"), tab(s, ck, ik[law], NOFF, pk if law == "D" else None), name)
+        else:
+            for law in "RAED":
+                acc.add((0, law, "tab"), tab(s, C, IDX[law], NOFF, PLACE if law == "D" else None), name)
         count += 1
         if time.time() - last > 600:
             last = time.time(); print(f"  {count} sequences tested, {skipped} skipped  [{time.time() - t0:.0f}s]"); sys.stdout.flush()
-    acc.report(f"three-level, triple and pair sequences part {part}/{parts}: {count} sequences ({skipped} skipped as too uneven or too short), laws R, A, E, D on sections 7-15 as one text, offsets 0-{NOFF - 1}")
+    acc.report(f"three-level, triple and pair sequences part {part}/{parts}: {count} sequences ({skipped} skipped as too uneven or too short), laws R, A, E, D on {'each section alone (key restarts)' if persec else 'sections 7-15 as one text'}{', non-zero steps instead of runes' if stepmode else ''}, offsets 0-{NOFF - 1}")
     print(f"[{time.time() - t0:.0f}s]")

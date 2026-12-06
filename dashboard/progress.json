@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Running: 80,000 composed number sequences (three-level, triples, pairs) under the word-indexed tests; mod-28 family rerun; window laws; deep per-section sweep (last half).",
-  "since": 1796587863.6745207
+  "text": "Running: the same 66,000 sequences per section and on the step view (chain cipher); deep per-section sweep (last quarter).",
+  "since": 1796593969.7189322
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -504,7 +504,22 @@
    "t": 1796590285.8269248,
    "kind": "neg",
    "text": "Keys taken mod 26, 28, 30, 31, 58, 59 or 109 (for example c = p * g^k, which only depends on k mod 28): 151 streams, offsets 0-2000, four index laws, each section and the whole text; 71 million rune tables (largest 6.6) and 18 million step tables without the doubles (largest 6.1). A planted mod-28 key scores 20 to 297 and is invisible mod 29. Negative."
+  },
+  {
+   "t": 1796593969.6084273,
+   "kind": "neg",
+   "text": "66,524 composed number sequences (three-level compositions, triples, pairs with and without an index shift) as keys through the whole text under four index laws, any tableau: 80 million tests, largest score 5.9; a planted key scores 200. Negative."
+  },
+  {
+   "t": 1796594770.9391227,
+   "kind": "neg",
+   "text": "Key symbol taken from the ciphertext that FOLLOWS a rune (text enciphered from the end, a word keyed by the next word; 292 contexts on the reversed text): only the known doubles effect shows (8.1); everything else at most 4, a planted key gives 151. Negative."
+  },
+  {
+   "t": 1796595513.4051085,
+   "kind": "neg",
+   "text": "Deep per-section sweep finished: 1,603 two-level sequences, offsets 0-3000, every section alone, five index laws - 577 million tests. On top only the known two-valued artifact (about 10); the best other score, 9.6, was decoded: letter statistics 1.06 (English 1.77), gibberish. Negative."
   }
  ],
- "updated": 1796590285.8269284
+ "updated": 1796595513.4051123
 }
