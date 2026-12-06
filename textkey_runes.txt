@@ -1,0 +1,33 @@
+control (key text at offset 12345, law A sec): z = 207 at offset 12345; other offsets at most 16.0
+Emerson (runes spelling, 324772 runes), law A sec, 321099 offsets: mean z +0.11, sd 0.99; largest 5.19 (offset 14685), 4.71 (offset 33566), 4.70 (offset 285559), 4.63 (offset 175778), 4.56 (offset 218839), 4.55 (offset 9205)  [91s]
+control (key text at offset 12345, law A all): z = 211 at offset 12345; other offsets at most 13.4
+Emerson (runes spelling, 324772 runes), law A all, 310294 offsets: mean z +0.11, sd 0.99; largest 5.18 (offset 192083), 4.77 (offset 215387), 4.57 (offset 250976), 4.49 (offset 164543), 4.43 (offset 25232), 4.42 (offset 210824)  [91s]
+control (key text at offset 12345, law B sec): z = 205 at offset 12345; other offsets at most 20.7
+Emerson (runes spelling, 324772 runes), law B sec, 321456 offsets: mean z +0.10, sd 0.98; largest 5.00 (offset 209422), 4.89 (offset 138491), 4.72 (offset 49073), 4.69 (offset 263152), 4.57 (offset 170075), 4.51 (offset 38096)  [92s]
+control (key text at offset 12345, law B all): z = 207 at offset 12345; other offsets at most 11.1
+Emerson (runes spelling, 324772 runes), law B all, 311816 offsets: mean z +0.11, sd 0.99; largest 4.93 (offset 250004), 4.88 (offset 113542), 4.86 (offset 172143), 4.68 (offset 195218), 4.56 (offset 41556), 4.53 (offset 179487)  [96s]
+control (key text at offset 12345, law C sec): z = 206 at offset 12345; other offsets at most 17.6
+Emerson (runes spelling, 324772 runes), law C sec, 321998 offsets: mean z -0.06, sd 0.97; largest 4.67 (offset 164606), 4.57 (offset 37316), 4.53 (offset 185086), 4.37 (offset 149681), 4.37 (offset 215744), 4.34 (offset 28830)  [96s]
+control (key text at offset 12345, law C all): z = 203 at offset 12345; other offsets at most 13.9
+Emerson (runes spelling, 324772 runes), law C all, 313921 offsets: mean z +0.11, sd 0.99; largest 4.78 (offset 213600), 4.77 (offset 273867), 4.50 (offset 228072), 4.48 (offset 294070), 4.47 (offset 134845), 4.43 (offset 244678)  [90s]
+control (key text at offset 12345, law R sec): z = 208 at offset 12345; other offsets at most 18.5
+Emerson (runes spelling, 324772 runes), law R sec, 321456 offsets: mean z -0.04, sd 0.98; largest 5.00 (offset 100787), 4.99 (offset 294102), 4.96 (offset 170075), 4.59 (offset 41369), 4.55 (offset 5684), 4.54 (offset 190063)  [90s]
+control (key text at offset 12345, law R all): z = 207 at offset 12345; other offsets at most 10.5
+Emerson (runes spelling, 324772 runes), law R all, 311816 offsets: mean z +0.02, sd 0.98; largest 4.79 (offset 18762), 4.78 (offset 179487), 4.60 (offset 67429), 4.55 (offset 257281), 4.36 (offset 289898), 4.36 (offset 271736)  [90s]
+control (key text at offset 12345, law A sec): z = 235 at offset 12345; other offsets at most 18.2
+Emerson (letters spelling, 340512 runes), law A sec, 336839 offsets: mean z +0.10, sd 0.99; largest 5.07 (offset 72149), 4.91 (offset 145971), 4.90 (offset 296107), 4.83 (offset 132747), 4.83 (offset 259183), 4.76 (offset 164145)  [92s]
+control (key text at offset 12345, law A all): z = 234 at offset 12345; other offsets at most 16.2
+Emerson (letters spelling, 340512 runes), law A all, 326034 offsets: mean z +0.10, sd 1.00; largest 5.39 (offset 214055), 5.24 (offset 294379), 5.07 (offset 256629), 4.99 (offset 201262), 4.90 (offset 286121), 4.82 (offset 106815)  [91s]
+control (key text at offset 12345, law B sec): z = 236 at offset 12345; other offsets at most 17.7
+Emerson (letters spelling, 340512 runes), law B sec, 337196 offsets: mean z +0.10, sd 0.99; largest 4.99 (offset 227533), 4.84 (offset 38877), 4.79 (offset 170680), 4.59 (offset 255696), 4.56 (offset 260284), 4.55 (offset 7405)  [93s]
+control (key text at offset 12345, law B all): z = 231 at offset 12345; other offsets at most 17.7
+Emerson (letters spelling, 340512 runes), law B all, 327556 offsets: mean z +0.10, sd 1.00; largest 5.08 (offset 254476), 4.87 (offset 160382), 4.84 (offset 156307), 4.77 (offset 35367), 4.66 (offset 249506), 4.61 (offset 226342)  [92s]
+control (key text at offset 12345, law C sec): z = 238 at offset 12345; other offsets at most 21.4
+Emerson (letters spelling, 340512 runes), law C sec, 337738 offsets: mean z -0.05, sd 0.98; largest 5.10 (offset 265613), 5.02 (offset 132551), 4.93 (offset 151587), 4.70 (offset 6655), 4.50 (offset 42660), 4.49 (offset 235915)  [92s]
+control (key text at offset 12345, law C all): z = 235 at offset 12345; other offsets at most 17.2
+Emerson (letters spelling, 340512 runes), law C all, 329661 offsets: mean z +0.10, sd 1.00; largest 5.38 (offset 77193), 4.79 (offset 311363), 4.72 (offset 57682), 4.69 (offset 134731), 4.65 (offset 100486), 4.47 (offset 314143)  [91s]
+control (key text at offset 12345, law R sec): z = 236 at offset 12345; other offsets at most 19.2
+Emerson (letters spelling, 340512 runes), law R sec, 337196 offsets: mean z -0.03, sd 0.99; largest 4.96 (offset 313512), 4.72 (offset 38877), 4.68 (offset 147564), 4.58 (offset 94079), 4.47 (offset 77294), 4.35 (offset 302893)  [91s]
+control (key text at offset 12345, law R all): z = 230 at offset 12345; other offsets at most 16.7
+Emerson (letters spelling, 340512 runes), law R all, 327556 offsets: mean z +0.02, sd 1.00; largest 4.77 (offset 254476), 4.72 (offset 122140), 4.64 (offset 155768), 4.60 (offset 164731), 4.58 (offset 262239), 4.57 (offset 120434)  [91s]
+done

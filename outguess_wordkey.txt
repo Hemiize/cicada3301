@@ -1,0 +1,15 @@
+5 distinct hex payloads: 00.txt (990 bytes), 01.txt (990 bytes), 02.txt (990 bytes), 03.txt (15188 bytes), byte-strings.txt (1024 bytes)
+  00.txt done, largest z so far 4.51  [60s]
+  01.txt done, largest z so far 4.90  [118s]
+  02.txt done, largest z so far 4.90  [174s]
+  03.txt done, largest z so far 5.21  [339s]
+  byte-strings.txt done, largest z so far 5.21  [406s]
+250 combinations; largest z (a hit is far above 20):
+   z =  5.21  03.txt  bytes reversed mod 29  law B sec  offset 11101
+   z =  5.17  03.txt  byte sums of 2 mod 29  law C sec  offset 6733
+   z =  5.14  03.txt  bytes, high digit base 29  law A all  offset 5547
+   z =  4.90  01.txt  byte sums of 2 mod 29  law C all  offset 535
+   z =  4.85  03.txt  bytes, high digit base 29  law B all  offset 1952
+   z =  4.81  03.txt  bytes mod 29  law B all  offset 7983
+   z =  4.79  byte-strings.txt  bytes reversed mod 29  one value per word all  offset 363
+   z =  4.73  03.txt  byte sums of 2 mod 29  law C all  offset 9169
