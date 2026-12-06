@@ -47,19 +47,20 @@ for k in [16] + list(range(7, 16)):
         if len(lp.idx(pg)) > 20:
             pages.append((k, j, pg))
 
-for k, jpg, pg in pages:
-    c = lp.idx(pg)[:LIMIT]
-    spans = [(a, b) for a, b in word_spans(pg) if b <= len(c)]
-    word_end = {b - 1: a for a, b in spans}
-    tot = sum(b - a for a, b in spans)
-    best = (0, "")
-    for name in NAMES:
-        st = STREAMS[name]
-        for off in range(0, 120):
-            key = st[off:off + 2 * LIMIT + 5]
-            for sign in (1, -1):
-                sc, pl = decode(c, word_end, key, sign)
-                if sc > best[0]:
-                    best = (sc, f"{name} off={off} sign={sign:+d}: " + " ".join(lp.to_latin(pl[a:b]) for a, b in spans)[:110])
-    print(f"sec {k:2d} page {jpg:2d}: {best[0]:3d}/{tot} = {best[0]/max(1,tot):.0%}  {best[1]}")
-    sys.stdout.flush()
+if __name__ == "__main__":
+    for k, jpg, pg in pages:
+        c = lp.idx(pg)[:LIMIT]
+        spans = [(a, b) for a, b in word_spans(pg) if b <= len(c)]
+        word_end = {b - 1: a for a, b in spans}
+        tot = sum(b - a for a, b in spans)
+        best = (0, "")
+        for name in NAMES:
+            st = STREAMS[name]
+            for off in range(0, 120):
+                key = st[off:off + 2 * LIMIT + 5]
+                for sign in (1, -1):
+                    sc, pl = decode(c, word_end, key, sign)
+                    if sc > best[0]:
+                        best = (sc, f"{name} off={off} sign={sign:+d}: " + " ".join(lp.to_latin(pl[a:b]) for a, b in spans)[:110])
+        print(f"sec {k:2d} page {jpg:2d}: {best[0]:3d}/{tot} = {best[0]/max(1,tot):.0%}  {best[1]}")
+        sys.stdout.flush()
