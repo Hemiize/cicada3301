@@ -1,0 +1,2 @@
+OEIS decode sweep: 278,885 sequences (>= 24 terms), 15 shapes, offsets 0-10, 138 windows
+LM per-rune noise mu -5.167 sd 2.559; English test text per rune: -2.621

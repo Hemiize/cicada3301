@@ -1,0 +1,19 @@
+observed {'x': 23, 'f': 12, 'm': 33, 'l': 18}
+--- runes
+b/a=0      expected x=0.0 f=11.8 m=60.5 l=13.7  dLL=-588.40
+b/a=0.5    expected x=5.3 f=13.0 m=52.8 l=14.9  dLL=-18.86
+b/a=1      expected x=9.4 f=14.0 m=46.8 l=15.9  dLL=-7.69
+b/a=2      expected x=15.3 f=15.3 m=38.1 l=17.3  dLL=-0.57
+b/a=3      expected x=19.3 f=16.3 m=32.2 l=18.2  dLL=+0.94
+b/a=5      expected x=24.5 f=17.5 m=24.5 l=19.5  dLL=-0.49
+b/a=10     expected x=30.8 f=18.9 m=15.4 l=20.9  dLL=-8.41
+b/a=1e+09  expected x=41.3 f=21.3 m=0.0 l=23.4  dLL=-853.25
+--- letters
+b/a=0      expected x=0.0 f=11.9 m=61.4 l=12.6  dLL=-589.21
+b/a=0.5    expected x=5.4 f=13.2 m=53.7 l=13.8  dLL=-19.24
+b/a=1      expected x=9.5 f=14.2 m=47.6 l=14.7  dLL=-7.98
+b/a=2      expected x=15.5 f=15.6 m=38.9 l=16.0  dLL=-0.71
+b/a=3      expected x=19.7 f=16.6 m=32.9 l=16.9  dLL=+0.90
+b/a=5      expected x=25.0 f=17.8 m=25.1 l=18.1  dLL=-0.40
+b/a=10     expected x=31.5 f=19.3 m=15.8 l=19.5  dLL=-8.17
+b/a=1e+09  expected x=42.3 f=21.9 m=0.0 l=21.8  dLL=-853.64

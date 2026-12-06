@@ -1,0 +1,56 @@
+p0: red bands 1: y 668-1160 (h 492) x 600-1440 px 3556
+p1: red bands 0: 
+p2: red bands 1: y 2208-2260 (h 52) x 1628-1660 px 33
+p3: red bands 3: y 672-1160 (h 488) x 600-1596 px 3212; y 1640-1696 (h 56) x 1356-1392 px 33; y 2104-2580 (h 476) x 600-968 px 2747
+p4: red bands 0: 
+p5: red bands 0: 
+p6: red bands 2: y 1264-1320 (h 56) x 744-776 px 33; y 1724-2212 (h 488) x 600-1368 px 3045
+p7: red bands 1: y 2460-2568 (h 108) x 724-1668 px 1627
+p8: red bands 1: y 668-1160 (h 492) x 604-1448 px 3174
+p9: red bands 0: 
+p10: red bands 0: 
+p11: red bands 0: 
+p12: red bands 0: 
+p13: red bands 0: 
+p14: red bands 1: y 1828-1884 (h 56) x 996-1032 px 33
+p15: red bands 3: y 676-784 (h 108) x 916-1476 px 1099; y 1016-1088 (h 72) x 912-1144 px 281; y 1736-2224 (h 488) x 600-1316 px 2598
+p16: red bands 0: 
+p17: red bands 0: 
+p18: red bands 0: 
+p19: red bands 0: 
+p20: red bands 0: 
+p21: red bands 0: 
+p22: red bands 1: y 1700-1780 (h 80) x 1632-1664 px 60
+p23: red bands 1: y 1160-1648 (h 488) x 600-1568 px 3960
+p24: red bands 0: 
+p25: red bands 0: 
+p26: red bands 1: y 2772-2828 (h 56) x 1636-1668 px 33
+p27: red bands 1: y 916-1404 (h 488) x 600-1716 px 5263
+p28: red bands 0: 
+p29: red bands 0: 
+p30: red bands 0: 
+p31: red bands 0: 
+p32: red bands 1: y 1640-1696 (h 56) x 932-964 px 33
+p33: red bands 3: y 668-1160 (h 492) x 600-1304 px 4490; y 1452-1508 (h 56) x 1448-1480 px 33; y 1912-2400 (h 488) x 604-1176 px 3392
+p34: red bands 0: 
+p35: red bands 0: 
+p36: red bands 2: y 1460-1504 (h 44) x 976-1008 px 25; y 1692-1700 (h 8) x 624-640 px 13
+p37: red bands 3: y 696-784 (h 88) x 608-660 px 102; y 1540-1628 (h 88) x 608-660 px 95; y 2584-2648 (h 64) x 604-664 px 93
+p38: red bands 4: y 1316-1324 (h 8) x 624-660 px 21; y 1344-1404 (h 60) x 604-660 px 70; y 2548-2548 (h 0) x 600-636 px 4; y 2568-2592 (h 24) x 600-636 px 18
+p39: red bands 3: y 1640-1696 (h 56) x 836-872 px 33; y 1852-2344 (h 492) x 604-980 px 3497; y 2828-2884 (h 56) x 1540-1576 px 41
+p40: red bands 1: y 668-1160 (h 492) x 600-1136 px 2868
+p41: red bands 0: 
+p42: red bands 0: 
+p43: red bands 0: 
+p44: red bands 0: 
+p45: red bands 0: 
+p46: red bands 0: 
+p47: red bands 0: 
+p48: red bands 0: 
+p49: red bands 1: y 1084-1128 (h 44) x 1692-1724 px 25
+p50: red bands 0: 
+p51: red bands 0: 
+p52: red bands 0: 
+p53: red bands 4: y 1656-1680 (h 24) x 1720-1764 px 43; y 1876-1984 (h 108) x 600-1720 px 2413; y 2064-2172 (h 108) x 604-1792 px 2541; y 2256-2360 (h 104) x 600-856 px 471
+p54: red bands 1: y 916-1404 (h 488) x 600-1228 px 3017
+p55: red bands 1: y 1264-1320 (h 56) x 1036-1068 px 33

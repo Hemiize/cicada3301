@@ -22,6 +22,7 @@ from solved import S
 from words2 import word_spans2
 import section_sweep as SS
 N = 29; NOFF = 301
+KM = int(os.environ.get("EXPR3_MOD", "29"))      # modulus of the key classes (28: a cipher like c = p * g^k only depends on k mod 28)
 CORE = ["n", "p_n", "phi(n)", "phi(p_n)", "sigma(n)", "tau(n)", "pi(n)", "composite_n", "prime(p_n)", "semiprime_n", "x^2(n)", "x(x+1)/2(n)",
         "digsum(n)", "nextprime(n)", "prevprime(p_n)", "gpf(n)", "rad(n)", "sopfr(n)", "squarefree_n", "phi(composite_n)"]
 
@@ -78,26 +79,30 @@ def streams(part, parts):
         j += 1
         return (j - 1) % parts == part
     names1 = list(l1)
+    if KM != N:      # the one- and two-level sequences themselves were never run with this modulus under the word laws
+        for nm, v in list(l1.items()) + list(l2.items()):
+            if take():
+                yield nm, v[:NEED] % KM
     for a, b in itertools.combinations(names1, 2):
         if take():
-            x, y = l1[a][:NEED] % N, l1[b][:NEED] % N
+            x, y = l1[a][:NEED] % KM, l1[b][:NEED] % KM
             yield f"{a} + {b}", x + y; yield f"{a} - {b}", x - y; yield f"{a} * {b}", x * y
     for nm, v in l2.items():
         for f in e.U:
             if take():
                 w, ok = e.apply(f, v[:NEED])
                 if ok.all():
-                    yield f"{f}({nm})", w % N
+                    yield f"{f}({nm})", w % KM
     core = [c for c in CORE if c in l1]
     for a, b, c3 in itertools.combinations(core, 3):
         if take():
-            x, y, z = l1[a][:NEED] % N, l1[b][:NEED] % N, l1[c3][:NEED] % N
+            x, y, z = l1[a][:NEED] % KM, l1[b][:NEED] % KM, l1[c3][:NEED] % KM
             for s1, s2 in ((1, 1), (1, -1), (-1, 1), (-1, -1)):
                 yield f"{a} {'+' if s1 > 0 else '-'} {b} {'+' if s2 > 0 else '-'} {c3}", x + s1 * y + s2 * z
     for a in names1:
         for b in names1:
             if take():
-                x, y = l1[a][:NEED] % N, l1[b][1:NEED + 1] % N
+                x, y = l1[a][:NEED] % KM, l1[b][1:NEED + 1] % KM
                 if len(y) < NEED:
                     continue
                 yield f"{a} + {b}[n+1]", x + y; yield f"{a} - {b}[n+1]", x - y; yield f"{a} * {b}[n+1]", x * y
@@ -130,7 +135,7 @@ if __name__ == "__main__":
     part, parts = int(sys.argv[1]), int(sys.argv[2])
     acc = SS.Acc(); count = 0; skipped = 0; last = time.time()
     for name, raw in streams(part, parts):
-        s = np.asarray(raw % N).astype(np.int64)
+        s = np.asarray(raw % KM).astype(np.int64)
         h = np.bincount(s, minlength=N)
         if len(s) < NEED or h.max() > 0.2 * len(s) or (h > 0).sum() < 12:
             skipped += 1; continue
@@ -144,5 +149,5 @@ if __name__ == "__main__":
         count += 1
         if time.time() - last > 600:
             last = time.time(); print(f"  {count} sequences tested, {skipped} skipped  [{time.time() - t0:.0f}s]"); sys.stdout.flush()
-    acc.report(f"three-level, triple and pair sequences part {part}/{parts}: {count} sequences ({skipped} skipped as too uneven or too short), laws R, A, E, D on {'each section alone (key restarts)' if persec else 'sections 7-15 as one text'}{', non-zero steps instead of runes' if stepmode else ''}, offsets 0-{NOFF - 1}")
+    acc.report(f"three-level, triple and pair sequences part {part}/{parts}: {count} sequences ({skipped} skipped as too uneven or too short), laws R, A, E, D on {'each section alone (key restarts)' if persec else 'sections 7-15 as one text'}{', non-zero steps instead of runes' if stepmode else ''}{f', key classes mod {KM}' if KM != N else ''}, offsets 0-{NOFF - 1}")
     print(f"[{time.time() - t0:.0f}s]")

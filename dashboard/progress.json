@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Running: the same 66,000 sequences per section and on the step view (chain cipher); deep per-section sweep (last quarter).",
-  "since": 1796593969.7189322
+  "text": "Three passes of 66,000 composed sequences still running. Three subagents work in parallel: cipher mechanism, audit and cribs, and the OEIS plus texts that were just downloaded.",
+  "since": 1796598238.1861174
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -61,7 +61,15 @@
    "words": 45,
    "solved": true,
    "method": "Atbash",
-   "echo": null
+   "echo": null,
+   "doubles": 5,
+   "opening": [
+    1,
+    5
+   ],
+   "note": "",
+   "plain": "A WARNNG. BELIEUE NOTHNG FROM THIS BOOC. EXCEPT WHAT YOU CNOW TO BE TRUE. TEST THE CNOWLEDGE. FIND YOUR TRUTH. EXPERIENCE YOUR DEATH. DO NOT EDIT OR CHANGE THIS BOOC. OR THE MESSAGE CONTAINED WITHIN. EITHER THE WORDS OR THEIR NUMBERS. FOR ALL IS SACRED. |",
+   "recipe": "atbash; F-skips at []; dictionary coverage 78%"
   },
   {
    "n": 1,
@@ -69,7 +77,14 @@
    "words": 124,
    "solved": true,
    "method": "Vigenère, key DIVINITY",
-   "echo": null
+   "echo": null,
+   "doubles": 16,
+   "opening": [
+    7
+   ],
+   "note": "",
+   "plain": "| WELCOME. WELCOME PILGRIM TO THE GREAT JOURNEY TOWARD THE END OF ALL THNGS. IT IS NOT AN EASY TRIP BUT FOR THOSE WHO FIND THEIR WAY HERE IT IS A NECESSARY ONE. ALONG THE WAY YOU WILL FIND AN END TO ALL STRUGGLE AND SUFFERNG YOUR INNOCENCE YOUR ILLUSIANS YOUR CERTAINTY AND YOUR REALITY. ULTIMATELY YOU WILL DISCOUER AN END TO SELF | . IT IS THROUGH THIS PILGRIMAGE THAT WE SHAPE OURSELUES AND OUR REALITIES. JOURNEY DEEP WITHIN AND YOU WILL ARRIUE OUTSIDE. LICE THE INSTAR IT IS ONLY THROUGH GONG WITHIN THAT WE MAY EMERGE. | WIDSOM. YOU ARE A BENG UNTO YOURSELF. YOU ARE A LAW UNTO YOURSELF. EACH INTELLIGENCE IS HOLY. FOR ALL THAT LIUES IS HOLY. AN INSTRUCTIAN COMMAND YOUR OWN SELF. |",
+   "recipe": "vigenere key DIVINITY; plaintext F unencrypted; F-skips at [48, 74, 84, 132, 159, 160, 250, 421, 443, 465, 514]; dictionary coverage 75%"
   },
   {
    "n": 2,
@@ -77,7 +92,15 @@
    "words": 31,
    "solved": true,
    "method": "plain text",
-   "echo": null
+   "echo": null,
+   "doubles": 7,
+   "opening": [
+    4,
+    6
+   ],
+   "note": "",
+   "plain": "| SOME WISDOM. THE PRIMES ARE SACRED. THE TOTIENT FUNCTIAN IS SACRED. ALL THNGS SHOULD BE ENCRYPTED. | CNOW THIS. 272 138 SHADOWS 131 151AETHEREAL BUFFERS UOID CARNAL 18226 OBSCURA FORM 245 MOBIUS18 ANALOG UOID MOURNFUL AETHEREAL151 131 CABAL 138 272 |",
+   "recipe": "plaintext; F-skips at []; dictionary coverage 108%"
   },
   {
    "n": 3,
@@ -85,7 +108,15 @@
    "words": 208,
    "solved": true,
    "method": "Atbash, then shift 3",
-   "echo": null
+   "echo": null,
+   "doubles": 14,
+   "opening": [
+    1,
+    4
+   ],
+   "note": "",
+   "plain": "| A COAN. A MAN DECIDED TO GO AND STUDY WITH A MASTER. HE WENT TO THE DOOR OF THE MASTER. WHO ARE YOU WHO WISHES TO STUDY HERE ASCED THE MASTER. THE STUDENT TOLD THE MASTER HIS NAME. THAT IS NOT WHO YOU ARE THAT IS ONLY WHAT YOU ARE CALLED. WHO ARE YOU WHO WISHES TO STUDY HERE HE ASCE | D AGAIN. THE MAN THOUGHT FOR A MOMENT AND REPLIED I AM A PROFESSOR. THAT IS WHAT YOU DO NOT WHO YOU ARE REPLIED THE MASTER. WHO ARE YOU WHO WISHES TO STUDY HERE. CONFUSED THE MAN THOUGHT SOME MORE. FINALLY HE ANSWERED I AM A HUMAN BENG. THAT IS ONLY YOUR SPECIES NOT WHO YOU ARE. WH | O ARE YOU WHO WISHES TO STUDY HERE ASCED THE MASTER AGAIN. AFTER A MOMENT OF THOUGHT THE PROFESSOR REPLIED I AM A CONSCIAUSNESS INHABITNG AN ARBITRARY BODY. THAT IS MERELY WHAT YOU ARE NOT WHO YOU ARE. WHO ARE YOU WHO WISHES TO STUDY HERE. THE MAN WAS GETTNG IRRITATED. I AM HE STARTED | BUT HE COULD NOT THINC OF ANYTHNG ELSE TO SAY SO HE TRAILED OFF. AFTER A LONG PAUSE THE MASTER REPLIED THEN YOU ARE WELCOME TO COME STUDY. | AN INSTRUCTIAN. DO FOUR UNREASONABLE THNGS EACH DAY. |",
+   "recipe": "atbash-then-shift, shift +3; F-skips at []; dictionary coverage 67%"
   },
   {
    "n": 4,
@@ -93,7 +124,17 @@
    "words": 181,
    "solved": true,
    "method": "plain text",
-   "echo": null
+   "echo": null,
+   "doubles": 18,
+   "opening": [
+    2,
+    4,
+    2,
+    8
+   ],
+   "note": "",
+   "plain": "| THE LOSS OF DIUINITY. THE CIRCUMFERENCE PRACTICES THREE BEHAUIARS WHICH CAUSE THE LOSS OF DIUINITY. CONSUMPTIAN. WE CONSUME TOO MUCH BECAUSE WE BELEIUE THE FOLLOWNG TWO ERRORS WITHIN THE DECEPTIAN. 1 WE DO NOT HAUE ENOUGH OR THERE IS NOT ENOUGH. | 2 WE HAUE WHAT WE HAUE NOW BY LUCC AND WE WILL NOT BE STRONG ENOUGH LATER TO OBTAIN WHAT WE NEED. MOST THNGS ARE NOT WORTH CONSUMNG. PRESERUATIAN. WE PRESERUE THNGS BECAUSE WE BELIEUE WE ARE WEAC. IF WE LOSE THEM WE WILL NOT BE STRONG ENOUGH TO GAIN THEM AGAIN. THIS IS THE DECEPTIAN. | MOST THNGS ARE NOT WORTH PRESERUNG. ADHERENCE. WE FOLLOW DOGMA SO THAT WE CAN BELONG AND BE RIGHT OR WE FOLLOW REASON SO WE CAN BELONG AND BE RIGHT. THERE IS NOTHNG TO BE RIGHT ABOUT TO BELONG IS DEATH. IT IS THE BEHAUIARS OF CONSUMPTIAN PRESERUATIAN AND ADHEREN | CE THAT HAUE US LOSE OUR PRIMALITY AND THUS OUR DIUINITY. | SOME WISDOM. AMASS GREAT WEALTH. NEUER BECOME ATTACHED TO WHAT YOU OWN. BE PREPARED TO DESTROY ALL THAT YOU OWN. | AN INSTRUCTIAN. PROGRAM YOUR MIND. PROGRAM REALITY. |",
+   "recipe": "plaintext; F-skips at []; dictionary coverage 107%"
   },
   {
    "n": 5,
@@ -101,7 +142,15 @@
    "words": 87,
    "solved": true,
    "method": "Vigenère, key FIRFUMFERENFE",
-   "echo": null
+   "echo": null,
+   "doubles": 9,
+   "opening": [
+    1,
+    4
+   ],
+   "note": "",
+   "plain": "| A COAN. DURNG A LESSON THE MASTER EXPLAINED THE I. THE I IS THE UOICE OF THE CIRCUMFERENCE HE SAID. WHEN ASCED BY A STUDENT TO EXPLAIN WHAT THAT MEANT THE MASTER SAID IT IS A UOICE INSIDE YOUR HEAD. I DONT HAUE A UOICE IN MY HEAD THOUGHT THE STUDENT AND HE RAISED HIS HAND TO TELL THE MASTER. THE MASTER STOP | PED THE STUDENT AND SAID THE UOICE THAT JUST SAID YOU HAUE NO UOICE IN YOUR HEAD IS THE I. AND THE STUDENTS WERE ENLIGHTENED. |",
+   "recipe": "vigenere key FIRFUMFERENFE; plaintext F unencrypted; F-skips at [49, 58]; dictionary coverage 82%"
   },
   {
    "n": 6,
@@ -109,7 +158,15 @@
    "words": 18,
    "solved": true,
    "method": "plain text",
-   "echo": null
+   "echo": null,
+   "doubles": 3,
+   "opening": [
+    2,
+    10
+   ],
+   "note": "",
+   "plain": "| AN INSTRUCTIAN. CWESTIAN ALL THNGS. DISCOUER TRUTH INSIDE YOURSELF. FOLLOW YOUR TRUTH. IMPOSE NOTHNG ON OTHERS. | CNOW THIS. 434 1311 312 278 966204 812 934 280 1071626 620 809 620 6261071 280 934 812 204966 278 312 1311 434 |",
+   "recipe": "plaintext; F-skips at []; dictionary coverage 111%"
   },
   {
    "n": 7,
@@ -117,7 +174,13 @@
    "words": 158,
    "solved": false,
    "method": "unknown",
-   "echo": 5.19
+   "echo": 5.19,
+   "doubles": 4,
+   "opening": [
+    8,
+    5
+   ],
+   "note": ""
   },
   {
    "n": 8,
@@ -125,7 +188,14 @@
    "words": 255,
    "solved": false,
    "method": "unknown",
-   "echo": 2.73
+   "echo": 2.73,
+   "doubles": 6,
+   "opening": [
+    2,
+    11,
+    3
+   ],
+   "note": ""
   },
   {
    "n": 9,
@@ -133,7 +203,19 @@
    "words": 383,
    "solved": false,
    "method": "unknown",
-   "echo": 6.19
+   "echo": 6.19,
+   "doubles": 9,
+   "opening": [
+    4,
+    8,
+    3,
+    2,
+    3,
+    9,
+    4,
+    3
+   ],
+   "note": "contains a literal 7"
   },
   {
    "n": 10,
@@ -141,7 +223,13 @@
    "words": 2,
    "solved": false,
    "method": "unknown",
-   "echo": null
+   "echo": null,
+   "doubles": 0,
+   "opening": [
+    4,
+    5
+   ],
+   "note": "nine runes above a 4x4 number square (explained: Fibonacci prime spiral)"
   },
   {
    "n": 11,
@@ -149,7 +237,14 @@
    "words": 435,
    "solved": false,
    "method": "unknown",
-   "echo": 6.1
+   "echo": 6.1,
+   "doubles": 10,
+   "opening": [
+    4,
+    2,
+    5
+   ],
+   "note": ""
   },
   {
    "n": 12,
@@ -157,7 +252,15 @@
    "words": 224,
    "solved": false,
    "method": "unknown",
-   "echo": 4.76
+   "echo": 4.76,
+   "doubles": 11,
+   "opening": [
+    2,
+    6,
+    3,
+    5
+   ],
+   "note": ""
   },
   {
    "n": 13,
@@ -165,7 +268,14 @@
    "words": 349,
    "solved": false,
    "method": "unknown",
-   "echo": 3.73
+   "echo": 3.73,
+   "doubles": 13,
+   "opening": [
+    3,
+    12,
+    4
+   ],
+   "note": ""
   },
   {
    "n": 14,
@@ -173,7 +283,13 @@
    "words": 355,
    "solved": false,
    "method": "unknown",
-   "echo": 5.2
+   "echo": 5.2,
+   "doubles": 12,
+   "opening": [
+    3,
+    5
+   ],
+   "note": "contains a numbered list 1-5"
   },
   {
    "n": 15,
@@ -181,7 +297,18 @@
    "words": 735,
    "solved": false,
    "method": "unknown",
-   "echo": 4.8
+   "echo": 4.8,
+   "doubles": 21,
+   "opening": [
+    3,
+    5,
+    5,
+    4,
+    3,
+    5,
+    4
+   ],
+   "note": "ends with a block of 256 bytes written in base 60"
   },
   {
    "n": 16,
@@ -189,7 +316,15 @@
    "words": 25,
    "solved": true,
    "method": "prime stream φ(p) = p − 1",
-   "echo": null
+   "echo": null,
+   "doubles": 2,
+   "opening": [
+    2,
+    3
+   ],
+   "note": "",
+   "plain": "| AN END. WITHIN THE DEEP WEB THERE EXISTS A PAGE THAT HASHES TO. | 363677637378372844465946646532393117116461809842589375004641672758916227456892649445132284 | IT IS THE DUTY OF EUERY PILGRIM TO SEEC OUT THIS PAGE. |",
+   "recipe": "prime totient stream phi(p)=p-1; plaintext F unencrypted; F-skips at [56]; dictionary coverage 88%"
   },
   {
    "n": 17,
@@ -197,7 +332,14 @@
    "words": 20,
    "solved": true,
    "method": "plain text",
-   "echo": null
+   "echo": null,
+   "doubles": 1,
+   "opening": [
+    7
+   ],
+   "note": "",
+   "plain": "| PARABLE. LICE THE INSTAR TUNNELNG TO THE SURFACE. WE MUST SHED OUR OWN CIRCUMFERENCES. FIND THE DIUINITY WITHIN AND EMERGE. |",
+   "recipe": "plaintext; F-skips at []; dictionary coverage 105%"
   }
  ],
  "clues": [
@@ -206,14 +348,14 @@
    "title": "Doubled runes are missing",
    "weight": 3,
    "weight_label": "certain",
-   "text": "Two equal runes in a row occur 86 times where chance gives 447. No ordinary cipher does that by itself."
+   "text": "Two equal runes in a row occur 86 times where chance gives 447. It holds inside words and across word, line and page breaks alike, and the survivors sit at random places. No ordinary cipher does that by itself."
   },
   {
    "id": "echo",
    "title": "Five-apart echo inside words",
-   "weight": 2,
-   "weight_label": "strong",
-   "text": "Inside one word a rune equals the rune five places later too often, and never across a word break. It fits five fresh alphabets per word, reused from the sixth rune on."
+   "weight": 1,
+   "weight_label": "lead",
+   "text": "Inside one word a rune equals the rune five places later too often (104 of 2,105 pairs, strongest in 10-rune words), and not across word breaks. Tested since: no shared shift, no fixed alphabets behind it. With all the distances looked at, it may still be chance."
   },
   {
    "id": "flat",
@@ -234,7 +376,7 @@
    "title": "Too few two-rune words",
    "weight": 1,
    "weight_label": "moderate",
-   "text": "15.5 % of the words have two runes against 24 % on the solved pages. About 10 % filler runes, or THE written as three runes, would explain it."
+   "text": "Two-rune words are much rarer than on the read pages. Either about one rune in ten is a filler, or the text is spelled letter by letter (TH as two runes). Both fit equally well, so the fillers have no support of their own."
   }
  ],
  "charts": {
@@ -291,7 +433,118 @@
   "chance": 3.45,
   "doubles": {
    "found": 86,
-   "expected": 447
+   "expected": 446
+  },
+  "wordlen": {
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12+"
+   ],
+   "unsolved": [
+    2.87,
+    15.47,
+    24.86,
+    17.71,
+    10.95,
+    8.84,
+    7.46,
+    5.39,
+    2.69,
+    1.8,
+    1.1,
+    0.86
+   ],
+   "solved": [
+    3.65,
+    24.09,
+    23.82,
+    17.59,
+    7.71,
+    8.8,
+    6.36,
+    3.38,
+    2.17,
+    1.22,
+    0.54,
+    0.68
+   ],
+   "n_unsolved": 2896,
+   "n_solved": 739
+  },
+  "counts": {
+   "labels": [
+    "F",
+    "U",
+    "TH",
+    "O",
+    "R",
+    "C",
+    "G",
+    "W",
+    "H",
+    "N",
+    "I",
+    "J",
+    "EO",
+    "P",
+    "X",
+    "S",
+    "T",
+    "B",
+    "E",
+    "M",
+    "L",
+    "NG",
+    "OE",
+    "D",
+    "A",
+    "AE",
+    "Y",
+    "IA",
+    "EA"
+   ],
+   "values": [
+    458,
+    450,
+    455,
+    458,
+    424,
+    443,
+    438,
+    401,
+    414,
+    446,
+    471,
+    450,
+    399,
+    445,
+    458,
+    434,
+    442,
+    445,
+    439,
+    436,
+    460,
+    454,
+    492,
+    439,
+    482,
+    445,
+    448,
+    470,
+    460
+   ],
+   "mean": 446.8
   }
  },
  "rounds": [
@@ -363,7 +616,7 @@
   {
    "n": 14,
    "title": "The key used in another way",
-   "outcome": "Hidden-message walks: nothing. Running: multiplier-and-shift keys per section, keys taken mod 28 and other moduli, one number per word read as five base-29 digits."
+   "outcome": "Twenty tests so far: digits, separators, windows, other moduli, 66,000 composed sequences, isomorphs - all negative. An independent audit confirmed every headline figure. Outside material (OEIS, three texts) is now being tested."
   }
  ],
  "excluded": [
@@ -519,7 +772,402 @@
    "t": 1796595513.4051085,
    "kind": "neg",
    "text": "Deep per-section sweep finished: 1,603 two-level sequences, offsets 0-3000, every section alone, five index laws - 577 million tests. On top only the known two-valued artifact (about 10); the best other score, 9.6, was decoded: letter statistics 1.06 (English 1.77), gibberish. Negative."
+  },
+  {
+   "t": 1796598236.73324,
+   "kind": "info",
+   "text": "the owner allowed downloads. Fetched and verified: OEIS terms of 402,428 sequences (34 MB), OEIS names (7.9 MB), The Mabinogion, Blake's Marriage of Heaven and Hell and Songs of Innocence and of Experience, Liber AL vel Legis. A third subagent tests them as keys."
+  },
+  {
+   "t": 1796598237.4322698,
+   "kind": "neg",
+   "text": "Isomorph scan: stretches with the same pattern of repeated runes (what sliding or rotating mixed alphabets leave behind when plaintext repeats). 26 / 163 / 191 matching window pairs at lengths 8 / 10 / 12 against 37 / 134 / 203 in random text; none at length 18 or more. A planted control gives 589 / 901 / 533. Negative."
+  },
+  {
+   "t": 1796598709.2690198,
+   "kind": "info",
+   "text": "Audit by a second agent, from the raw transcription with its own parser: every headline figure reproduces (12,956 runes, 2,896 words, 86 doubles, flat counts, the echo numbers). The 600 recipes of the read pages open nothing on any section, page or line, forwards or backwards. About 11,100 crib placements (titles, formulas, known words) give keys that look like chance."
+  },
+  {
+   "t": 1796598709.8610785,
+   "kind": "clue",
+   "text": "Blind spot found by the audit: titles were only ever looked for at the start of a section, but the read pages also put titles at the start of paragraphs. Six paragraph openings in the unread part have title-like shapes, and two of them (page 48 and page 69) may be sections of their own. A check against the page images is running."
+  },
+  {
+   "t": 1796598711.103335,
+   "kind": "clue",
+   "text": "Mechanism track: where the surviving doubles sit rules out the simple filler model. Fillers squeezed between plaintext runes would put about 9 of the 86 doubles across word breaks; there are 23. Either fillers can also stand at both ends of words, or there are no fillers and the no-repeat rule simply fails on about one would-be double in five."
+  },
+  {
+   "t": 1796598711.7679384,
+   "kind": "neg",
+   "text": "Mechanism track: 24 concrete enciphering procedures simulated on English. Plain Vigenere, strict no-repeat chains, hidden steps at word breaks, digraph ciphers and a 'skip every fifth check' device all miss the fingerprint. The one model that fits every number needs a pad-like key, so it gives no decoder."
   }
  ],
- "updated": 1796595513.4051123
+ "updated": 1796598716.9352992,
+ "fingerprint": [
+  [
+   "Runes in sections 7-15",
+   "12,956",
+   "nine sections, one of them only nine runes"
+  ],
+  [
+   "Words",
+   "2,896",
+   "mean length 4.47 runes"
+  ],
+  [
+   "Evenness of the rune counts",
+   "1.000",
+   "1.000 = perfectly even; English text gives about 1.77"
+  ],
+  [
+   "Doubled runes",
+   "86 (0.66 %)",
+   "chance would give about 447 (3.45 %)"
+  ],
+  [
+   "Doubled runes inside words",
+   "63 (0.63 %)",
+   "same suppression inside words"
+  ],
+  [
+   "Doubled runes across a word break",
+   "23 (0.80 %)",
+   "... and across breaks: the rule ignores words"
+  ],
+  [
+   "Equal runes 5 apart inside a word",
+   "104 of 2,105 (4.94 %)",
+   "chance 3.45 %; 3.7 standard deviations; a lead, not a fact"
+  ],
+  [
+   "Two-rune words",
+   "15.5 %",
+   "solved pages: 24.1 %"
+  ],
+  [
+   "Key period",
+   "none from 1 to 4,000",
+   "no restart at any line, clause, page or section either"
+  ]
+ ],
+ "summary": {
+  "know": [
+   "Sections 0-6 and 16-17 are read, and our code reproduces their text from the raw runes. Sections 7-15 (12,956 runes) are not read. Nobody has read them since 2014.",
+   "All 29 runes are equally frequent. Whatever the key is, it behaves like random numbers; a key made of ordinary words is out.",
+   "A rune almost never follows itself: 86 times where chance gives 447. The cipher either avoids repeating the previous rune, or it never repeats and about one rune in ten is a filler.",
+   "The word breaks are real: six of eight sections open with a short clause shaped like the titles on the read pages.",
+   "A weaker lead: inside a word, a rune tends to come back five places later. It may still be chance."
+  ],
+  "out": [
+   "Every repeating key (length 1 to 4,000), keys that restart per line, clause, page or section.",
+   "Keys taken from the text itself: autokeys, the runes before or after, the line above, running totals, the book's own solved text.",
+   "About 70,000 number sequences (primes, totient, their combinations) used in ten different ways, more than a billion tests.",
+   "Hash chains, random generators, passphrases, the hidden image data, the two number squares.",
+   "Matrix ciphers, moving-alphabet machines, disks, other reading orders, hidden-message walks."
+  ],
+  "open": [
+   "The key most likely comes from outside the book (a published text or number list) or from a rule nobody has guessed. Testing outside material needs downloads.",
+   "Mechanism track: which concrete enciphering procedure produces exactly this fingerprint?",
+   "Audit track: are the transcription, the section split and the word breaks right? Do known titles fit as cribs?"
+  ]
+ },
+ "asks": [],
+ "tracks": [
+  {
+   "id": "main",
+   "name": "Key sweeps and structure tests",
+   "who": "main",
+   "status": "running",
+   "note": "Three passes over 66,000 composed number sequences; isomorph scan finished; rebuilding this page.",
+   "t": 1796598235.1526752
+  },
+  {
+   "id": "mech",
+   "name": "Cipher mechanism",
+   "who": "subagent",
+   "status": "running",
+   "note": "First report in: 24 procedures simulated, simple fillers ruled out. Now testing whether the printed word breaks are real plaintext breaks, and comparing the surviving models.",
+   "t": 1796598712.9825284
+  },
+  {
+   "id": "audit",
+   "name": "Audit and cribs",
+   "who": "subagent",
+   "status": "running",
+   "note": "First report in: all figures confirmed, cribs at chance. Now downloading page images to check where sections really start.",
+   "t": 1796598713.9134834
+  },
+  {
+   "id": "oeis",
+   "name": "Outside material: OEIS and texts",
+   "who": "subagent",
+   "status": "running",
+   "note": "All 402,428 OEIS sequences and three Cicada-linked texts (Mabinogion, Blake, Liber AL) as keys. Downloads finished and verified.",
+   "t": 1796598235.8631563
+  }
+ ],
+ "runs": {
+  "expr3": {
+   "title": "66,524 composed sequences, whole text",
+   "what": "Three-level compositions, triples and pairs of number sequences as key through sections 7-15, four index laws, any tableau.",
+   "total": 77597,
+   "control": "97-212"
+  },
+  "expr3_sec": {
+   "title": "Composed sequences, each section alone",
+   "what": "The same 66,524 sequences with the key restarting at every section.",
+   "total": 77597,
+   "control": "13-48 per section"
+  },
+  "expr3_steps": {
+   "title": "Composed sequences, step view",
+   "what": "Chain-cipher reading: the step from one rune to the next is the enciphered symbol (doubles left out).",
+   "total": 77597,
+   "control": "about 200"
+  },
+  "expr3_mod28": {
+   "title": "Composed sequences, key classes mod 28",
+   "what": "For ciphers such as c = p * g^k, which only depend on the key mod 28.",
+   "total": 79351,
+   "control": "20-297"
+  },
+  "secsweep_deep": {
+   "title": "Deep per-section sweep",
+   "what": "1,603 two-level sequences, offsets 0-3000, every section alone, five index laws.",
+   "control": "13-48"
+  },
+  "secmodm": {
+   "title": "Key classes mod 26 ... 109",
+   "what": "151 streams with the key reduced mod 26, 28, 30, 31, 58, 59, 109; rune tables and step tables.",
+   "control": "20-297"
+  },
+  "winlaw": {
+   "title": "Overlapping word windows",
+   "what": "Word w keyed by s[w+j], s[2w+j], ... instead of disjoint blocks of five.",
+   "control": "15 / 202"
+  },
+  "seplaw_expr2": {
+   "title": "Key that also steps on separators",
+   "what": "Key index advances on word breaks, full stops and line ends; 1,603 two-level sequences.",
+   "control": "17-219"
+  },
+  "isomorph_scan": {
+   "title": "Isomorph scan",
+   "what": "Stretches with the same pattern of repeated runes (sliding or rotating mixed alphabets would leave them)."
+  },
+  "context_scan_rev": {
+   "title": "Key from the ciphertext that follows",
+   "what": "292 contexts on the reversed text.",
+   "control": "151"
+  },
+  "mech_sim": {
+   "title": "Mechanism simulations (subagent)",
+   "what": "Fingerprint of candidate enciphering procedures run on English."
+  },
+  "oeis": {
+   "total": null,
+   "title": "OEIS sweep (subagent)",
+   "what": "Every OEIS sequence as key on the start of each section.",
+   "control": null
+  },
+  "fetch": {
+   "total": null,
+   "title": "Download log",
+   "what": "Progress lines of the downloads.",
+   "control": null
+  }
+ },
+ "tests": [
+  {
+   "round": 14,
+   "what": "Hidden-message readings",
+   "tests": null,
+   "top": "shuffled-text level",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "Words standing in clear, walks steered by rune or word numbers, every k-th rune, j-th rune of each word."
+  },
+  {
+   "round": 14,
+   "what": "Multiplier-and-shift keys, each section alone",
+   "tests": 55000000,
+   "top": "8.1",
+   "control": "59-279",
+   "verdict": "negative",
+   "detail": "151 streams; c = a*p + b with a and b from the stream."
+  },
+  {
+   "round": 14,
+   "what": "Base-29 digits of a running total",
+   "tests": 3205,
+   "top": "3.5",
+   "control": "61",
+   "verdict": "negative",
+   "detail": "Five key symbols per word from the running total of the text before it."
+  },
+  {
+   "round": 14,
+   "what": "One number per word read as five base-29 digits",
+   "tests": 28000000,
+   "top": "9.9 (decodes to noise)",
+   "control": "94-1,190",
+   "verdict": "negative",
+   "detail": "240 functions in two lists: powers, products of neighbouring primes, a^n mod 29^5, Fibonacci, Catalan ..."
+  },
+  {
+   "round": 14,
+   "what": "Key index that steps on separators",
+   "tests": 34000000,
+   "top": "noise",
+   "control": "17-219",
+   "verdict": "negative",
+   "detail": "Counting word breaks, full stops and line ends as key positions; 151 streams."
+  },
+  {
+   "round": 14,
+   "what": "... the same with 1,603 two-level sequences",
+   "tests": 39082743,
+   "top": "8.49",
+   "control": "17-219",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Echo profile: do runes five apart share an additive alphabet?",
+   "tests": null,
+   "top": "0.03 +- 0.10",
+   "control": "0.84",
+   "verdict": "negative",
+   "detail": "Only 'same rune' is raised; no Vigenere-type shift, no five fixed alphabets with one shift per word (z at most 2.4 against 8-72)."
+  },
+  {
+   "round": 14,
+   "what": "Doubles and blocks of five",
+   "tests": null,
+   "top": "z 3.3",
+   "control": "random places reach 4.1",
+   "verdict": "negative",
+   "detail": "Residues mod 2-60 of the surviving doubles under three ways of counting."
+  },
+  {
+   "round": 14,
+   "what": "Overlapping word windows",
+   "tests": null,
+   "top": "8.2",
+   "control": "15 / 202",
+   "verdict": "negative",
+   "detail": "151 streams, offsets 0-3000, six window laws. A two-valued stream gives a known artifact of 10.6."
+  },
+  {
+   "round": 14,
+   "what": "Key classes mod 26, 28, 30, 31, 58, 59, 109",
+   "tests": 89144783,
+   "top": "6.6 / 6.1",
+   "control": "20-297",
+   "verdict": "negative",
+   "detail": "71 million rune tables and 18 million step tables. A first run showed fake scores up to 15 from single doubles; fixed and rerun."
+  },
+  {
+   "round": 14,
+   "what": "66,524 composed sequences through the whole text",
+   "tests": 80094896,
+   "top": "5.88",
+   "control": "97-212",
+   "verdict": "negative",
+   "detail": "Three-level compositions, triples, pairs with and without index shift; four index laws; offsets 0-300."
+  },
+  {
+   "round": 14,
+   "what": "Key symbol from the ciphertext that follows",
+   "tests": 292,
+   "top": "4.0 (doubles effect 8.1)",
+   "control": "151",
+   "verdict": "negative",
+   "detail": "Text enciphered from the end, or a word keyed by the next word."
+  },
+  {
+   "round": 14,
+   "what": "Sums of the two printed number squares",
+   "tests": null,
+   "top": "z -0.8 to +1.1",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "Cipher units compared with the entries of the KNOW THIS squares."
+  },
+  {
+   "round": 14,
+   "what": "Deep per-section sweep",
+   "tests": 577272360,
+   "top": "9.56 (decodes to noise)",
+   "control": "13-48",
+   "verdict": "negative",
+   "detail": "On top only the known two-valued artifact (about 10)."
+  },
+  {
+   "round": 14,
+   "what": "Isomorph scan",
+   "tests": null,
+   "top": "within random range",
+   "control": "589 / 901 / 533 pairs",
+   "verdict": "negative",
+   "detail": "Window pairs with the same repeat pattern: 26 / 163 / 191 at lengths 8 / 10 / 12, random text gives 37 / 134 / 203; nothing at length 18 or more."
+  },
+  {
+   "round": 14,
+   "what": "Composed sequences, step view",
+   "tests": null,
+   "top": "running",
+   "control": "about 200",
+   "verdict": "running",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Composed sequences, key classes mod 28",
+   "tests": null,
+   "top": "running",
+   "control": "20-297",
+   "verdict": "running",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Composed sequences, each section alone",
+   "tests": null,
+   "top": "running",
+   "control": "13-48",
+   "verdict": "running",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Recipes of the read pages on every section, page and line",
+   "tests": null,
+   "top": "0.169 (same as shuffled)",
+   "control": "0.31-1.00",
+   "verdict": "negative",
+   "detail": "1,302 units x about 600 recipes, forwards and reversed; score = share of dictionary words."
+  },
+  {
+   "round": 14,
+   "what": "Crib engine: titles, formulas and known words",
+   "tests": null,
+   "top": "486 stream matches (chance 502)",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "About 11,100 placements x 8 key shapes; implied keys checked against 31 streams, simple patterns and dictionary words."
+  },
+  {
+   "round": 14,
+   "what": "Mechanism simulations",
+   "tests": null,
+   "top": "one pad-like model fits",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "24 enciphering procedures run on English and compared with the fingerprint; none gives a decoder."
+  }
+ ]
 }

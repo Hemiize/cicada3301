@@ -1,0 +1,34 @@
+target: about 19 % of would-be doubles survive (86 of ~447)
+
+rule                               uniform 0..28   uniform 1..28  raw primes p_n     raw p_n - 1
+k+1                                        0.000           0.000           0.000           0.000
+next key element (independent)             0.034           0.034           0.034           0.034
+same k again (bug)                         1.000           1.000           1.000           1.000
+2k                                         0.034           0.000           0.000           0.036
+-k                                         0.034           0.000           0.000           0.036
+28-k (atbash on key)                       0.034           0.036           0.036           0.036
+k^2                                        0.069           0.036           0.036           0.072
+k^3                                        0.103           0.071           0.071           0.072
+k^5                                        0.172           0.143           0.143           0.143
+k^8                                        0.276           0.250           0.250           0.286
+k^13                                       0.172           0.143           0.143           0.143
+k^-1 (0->0)                                0.103           0.071           0.071           0.072
+phi(k) (raw k)                             0.069           0.036           0.000           0.035
+gematria prime of k mod 29                 0.069           0.071           0.072           0.071
+gematria prime of k - 1                    0.034           0.036           0.035           0.036
+k + gematria prime of k                    0.034           0.036           0.035           0.036
+k*gematria prime of k                      0.069           0.036           0.036           0.072
+sigma(k)                                   0.069           0.036           0.000           0.035
+k(k+1)/2 (triangular)                      0.069           0.036           0.036           0.072
+digit sum of k                             0.345           0.321           0.033           0.033
+k reversed (decimal)                       0.414           0.393           0.035           0.035
+
+all powers k^e, uniform key 0..28: leak = (1 + gcd(e-1, 28)) / 29
+  e= 2 leak=0.069  e= 3 leak=0.103  e= 4 leak=0.069  e= 5 leak=0.172  e= 6 leak=0.069  e= 7 leak=0.103
+  e= 8 leak=0.276  e= 9 leak=0.172  e=10 leak=0.069  e=11 leak=0.103  e=12 leak=0.069  e=13 leak=0.172
+  e=14 leak=0.069  e=15 leak=0.517  e=16 leak=0.069  e=17 leak=0.172  e=18 leak=0.069  e=19 leak=0.103
+  e=20 leak=0.069  e=21 leak=0.172  e=22 leak=0.276  e=23 leak=0.103  e=24 leak=0.069  e=25 leak=0.172
+  e=26 leak=0.069  e=27 leak=0.103  e=28 leak=0.069
+simulation k^5: 2291/13656 = 0.168 of would-be doubles survive
+simulation k^2: 952/13897 = 0.069 of would-be doubles survive
+simulation next key: 495/13922 = 0.036 of would-be doubles survive

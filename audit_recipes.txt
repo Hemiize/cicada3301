@@ -1,0 +1,67 @@
+Recipes per unit: plain, atbash, 28 shifts, 28 atbash+shift, Vigenere DIVINITY/FIRFUMFERENFE all phases x sign x atbash x F-skip,
+totient stream offsets 0-40 + section/book-continuing offset x sign x atbash x F-skip.  Score = share of runes in words (len>=2, fully inside the unit) that are dictionary words.
+
+== controls: solved sections (whole section, forward)
+ sec0: best 0.95 by atbash
+ sec1: best 0.31 by vig DIVINITY ph1 s-1 at0 skip0
+ sec2: best 1.00 by plain
+ sec3: best 0.91 by atbash+shift3
+ sec4: best 0.97 by plain
+ sec5: best 0.73 by vig FIRFUMFERENFE ph11 s-1 at0 skip0
+ sec6: best 1.00 by plain
+ sec16: best 0.64 by totient o0=0 s-1 at0 skip0
+ sec17: best 0.78 by plain
+
+== unsolved units 7-15, forward and reversed; vs. shuffled control of the same unit
+units tested: 1302 (unit x direction)
+  units with best score >= 0.3: real 112  shuffled control 107
+  units with best score >= 0.4: real 27  shuffled control 27
+  units with best score >= 0.5: real 4  shuffled control 7
+  units with best score >= 0.6: real 0  shuffled control 0
+  units with best score >= 0.7: real 0  shuffled control 0
+  mean best real 0.169  control 0.169
+top 25 units:
+  0.50 (ctrl 0.50) sec11.ln88 rev words-runes 8 shift5 :: THEAJTHGOEAEPIAMEOYEAUSYROMGEAGOF
+  0.50 (ctrl 0.50) sec13.ln3 rev words-runes 10 atbash+shift11 :: YIXFNGOENEATIOENTHEONRTH
+  0.50 (ctrl 0.25) sec14.ln3 fwd words-runes 8 shift21 :: LELOJDAEUAMNGYNGMJSNW
+  0.50 (ctrl 0.50) sec14.ln3 rev words-runes 8 totient o10=10 s-1 at0 skip0 :: IADAEMDMEJORHYLTHSEAAOE
+  0.47 (ctrl 0.33) sec13.ln58 rev words-runes 15 totient o28=28 s1 at0 skip1 :: IAOEFGBEAOFREADLDGULLGBIFY
+  0.44 (ctrl 0.22) sec8.ln17 fwd words-runes 18 totient o38=38 s-1 at1 skip0 :: GAAEOIASEAPLANPCUEOGWMYPO
+  0.44 (ctrl 0.44) sec10 rev words-runes 9 vig FIRFUMFERENFE ph12 s1 at0 skip0 :: POEWOALIUE
+  0.44 (ctrl 0.00) sec10.pg1 rev words-runes 9 vig FIRFUMFERENFE ph12 s1 at0 skip0 :: POEWOALIUE
+  0.44 (ctrl 0.00) sec10.ln2 rev words-runes 9 vig FIRFUMFERENFE ph12 s1 at0 skip0 :: POEWOALIUE
+  0.44 (ctrl 0.31) sec8.ln50 fwd words-runes 16 totient o26=26 s-1 at1 skip0 :: FMPBEASEATHOUCOIADWRSNNGDE
+  0.42 (ctrl 0.42) sec7.ln21 rev words-runes 12 totient o36=36 s-1 at1 skip0 :: PJTHINGDXAEUHTLOFUEONGPEAFEON
+  0.42 (ctrl 0.42) sec9.ln70 rev words-runes 12 totient o20=20 s1 at0 skip0 :: XSSOEEASTOEMOUPSNGEAWLIAICCNAE
+  0.42 (ctrl 0.42) sec14.ln51 fwd words-runes 12 totient o12=12 s-1 at0 skip0 :: FHNEADONEARGIAOOEEARDSX
+  0.42 (ctrl 0.58) sec14.ln51 rev words-runes 12 totient o1=1 s1 at1 skip1 :: FCPNLWEACFLOTXEATNGITHNAE
+  0.42 (ctrl 0.33) sec15.ln4 fwd words-runes 12 totient o32=32 s-1 at0 skip0 :: CAIAPGPITHEFEARBESANGNGWCN
+  0.42 (ctrl 0.25) sec15.ln4 rev words-runes 12 vig FIRFUMFERENFE ph11 s1 at1 skip0 :: JGNGNGBXWCEABJSEASIANGXIAEOOE
+  0.41 (ctrl 0.29) sec11.ln26 fwd words-runes 17 shift6 :: WRLOEIUDPOTOEAJCHNGTERMSJ
+  0.41 (ctrl 0.29) sec15.ln47 rev words-runes 17 totient o31=31 s1 at0 skip1 :: NGHNEDLLUSFEAFSACIPFUNIJC
+  0.40 (ctrl 0.27) sec7.ln23 rev words-runes 15 totient o22=22 s1 at1 skip0 :: TFUPPJNGAEAEEABHYIUUPLWIAE
+  0.40 (ctrl 0.40) sec8.ln4 fwd words-runes 10 vig FIRFUMFERENFE ph12 s1 at1 skip0 :: FUICEYUAHEOERHYINGAEMNGEAEA
+  0.40 (ctrl 0.40) sec8.ln4 rev words-runes 10 vig DIVINITY ph7 s1 at1 skip0 :: AEOULTHLLACEINFRNGEOSAITHNG
+  0.40 (ctrl 0.40) sec8.ln20 rev words-runes 10 totient o34=34 s-1 at0 skip0 :: EGINLJURYPPRIAIJOTTHF
+  0.40 (ctrl 0.33) sec9.ln68 rev words-runes 15 totient o37=37 s1 at0 skip0 :: GNMWLMOEGADWASYGJMTEADU
+  0.40 (ctrl 0.20) sec12.ln19 rev words-runes 15 totient o32=32 s1 at0 skip0 :: CNPTHBSCYORBFGFCSNGNGGNGE
+  0.40 (ctrl 0.30) sec13.ln3 fwd words-runes 10 vig DIVINITY ph6 s-1 at1 skip0 :: RAERLMBTHEELRUNHDEEA
+whole sections:
+  sec10 rev: 0.44 (ctrl 0.44) vig FIRFUMFERENFE ph12 s1 at0 skip0
+  sec12 fwd: 0.03 (ctrl 0.02) totient o33=33 s-1 at1 skip1
+  sec7 fwd: 0.02 (ctrl 0.02) totient o12=12 s-1 at1 skip0
+  sec7 rev: 0.02 (ctrl 0.02) totient o25=25 s1 at1 skip0
+  sec12 rev: 0.02 (ctrl 0.02) totient o28=28 s1 at1 skip1
+  sec13 fwd: 0.02 (ctrl 0.02) vig FIRFUMFERENFE ph7 s-1 at0 skip0
+  sec11 rev: 0.02 (ctrl 0.01) totient o16=16 s1 at1 skip0
+  sec8 fwd: 0.02 (ctrl 0.02) vig DIVINITY ph4 s1 at1 skip0
+  sec11 fwd: 0.02 (ctrl 0.02) totient o34=34 s1 at0 skip1
+  sec8 rev: 0.02 (ctrl 0.02) vig FIRFUMFERENFE ph10 s1 at1 skip0
+  sec14 fwd: 0.02 (ctrl 0.02) totient o2=2 s1 at1 skip0
+  sec14 rev: 0.02 (ctrl 0.01) totient o24=24 s1 at0 skip0
+  sec13 rev: 0.02 (ctrl 0.02) atbash+shift4
+  sec9 fwd: 0.02 (ctrl 0.02) vig FIRFUMFERENFE ph6 s-1 at1 skip0
+  sec9 rev: 0.01 (ctrl 0.02) vig FIRFUMFERENFE ph12 s-1 at0 skip0
+  sec15 fwd: 0.01 (ctrl 0.01) vig FIRFUMFERENFE ph3 s-1 at0 skip1
+  sec15 rev: 0.01 (ctrl 0.01) vig DIVINITY ph6 s1 at0 skip0
+  sec10 fwd: 0.00 (ctrl 0.00) plain

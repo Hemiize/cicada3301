@@ -1,0 +1,121 @@
+pages in transcription: 74
+page | sections | text lines | runes | runes per line (full lines) | last char of page
+ p 0 secs [0, 1] lines  9 runes  184 rl [21, 20, 19, 22, 25, 24, 23, 23, 7] first 'ᚱ' last '.'
+ p 1 secs [1] lines 12 runes  251 rl [17, 15, 17, 22, 24, 22, 23, 22, 23, 23, 21, 22] first 'ᚢ' last 'ᚠ'
+ p 2 secs [1, 2] lines 13 runes  264 rl [20, 21, 23, 23, 23, 21, 12, 18, 17, 18, 20, 18, 30] first '.' last '.'
+ p 3 secs [2, 3] lines 10 runes  157 rl [24, 23, 23, 4, 7, 7, 23, 17, 24, 5] first 'ᛋ' last '2'
+ p 4 secs [3] lines 11 runes  209 rl [18, 19, 15, 18, 20, 21, 21, 19, 20, 19, 19] first 'ᚹ' last 'ᛈ'
+ p 5 secs [3] lines 11 runes  210 rl [21, 20, 18, 17, 20, 19, 19, 20, 20, 18, 18] first 'ᚻ' last 'ᛞ'
+ p 6 secs [3] lines 11 runes  218 rl [18, 21, 21, 20, 20, 22, 19, 18, 19, 21, 19] first 'ᛠ' last '-'
+ p 7 secs [3, 4] lines  9 runes  141 rl [19, 21, 21, 20, 20, 2, 18, 19, 1] first 'ᛉ' last '.'
+ p 8 secs [4] lines 10 runes  187 rl [23, 20, 20, 15, 22, 22, 26, 5, 17, 17] first 'ᚦ' last '.'
+ p 9 secs [4] lines 11 runes  207 rl [17, 20, 19, 17, 23, 1, 21, 23, 23, 23, 20] first '2' last '.'
+ p10 secs [4] lines 10 runes  192 rl [24, 1, 22, 24, 23, 15, 24, 12, 24, 23] first 'ᛗ' last 'ᚾ'
+ p11 secs [4, 5] lines  9 runes  169 rl [24, 20, 20, 18, 18, 23, 6, 22, 18] first 'ᚳ' last '.'
+ p12 secs [5] lines 11 runes  226 rl [21, 17, 19, 20, 22, 21, 23, 18, 21, 22, 22] first 'ᚪ' last 'ᛒ'
+ p13 secs [5, 6] lines  5 runes   93 rl [21, 22, 21, 21, 8] first 'ᛈ' last '.'
+ p14 secs [6, 7] lines 10 runes   89 rl [22, 21, 21, 18, 7, 0, 0, 0, 0, 0] first 'ᚪ' last '4'
+ p15 secs [7] lines 12 runes  262 rl [20, 23, 19, 22, 24, 21, 21, 23, 23, 20, 23, 23] first 'ᛋ' last 'ᚹ'
+ p16 secs [7] lines 12 runes  266 rl [24, 23, 23, 21, 23, 23, 22, 21, 21, 21, 21, 23] first 'ᚪ' last 'ᛁ'
+ p17 secs [7, 8] lines  9 runes  201 rl [21, 24, 22, 25, 23, 21, 24, 22, 19] first 'ᛟ' last '.'
+ p18 secs [8] lines 11 runes  217 rl [20, 20, 21, 22, 22, 14, 17, 18, 20, 20, 23] first 'ᛚ' last 'ᚻ'
+ p19 secs [8] lines 12 runes  261 rl [23, 20, 21, 23, 19, 20, 22, 23, 22, 22, 23, 23] first 'ᛚ' last 'ᚢ'
+ p20 secs [8] lines 12 runes  263 rl [23, 21, 21, 24, 21, 22, 21, 23, 22, 22, 23, 20] first 'ᚱ' last 'ᛏ'
+ p21 secs [8] lines 10 runes  196 rl [20, 24, 24, 3, 18, 19, 20, 24, 22, 22] first 'ᛉ' last 'ᛋ'
+ p22 secs [8, 9] lines 10 runes  208 rl [20, 21, 21, 22, 22, 23, 21, 23, 21, 14] first 'ᚻ' last '.'
+ p23 secs [9] lines 12 runes  255 rl [17, 16, 17, 22, 22, 23, 21, 23, 22, 24, 24, 24] first 'ᛉ' last 'ᛇ'
+ p24 secs [9] lines 12 runes  268 rl [21, 21, 23, 21, 22, 21, 22, 24, 22, 25, 23, 23] first 'ᚣ' last 'ᚦ'
+ p25 secs [9] lines 12 runes  263 rl [20, 23, 20, 21, 22, 21, 24, 23, 21, 23, 21, 24] first 'ᚳ' last '-'
+ p26 secs [9] lines 12 runes  273 rl [24, 23, 22, 24, 23, 21, 23, 21, 25, 22, 22, 23] first 'ᛡ' last '-'
+ p27 secs [9] lines 12 runes  261 rl [21, 22, 22, 20, 20, 22, 22, 23, 22, 21, 24, 22] first 'ᚳ' last '-'
+ p28 secs [9] lines 12 runes  272 rl [24, 21, 23, 23, 22, 23, 22, 25, 21, 22, 22, 24] first 'ᚷ' last 'ᛟ'
+ p29 secs [9, 10] lines  7 runes  137 rl [21, 23, 20, 21, 20, 24, 8] first '-' last '.'
+ p30 secs [10, 11] lines 12 runes  159 rl [9, 0, 0, 0, 0, 21, 17, 22, 23, 23, 22, 22] first 'ᚠ' last '-'
+ p31 secs [11] lines 12 runes  267 rl [20, 25, 23, 23, 21, 21, 22, 21, 22, 24, 23, 22] first 'ᛖ' last 'ᚷ'
+ p32 secs [11] lines 12 runes  273 rl [23, 23, 23, 22, 23, 22, 23, 21, 23, 23, 23, 24] first 'ᛚ' last 'ᚠ'
+ p33 secs [11] lines 12 runes  260 rl [22, 23, 22, 21, 23, 21, 22, 22, 22, 20, 22, 20] first '-' last 'ᚷ'
+ p34 secs [11] lines 12 runes  271 rl [24, 23, 20, 23, 22, 24, 24, 22, 22, 22, 23, 22] first 'ᚾ' last 'ᛇ'
+ p35 secs [11] lines 12 runes  269 rl [22, 22, 21, 23, 23, 23, 22, 23, 24, 24, 22, 20] first 'ᛈ' last '-'
+ p36 secs [11] lines 12 runes  273 rl [22, 23, 24, 24, 24, 22, 22, 24, 19, 22, 23, 24] first 'ᚳ' last 'ᚩ'
+ p37 secs [11, 12] lines  6 runes  131 rl [22, 24, 23, 23, 19, 20] first 'ᛝ' last '.'
+ p38 secs [12] lines 10 runes  213 rl [20, 17, 17, 23, 23, 23, 22, 22, 25, 21] first 'ᚢ' last 'ᚦ'
+ p39 secs [12] lines 12 runes  270 rl [22, 24, 21, 24, 23, 21, 22, 23, 23, 22, 22, 23] first 'ᛞ' last 'ᛁ'
+ p40 secs [12] lines 12 runes  273 rl [22, 22, 24, 23, 23, 23, 24, 23, 21, 24, 23, 21] first 'ᚻ' last 'ᚢ'
+ p41 secs [12, 13] lines 12 runes  265 rl [20, 22, 23, 22, 24, 23, 24, 21, 19, 24, 23, 20] first 'ᛡ' last '.'
+ p42 secs [13] lines 11 runes  234 rl [20, 17, 18, 22, 21, 22, 25, 21, 24, 22, 22] first 'ᛗ' last 'ᚠ'
+ p43 secs [13] lines 12 runes  269 rl [23, 23, 25, 23, 23, 23, 22, 25, 21, 21, 18, 22] first 'ᛈ' last '-'
+ p44 secs [13] lines 12 runes  277 rl [22, 26, 22, 23, 23, 23, 23, 23, 24, 22, 24, 22] first 'ᚦ' last 'ᛗ'
+ p45 secs [13] lines 12 runes  263 rl [20, 22, 20, 22, 22, 24, 22, 23, 22, 19, 23, 24] first 'ᛞ' last '-'
+ p46 secs [13] lines 12 runes  269 rl [23, 22, 24, 24, 22, 22, 21, 22, 21, 24, 22, 22] first 'ᚦ' last 'ᚩ'
+ p47 secs [13] lines  6 runes  121 rl [25, 23, 23, 21, 22, 7] first 'ᛚ' last '.'
+ p48 secs [13, 14] lines 11 runes  214 rl [18, 16, 18, 23, 16, 19, 18, 18, 22, 22, 24] first 'ᛞ' last 'ᛒ'
+ p49 secs [14] lines 12 runes  261 rl [22, 23, 24, 20, 21, 25, 21, 22, 22, 21, 21, 19] first 'ᛗ' last '-'
+ p50 secs [14] lines 12 runes  271 rl [23, 24, 21, 22, 22, 20, 23, 23, 24, 23, 24, 22] first 'ᛝ' last 'ᛇ'
+ p51 secs [14] lines 11 runes  238 rl [23, 24, 22, 22, 8, 21, 25, 22, 24, 26, 21] first 'ᚣ' last '.'
+ p52 secs [14] lines 11 runes  228 rl [20, 23, 24, 24, 22, 20, 24, 24, 8, 20, 19] first '2' last '-'
+ p53 secs [14] lines 11 runes  228 rl [23, 21, 13, 21, 23, 21, 23, 24, 17, 22, 20] first 'ᚢ' last '-'
+ p54 secs [14, 15] lines 12 runes  240 rl [23, 22, 24, 22, 23, 5, 19, 18, 18, 26, 23, 17] first 'ᛋ' last '.'
+ p55 secs [15] lines 11 runes  231 rl [19, 18, 21, 20, 21, 23, 23, 24, 20, 23, 19] first 'ᚠ' last 'ᛡ'
+ p56 secs [15] lines 12 runes  273 rl [22, 22, 26, 24, 21, 23, 21, 22, 24, 21, 23, 24] first 'ᛠ' last 'ᛄ'
+ p57 secs [15] lines 12 runes  272 rl [24, 24, 22, 24, 22, 20, 24, 22, 23, 24, 20, 23] first 'ᛞ' last 'ᚫ'
+ p58 secs [15] lines 12 runes  274 rl [23, 24, 23, 22, 22, 25, 20, 23, 23, 25, 22, 22] first 'ᚻ' last 'ᛏ'
+ p59 secs [15] lines 12 runes  273 rl [23, 21, 25, 24, 23, 22, 24, 23, 22, 23, 22, 21] first 'ᛠ' last 'ᛋ'
+ p60 secs [15] lines 12 runes  270 rl [22, 22, 23, 23, 23, 23, 22, 22, 21, 22, 24, 23] first 'ᚳ' last 'ᛝ'
+ p61 secs [15] lines 12 runes  270 rl [22, 21, 22, 21, 25, 21, 21, 24, 23, 23, 24, 23] first 'ᚻ' last 'ᚫ'
+ p62 secs [15] lines 12 runes  274 rl [23, 25, 23, 23, 25, 21, 24, 23, 20, 22, 21, 24] first 'ᛠ' last 'ᚫ'
+ p63 secs [15] lines 12 runes  271 rl [22, 24, 21, 25, 20, 25, 22, 20, 24, 21, 23, 24] first 'ᚻ' last 'ᚠ'
+ p64 secs [15] lines 13 runes   66 rl [23, 22, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] first 'ᛡ' last 'M'
+ p65 secs [15] lines 13 runes    0 rl [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] first '2' last 'L'
+ p66 secs [15] lines 13 runes   92 rl [0, 0, 0, 0, 0, 0, 0, 0, 0, 24, 21, 23, 24] first '2' last 'ᚠ'
+ p67 secs [15] lines 12 runes  263 rl [23, 22, 21, 22, 21, 24, 21, 21, 21, 22, 22, 23] first 'ᛈ' last 'ᚻ'
+ p68 secs [15] lines  9 runes  179 rl [22, 22, 20, 23, 23, 19, 24, 22, 4] first 'ᛇ' last '.'
+ p69 secs [15] lines 11 runes  232 rl [19, 21, 17, 23, 22, 22, 21, 23, 21, 22, 21] first 'ᚪ' last 'ᚣ'
+ p70 secs [15, 16] lines  4 runes   76 rl [24, 22, 22, 8] first 'ᛝ' last '.'
+ p71 secs [16, 17] lines 10 runes   85 rl [20, 19, 6, 0, 0, 0, 0, 0, 22, 18] first 'ᚫ' last '.'
+ p72 secs [17, 18] lines  5 runes   95 rl [20, 17, 17, 18, 23] first 'ᛈ' last '.'
+
+Page breaks inside sections 7-15: does a word run over the page break? (line ends with a rune = word continues)
+ sec 7: page breaks 2; prev page ends inside a word (last char rune): 2; next page starts with rune: 2
+ sec 8: page breaks 4; prev page ends inside a word (last char rune): 4; next page starts with rune: 4
+ sec 9: page breaks 6; prev page ends inside a word (last char rune): 3; next page starts with rune: 5
+ sec 10: page breaks 0; prev page ends inside a word (last char rune): 0; next page starts with rune: 0
+ sec 11: page breaks 7; prev page ends inside a word (last char rune): 5; next page starts with rune: 6
+ sec 12: page breaks 3; prev page ends inside a word (last char rune): 3; next page starts with rune: 3
+ sec 13: page breaks 6; prev page ends inside a word (last char rune): 3; next page starts with rune: 6
+ sec 14: page breaks 6; prev page ends inside a word (last char rune): 2; next page starts with rune: 5
+ sec 15: page breaks 15; prev page ends inside a word (last char rune): 12; next page starts with rune: 13
+
+Line ends inside sections 7-15 that fall inside a word (rune before '/' and rune after newline):
+  420 of 585 line ends
+
+Clauses ('.') per section and word-length patterns of the first clause:
+ sec 7: 9 full stops, 9 clauses; first clause lengths [8, 5]
+ sec 8: 17 full stops, 17 clauses; first clause lengths [2, 11, 3]
+ sec 9: 26 full stops, 26 clauses; first clause lengths [4, 8, 3, 2, 3, 9, 4, 3, 4]
+ sec 10: 1 full stops, 1 clauses; first clause lengths [4, 5]
+ sec 11: 19 full stops, 19 clauses; first clause lengths [4, 2, 5]
+ sec 12: 9 full stops, 9 clauses; first clause lengths [2, 6, 3, 5]
+ sec 13: 25 full stops, 25 clauses; first clause lengths [3, 12, 4]
+ sec 14: 19 full stops, 19 clauses; first clause lengths [3, 5]
+ sec 15: 43 full stops, 43 clauses; first clause lengths [3, 5, 5, 4, 3, 5, 4]
+
+Section 14 numbered list: text around each number
+  1: ...ᚷᚢᚣᚱ-ᛡᚢᚩᛇᛁ-ᛄᚠᛈᛄᛞ-ᛁᚦᚩᚻᛡᚷᚻ.[1]-ᛚᚦᛇᛟ-ᚪᚫᛠ-ᛗᛉᚻᚳᛉᚪᛏᚦ-ᚫᛉ-ᚩᛋᚳᛞᛏ-ᚣᚹᚾ-ᛟᛏᛉ-ᚹᛁᛟᛄᚠᛁᚩ-ᛁᚱᛋ-ᛉᚾᛗᚪᛡ-ᚱᛈᛋᛞ-ᛁ...
+  2: ...ᚱᚷ-ᛄᛇᚫ-ᚻᚪ-ᚱᛉᛉ-ᚩᛚᚾᚫ-ᛞᚣᛒᚾᚪ.[2]-ᚾᚣᛖᛉ-ᚾᚢᛉᛁ-ᛝᛏᛈᚹᛋᚣ-ᛏᛠᛈᛉ-ᚪᛁᛄᛋᚱᚪᛏᛋᛝᛏ-ᚳᚷᚳᚻ-ᛖᛟᚱᚪᛡᚻᚳ-ᛝᛒᛖᚱᛠᚪ-ᛚᛟᛖᛚᚪ-...
+  3: ...ᚳᚪᚱᛒ-ᚹᛈ-ᚾᚩᚦᚳᚦᚾᛗᚩᛖ-ᚣᛇᚾ-ᚠᛒ.[3]-ᛞᚢᛈ-ᚹᚾᛖᚪ-ᚱᛚᛁᚹ-ᚫᛉ-ᛝᚠᛞᚪᚠ-ᛒᛄᛉ-ᛞᛄᛝᚣᛇᚪ-ᚫᛄ-ᛝᛈᚪ-ᚢᛠ-ᛇᛏᚱ-ᛖ-ᚫᛗ-ᚫᛠᚻ-ᛁᚫ...
+  4: ...ᛋᛏ-ᛒᚷᚠ-ᚷᛟᚢᚳᚫᛏᛁᛖ-ᚱᚷᛗᚣ-ᚪᚷᚹ.[4]-ᛝᛄᛋᛄᛗᚱᛗ-ᚾᛒᛋᛗᛉᛞᚻᛉᛁ-ᚣᛡᚻᚣᛠᛉᚻ-ᛞᛖ-ᚹᛖᚦ-ᚢᚳ-ᛉᛗᚪᚣᛠ-ᚹᚫᚪᚳ-ᚢᚫᚳᛇᚳᚣ-ᛡᚫᛏᛖᚳ...
+  5: ...ᛉᚫ-ᚾᛈᚳᚻᚱᚣᚹᛚᛉᚱᛒ-ᛗᚫᛟᚣᚩ-ᚳᛇᛗ.[5]-ᚻᚫᛉᚦᛒᛟ-ᛏᛟᚹᛄ-ᚫᛠᛗᚠᚫᚳᚷ-ᛇ-ᚻᚹᛗᚻᛝᚣ-ᛁᚩᛁ-ᛏᛁᛖᛡᛄ-ᛗᚣᛚ-ᚻᚱᚩᛞᛒᛡᛈᛠᛗ-ᚳᛠ-ᛖᛒᚢ...
+  list item word lengths (up to next '.' / number):
+   item 1: clauses [[4, 3, 8, 2, 5, 3, 3, 7, 3, 5, 4, 2, 5, 8, 5, 3, 5, 6, 6, 3, 2, 11, 8, 3, 8, 3, 2, 3, 4, 5], []]
+   item 2: clauses [[4, 4, 6, 4, 10, 4, 7, 6, 5, 2, 4, 3, 3, 5, 4, 4, 2, 9, 3, 2], []]
+   item 3: clauses [[3, 4, 4, 2, 5, 3, 6, 2, 3, 2, 3, 1, 2, 3, 3, 6, 3, 4, 9, 4, 8, 3, 8, 4, 3], []]
+   item 4: clauses [[7, 9, 7, 2, 3, 2, 5, 4, 6, 6, 2, 4, 10, 3, 4, 3, 11, 5, 3], []]
+   item 5: clauses [[6, 4, 7, 1, 6, 3, 5, 3, 9, 2, 3, 3, 2, 5, 4, 9, 4, 3, 7, 12, 8, 3, 3], [2, 5, 3, 5, 2], [6, 7, 3, 2, 10, 2, 7, 5, 2, 1, 5, 3, 6, 5, 4, 4, 8, 5, 3, 6, 7, 4, 4, 7, 6, 2, 6, 4], [5, 6, 2, 5, 3, 6]]
+
+Section 9 literal 7 context:
+   ᛝᚻᚫᚢᛈ-ᛏᛈᚩᚣ-ᚾᛇᚦᛟᛏᛇᚳᚠ-ᛒᚪᚾ-ᛗᚦᛝ-ᛟᛠᚢᛁᚪ-ᚾᚻᛝᛉᚩ-ᛇᛁᛡᚠᛟᛒᚦᚠ-ᛋᛒ-ᚠᛞᛇ-ᚩᚦᛏ-7-ᚷ-ᛚᛄᛖᚫ.ᚣᛁᚫᚹᚻ-ᚫᛏ.ᛁᛉ-ᛉᚻᛞᚩᛠ-ᚫᛋᛝᛚᛝ-ᛖᚩᚻᛗᚩᛟᛒᚦ-ᚱᛚᛋ-ᚳᚻ-ᚪᛡᚾᛇᚱᛉᚦ-ᚣᛉᚻ
+  word lengths around: [5, 4, 8, 3, 3, 5, 5, 8, 2, 3, 3, 0, 1, 4, 5, 2, 2, 5, 5, 8, 3, 2, 7, 3]
+
+Solved-page numbered list (section 4) for comparison:
+   1 WE DO NOT HAUE ENOUGH OR THERE IS NOT ENOUGH. 2 WE HAUE WHAT WE HAUE NOW BY LUCC AND WE WILL NOT BE STRONG ENOUGH LATER TO
+   2 WE HAUE WHAT WE HAUE NOW BY LUCC AND WE WILL NOT BE STRONG ENOUGH LATER TO OBTAIN WHAT WE NEED. MOST THNGS ARE NOT WORTH CON

@@ -1,0 +1,43 @@
+12956 runes, doubles 0.0066
+control text: doubles 0.0276 (English doubles kept)
+window  min repeats   real pairs   null mean  null 95 %  null max   P(null >= real)   control (alphabet changes every 30 runes)
+    8       3            26         37.31      59.0       83      0.873            589
+   10       3           163        133.62     169.0      204      0.105            901
+   12       3           191        203.03     240.0      278      0.703            533
+   14       4             5          3.88       9.0       13      0.362            27
+   16       4             4          3.06       7.0       10      0.372            7
+   18       5             0          0.06       0.0        2      1.000            1
+   20       5             0          0.02       0.0        2      1.000            0
+   24       6             0          0.00       0.0        1      1.000            0
+   28       7             0          0.00       0.0        0      1.000            0
+   32       8             0          0.00       0.0        0      1.000            0
+   40      10             0          0.00       0.0        0      1.000            0
+isomorphic window pairs of the real text, longest windows first:
+   L 16: positions 3067 and 12272 (distance 9205):  E U IA E X N EO OE C N F O N F C A   |   E S Y E AE P TH I EO P C NG P C EO U
+   L 16: positions 3068 and 12273 (distance 9205):  U IA E X N EO OE C N F O N F C A G   |   S Y E AE P TH I EO P C NG P C EO U T
+   L 16: positions 6914 and 9095 (distance 2181):  O W EA J EO I EA AE J B S F E G S I   |   S G A I OE D A J I W IA B M NG IA D
+   L 16: positions 6915 and 9096 (distance 2181):  W EA J EO I EA AE J B S F E G S I OE   |   G A I OE D A J I W IA B M NG IA D F
+   L 14: positions 3067 and 12272 (distance 9205):  E U IA E X N EO OE C N F O N F   |   E S Y E AE P TH I EO P C NG P C
+   L 14: positions 3068 and 12273 (distance 9205):  U IA E X N EO OE C N F O N F C   |   S Y E AE P TH I EO P C NG P C EO
+   L 14: positions 3069 and 12274 (distance 9205):  IA E X N EO OE C N F O N F C A   |   Y E AE P TH I EO P C NG P C EO U
+   L 14: positions 3070 and 12275 (distance 9205):  E X N EO OE C N F O N F C A G   |   E AE P TH I EO P C NG P C EO U T
+   L 14: positions 6916 and 9097 (distance 2181):  EA J EO I EA AE J B S F E G S I   |   A I OE D A J I W IA B M NG IA D
+   L 12: positions 59 and 6667 (distance 6608):  X G F S P T F P U NG Y NG   |   Y W D L OE T D OE C B IA B
+   L 12: positions 60 and 6668 (distance 6608):  G F S P T F P U NG Y NG X   |   W D L OE T D OE C B IA B A
+   L 12: positions 65 and 1835 (distance 1770):  F P U NG Y NG X IA Y H B U   |   E NG C H OE H AE J OE X I C
+   L 12: positions 66 and 1836 (distance 1770):  P U NG Y NG X IA Y H B U G   |   NG C H OE H AE J OE X I C E
+   L 12: positions 67 and 1837 (distance 1770):  U NG Y NG X IA Y H B U G O   |   C H OE H AE J OE X I C E T
+   L 12: positions 183 and 1196 (distance 1013):  F L W EO T AE F G N M EO L   |   TH R C U F EO TH X E L U R
+   L 10: positions 61 and 6669 (distance 6608):  F S P T F P U NG Y NG   |   D L OE T D OE C B IA B
+   L 10: positions 67 and 1837 (distance 1770):  U NG Y NG X IA Y H B U   |   C H OE H AE J OE X I C
+   L 10: positions 189 and 12283 (distance 12094):  F G N M EO L N NG M F   |   NG P C EO U T C IA EO NG
+   L 10: positions 253 and 11755 (distance 11502):  AE M R NG D A M R W A   |   G EO I E EA J EO I N J
+   L 10: positions 254 and 11756 (distance 11502):  M R NG D A M R W A I   |   EO I E EA J EO I N J O
+   L 10: positions 254 and 12158 (distance 11904):  M R NG D A M R W A I   |   D NG G L S D NG OE S J
+   L 8: positions 1053 and 1870 (distance 817):  T OE T EA C F C EA   |   EA G EA M X I X M
+   L 8: positions 1327 and 9169 (distance 7842):  EO S TH Y EO TH J TH   |   AE A C U AE C EO C
+   L 8: positions 1869 and 10585 (distance 8716):  X EA G EA M X I X   |   N F A F B N O N
+   L 8: positions 1874 and 12756 (distance 10882):  X I X M U X M C   |   OE D OE T IA OE T NG
+   L 8: positions 2553 and 4011 (distance 1458):  F OE B TH F S B F   |   IA P G B IA O G IA
+   L 8: positions 2730 and 9480 (distance 6750):  IA EO IA L T I EO I   |   M T M Y W B T B
+[311s]

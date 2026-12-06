@@ -1,0 +1,35 @@
+median full line = 22 runes
+sec page pgstart | first 3 lines | indent score (sum of med-len over first 3 lines) | runes | first clause word lengths | first words latin (raw runes)
+ s 0 p 0 NEWPAGE [21, 20, 19]     ind     6 runes   184 fc [1, 5] RNGRAMW
+ s 1 p 1 NEWPAGE [17, 15, 17]     ind    17 runes   394 fc [7] UEANGSEOFC
+ s 1 p 2         [18, 17, 18]     ind    13 runes   121 fc [6] BMRTHFP
+ s 2 p 3 NEWPAGE [24, 23, 23]     ind    -4 runes    74 fc [4, 6] SOMEWISDOM
+ s 2 p 3         [7, 7, 23]       ind    29 runes    83 fc [4, 3] CNOWTHIS
+ s 3 p 4 NEWPAGE [18, 19, 15]     ind    14 runes   740 fc [1, 4] WYEAWOE
+ s 3 p 7         [18, 19, 1]      ind     - runes    38 fc [2, 10] WOENGOETSIAUYSROE
+ s 4 p 8 NEWPAGE [23, 20, 20]     ind     3 runes   630 fc [2, 4, 2, 8] THELOSSOFDIUINITY
+ s 4 p11         [20, 18, 18]     ind    10 runes    85 fc [4, 6] SOMEWISDOM
+ s 4 p11         [22, 18]         ind     - runes    40 fc [2, 10] ANINSTRUCTIAN
+ s 5 p12 NEWPAGE [21, 17, 19]     ind     9 runes   319 fc [1, 4] ASWAI
+ s 6 p14 NEWPAGE [22, 21, 21]     ind     2 runes    82 fc [2, 10] ANINSTRUCTIAN
+ s 6 p14         [7, 0, 0]        ind    59 runes     7 fc [4, 3] CNOWTHIS
+ s 7 p15 NEWPAGE [20, 23, 19]     ind     4 runes   729 fc [8, 5] SHEOGMIAFSYENGC
+ s 8 p18 NEWPAGE [20, 20, 21]     ind     5 runes   119 fc [2, 11, 3] LJEOHNGCTHTAEJTXHTUOE
+ s 8 p18         [17, 18, 20]     ind    11 runes   693 fc [3] PDTH
+ s 8 p21         [18, 19, 20]     ind     9 runes   333 fc [4, 1, 4, 2] ATXBMGIASBXEO
+ s 9 p23 NEWPAGE [17, 16, 17]     ind    16 runes  1729 fc [4, 8, 3, 2, 3, 9, 4, 3] XIXMUXMCTHPOBIANTEAXPRYOCEAMNG
+ s10 p30 NEWPAGE [9, 0, 0]        ind    57 runes     9 fc [4, 5] FULMAEAYOEA
+ s11 p30         [21, 17, 22]     ind     6 runes  1894 fc [4, 2, 5] LUNGNCUBNTFNG
+ s12 p38 NEWPAGE [20, 17, 17]     ind    12 runes  1021 fc [2, 6, 3, 5] UAWNGGXDGIBIEOTBIY
+ s13 p42 NEWPAGE [20, 17, 18]     ind    11 runes  1433 fc [3, 12, 4] MPYLSOAAEHLEEOIMLLSCP
+ s13 p48 NEWPAGE [18, 16, 18]     ind    14 runes    91 fc [2, 8] DEOXCFIAWHG
+ s14 p48         [19, 18, 18]     ind    11 runes  1468 fc [3, 5] NGTHEOIFCOEEO
+ s14 p54         [19, 18, 18]     ind    11 runes   121 fc [3] IACS
+ s15 p55 NEWPAGE [19, 18, 21]     ind     8 runes  2474 fc [3, 5, 5, 4, 3, 5, 4] FNMYGDAEHAPXYHEOEAOETNGEALITTH
+ s15 p64         [0, 0, 0]        ind    66 runes     0 fc [] 
+ s15 p66         [24, 21, 23]     ind    -2 runes   534 fc [3, 6, 5, 5, 3, 4, 3, 3] WWPFIALXBNCMNRMHTHAEDJBIAAEEOW
+ s15 p69 NEWPAGE [19, 21, 17]     ind     9 runes   308 fc [1, 8] AMNGDIATHXIM
+ s16 p71 NEWPAGE [20, 19, 6]      ind     - runes    45 fc [2, 3] AEJOESR
+ s16 p71         [0, 0, 0]        ind    66 runes     0 fc [] 
+ s16 p71         [22, 18]         ind     - runes    40 fc [2, 2, 2, 4, 2, 5, 7, 2] CDFNIAEFNCNGRFAEIRDESYJEAUNGWX
+ s17 p72 NEWPAGE [20, 17, 17]     ind    12 runes    95 fc [7] PARABLE

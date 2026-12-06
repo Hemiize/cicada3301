@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+downloads/
+dashboard/downloads.json

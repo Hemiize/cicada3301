@@ -1,0 +1,53 @@
+observed doubles by category: {'x': 23, 'f': 12, 'm': 33, 'l': 18}  all adjacencies (real): {'x': 2886, 'f': 2811, 'm': 4879, 'l': 2363}
+model 'leak at random places' expected: x=19.2 f=18.7 m=32.4 l=15.7 LL=-115.62
+
+--- plaintext spelling runes
+nulls inserted in gaps      expected: x=9.4 f=14.0 m=46.8 l=15.9 dLL=-7.69
+trigger T      freq 0.067 (doubles predicted 61) expected: x=21.0 f=10.4 m=34.7 l=20.0  dLL=+1.53
+trigger E      freq 0.123 (doubles predicted 112) expected: x=17.8 f=16.2 m=32.3 l=19.7  dLL=+0.53
+trigger M      freq 0.026 (doubles predicted 24) expected: x=21.7 f=17.4 m=35.0 l=11.8  dLL=-0.54
+trigger S      freq 0.074 (doubles predicted 67) expected: x=27.4 f=13.3 m=23.3 l=21.9  dLL=-0.69
+trigger N      freq 0.071 (doubles predicted 64) expected: x=15.2 f=18.1 m=31.1 l=21.5  dLL=-1.37
+trigger C      freq 0.035 (doubles predicted 32) expected: x=14.1 f=13.9 m=42.4 l=15.6  dLL=-1.95
+trigger L      freq 0.042 (doubles predicted 38) expected: x=13.5 f=10.7 m=38.4 l=23.5  dLL=-2.05
+trigger vowels freq 0.413 (doubles predicted 375) expected: x=15.8 f=20.5 m=35.8 l=13.9  dLL=-2.29
+trigger R      freq 0.060 (doubles predicted 55) expected: x=11.9 f=11.9 m=43.9 l=18.2  dLL=-3.62
+trigger A      freq 0.074 (doubles predicted 68) expected: x=19.0 f=26.4 m=32.1 l=8.5  dLL=-7.41
+trigger O      freq 0.080 (doubles predicted 73) expected: x=14.9 f=27.2 m=33.5 l=10.4  dLL=-7.61
+trigger D      freq 0.037 (doubles predicted 34) expected: x=29.4 f=7.0 m=18.9 l=30.7  dLL=-7.74
+trigger H      freq 0.029 (doubles predicted 27) expected: x=22.8 f=28.6 m=24.1 l=10.5  dLL=-7.97
+trigger G      freq 0.011 (doubles predicted 10) expected: x=15.7 f=17.4 m=45.7 l=7.1  dLL=-8.28
+trigger I      freq 0.076 (doubles predicted 69) expected: x=11.5 f=20.2 m=45.5 l=8.8  dLL=-10.10
+trigger P      freq 0.018 (doubles predicted 16) expected: x=19.7 f=23.0 m=39.7 l=3.7  dLL=-16.37
+trigger W      freq 0.023 (doubles predicted 21) expected: x=31.9 f=30.6 m=14.8 l=8.8  dLL=-18.89
+trigger U      freq 0.040 (doubles predicted 37) expected: x=5.3 f=14.8 m=52.0 l=13.9  dLL=-19.00
+trigger F      freq 0.027 (doubles predicted 24) expected: x=32.4 f=32.0 m=17.5 l=4.1  dLL=-25.90
+trigger Y      freq 0.018 (doubles predicted 17) expected: x=35.7 f=11.8 m=6.5 l=32.0  dLL=-31.31
+trigger B      freq 0.014 (doubles predicted 13) expected: x=29.6 f=31.8 m=23.0 l=1.6  dLL=-35.87
+trigger TH     freq 0.034 (doubles predicted 31) expected: x=39.0 f=36.1 m=6.3 l=4.6  dLL=-51.97
+
+--- plaintext spelling letters
+nulls inserted in gaps      expected: x=9.5 f=14.2 m=47.6 l=14.7 dLL=-7.98
+trigger G      freq 0.016 (doubles predicted 15) expected: x=21.3 f=11.9 m=35.3 l=17.5  dLL=+1.74
+trigger E      freq 0.125 (doubles predicted 114) expected: x=17.8 f=10.7 m=34.1 l=23.4  dLL=+0.44
+trigger M      freq 0.025 (doubles predicted 22) expected: x=22.8 f=18.3 m=33.7 l=11.3  dLL=-1.05
+trigger L      freq 0.040 (doubles predicted 36) expected: x=14.3 f=11.4 m=37.6 l=22.6  dLL=-1.13
+trigger S      freq 0.070 (doubles predicted 64) expected: x=28.7 f=13.9 m=22.5 l=20.9  dLL=-1.20
+trigger T      freq 0.097 (doubles predicted 88) expected: x=26.6 f=19.3 m=25.9 l=14.2  dLL=-1.34
+trigger N      freq 0.073 (doubles predicted 66) expected: x=14.8 f=17.7 m=32.0 l=21.5  dLL=-1.42
+trigger C      freq 0.034 (doubles predicted 31) expected: x=14.9 f=14.4 m=41.7 l=15.0  dLL=-1.45
+trigger vowels freq 0.411 (doubles predicted 373) expected: x=16.0 f=18.5 m=37.4 l=14.1  dLL=-1.54
+trigger R      freq 0.057 (doubles predicted 52) expected: x=12.7 f=12.2 m=43.5 l=17.6  dLL=-2.85
+trigger A      freq 0.079 (doubles predicted 71) expected: x=17.8 f=23.2 m=36.2 l=8.7  dLL=-6.00
+trigger D      freq 0.036 (doubles predicted 32) expected: x=31.0 f=7.3 m=18.3 l=29.4  dLL=-7.79
+trigger O      freq 0.078 (doubles predicted 71) expected: x=15.4 f=27.8 m=33.2 l=9.6  dLL=-8.33
+trigger H      freq 0.060 (doubles predicted 55) expected: x=12.9 f=32.5 m=22.3 l=18.4  dLL=-12.12
+trigger I      freq 0.074 (doubles predicted 67) expected: x=12.0 f=20.0 m=48.8 l=5.2  dLL=-16.52
+trigger P      freq 0.017 (doubles predicted 15) expected: x=20.6 f=24.0 m=38.0 l=3.5  dLL=-17.42
+trigger U      freq 0.038 (doubles predicted 35) expected: x=5.7 f=15.7 m=51.8 l=12.9  dLL=-18.27
+trigger W      freq 0.022 (doubles predicted 20) expected: x=32.7 f=31.3 m=13.9 l=8.1  dLL=-21.38
+trigger F      freq 0.025 (doubles predicted 23) expected: x=33.1 f=32.7 m=16.4 l=3.8  dLL=-28.62
+trigger Y      freq 0.018 (doubles predicted 16) expected: x=37.2 f=11.9 m=6.3 l=30.6  dLL=-32.41
+trigger B      freq 0.014 (doubles predicted 13) expected: x=30.3 f=32.5 m=21.6 l=1.5  dLL=-38.46
+
+(for scale: under the random-leak model the observed counts would scatter with sd per cell x=3.9 f=3.8 m=4.5 l=3.6)

@@ -1,0 +1,46 @@
+sec 8 @0: AN INSTRUCTION [letter] lengths [2, 11]; cipher ['L', 'J', 'EO', 'H', 'NG', 'C', 'TH', 'T', 'AE', 'J', 'T', 'X', 'H']
+    c-p          [25, 2, 2, 28, 6, 18, 27, 15, 20, 24, 6, 11, 28]  as runes AE.TH.TH.EA.G.E.IA.S.L.A.G.J.EA.
+    p-c          [4, 27, 27, 1, 23, 11, 2, 14, 9, 5, 23, 18, 1]  as runes R.IA.IA.U.D.J.TH.X.N.C.D.E.U.
+    c+p          [15, 20, 22, 17, 7, 21, 6, 17, 1, 27, 26, 17, 17]  as runes S.L.OE.B.W.NG.G.B.U.IA.Y.B.B.
+    dc-p         [None, 11, 20, 16, 27, 26, 22, 13, 4, 28, 24, 24, 14]  as runes J.L.T.IA.Y.OE.P.R.EA.A.A.X.
+    p-dc         [None, 18, 9, 13, 2, 3, 7, 16, 25, 1, 5, 5, 15]  as runes E.N.P.TH.O.W.T.AE.U.C.C.S.
+    dc+p         [None, 0, 11, 5, 28, 0, 1, 15, 14, 2, 15, 1, 3]  as runes F.J.C.EA.F.U.S.X.TH.S.U.O.
+    (c+1)/(p+1)  [2, 7, 17, 27, 5, 14, 18, 23, 14, 28, 20, 11, 27]  as runes TH.W.B.IA.C.X.E.D.X.EA.L.J.IA.
+    (p+1)/(c+1)  [15, 25, 12, 14, 6, 27, 21, 24, 27, 28, 16, 8, 14]  as runes S.AE.EO.X.G.IA.NG.A.IA.EA.T.H.X.
+sec 10 @0: KNOW THESE [letter] lengths [4, 5]; cipher ['F', 'U', 'L', 'M', 'A', 'EA', 'Y', 'OE', 'A']
+    c-p          [24, 21, 17, 12, 8, 20, 8, 7, 6]  as runes A.NG.B.EO.H.L.H.W.G.
+    p-c          [5, 8, 12, 17, 21, 9, 21, 22, 23]  as runes C.H.EO.B.NG.N.NG.OE.D.
+    c+p          [5, 10, 23, 26, 11, 7, 15, 8, 13]  as runes C.I.D.Y.J.W.S.H.P.
+    dc-p         [None, 21, 16, 21, 18, 25, 9, 10, 13]  as runes NG.T.NG.E.AE.N.I.P.
+    p-dc         [None, 8, 13, 8, 11, 4, 20, 19, 16]  as runes H.P.H.J.R.L.M.T.
+    dc+p         [None, 10, 22, 6, 21, 12, 16, 11, 20]  as runes I.OE.G.NG.EO.T.J.L.
+    (c+1)/(p+1)  [5, 6, 27, 17, 10, 0, 6, 25, 12]  as runes C.G.IA.B.I.F.G.AE.EO.
+    (p+1)/(c+1)  [6, 5, 14, 12, 3, None, 5, 7, 17]  as runes G.C.X.EO.O.C.W.B.
+sec 14 @0: THE TRUTH [letter] lengths [3, 5]; cipher ['NG', 'TH', 'EO', 'I', 'F', 'C', 'OE', 'EO']
+    c-p          [5, 23, 23, 23, 25, 4, 6, 4]  as runes C.D.D.D.AE.R.G.R.
+    p-c          [24, 6, 6, 6, 4, 25, 23, 25]  as runes A.G.G.G.R.AE.D.AE.
+    c+p          [8, 10, 1, 26, 4, 6, 9, 20]  as runes H.I.U.Y.R.G.N.L.
+    dc-p         [None, 2, 21, 11, 15, 4, 1, 11]  as runes TH.NG.J.S.R.U.J.
+    p-dc         [None, 27, 8, 18, 14, 25, 28, 18]  as runes IA.H.E.X.AE.EA.E.
+    dc+p         [None, 18, 28, 14, 23, 6, 4, 27]  as runes E.EA.X.D.G.R.IA.
+    (c+1)/(p+1)  [3, 10, 19, 16, 6, 3, 15, 24]  as runes O.I.M.T.G.O.S.A.
+    (p+1)/(c+1)  [10, 3, 26, 20, 5, 10, 2, 23]  as runes I.O.Y.L.C.I.TH.D.
+sec 15 @3008: A QUESTION [letter] lengths [1, 8]; cipher ['A', 'M', 'NG', 'D', 'IA', 'TH', 'X', 'I', 'M']
+    c-p          [0, 14, 14, 5, 12, 15, 4, 7, 10]  as runes F.X.X.C.EO.S.R.W.I.
+    p-c          [0, 15, 15, 24, 17, 14, 25, 22, 19]  as runes F.S.S.A.B.X.AE.OE.M.
+    c+p          [19, 24, 28, 12, 13, 18, 24, 13, 28]  as runes M.A.EA.EO.P.E.A.P.EA.
+    dc-p         [20, 19, 24, 13, 18, 17, 2, 22, 0]  as runes L.M.A.P.E.B.TH.OE.F.
+    p-dc         [9, 10, 5, 16, 11, 12, 27, 7, 0]  as runes N.I.C.T.J.EO.IA.W.F.
+    dc+p         [10, 0, 9, 20, 19, 20, 22, 28, 18]  as runes I.F.N.L.M.L.OE.EA.E.
+    (c+1)/(p+1)  [1, 13, 10, 15, 9, 7, 4, 10, 2]  as runes U.P.I.S.N.W.R.I.TH.
+    (p+1)/(c+1)  [1, 9, 3, 2, 13, 25, 22, 3, 15]  as runes U.N.O.TH.P.AE.OE.O.S.
+sec 9 @692: A KOAN [rune] lengths [1, 4]; cipher ['G', 'L', 'J', 'E', 'AE']
+    c-p          [11, 15, 8, 23, 16]  as runes J.S.H.D.T.
+    p-c          [18, 14, 21, 6, 13]  as runes E.X.NG.G.P.
+    c+p          [1, 25, 14, 13, 5]  as runes U.AE.X.P.C.
+    dc-p         [24, 9, 17, 12, 27]  as runes A.N.B.EO.IA.
+    p-dc         [5, 20, 12, 17, 2]  as runes C.L.EO.B.TH.
+    dc+p         [14, 19, 23, 2, 16]  as runes X.M.D.TH.T.
+    (c+1)/(p+1)  [20, 18, 3, 17, 20]  as runes L.E.O.B.L.
+    (p+1)/(c+1)  [16, 21, 10, 12, 16]  as runes T.NG.I.EO.T.
+sec 13 @1433: opening clause word lengths [2, 8]; cipher DEOXCFIAWHG (paragraph on a new page with drop-cap indent)
