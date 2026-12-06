@@ -1,0 +1,7 @@
+control (Emerson words 20000-20300 against Emerson): (40, 107, 20107)
+Emerson Essays I (74900 words, spelling variant 0): best equal lengths in 40 words per section: [(7, 19), (8, 19), (9, 21), (11, 22), (12, 19), (13, 21), (14, 19), (15, 20)] | shuffled sections: [19, 20, 20]
+Emerson Essays I (74900 words, spelling variant 3): best equal lengths in 40 words per section: [(7, 19), (8, 19), (9, 21), (11, 20), (12, 19), (13, 20), (14, 19), (15, 20)] | shuffled sections: [19, 21, 20]
+Emerson Essays I (74900 words, spelling variant 4): best equal lengths in 40 words per section: [(7, 19), (8, 20), (9, 20), (11, 22), (12, 19), (13, 19), (14, 21), (15, 20)] | shuffled sections: [18, 20, 21]
+solved LP text (727 words, spelling variant 0): best equal lengths in 40 words per section: [(7, 16), (8, 17), (9, 18), (11, 17), (12, 16), (13, 17), (14, 16), (15, 17)] | shuffled sections: [15, 16, 17]
+solved LP text (727 words, spelling variant 3): best equal lengths in 40 words per section: [(7, 17), (8, 17), (9, 20), (11, 17), (12, 16), (13, 17), (14, 16), (15, 17)] | shuffled sections: [15, 17, 17]
+solved LP text (727 words, spelling variant 4): best equal lengths in 40 words per section: [(7, 16), (8, 17), (9, 18), (11, 17), (12, 16), (13, 17), (14, 16), (15, 17)] | shuffled sections: [15, 17, 16]

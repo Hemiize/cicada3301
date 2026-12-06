@@ -1,0 +1,20 @@
+  218 streams, best so far -395.6  [301s]
+  454 streams, best so far -395.6  [601s]
+
+601 streams. Best per window (control with interrupters -313, clean English -299, noise about -390 here):
+  sec 7 runes           :  -396.7  2x+1(phi(squarefree_n)) end 106 t=26 c+1 s+1
+  sec 7 differences     :  -402.2  x(x+1)/2(x^2(semiprime_n)) end 324 t=15 c-1 s-1
+  sec 8 runes           :  -402.4  digsum(2x+1(semiprime_n)) end 229 t=19 c-1 s-1
+  sec 8 differences     :  -402.0  phi(prime(squarefree_n)) end 170 t=9 c-1 s-1
+  sec 9 runes           :  -400.9  digrev(x^2(squarefree_n)) end 175 t=12 c+1 s+1
+  sec 9 differences     :  -402.5  digsum(sigma(p_n)) end 131 t=10 c+1 s-1
+  sec 11 runes          :  -404.0  x(x+1)/2(x div 2(p_n)) end 180 t=9 c+1 s-1
+  sec 11 differences    :  -404.4  x^2(semiprime_n) end 173 t=5 c+1 s-1
+  sec 12 runes          :  -401.0  phi(2x+1(semiprime_n)) end 283 t=1 c+1 s-1
+  sec 12 differences    :  -404.4  phi(2x+1(composite_n)) end 312 t=6 c-1 s+1
+  sec 13 runes          :  -401.4  x div 2(sopfr(n)) end 433 t=26 c-1 s+1
+  sec 13 differences    :  -400.7  digsum(composite_n) end 456 t=10 c+1 s+1
+  sec 14 runes          :  -405.5  nextprime(gpf(composite_n)) end 173 t=9 c-1 s-1
+  sec 14 differences    :  -403.3  rad(phi(p_n)) end 353 t=19 c+1 s-1
+  sec 15 runes          :  -395.6  sigma(digrev(n)) end 346 t=7 c+1 s+1
+  sec 15 differences    :  -401.3  pi(gpf(composite_n)) end 323 t=13 c+1 s+1

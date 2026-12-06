@@ -1,0 +1,60 @@
+46 streams, key offsets 0-3000, first 121 runes of every section, largest gap 2  [138s]
+control shape A (English, chain cipher, 10 % nulls, key primes from offset 77): -353.7 variant ('A', 1, -1) t=0 end 180
+   [Y]OPE[C]RATIONSWILL[U]AUTOMATICALLYF[J]OLLOWSUI[EO]TEO[L]DTAR[EO]RESETISAFINITEITERABLECONTAINE[D]RTHISCLASSP[E]R[G]O[Y]P[O]OR[EA]D[X]ACO[T]NCRETE[B]GENERI
+control shape M (English, chain cipher, 10 % nulls, key primes from offset 77): -323.1 variant ('M', 1, -1) t=28 end 188
+   OPERATIONSWI[S]LLA[U]UTOMATICANMPOTHE[U]NOWSUITAR[EA]ITABLES[L]ETISAFINITEITERABLECONT[S]AINERTHISCLASSPRO[F]UID[AE]ESCONCRETEGENERICIMPLEME
+noise (random key): -406.2, -405.8, -404.6
+  1 streams (1/3301 b29), best so far -407.2  [159s]
+  2 streams (2^n mod p_n), best so far -398.5  [170s]
+  3 streams (Bell numbers), best so far -398.5  [182s]
+  4 streams (Carmichael lambda(n)), best so far -398.5  [195s]
+  5 streams (Collatz steps), best so far -398.5  [207s]
+  6 streams (Ulam numbers), best so far -398.5  [222s]
+  7 streams (composites), best so far -398.5  [238s]
+  8 streams (cumsum gaps^2), best so far -398.5  [251s]
+  9 streams (cumsum phi(n)), best so far -398.5  [263s]
+  10 streams (cumsum primes), best so far -394.7  [276s]
+  11 streams (e b29), best so far -394.7  [290s]
+  12 streams (ln2 b29), best so far -394.7  [302s]
+  13 streams (lucky numbers), best so far -393.7  [315s]
+  14 streams (n! mod p_n), best so far -393.7  [329s]
+  15 streams (n*phi(n)), best so far -393.7  [342s]
+  16 streams (n-th prime of form 29k+r order), best so far -393.7  [356s]
+  17 streams (p_(2n)), best so far -393.7  [370s]
+  18 streams (p_(n+1)^2 - p_n^2), best so far -393.7  [383s]
+  19 streams (p_n * n), best so far -393.7  [394s]
+  20 streams (p_n * p_(n+1)), best so far -393.7  [405s]
+  21 streams (p_n + n), best so far -393.7  [418s]
+  22 streams (p_n - n), best so far -393.7  [432s]
+  23 streams (p_n mod n), best so far -393.7  [444s]
+  24 streams (p_n^2), best so far -393.7  [458s]
+  25 streams (p_n^3), best so far -393.7  [470s]
+  26 streams (partitions p(n)), best so far -393.7  [482s]
+  27 streams (phi b29), best so far -393.7  [494s]
+  28 streams (phi(n)), best so far -393.7  [506s]
+  29 streams (phi(p_n + 1)), best so far -393.7  [517s]
+  30 streams (phi(p_n - 1)), best so far -393.7  [529s]
+  31 streams (pi b29), best so far -393.7  [541s]
+  32 streams (primes), best so far -393.7  [553s]
+  33 streams (primes with prime index + n), best so far -393.7  [564s]
+  34 streams (rad(n)), best so far -393.7  [576s]
+  35 streams (semiprimes), best so far -393.7  [588s]
+  36 streams (sigma(n)), best so far -393.7  [601s]
+  37 streams (sigma_2(n)), best so far -393.7  [613s]
+  38 streams (sqrt2 b29), best so far -393.7  [625s]
+  39 streams (sqrt3 b29), best so far -393.7  [637s]
+  40 streams (sqrt3301 b29), best so far -393.7  [649s]
+  41 streams (sqrt5 b29), best so far -393.7  [661s]
+  42 streams (squarefree), best so far -393.7  [673s]
+  43 streams (super-primes p_p), best so far -393.7  [685s]
+  44 streams (twin primes), best so far -393.7  [697s]
+
+44 streams. Best per window:
+  sec 7   :  -395.7  p_n^2 ('M', 1, 1) t=8 end 340
+  sec 8   :  -395.3  super-primes p_p ('M', -1, 1) t=7 end 2194
+  sec 9   :  -399.0  p_(2n) ('A', -1, -1) t=27 end 2355
+  sec 11  :  -398.5  2^n mod p_n ('M', -1, 1) t=0 end 2602
+  sec 12  :  -393.7  lucky numbers ('A', 1, 1) t=5 end 1313
+  sec 13  :  -399.9  composites ('A', -1, -1) t=25 end 1455
+  sec 14  :  -400.4  ln2 b29 ('A', -1, 1) t=10 end 2517
+  sec 15  :  -396.9  super-primes p_p ('M', 1, -1) t=12 end 1092

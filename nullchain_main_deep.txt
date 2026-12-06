@@ -1,0 +1,20 @@
+46 streams, key offsets 0-20000, first 121 runes of every section, largest gap 2  [127s]
+control shape A (English, chain cipher, 10 % nulls, key primes from offset 77): -353.7 variant ('A', 1, -1) t=0 end 180
+   [Y]OPE[C]RATIONSWILL[U]AUTOMATICALLYF[J]OLLOWSUI[EO]TEO[L]DTAR[EO]RESETISAFINITEITERABLECONTAINE[D]RTHISCLASSP[E]R[G]O[Y]P[O]OR[EA]D[X]ACO[T]NCRETE[B]GENERI
+control shape M (English, chain cipher, 10 % nulls, key primes from offset 77): -323.1 variant ('M', 1, -1) t=28 end 188
+   OPERATIONSWI[S]LLA[U]UTOMATICANMPOTHE[U]NOWSUITAR[EA]ITABLES[L]ETISAFINITEITERABLECONT[S]AINERTHISCLASSPRO[F]UID[AE]ESCONCRETEGENERICIMPLEME
+noise (random key): -397.7, -402.3, -404.2
+  1 streams (1/3301 b29), best so far -407.2  [416s]
+  2 streams (2^n mod p_n), best so far -394.8  [755s]
+  3 streams (Bell numbers), best so far -394.8  [777s]
+  4 streams (Carmichael lambda(n)), best so far -394.8  [1100s]
+  5 streams (Collatz steps), best so far -394.2  [1362s]
+  6 streams (Ulam numbers), best so far -394.2  [1372s]
+  7 streams (composites), best so far -394.2  [1546s]
+  8 streams (cumsum gaps^2), best so far -394.2  [1720s]
+  9 streams (cumsum phi(n)), best so far -392.2  [1895s]
+  10 streams (cumsum primes), best so far -392.2  [2068s]
+  11 streams (e b29), best so far -392.2  [2079s]
+  12 streams (ln2 b29), best so far -392.2  [2089s]
+  13 streams (lucky numbers), best so far -392.2  [2244s]
+  14 streams (n! mod p_n), best so far -392.2  [2250s]

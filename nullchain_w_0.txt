@@ -1,0 +1,18 @@
+1735 streams, key offsets 0-300, first 121 runes of every section, largest gap 2  [7s]
+control shape W (English, chain cipher, 10 % nulls, key p_n from offset 77): -351.6 variant ('W', 1, -1) t=0 end 180
+   [Y]OPE[C]RATIONSWILLDE[S]FOMATICALLY[J]FOLLOWSU[EO]IT[NG]AMUTA[EA]BLESETISAFINITEITERABLECONTAIN[D]ERTHISCL[EO]S[TH]A[E]S[G]TDO[O]WID[C]ESCO[T]NCRETETO[EO]SERI
+noise (random key): -398.5, -406.1, -402.5
+  97 streams (gpf(digrev(p_n))), best so far -390.3  [311s]
+  190 streams (pi(nextprime(n))), best so far -389.6  [612s]
+  288 streams (sopfr(digrev(semiprime_n))), best so far -389.6  [914s]
+  389 streams (x+1(digrev(p_n))), best so far -389.6  [1215s]
+
+459 streams. Best per window:
+  sec 7   :  -389.8  rad(digrev(p_n)) ('W', 1, -1) t=67 end 349
+  sec 8   :  -396.9  digrev(prime(semiprime_n)) ('W', -1, -1) t=7 end 337
+  sec 9   :  -397.1  gpf(digrev(p_n)) ('W', 1, -1) t=83 end 315
+  sec 11  :  -389.6  nextprime(prime(composite_n)) ('W', -1, -1) t=38 end 125
+  sec 12  :  -394.5  prime(prime(composite_n)) ('W', 1, -1) t=76 end 233
+  sec 13  :  -400.7  pi(digrev(squarefree_n)) ('W', 1, -1) t=47 end 203
+  sec 14  :  -398.4  gpf(gpf(composite_n)) ('W', 1, 1) t=0 end 378
+  sec 15  :  -390.3  digrev(sopfr(semiprime_n)) ('W', 1, -1) t=73 end 314

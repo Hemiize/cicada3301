@@ -4,3 +4,25 @@ control (2,000 runes, 29 unrelated alphabets, right offset): z = 47.6; the whole
   pair 803/5151: 595 streams, best z 5.23 ('phi(n) * x(x+1)/2(squarefree_n)', 'V3', 2683)  [1157s]
   pair 1203/5151: 893 streams, best z 5.23 ('phi(n) * x(x+1)/2(squarefree_n)', 'V3', 2683)  [1750s]
   pair 1603/5151: 1191 streams, best z 5.23 ('phi(n) * x(x+1)/2(squarefree_n)', 'V3', 2683)  [2457s]
+  pair 2003/5151: 1484 streams, best z 5.31 ('phi(p_n) * sigma(composite_n)', 'V3', 301)  [3197s]
+  pair 2403/5151: 1782 streams, best z 5.31 ('phi(p_n) * sigma(composite_n)', 'V3', 301)  [4112s]
+  pair 2803/5151: 2081 streams, best z 5.47 ('nextprime(p_n) - Omega(squarefree_n)', 'V1', 1940)  [5049s]
+  pair 3203/5151: 2381 streams, best z 5.47 ('nextprime(p_n) - Omega(squarefree_n)', 'V1', 1940)  [5894s]
+  pair 3603/5151: 2679 streams, best z 5.47 ('nextprime(p_n) - Omega(squarefree_n)', 'V1', 1940)  [6671s]
+  pair 4003/5151: 2979 streams, best z 5.64 ('pi(composite_n) + prevprime(composite_n)', 'V3', 809)  [7498s]
+  pair 4403/5151: 3279 streams, best z 5.99 ('phi(semiprime_n) * sigma(semiprime_n)', 'V1', 2348)  [8288s]
+  pair 4803/5151: 3575 streams, best z 5.99 ('phi(semiprime_n) * sigma(semiprime_n)', 'V1', 2348)  [8817s]
+
+3832 streams tested on the whole text, offsets 0-4000. Largest z (a hit would be far above 20):
+  z =  5.99  phi(semiprime_n) * sigma(semiprime_n)  V1  offset 2348
+  z =  5.64  pi(composite_n) + prevprime(composite_n)  V3  offset 809
+  z =  5.61  lpf(composite_n) + phi(squarefree_n)  V1  offset 2840
+  z =  5.47  nextprime(p_n) - Omega(squarefree_n)  V1  offset 1940
+  z =  5.35  lpf(composite_n) * Omega(composite_n)  V3  offset 1921
+  z =  5.31  phi(p_n) * sigma(composite_n)  V3  offset 301
+  z =  5.30  sopfr(composite_n) * x div 2(composite_n)  V3  offset 2836
+  z =  5.30  nextprime(composite_n) - x(x+1)/2(composite_n)  V3  offset 3012
+  z =  5.30  gpf(semiprime_n) - x div 2(semiprime_n)  V3  offset 423
+  z =  5.30  x(x+1)/2(n) * Omega(squarefree_n)  V3  offset 3828
+  z =  5.29  pi(p_n) - digsum(semiprime_n)  V3  offset 1826
+  z =  5.26  lpf(composite_n) + Omega(composite_n)  V3  offset 3409

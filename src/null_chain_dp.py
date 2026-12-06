@@ -206,7 +206,12 @@ if __name__ == "__main__":
     if part == 0:
         pk = "primes" if "primes" in streams else ("p_n" if "p_n" in streams else names[0])
         key = (np.asarray(streams[pk][:Mlen]) % KMOD).astype(np.int64)
-        eng = np.array([x for x in english_corpus(9000)[4000:4400] if x < 28 and x != 12])[:NR + 4]
+        if q.LM_CORPUS == "docstrings":
+            _src = english_corpus(9000)[4000:4400]
+        else:
+            from fingerprint import prose_corpus
+            _src = prose_corpus(q.LM_CORPUS, "test")[4000:4400]
+        eng = np.array([x for x in _src if x < 28 and x != 12])[:NR + 4]
         for shape in (("W",) if SHAPE_W else ("A", "M")):
             ct = chain_encrypt(eng, key[77:], rng, shape)[:NR + 1]
             sc = dp(ct, key, variants=VS)

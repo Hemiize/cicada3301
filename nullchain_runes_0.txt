@@ -1,0 +1,18 @@
+1735 streams, key offsets 0-300, first 121 runes of every section, largest gap 2  [5s]
+control shape A (English, chain cipher, 10 % nulls, key p_n from offset 77): -374.9 variant ('A', 1, -1) t=0 end 180
+   EASIN[C]STRUCTIONIN[U]DRAWINGORHRDANY[J]CONUERSA[EO]T[NG]IONON[EA]THESUBJECTNORCANHIMSELFDRAWWITH[E]UTARECTNESSA[E]S[G]I[Y]E[O]E[I]DEGI[L]T[T]EAGOOD[B]FORMST
+control shape M (English, chain cipher, 10 % nulls, key p_n from offset 77): -344.9 variant ('M', 1, -1) t=28 end 188
+   YINSTRUCTION[S]INDBE[F]EINGORH[A]OOANYCONUERSATI[EO]ONONTHESUI[T]GECTNORCANHIMSELFDRAWWO[EO]FCORRECTNESSASI[F]NGLE[AE]FTUREAGOODFORMSTRICESALL
+noise (random key): -403.3, -407.3, -406.1
+  206 streams (phi(nextprime(n))), best so far -391.0  [308s]
+  419 streams (x div 2(prime(n))), best so far -390.5  [608s]
+
+604 streams. Best per window:
+  sec 7   :  -391.0  2x+1(x^2(semiprime_n)) ('M', -1, 1) t=11 end 425
+  sec 8   :  -390.5  prime(digsum(composite_n)) ('A', 1, 1) t=2 end 205
+  sec 9   :  -392.7  prevprime(prime(composite_n)) ('M', 1, 1) t=22 end 228
+  sec 11  :  -391.9  digsum(x+1(composite_n)) ('M', -1, -1) t=27 end 268
+  sec 12  :  -393.5  sopfr(prime(composite_n)) ('M', -1, 1) t=14 end 313
+  sec 13  :  -393.9  2x+1(rad(semiprime_n)) ('A', 1, 1) t=16 end 457
+  sec 14  :  -394.8  sigma(x+1(squarefree_n)) ('A', -1, -1) t=3 end 265
+  sec 15  :  -393.3  x^2(digrev(squarefree_n)) ('A', 1, 1) t=19 end 454

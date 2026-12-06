@@ -1,2 +1,39 @@
   2208 streams, best -195.9 pi(n) + x(x+1)/2(p_n)  off=77 c-1 s-1 shift=2 slip=1: OEECSFXBTWISCOCLEARUNARDNAEGITFAB|EEOMPDYYPTHEMPRISEIUTC  [300s]
   4368 streams, best -192.6 2x+1(p_n) + phi(semiprime_n)  off=221 c-1 s-1 shift=7 slip=2: OEIANGNTTEFFSTRTWOWOCRACEGSALOIDE|AECCUAWELAEBUS  [601s]
+  6144 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [904s]
+  7104 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [1210s]
+  7968 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [1524s]
+  8832 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [1835s]
+  9648 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [2144s]
+  10512 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [2460s]
+  11328 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [2778s]
+  12144 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [3095s]
+  13008 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [3407s]
+  13872 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [3712s]
+  14832 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [4026s]
+  15792 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [4334s]
+  16752 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [4640s]
+  17760 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [4947s]
+  18768 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [5260s]
+  19632 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [5572s]
+  20496 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [5879s]
+  21360 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [6181s]
+  22464 streams, best -189.5 digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSO  [6493s]
+
+22623 streams. Best per window (English about -151 +- 12, a hit about -170 or better):
+  sec 7 runes           :  -198.5  prime(digsum(x^2(composite_n)))  off=81 c-1 s+1 shift=10 slip=0: MERTLFARMDAIXALWNPIHINGJAEHSTHEAF|UAEONRDTOECCISHAEJULBENTLOMESAYG
+  sec 7 differences     :  -194.8  nextprime(digrev(x-1(semiprime_n)))  off=221 c-1 s-1 shift=14 slip=1: OEUSCERSNGARCNPDBYTHESNFEAEAUCLYFAL|NGEASDYCARUPEXSTHCCESIREXEGNHSOUI
+  sec 8 runes           :  -195.3  prime(p_n) - nextprime(n) + sopfr(n)  off=140 c+1 s-1 shift=28 slip=2: HIMANEUAGNPOGIANMONSXFEEFCODDO|FMOETCOEYECAADIATERLIFTATULALMAGG
+  sec 8 differences     :  -196.2  pi(squarefree_n) - sigma(n)[n+1]  off=0 c+1 s-1 shift=8 slip=2: THEONAUNRAEGMEANONDIWNPLTWIREALECN|AEOEATECLDOTHAEIUEBFNCHEDSERSCNTON
+  sec 9 runes           :  -197.4  rad(composite_n) * x(x+1)/2(composite_n)[n+1]  off=106 c+1 s+1 shift=25 slip=2: WGISFLDFOPUGTWINGOEEDTHASSOTTHICPE|EXMASMIUSOHNGOTIMOEODIDEGSESRIAHC
+  sec 9 differences     :  -191.0  x(x+1)/2(n) - gpf(n) - squarefree_n  off=144 c-1 s+1 shift=24 slip=1: IAOICILINGSLPTIARNINGWGBEOAEOEEDEXIPP|XTASTBCITHOPODDSISTHOTRUIFDJUCUE
+  sec 11 runes          :  -195.2  x(x+1)/2(p_n) - prime(semiprime_n)[n+1]  off=46 c-1 s+1 shift=20 slip=0: AENJGSNFUTTETNTHMOEMEDAYPRAFTGNAP|TROTHOPYHOBELLEXYYSNOWIUACLPEI
+  sec 11 differences    :  -193.1  sopfr(sigma(digrev(squarefree_n)))  off=221 c+1 s+1 shift=24 slip=1: YIOEAENGRNATRURRWUIOTHPPLWISWISMHU|AEHIUECLIFTHABELLJOERIARDFOENBEDCP
+  sec 12 runes          :  -194.8  digsum(squarefree_n) * sigma(n)[n+1]  off=287 c+1 s-1 shift=14 slip=2: JXSREAFCONAEGRIANGIAYIINSATANDHERI|SALEMRNDOAREACOPOWCOSUEHOGTONTHR
+  sec 12 differences    :  -189.5  digrev(semiprime_n) * phi(squarefree_n)  off=93 c-1 s+1 shift=20 slip=2: NXGCHBJCWASLFIASNUDELRNCLSPLDIM|ANYSOPMALOTAUSIANGTHEIORTHERSEDEOG
+  sec 13 runes          :  -193.8  tau(n) - x(x+1)/2(n) - sopfr(n)  off=66 c+1 s+1 shift=9 slip=1: CICONDTHTHSYRURWNANOGECWFLORDCO|NGAEETROUPSPTRYSBERIEOONGODTYUTYIA
+  sec 13 differences    :  -195.4  x^2(x^2(x div 2(squarefree_n)))  off=5 c+1 s+1 shift=24 slip=1: EOACIGIOXTHEXEATSSSRTEBYEAEOHTHTHEOEAS|JYORDODORLBORTHXTPARDREHUBOAURU
+  sec 14 runes          :  -195.1  digrev(semiprime_n) + phi(semiprime_n)[n+1]  off=75 c-1 s+1 shift=7 slip=2: NYSRNTSRMONILTATLEASNDTAEYTALFN|EOIADARDTHATHJOEFOIOFETHALSTHRPRMEUXT
+  sec 14 differences    :  -192.2  x+1(squarefree_n) * x(x+1)/2(composite_n)[n+1]  off=115 c+1 s-1 shift=12 slip=2: JEACIALRTHGXTNREYDXPYDEUIAIAREXPEL|ECONORAILINSFRNXOMUATHEXJIDEAYH
+  sec 15 runes          :  -190.5  phi(n) * 2x+1(squarefree_n)[n+1]  off=68 c+1 s+1 shift=21 slip=0: THYRDIGSERSGACCHTHTHRDTPTESULELIN|PARRNULRGEOGOEIAAEHFTHANTHSIMUTUIFOX
+  sec 15 differences    :  -194.0  gpf(x(x+1)/2(phi(squarefree_n)))  off=229 c-1 s-1 shift=7 slip=0: RNDEFOEXSEEOUCWEHTHMEIEODPLLUAPHDW|GICIATMPADSESUEGNOSATCENDEDFADB

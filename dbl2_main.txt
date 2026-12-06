@@ -1,0 +1,17 @@
+86 doubles; whole text 12956 runes
+control (doubles only where key mod 29 is in a set of 6, offset 777): chi2 = 344 at offset 777, z = 14.8; typical other offset 27
+32 streams loaded  [301s]
+main streams, offsets 0-20,000: 32 streams; largest deviations (z from chi-square; a key-dependent rule gives chi-square in the hundreds):
+  z =  5.71  chi2 =   52.6 (df 6)  n-th prime of form 29k+r order (mod 29 only)  in section  mod 7  offset 11276  counts [6, 9, 8, 13, 12, 35, 3]
+  z =  5.48  chi2 =   38.0 (df 1)  prime gaps (mod 29 only)  whole text  mod 2  offset 549  counts [70, 16]
+  z =  5.42  chi2 =   41.6 (df 3)  prime gaps (mod 29 only)  whole text  mod 4  offset 549  counts [24, 12, 46, 4]
+  z =  5.38  chi2 =   66.2 (df 15)  prime gaps (mod 29 only)  in section  mod 28  offset 15083  counts [0, 8, 4, 0, 10, 0, 9, 3, 7, 0, 12, 0, 7, 1, 2, 0, 3, 0, 1, 0, 8, 0, 9, 0, 1, 0, 1, 0]
+  z =  5.38  chi2 =   66.1 (df 15)  prime gaps (mod 29 only)  in section  mod 31  offset 15083  counts [0, 8, 4, 0, 10, 0, 9, 3, 7, 0, 12, 0, 7, 1, 2, 0, 3, 0, 1, 0, 8, 0, 9, 0, 1, 0, 1, 0, 0, 0, 0]
+  z =  5.38  chi2 =   66.1 (df 15)  prime gaps (mod 29 only)  in section  mod 30  offset 15083  counts [0, 8, 4, 0, 10, 0, 9, 3, 7, 0, 12, 0, 7, 1, 2, 0, 3, 0, 1, 0, 8, 0, 9, 0, 1, 0, 1, 0, 0, 0]
+  z =  5.38  chi2 =   66.1 (df 15)  prime gaps (mod 29 only)  in section  mod 29  offset 15083  counts [0, 8, 4, 0, 10, 0, 9, 3, 7, 0, 12, 0, 7, 1, 2, 0, 3, 0, 1, 0, 8, 0, 9, 0, 1, 0, 1, 0, 0]
+  z =  5.28  chi2 =   42.0 (df 4)  prime gaps (mod 29 only)  whole text  mod 6  offset 549  counts [25, 8, 24, 0, 21, 8]
+  z =  5.19  chi2 =   38.4 (df 3)  prime gaps (mod 29 only)  in section  mod 4  offset 4884  counts [30, 3, 45, 8]
+  z =  5.13  chi2 =   83.6 (df 27)  sigma(n) (mod 29 only)  whole text  mod 28  offset 1721  counts [2, 1, 2, 4, 3, 5, 0, 2, 5, 2, 1, 4, 3, 6, 0, 2, 1, 4, 2, 0, 0, 2, 2, 2, 15, 6, 3, 7]
+  z =  5.13  chi2 =   48.8 (df 8)  prime gaps (mod 29 only)  in section  mod 12  offset 15083  counts [8, 9, 7, 0, 13, 0, 10, 3, 15, 0, 21, 0]
+  z =  5.11  chi2 =   42.0 (df 5)  prime gaps (mod 29 only)  whole text  mod 8  offset 549  counts [12, 7, 22, 2, 12, 5, 24, 2]
+[352s]

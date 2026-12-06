@@ -18,6 +18,8 @@ def word_spans(text):
             if cur is None:
                 cur = pos
             pos += 1
+        elif ch in "/%" or ch == chr(10):
+            continue                      # line ends and page marks do not end a word (fixed 2026-12-06)
         else:
             if cur is not None:
                 spans.append((cur, pos)); cur = None

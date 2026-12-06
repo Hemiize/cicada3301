@@ -4,3 +4,25 @@ control (2,000 runes, 29 unrelated alphabets, right offset): z = 47.6; the whole
   pair 801/5151: 602 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [1177s]
   pair 1201/5151: 901 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [1767s]
   pair 1601/5151: 1200 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [2474s]
+  pair 2001/5151: 1495 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [3230s]
+  pair 2401/5151: 1787 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [4122s]
+  pair 2801/5151: 2087 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [5078s]
+  pair 3201/5151: 2386 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [5906s]
+  pair 3601/5151: 2685 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [6685s]
+  pair 4001/5151: 2985 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [7496s]
+  pair 4401/5151: 3284 streams, best z 5.79 ('phi(semiprime_n) - sopfr(semiprime_n)', 'V3', 2101)  [8287s]
+  pair 4801/5151: 3584 streams, best z 5.79 ('phi(semiprime_n) - sopfr(semiprime_n)', 'V3', 2101)  [8822s]
+
+3844 streams tested on the whole text, offsets 0-4000. Largest z (a hit would be far above 20):
+  z =  5.79  phi(semiprime_n) - sopfr(semiprime_n)  V3  offset 2101
+  z =  5.57  prime(semiprime_n) * digrev(semiprime_n)  V3  offset 883
+  z =  5.51  tau(n) - tau(squarefree_n)  V1  offset 2520
+  z =  5.47  Omega(composite_n) * x^2(semiprime_n)  V3  offset 3645
+  z =  5.39  squarefree_n - phi(squarefree_n)  V3  offset 3719
+  z =  5.39  phi(squarefree_n) - x+1(squarefree_n)  V3  offset 3719
+  z =  5.36  phi(semiprime_n) - x div 2(semiprime_n)  V3  offset 2101
+  z =  5.34  pi(n) * digsum(semiprime_n)  V3  offset 635
+  z =  5.32  nextprime(composite_n) * Omega(squarefree_n)  V3  offset 1287
+  z =  5.29  n - digsum(semiprime_n)  V3  offset 1826
+  z =  5.27  x div 2(composite_n) - prime(squarefree_n)  V3  offset 2435
+  z =  5.26  digrev(p_n) - phi(semiprime_n)  V3  offset 1250

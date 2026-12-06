@@ -1,0 +1,15 @@
+1735 streams, key offsets 0-300, first 121 runes of every section, largest gap 2  [9s]
+  101 streams (gpf(nextprime(p_n))), best so far -391.8  [309s]
+  197 streams (pi(x+1(composite_n))), best so far -391.8  [610s]
+  294 streams (sopfr(rad(squarefree_n))), best so far -389.6  [912s]
+  395 streams (x+1(prime(composite_n))), best so far -389.6  [1214s]
+
+451 streams. Best per window:
+  sec 7   :  -391.8  digrev(phi(squarefree_n)) ('W', 1, 1) t=61 end 318
+  sec 8   :  -395.4  x(x+1)/2(composite_n) ('W', 1, 1) t=80 end 379
+  sec 9   :  -394.4  digsum(sopfr(squarefree_n)) ('W', 1, -1) t=16 end 328
+  sec 11  :  -389.6  prime(x+1(composite_n)) ('W', -1, -1) t=38 end 125
+  sec 12  :  -393.3  x(x+1)/2(2x+1(composite_n)) ('W', -1, 1) t=80 end 459
+  sec 13  :  -399.6  prime(2x+1(squarefree_n)) ('W', 1, 1) t=17 end 163
+  sec 14  :  -398.4  gpf(composite_n) ('W', 1, 1) t=0 end 378
+  sec 15  :  -392.3  sigma(gpf(squarefree_n)) ('W', 1, -1) t=70 end 329

@@ -1,0 +1,16 @@
+102 streams, key offsets 0-300, first 121 runes of every section, largest gap 2  [7s]
+control shape A (English, chain cipher, 10 % nulls, key p_n from offset 77): -353.7 variant ('A', 1, -1) t=0 end 180
+   [Y]OPE[C]RATIONSWILL[U]AUTOMATICALLYF[J]OLLOWSUI[EO]TEO[L]DTAR[EO]RESETISAFINITEITERABLECONTAINE[D]RTHISCLASSP[E]R[G]O[Y]P[O]OR[EA]D[X]ACO[T]NCRETE[B]GENERI
+control shape M (English, chain cipher, 10 % nulls, key p_n from offset 77): -323.1 variant ('M', 1, -1) t=28 end 188
+   OPERATIONSWI[S]LLA[U]UTOMATICANMPOTHE[U]NOWSUITAR[EA]ITABLES[L]ETISAFINITEITERABLECONT[S]AINERTHISCLASSPRO[F]UID[AE]ESCONCRETEGENERICIMPLEME
+noise (random key): -406.2, -409.6, -413.8
+
+1 streams. Best per window:
+  sec 7   :  -408.6  2x+1(composite_n) ('A', 1, 1) t=27 end 119
+  sec 8   :  -400.6  2x+1(composite_n) ('A', -1, -1) t=5 end 428
+  sec 9   :  -415.2  2x+1(composite_n) ('A', 1, -1) t=13 end 137
+  sec 11  :  -409.3  2x+1(composite_n) ('A', 1, 1) t=10 end 108
+  sec 12  :  -407.0  2x+1(composite_n) ('A', 1, 1) t=9 end 346
+  sec 13  :  -410.8  2x+1(composite_n) ('A', 1, 1) t=11 end 258
+  sec 14  :  -400.8  2x+1(composite_n) ('A', 1, -1) t=28 end 203
+  sec 15  :  -404.0  2x+1(composite_n) ('M', -1, -1) t=22 end 414

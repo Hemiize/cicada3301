@@ -21,7 +21,12 @@ NEG = np.float32(-1e9)
 LAM_NULL = np.float32(np.log(0.08 / 29))     # a null rune: chance 0.08, any of 29 runes
 LAM_SKIP = np.float32(np.log(0.05))          # a skipped key element
 
-_corpus = english_corpus(60000)
+LM_CORPUS = os.environ.get("LM_CORPUS", "docstrings")       # docstrings | runes | letters (Emerson prose)
+if LM_CORPUS == "docstrings":
+    _corpus = english_corpus(60000)
+else:
+    from fingerprint import prose_corpus
+    _corpus = prose_corpus(LM_CORPUS, "train")
 _A = np.full((N, N), 0.5)
 for _a, _b in zip(_corpus, _corpus[1:]):
     _A[_a, _b] += 1

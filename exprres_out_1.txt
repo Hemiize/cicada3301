@@ -1,2 +1,20 @@
 control (729 runes, 13-rune keyword plus phi(p_n) from offset 77): z = 11.8 at offset 77
   pair 1/5151: 3 streams, best z 5.34 ('n - sigma(n)', 'sec 11', 'dc+s', 298)  [115s]
+  pair 1201/5151: 1191 streams, best z 8.11 ('phi(n) - x div 2(n)', 'sec 13', 'c+s', 233)  [1353s]
+  pair 2401/5151: 2369 streams, best z 8.11 ('phi(n) - x div 2(n)', 'sec 13', 'c+s', 233)  [2698s]
+  pair 3601/5151: 3563 streams, best z 8.48 ('x div 2(p_n) + digsum(semiprime_n)', 'whole', 'c-s', 4)  [3902s]
+  pair 4801/5151: 4758 streams, best z 8.48 ('x div 2(p_n) + digsum(semiprime_n)', 'whole', 'c-s', 4)  [5071s]
+
+5104 streams tested. Largest z (keyword of 13 runes: about 7 on section 7, about 100 on the whole text):
+  z =  8.48  x div 2(p_n) + digsum(semiprime_n)  window whole  c-s  offset 4
+  z =  8.16  x(x+1)/2(composite_n) - tau(squarefree_n)  window sec 14  dc-s  offset 298
+  z =  8.11  phi(n) - x div 2(n)  window sec 13  c+s  offset 233
+  z =  7.97  Omega(n) * tau(composite_n)  window whole  dc-s  offset 46
+  z =  7.68  gpf(composite_n) - prime(composite_n)  window whole  dc-s  offset 285
+  z =  7.62  digrev(squarefree_n) + x+1(squarefree_n)  window sec 9  dc-s  offset 3
+  z =  7.61  2x+1(n) * lpf(composite_n)  window sec 15  dc+s  offset 26
+  z =  7.60  x^2(semiprime_n) + tau(squarefree_n)  window sec 14  c+s  offset 60
+  z =  7.58  x^2(composite_n) * tau(semiprime_n)  window whole  dc+s  offset 68
+  z =  7.57  x^2(p_n) - x+1(squarefree_n)  window sec 7  c+s  offset 117
+  z =  7.57  x^2(p_n) - squarefree_n  window sec 7  c+s  offset 117
+  z =  7.55  sigma(n) - lpf(squarefree_n)  window sec 11  c+s  offset 234

@@ -4,3 +4,25 @@ control (2,000 runes, 29 unrelated alphabets, right offset): z = 47.6; the whole
   pair 802/5151: 601 streams, best z 5.27 ('phi(n) + Omega(composite_n)', 'V1', 1726)  [1176s]
   pair 1202/5151: 898 streams, best z 5.27 ('phi(n) + Omega(composite_n)', 'V1', 1726)  [1763s]
   pair 1602/5151: 1198 streams, best z 5.29 ('x-1(n) - digsum(semiprime_n)', 'V3', 1826)  [2473s]
+  pair 2002/5151: 1493 streams, best z 5.45 ('x(x+1)/2(n) * x+1(composite_n)', 'V3', 3998)  [3226s]
+  pair 2402/5151: 1781 streams, best z 5.45 ('x(x+1)/2(n) * x+1(composite_n)', 'V3', 3998)  [4090s]
+  pair 2802/5151: 2081 streams, best z 5.45 ('x(x+1)/2(n) * x+1(composite_n)', 'V3', 3998)  [5047s]
+  pair 3202/5151: 2381 streams, best z 5.70 ('2x+1(p_n) + nextprime(squarefree_n)', 'V1', 1166)  [5876s]
+  pair 3602/5151: 2680 streams, best z 5.70 ('2x+1(p_n) + nextprime(squarefree_n)', 'V1', 1166)  [6650s]
+  pair 4002/5151: 2980 streams, best z 5.70 ('2x+1(p_n) + nextprime(squarefree_n)', 'V1', 1166)  [7450s]
+  pair 4402/5151: 3277 streams, best z 5.70 ('2x+1(p_n) + nextprime(squarefree_n)', 'V1', 1166)  [8248s]
+  pair 4802/5151: 3577 streams, best z 5.70 ('2x+1(p_n) + nextprime(squarefree_n)', 'V1', 1166)  [8792s]
+
+3836 streams tested on the whole text, offsets 0-4000. Largest z (a hit would be far above 20):
+  z =  5.70  2x+1(p_n) + nextprime(squarefree_n)  V1  offset 1166
+  z =  5.66  2x+1(p_n) + gpf(composite_n)  V3  offset 3368
+  z =  5.46  phi(composite_n) - digrev(squarefree_n)  V3  offset 1871
+  z =  5.45  x(x+1)/2(n) * x+1(composite_n)  V3  offset 3998
+  z =  5.44  nextprime(composite_n) * digsum(squarefree_n)  V1  offset 1189
+  z =  5.39  phi(squarefree_n) - rad(squarefree_n)  V3  offset 3719
+  z =  5.34  sigma(composite_n) + x(x+1)/2(semiprime_n)  V1  offset 414
+  z =  5.32  x^2(p_n) - tau(squarefree_n)  V1  offset 180
+  z =  5.29  x-1(n) - digsum(semiprime_n)  V3  offset 1826
+  z =  5.27  phi(semiprime_n) - gpf(semiprime_n)  V3  offset 610
+  z =  5.27  phi(n) + Omega(composite_n)  V1  offset 1726
+  z =  5.24  sopfr(n) * tau(composite_n)  V1  offset 1631

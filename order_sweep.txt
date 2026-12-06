@@ -1,0 +1,3 @@
+31 streams, 8 orders, offsets 0-3000
+control (English in section 8 layout, primes from offset 500 along lines right-to-left): (122.7825584110172, 500, 'c-s') | in published order: (4.773339945187013, 2631, 'c-s')
+section backwards: best (7.222531420309602, 'phi(p_n - 1)', 14, 383, 'c-s')  [35s]

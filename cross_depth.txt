@@ -1,0 +1,4 @@
+runes: largest z over all pairs and shifts: 5.66 (sec 7/12, shift -303, value 11, 36/426); 5.57 (sec 12/13, shift 988, value 21, 42/536); 5.55 (sec 12/15, shift -671, value 3, 31/350); 5.15 (sec 7/13, shift -142, value 10, 43/587)
+   shuffled: largest 5.85, median of pair maxima 4.75 (real median 4.86); a shared key over 1,000 runes would give about 5.3, over 250 runes 2.7 - only long overlaps are detectable
+differences: largest z over all pairs and shifts: 5.40 (sec 9/14, shift 107, value 25, 89/1481); 5.33 (sec 7/9, shift -478, value 27, 24/250); 5.20 (sec 12/13, shift -419, value 26, 44/601); 5.20 (sec 11/15, shift -1637, value 21, 24/256)
+   shuffled: largest 5.69, median of pair maxima 4.75 (real median 4.82); a shared key over 1,000 runes would give about 5.3, over 250 runes 2.7 - only long overlaps are detectable

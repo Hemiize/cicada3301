@@ -1,0 +1,13 @@
+block size 2: 27 rows
+control (English, random 2x2 matrix, 1144 runes): z = 94.5, row [1, 5]
+noise (random runes, whole-text size): z = 2.1
+whole text 7-15: best z = 2.30 (phase 0, row [1, 2]); other phases: 1.68  [1s]
+whole text without sec 10: best z = 2.97 (phase 0, row [1, 16]); other phases: 1.84  [1s]
+sec 7: best z = 1.40 (phase 0, row [1, 14]); other phases: 1.30  [1s]
+sec 8: best z = 3.44 (phase 1, row [1, 24]); other phases: 1.80  [1s]
+sec 9: best z = 3.44 (phase 1, row [1, 20]); other phases: 2.19  [1s]
+sec 11: best z = 2.07 (phase 0, row [1, 4]); other phases: 1.88  [1s]
+sec 12: best z = 3.53 (phase 1, row [1, 5]); other phases: 2.79  [1s]
+sec 13: best z = 2.53 (phase 0, row [1, 13]); other phases: 1.88  [1s]
+sec 14: best z = 2.25 (phase 1, row [1, 22]); other phases: 0.97  [1s]
+sec 15: best z = 3.07 (phase 1, row [1, 16]); other phases: 2.30  [1s]

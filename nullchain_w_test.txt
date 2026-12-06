@@ -1,0 +1,14 @@
+102 streams, key offsets 0-300, first 121 runes of every section, largest gap 2  [7s]
+control shape W (English, chain cipher, 10 % nulls, key p_n from offset 77): -351.6 variant ('W', 1, -1) t=0 end 180
+   [Y]OPE[C]RATIONSWILLDE[S]FOMATICALLY[J]FOLLOWSU[EO]IT[NG]AMUTA[EA]BLESETISAFINITEITERABLECONTAIN[D]ERTHISCL[EO]S[TH]A[E]S[G]TDO[O]WID[C]ESCO[T]NCRETETO[EO]SERI
+noise (random key): -398.5, -406.1, -402.5
+
+1 streams. Best per window:
+  sec 7   :  -407.3  2x+1(composite_n) ('W', -1, 1) t=68 end 458
+  sec 8   :  -398.7  2x+1(composite_n) ('W', -1, -1) t=43 end 442
+  sec 9   :  -406.9  2x+1(composite_n) ('W', -1, -1) t=41 end 200
+  sec 11  :  -405.7  2x+1(composite_n) ('W', -1, -1) t=60 end 427
+  sec 12  :  -402.9  2x+1(composite_n) ('W', -1, 1) t=27 end 412
+  sec 13  :  -415.1  2x+1(composite_n) ('W', 1, -1) t=80 end 111
+  sec 14  :  -409.4  2x+1(composite_n) ('W', -1, 1) t=60 end 343
+  sec 15  :  -401.8  2x+1(composite_n) ('W', -1, -1) t=71 end 346

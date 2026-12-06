@@ -1,0 +1,15 @@
+control mult period 7: runes T = 1.9 at P = 196; differences T = 3.0 at P = 7
+control mult period 13: runes T = 1.7 at P = 229; differences T = 4.4 at P = 13
+control mult period 29: runes T = 1.8 at P = 203; differences T = 8.0 at P = 29
+control mult period 61: runes T = 1.5 at P = 203; differences T = 5.6 at P = 61
+control mult period 113: runes T = 2.1 at P = 74; differences T = 5.5 at P = 112
+control mult period 211: runes T = 1.0 at P = 254; differences T = 4.4 at P = 213
+control add period 13: runes T = 2.3 at P = 216; differences T = 3.9 at P = 13
+control add period 61: runes T = 1.7 at P = 84; differences T = 6.2 at P = 61
+control vig period 13: runes T = 6.9 at P = 13; differences T = 2.3 at P = 87
+control vig period 61: runes T = 10.1 at P = 61; differences T = 1.5 at P = 147
+control vig period 113: runes T = 6.8 at P = 114; differences T = 2.1 at P = 114
+REAL runes: largest T = 1.79 at P = 165; next: 166: 1.79, 167: 1.61, 164: 1.58, 168: 1.36, 163: 1.20
+REAL differences: largest T = 1.46 at P = 45; next: 46: 1.27, 134: 1.21, 135: 1.16, 295: 1.15, 296: 1.14
+random text (60 sims) runes: largest T median 1.62, max 3.70
+random text (60 sims) differences: largest T median 1.89, max 3.67

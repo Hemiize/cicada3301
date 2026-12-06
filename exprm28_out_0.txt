@@ -1,0 +1,24 @@
+M = 28; control (729 runes, 28 unrelated alphabets, phi(p_n) mod 28 from offset 77): [(27.319943000498668, 'control', 'V1', 77), (2.616038961421134, 'control', 'V3', 228)]
+singles done: 1545 streams  [896s]
+  pair 0/5151: 1548 streams, best z 5.96 ('lpf(digrev(squarefree_n))', 'whole', 'V3', 144)  [898s]
+  pair 1200/5151: 2741 streams, best z 5.96 ('lpf(digrev(squarefree_n))', 'whole', 'V3', 144)  [1502s]
+  pair 2400/5151: 3924 streams, best z 5.96 ('lpf(digrev(squarefree_n))', 'whole', 'V3', 144)  [2115s]
+  pair 3600/5151: 5120 streams, best z 5.96 ('lpf(digrev(squarefree_n))', 'whole', 'V3', 144)  [2710s]
+  pair 4800/5151: 6320 streams, best z 5.96 ('lpf(digrev(squarefree_n))', 'whole', 'V3', 144)  [3234s]
+
+6665 streams tested. Largest z:
+  z =  5.96  lpf(digrev(squarefree_n))  window whole  V3  offset 144
+  z =  5.88  nextprime(p_n) - x div 2(p_n)  window sec 9  V3  offset 111
+  z =  5.85  phi(p_n) * tau(squarefree_n)  window sec 12  V1  offset 269
+  z =  5.84  pi(composite_n) * sigma(squarefree_n)  window sec 7  V3  offset 241
+  z =  5.81  gpf(phi(n))  window sec 11  V1  offset 171
+  z =  5.81  sigma(n) * x(x+1)/2(n)  window whole  V3  offset 228
+  z =  5.70  lpf(semiprime_n) + 2x+1(semiprime_n)  window sec 12  V3  offset 203
+  z =  5.63  rad(n) + lpf(n)  window sec 14  V3  offset 141
+  z =  5.60  x(x+1)/2(n) * x-1(semiprime_n)  window sec 14  V3  offset 131
+  z =  5.55  nextprime(p_n) + 2x+1(p_n)  window sec 14  V1  offset 184
+  z =  5.52  phi(n) * sopfr(composite_n)  window sec 9  V3  offset 38
+  z =  5.46  2x+1(n) - rad(p_n)  window sec 11  V3  offset 93
+  z =  5.46  2x+1(n) - phi(p_n)  window sec 11  V3  offset 93
+  z =  5.44  rad(phi(n))  window sec 11  V1  offset 171
+  z =  5.42  x div 2(n) * x-1(squarefree_n)  window sec 8  V1  offset 186

@@ -124,3 +124,29 @@ if __name__ == "__main__":
         rows.append((dist, name, s))
     for dist, name, s in sorted(rows):
         print(f"{dist:6.3f}  {name:34s} " + " ".join(f"{k}={v:.4f}" for k, v in s.items()))
+
+
+def prose_corpus(spelling="runes", part="train"):
+    """Emerson's Essays as rune indices.  spelling 'runes': LP rune spelling (TH, NG, EA ... as one rune);
+    'letters': letter by letter (no digraph runes).  part 'train': first 90 %, 'test': last 10 %."""
+    path = os.path.join(os.path.dirname(__file__), "..", "data", "texts", "emerson_essays1.txt")
+    raw = open(path, encoding="utf-8", errors="ignore").read()
+    raw = raw[raw.find("*** START"):raw.find("*** END")].upper()
+    raw = raw.replace("V", "U").replace("K", "C").replace("QU", "CW").replace("Q", "C").replace("Z", "S")
+    words = re.findall(r"[A-Z]+", raw)[30:]
+    cut = int(len(words) * 0.9)
+    words = words[:cut] if part == "train" else words[cut:]
+    single = {ch: lp.word_key(ch)[0] for ch in "FUORCGWHNIJPXSTBEMLDAY"}
+    out = []
+    for w in words:
+        if spelling == "letters":
+            try:
+                out += [single[ch] for ch in w]
+            except KeyError:
+                pass
+        else:
+            try:
+                out += lp.word_key(w)
+            except ValueError:
+                pass
+    return out

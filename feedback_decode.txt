@@ -1,0 +1,28 @@
+21 functions: ['2x+1', 'Omega', 'digrev', 'digsum', 'gpf', 'lpf', 'nextprime', 'phi', 'pi', 'prevprime', 'prime', 'rad', 'sigma', 'sopfr', 'tau', 'x', 'x div 2', 'x(x+1)/2', 'x+1', 'x-1', 'x^2']
+control plaintext state (phi of running prime total, start 77): -148.6 at f=phi S0=77 sign=(1, 1) t=0: EXTMANAGERFORPREPARINGTHESOURCEFOREXPRESSIONSITADDSSTARTTOTHEBU
+control ciphertext state (start 1234): -148.6 at f=phi S0=1234 sign=(1, -1) t=0
+  sec 7 done, best so far -214.3  [116s]
+  sec 8 done, best so far -211.9  [218s]
+  sec 9 done, best so far -209.3  [326s]
+  sec 11 done, best so far -209.3  [431s]
+  sec 12 done, best so far -209.3  [536s]
+  sec 13 done, best so far -209.3  [641s]
+  sec 14 done, best so far -209.3  [748s]
+  sec 15 done, best so far -209.0  [842s]
+best decodes:
+  -209.0  sec 15 plaintext state, differences, w=index+1, f=tau, S0=57, sign=(-1, 1), t=0
+       ADYATRGBSOYWHSROEROUDOEIAOEGENDLYYLESESISLOUBBJENLNPLOATNTHEFEAMU
+  -209.3  sec 9 ciphertext state, runes, w=prime-1, f=sigma, S0=794, sign=(1, 1), t=11
+       UUITHPECAEOFTHMCHECITAMBRYSEIGEDSGTORTHMSEDRCILLOPXDRTNOPLCIAHUE
+  -211.0  sec 9 ciphertext state, runes, w=prime, f=rad, S0=199, sign=(-1, -1), t=5
+       AIRNSEACONNCTFELEAEATGUNFOENDEUBUIYEUMEANNLLNSUPLMYCTILEFADUAURP
+  -211.2  sec 14 ciphertext state, runes, w=prime, f=rad, S0=971, sign=(-1, 1), t=16
+       NNGSMONCIEOLAEONGRSSTAERUDDATALLCANUALOEIFOEWYWNTHYFYONEOMANCIFTARI
+  -211.9  sec 9 ciphertext state, differences, w=prime, f=sigma, S0=758, sign=(1, -1), t=13
+       FCLSJEALIEXTINOGMULAPJNORMEANFRNTHHEAPYIMARLYIATEERPDCSRTHUSTHPPY
+  -211.9  sec 8 ciphertext state, runes, w=prime, f=rad, S0=426, sign=(-1, 1), t=28
+       EADCBHGAPTRWIULWEXEHTILHOBLAYDSONTISLTMASUEPOSXBXIEGDERAETHSORT
+  -211.9  sec 9 plaintext state, runes, w=index+1, f=lpf, S0=69, sign=(1, -1), t=7
+       ESMARMATWEWCNPOOREBNGCUTASFMAEGBMTHSFYSAXDTAFUNEANETTHTHALFTHELRIAOE
+  -212.0  sec 13 ciphertext state, runes, w=prime-1, f=gpf, S0=1499, sign=(1, 1), t=14
+       AEATAEBIMYTHTHACUJANBOLTFLTUINGOFISRISYRRNEAWOLSADENTAXTARAENGIFAPXH

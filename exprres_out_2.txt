@@ -1,2 +1,20 @@
 control (729 runes, 13-rune keyword plus phi(p_n) from offset 77): z = 11.8 at offset 77
   pair 2/5151: 3 streams, best z 7.47 ('n - tau(n)', 'sec 11', 'dc-s', 159)  [115s]
+  pair 1202/5151: 1194 streams, best z 7.55 ('rad(n) + x(x+1)/2(p_n)', 'sec 11', 'dc-s', 157)  [1355s]
+  pair 2402/5151: 2382 streams, best z 7.55 ('rad(n) + x(x+1)/2(p_n)', 'sec 11', 'dc-s', 157)  [2697s]
+  pair 3602/5151: 3577 streams, best z 7.83 ('x^2(p_n) * rad(composite_n)', 'sec 15', 'dc-s', 242)  [3881s]
+  pair 4802/5151: 4767 streams, best z 8.07 ('x div 2(composite_n) + sopfr(squarefree_n)', 'sec 11', 'c+s', 251)  [5065s]
+
+5113 streams tested. Largest z (keyword of 13 runes: about 7 on section 7, about 100 on the whole text):
+  z =  8.07  x div 2(composite_n) + sopfr(squarefree_n)  window sec 11  c+s  offset 251
+  z =  8.01  prime(squarefree_n) * digrev(squarefree_n)  window sec 11  dc-s  offset 151
+  z =  7.83  x^2(p_n) * rad(composite_n)  window sec 15  dc-s  offset 242
+  z =  7.73  x(x+1)/2(p_n) * prime(squarefree_n)  window sec 9  c+s  offset 153
+  z =  7.62  squarefree_n + digrev(squarefree_n)  window sec 9  dc-s  offset 3
+  z =  7.62  rad(squarefree_n) + digrev(squarefree_n)  window sec 9  dc-s  offset 3
+  z =  7.57  x^2(p_n) - rad(squarefree_n)  window sec 7  c+s  offset 117
+  z =  7.55  rad(n) + x(x+1)/2(p_n)  window sec 11  dc-s  offset 157
+  z =  7.50  tau(n) + 2x+1(p_n)  window sec 15  dc-s  offset 34
+  z =  7.47  tau(n) - x+1(n)  window sec 11  dc+s  offset 159
+  z =  7.47  n - tau(n)  window sec 11  dc-s  offset 159
+  z =  7.45  tau(composite_n) * Omega(composite_n)  window whole  dc-s  offset 156

@@ -6,3 +6,61 @@ noise (random key, 20,400 offsets): -401.8, -404.6, -406.2, -406.9
   1/3301 b29 done, best so far -409.0  [216s]
   2^n mod p_n done, best so far -400.5  [405s]
   Bell numbers done, best so far -400.5  [431s]
+  Carmichael lambda(n) done, best so far -399.5  [642s]
+  Collatz steps done, best so far -399.5  [898s]
+  Ulam numbers done, best so far -399.5  [914s]
+  composites done, best so far -399.5  [1193s]
+  cumsum gaps^2 done, best so far -393.7  [1470s]
+  cumsum phi(n) done, best so far -393.7  [1761s]
+  cumsum primes done, best so far -393.7  [2052s]
+  e b29 done, best so far -393.7  [2061s]
+  ln2 b29 done, best so far -393.7  [2074s]
+  lucky numbers done, best so far -393.7  [2371s]
+  n! mod p_n done, best so far -393.7  [2378s]
+  n*phi(n) done, best so far -393.7  [2672s]
+  n-th prime of form 29k+r order done, best so far -393.7  [2970s]
+  p_(2n) done, best so far -393.7  [3185s]
+  p_(n+1)^2 - p_n^2 done, best so far -393.7  [3442s]
+  p_n * n done, best so far -393.7  [3689s]
+  p_n * p_(n+1) done, best so far -393.7  [3946s]
+  p_n + n done, best so far -393.7  [4179s]
+  p_n - n done, best so far -393.7  [4425s]
+  p_n mod n done, best so far -393.7  [4650s]
+  p_n^2 done, best so far -393.7  [4878s]
+  p_n^3 done, best so far -393.7  [5120s]
+  partitions p(n) done, best so far -393.7  [5393s]
+  phi b29 done, best so far -393.7  [5404s]
+  phi(n) done, best so far -393.7  [5670s]
+  phi(p_n + 1) done, best so far -393.7  [5920s]
+  phi(p_n - 1) done, best so far -393.7  [6134s]
+  pi b29 done, best so far -393.7  [6141s]
+  primes done, best so far -393.7  [6318s]
+  primes with prime index + n done, best so far -393.7  [6323s]
+  rad(n) done, best so far -393.7  [6469s]
+  semiprimes done, best so far -393.7  [6617s]
+  sigma(n) done, best so far -393.7  [6753s]
+  sqrt2 b29 done, best so far -393.7  [6759s]
+  sqrt3 b29 done, best so far -393.7  [6765s]
+  sqrt3301 b29 done, best so far -393.7  [6771s]
+  sqrt5 b29 done, best so far -393.7  [6777s]
+  squarefree done, best so far -393.7  [6920s]
+  super-primes p_p done, best so far -393.7  [6924s]
+  twin primes done, best so far -393.7  [6933s]
+
+Best per window:
+  sec 7 runes           :  -397.0  p_(2n) end 4593 t=27 c+1 s-1
+  sec 7 differences     :  -397.8  n*phi(n) end 16629 t=23 c+1 s-1
+  sec 8 runes           :  -398.1  partitions p(n) end 19015 t=6 c+1 s+1
+  sec 8 differences     :  -400.1  p_n + n end 4555 t=10 c-1 s+1
+  sec 9 runes           :  -393.7  cumsum gaps^2 end 19595 t=18 c+1 s+1
+  sec 9 differences     :  -401.1  phi b29 end 3178 t=20 c+1 s-1
+  sec 11 runes          :  -397.9  p_(n+1)^2 - p_n^2 end 12009 t=22 c+1 s+1
+  sec 11 differences    :  -396.2  p_n + n end 4524 t=25 c-1 s-1
+  sec 12 runes          :  -396.4  semiprimes end 9246 t=23 c+1 s-1
+  sec 12 differences    :  -396.9  cumsum phi(n) end 11429 t=22 c-1 s-1
+  sec 13 runes          :  -399.5  Carmichael lambda(n) end 12427 t=25 c-1 s+1
+  sec 13 differences    :  -401.3  cumsum gaps^2 end 11458 t=0 c-1 s-1
+  sec 14 runes          :  -398.3  p_n - n end 11226 t=11 c+1 s+1
+  sec 14 differences    :  -399.9  sigma(n) end 4193 t=9 c-1 s+1
+  sec 15 runes          :  -397.5  p_(2n) end 15771 t=14 c-1 s-1
+  sec 15 differences    :  -398.7  p_n * n end 14387 t=18 c+1 s+1

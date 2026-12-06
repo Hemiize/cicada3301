@@ -1,0 +1,20 @@
+units per section 7: {'section': 1, 'line': 33, 'clause': 9, 'word': 182, 'page': 3}
+control (alphabet by running prime total mod 29, restart per section):
+   z = 311.3  runes, w=prime, restart per section, lag 1, mod 841 then mod 29
+   z = 311.3  runes, w=prime, restart per section, lag 1, mod 812 then mod 29
+   z = 311.3  runes, w=prime, restart per section, lag 1, mod 29
+REAL: 20592 tests; largest:
+   z = 5.14  runes, w=index+1, restart per line, lag 1, mod 108
+   z = 5.13  runes, w=index+1, restart per line, lag 1, mod 92
+   z = 5.13  runes, w=index, restart per line, lag 1, mod 125
+   z = 4.93  runes, w=index+1, restart per line, lag 1, mod 46
+   z = 4.80  runes, w=index+1, restart per line, lag 1, mod 101
+   z = 4.77  runes, w=prime^2, restart per line, lag 1, mod 130
+   z = 4.68  runes, w=index, restart per line, lag 1, mod 90
+   z = 4.58  runes, w=index, restart per line, lag 1, mod 103
+random text 0: largest z = 3.68
+random text 1: largest z = 3.81
+random text 2: largest z = 3.33
+random text 3: largest z = 3.79
+random text 4: largest z = 3.57
+random text 5: largest z = 3.25
