@@ -28,19 +28,31 @@ TOTAL = base
 MODS = [29, 28, 30, 31] + list(range(2, 13))
 
 
+SECLEN = [len(secs[k]) for k in range(7, 16)]
+
+
 def chi_all(s, P, noff, m, span):
-    """chi-square of s[o + P] mod m against the residue frequencies of s[o:o+span] (approximated by the
-    frequencies over the whole used range), for o < noff."""
+    """chi-square of the residues s[o + P] mod m against the residues of the stream at ALL text
+    positions for the same offset o (so a stream whose residues drift along the text is not
+    counted as a hit), for o < noff.  Cells with expectation under 1 are pooled."""
     sm = s % m
     idx = np.arange(noff)[:, None] + P[None, :]
     v = sm[idx]
     h = np.bincount((v + (np.arange(noff) * m)[:, None]).ravel(), minlength=noff * m).reshape(noff, m).astype(np.float64)
-    base = np.bincount(sm[:noff + span], minlength=m).astype(np.float64)
-    pr = base / base.sum()
-    ok = pr > 0
-    e = len(P) * pr[ok]
-    chi = (((h[:, ok] - e) ** 2) / e).sum(1)
-    df = ok.sum() - 1
+    oh = np.zeros((len(sm) + 1, m)); oh[np.arange(1, len(sm) + 1), sm] = 1
+    C = np.cumsum(oh, axis=0)
+    o = np.arange(noff)
+    if span == TOTAL:
+        base = C[o + TOTAL] - C[o]
+    else:
+        base = sum(C[o + L] - C[o] for L in SECLEN)
+    pr = base / base.sum(1, keepdims=True)
+    e = len(P) * pr                                   # (noff, m)
+    rare = e < 1.0
+    hr = np.where(rare, h, 0).sum(1); er = np.where(rare, e, 0).sum(1)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        chi = np.where(rare, 0, (h - e) ** 2 / e).sum(1) + np.where(er > 0.5, (hr - er) ** 2 / np.where(er > 0, er, 1), 0)
+    df = np.maximum((~rare).sum(1) + (er > 0.5) - 1, 1)
     return chi, df, h
 
 
@@ -62,10 +74,9 @@ def run(streams, noff_g, noff_s, label):
                 if len(np.unique(s[:5000] % m)) < 2:
                     continue
                 chi, df, h = chi_all(s, P, noff, m, span)
-                if df < 1:
-                    continue
-                o = int(chi.argmax())
-                best.append((float(z_of(chi[o], df)), float(chi[o]), df, nm, where, m, o, h[o].astype(int).tolist()))
+                zz = z_of(chi, df)
+                o = int(zz.argmax())
+                best.append((float(zz[o]), float(chi[o]), int(df[o]), nm, where, m, o, h[o].astype(int).tolist()))
         if len(best) > 3000:
             best.sort(reverse=True); del best[300:]
     best.sort(reverse=True)
@@ -86,7 +97,7 @@ if __name__ == "__main__":
     cand = [i for i in range(1, TOTAL) if (key[777 + i] % N) in allowed]
     Pc = np.array(sorted(rng.choice(cand, 86, replace=False)))
     chi, df, h = chi_all(key, Pc, 2000, 29, TOTAL)
-    print(f"control (doubles only where key mod 29 is in a set of 6, offset 777): chi2 = {chi.max():.0f} at offset {int(chi.argmax())}, z = {z_of(chi.max(), df):.1f}; typical other offset {np.median(chi):.0f}")
+    print(f"control (doubles only where key mod 29 is in a set of 6, offset 777): chi2 = {chi.max():.0f} at offset {int(chi.argmax())}, z = {z_of(chi, df).max():.1f}; typical other offset {np.median(chi):.0f}")
     if mode == "main":
         import shift_sweep as ss
         import shift_sweep3 as s3
