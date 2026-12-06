@@ -4,3 +4,5 @@
   3 streams (cumsum primes), best so far -393.6  [532s]
   4 streams (n! mod p_n), best so far -393.6  [538s]
   5 streams (p_(n+1)^2 - p_n^2), best so far -393.4  [752s]
+  6 streams (p_n - n), best so far -393.4  [965s]
+  7 streams (p_n^3), best so far -390.3  [1176s]

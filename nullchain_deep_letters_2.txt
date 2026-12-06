@@ -4,3 +4,5 @@
   3 streams (e b29), best so far -393.0  [344s]
   4 streams (n*phi(n)), best so far -393.0  [556s]
   5 streams (p_n * n), best so far -393.0  [771s]
+  6 streams (p_n mod n), best so far -392.3  [986s]
+  7 streams (partitions p(n)), best so far -392.3  [1195s]

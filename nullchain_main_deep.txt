@@ -28,3 +28,4 @@ noise (random key): -397.7, -402.3, -404.2
   22 streams (p_n - n), best so far -392.2  [3563s]
   23 streams (p_n mod n), best so far -392.2  [3776s]
   24 streams (p_n^2), best so far -392.2  [3990s]
+  25 streams (p_n^3), best so far -392.2  [4205s]

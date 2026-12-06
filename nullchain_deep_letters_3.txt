@@ -3,3 +3,7 @@
   2 streams (cumsum gaps^2), best so far -394.2  [528s]
   3 streams (ln2 b29), best so far -394.2  [537s]
   4 streams (n-th prime of form 29k+r order), best so far -394.2  [753s]
+  5 streams (p_n * p_(n+1)), best so far -393.4  [968s]
+  6 streams (p_n^2), best so far -393.4  [1180s]
+  7 streams (phi b29), best so far -393.4  [1188s]
+  8 streams (pi b29), best so far -393.4  [1196s]

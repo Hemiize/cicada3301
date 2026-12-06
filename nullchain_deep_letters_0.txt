@@ -8,3 +8,4 @@ noise (random key): -399.3, -400.0, -397.0
   2 streams (Collatz steps), best so far -395.3  [452s]
   3 streams (cumsum phi(n)), best so far -395.3  [665s]
   4 streams (lucky numbers), best so far -395.3  [880s]
+  5 streams (p_(2n)), best so far -392.3  [1058s]
