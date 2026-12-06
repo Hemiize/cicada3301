@@ -1,0 +1,34 @@
+  5 / 38 streams  [446s]
+  10 / 38 streams  [735s]
+  15 / 38 streams  [1219s]
+  20 / 38 streams  [1729s]
+  25 / 38 streams  [2190s]
+  30 / 38 streams  [2553s]
+  35 / 38 streams  [2919s]
+key classes mod [26, 28, 30, 31, 58, 59, 109], part 1/4, offsets 0-2000 (section 0 = sections 7-15 as one text): 17,623,529 tests in 252 cells; largest standardised scores:
+     5.75  section 14 law C test rune mod 30  L1 sigma(composite_n)  offset 728
+     5.67  section  8 law A test rune mod 30  L1 sigma(squarefree_n)  offset 247
+     5.66  section 11 law B test rune mod 26  L1 x(x+1)/2(semiprime_n)  offset 1022
+     5.64  section 11 law C test rune mod 28  L1 x^2(composite_n)  offset 1046
+     5.53  section 12 law R test rune mod 26  e b29  offset 1587
+     5.49  section  8 law R test rune mod 58  L1 sigma(squarefree_n)  offset 567
+     5.42  section  7 law A test rune mod 59  L1 gpf(semiprime_n)  offset 1636
+     5.39  section 12 law R test rune mod 58  e b29  offset 1587
+     5.38  section  7 law R test rune mod 26  L1 sopfr(semiprime_n)  offset 1757
+     5.37  section 12 law R test rune mod 59  e b29  offset 1587
+     5.36  section 12 law R test rune mod 31  e b29  offset 1587
+     5.36  section  7 law A test rune mod 28  L1 2x+1(squarefree_n)  offset 1112
+the same for the non-zero steps c_i - c_(i-1), law R: 4,403,546 tests in 63 cells; largest standardised scores:
+     5.50  section  7 law R test step mod 109  L1 x^2(composite_n)  offset 966
+     5.27  section 12 law R test step mod 26  L1 x^2(composite_n)  offset 1809
+     5.21  section  7 law R test step mod 109  sqrt3 b29  offset 650
+     5.13  section  7 law R test step mod 58  L1 2x+1(squarefree_n)  offset 1192
+     5.12  section  7 law R test step mod 59  sqrt3 b29  offset 650
+     5.07  section  0 law R test step mod 59  L1 2x+1(composite_n)  offset 237
+     5.05  section  7 law R test step mod 59  L1 gpf(semiprime_n)  offset 678
+     5.05  section  0 law R test step mod 31  L1 x(x+1)/2(semiprime_n)  offset 613
+     5.05  section  7 law R test step mod 58  sqrt3 b29  offset 650
+     5.02  section  7 law R test step mod 31  sqrt3 b29  offset 650
+     5.01  section 14 law R test step mod 28  L1 prime(semiprime_n)  offset 220
+     5.00  section 13 law R test step mod 28  L1 x+1(p_n)  offset 1136
+[3108s]

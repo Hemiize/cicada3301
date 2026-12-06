@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Rerunning the mod-28 family without the doubles artifact; word keys from overlapping windows s[w+j]; deep per-section sweep (last quarter).",
-  "since": 1796587074.7608812
+  "text": "Running: 80,000 composed number sequences (three-level, triples, pairs) under the word-indexed tests; mod-28 family rerun; window laws; deep per-section sweep (last half).",
+  "since": 1796587863.6745207
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -489,7 +489,22 @@
    "t": 1796587073.6557622,
    "kind": "info",
    "text": "Keys mod 26/28/30/31/58/59/109: first run showed scores up to 15 on step tables; checked by hand - each comes from one or two doubles falling into a key class of size 1 (expected count 0.005). Rerunning with the doubles left out."
+  },
+  {
+   "t": 1796587682.6999347,
+   "kind": "neg",
+   "text": "Doubles and blocks of five: the surviving doubles are 86 where 'allowed at one place in five' predicts 89. Counted with separators (three countings, per section and through the text, mod 2-60): no residue class collects them (largest z 3.3, random places reach 4.1). Negative."
+  },
+  {
+   "t": 1796589124.7198617,
+   "kind": "neg",
+   "text": "Word keys from overlapping windows (s[w+j], s[2w+j], s[3w+j], s[4w+j], reversed blocks), 151 streams, offsets 0-3000, each section and the whole text: largest real score 8.2 (plus the known two-valued artifact at 10.6); a planted key scores 15 in one section and 202 in the whole text. Negative."
+  },
+  {
+   "t": 1796590285.8269248,
+   "kind": "neg",
+   "text": "Keys taken mod 26, 28, 30, 31, 58, 59 or 109 (for example c = p * g^k, which only depends on k mod 28): 151 streams, offsets 0-2000, four index laws, each section and the whole text; 71 million rune tables (largest 6.6) and 18 million step tables without the doubles (largest 6.1). A planted mod-28 key scores 20 to 297 and is invisible mod 29. Negative."
   }
  ],
- "updated": 1796587074.7608838
+ "updated": 1796590285.8269284
 }

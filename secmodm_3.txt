@@ -1,0 +1,34 @@
+  5 / 37 streams  [502s]
+  10 / 37 streams  [791s]
+  15 / 37 streams  [1325s]
+  20 / 37 streams  [1724s]
+  25 / 37 streams  [2184s]
+  30 / 37 streams  [2638s]
+  35 / 37 streams  [3022s]
+key classes mod [26, 28, 30, 31, 58, 59, 109], part 3/4, offsets 0-2000 (section 0 = sections 7-15 as one text): 17,527,356 tests in 252 cells; largest standardised scores:
+     5.58  section 13 law B test rune mod 26  Carmichael lambda(n)  offset 524
+     5.57  section  7 law B test rune mod 30  L1 x div 2(p_n)  offset 458
+     5.43  section  0 law B test rune mod 26  composites  offset 1447
+     5.42  section 11 law C test rune mod 30  rad(n)  offset 1482
+     5.41  section 11 law C test rune mod 28  rad(n)  offset 1482
+     5.40  section  9 law R test rune mod 28  L1 gpf(n)  offset 1896
+     5.38  section 15 law B test rune mod 59  L1 x+1(squarefree_n)  offset 1198
+     5.38  section 15 law B test rune mod 59  L1 squarefree_n  offset 1198
+     5.38  section 15 law B test rune mod 59  L1 rad(squarefree_n)  offset 1198
+     5.34  section 13 law B test rune mod 28  L1 2x+1(p_n)  offset 430
+     5.30  section 12 law R test rune mod 30  L1 lpf(composite_n)  offset 351
+     5.29  section 13 law R test rune mod 26  L1 phi(squarefree_n)  offset 1055
+the same for the non-zero steps c_i - c_(i-1), law R: 4,379,942 tests in 63 cells; largest standardised scores:
+     5.31  section 14 law R test step mod 109  L1 phi(composite_n)  offset 417
+     5.29  section  0 law R test step mod 30  L1 x^2(p_n)  offset 1707
+     5.16  section 13 law R test step mod 30  L1 x^2(p_n)  offset 1562
+     5.12  section 11 law R test step mod 30  L1 digsum(p_n)  offset 1825
+     5.06  section 11 law R test step mod 109  L1 digsum(p_n)  offset 1825
+     5.03  section  9 law R test step mod 28  L1 x^2(p_n)  offset 720
+     5.02  section  0 law R test step mod 59  L1 x+1(composite_n)  offset 237
+     5.02  section  0 law R test step mod 59  L1 composite_n  offset 237
+     5.01  section  0 law R test step mod 30  L1 digrev(semiprime_n)  offset 230
+     4.99  section 11 law R test step mod 26  L1 digsum(p_n)  offset 1825
+     4.99  section 12 law R test step mod 58  L1 x+1(squarefree_n)  offset 801
+     4.99  section 12 law R test step mod 58  L1 squarefree_n  offset 801
+[3092s]

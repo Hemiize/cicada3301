@@ -1,1 +1,17 @@
   25 / 75 streams  [763s]
+  50 / 75 streams  [1326s]
+  75 / 75 streams  [2104s]
+window laws 1-6 = ['E1 s[w+j]', 'E2 s[2w+j]', 'E3 s[3w+j]', 'E4 s[4w+j]', "A' s[5w+4-j]", "E1' s[w+4-j]"]; main and one-level streams part 1/2, offsets 0-3000 (section 0 = sections 7-15 as one text): 34,918,146 tests in 162 cells; largest standardised scores:
+    10.61  section  7 law 2 test tab    L1 tau(semiprime_n)  offset 1657
+     9.74  section 11 law 2 test tab    L1 tau(semiprime_n)  offset 1930
+     8.96  section 12 law 4 test tab    L1 tau(semiprime_n)  offset 799
+     8.64  section  7 law 4 test tab    L1 tau(semiprime_n)  offset 2758
+     8.33  section  8 law 5 test tab    L1 tau(semiprime_n)  offset 573
+     8.23  section  8 law 4 test minus  phi b29  offset 2458
+     8.16  section  8 law 2 test tab    L1 tau(semiprime_n)  offset 1867
+     8.09  section 12 law 4 test plus   pi b29  offset 902
+     8.06  section  8 law 4 test tab    L1 tau(semiprime_n)  offset 221
+     8.03  section 13 law 5 test minus  n*phi(n)  offset 1163
+     8.00  section 13 law 3 test tab    L1 tau(semiprime_n)  offset 2520
+     7.76  section 13 law 4 test tab    L1 tau(semiprime_n)  offset 1283
+[2104s]

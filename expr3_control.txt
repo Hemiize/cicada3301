@@ -1,0 +1,17 @@
+control: key phi(p_n) * sigma(n+1) at offset 123 under law R, any tableau, 10 % fillers; tested with law R: raw 211.6 at offset 123, other offsets at most 2.9
+control: key phi(p_n) * sigma(n+1) at offset 123 under law R, any tableau, 10 % fillers; tested with law A: raw 2.7 at offset 297, other offsets at most 2.6
+control: key phi(p_n) * sigma(n+1) at offset 123 under law R, any tableau, 10 % fillers; tested with law E: raw 3.5 at offset 42, other offsets at most 2.8
+control: key phi(p_n) * sigma(n+1) at offset 123 under law R, any tableau, 10 % fillers; tested with law D: raw 2.8 at offset 102, other offsets at most 2.8
+control: key phi(p_n) * sigma(n+1) at offset 123 under law A, any tableau, 10 % fillers; tested with law R: raw 3.5 at offset 257, other offsets at most 2.6
+control: key phi(p_n) * sigma(n+1) at offset 123 under law A, any tableau, 10 % fillers; tested with law A: raw 205.9 at offset 123, other offsets at most 2.9
+control: key phi(p_n) * sigma(n+1) at offset 123 under law A, any tableau, 10 % fillers; tested with law E: raw 3.3 at offset 109, other offsets at most 3.1
+control: key phi(p_n) * sigma(n+1) at offset 123 under law A, any tableau, 10 % fillers; tested with law D: raw 2.9 at offset 247, other offsets at most 2.7
+control: key phi(p_n) * sigma(n+1) at offset 123 under law E, any tableau, 10 % fillers; tested with law R: raw 3.7 at offset 232, other offsets at most 2.8
+control: key phi(p_n) * sigma(n+1) at offset 123 under law E, any tableau, 10 % fillers; tested with law A: raw 2.9 at offset 212, other offsets at most 2.6
+control: key phi(p_n) * sigma(n+1) at offset 123 under law E, any tableau, 10 % fillers; tested with law E: raw 208.3 at offset 123, other offsets at most 5.1
+control: key phi(p_n) * sigma(n+1) at offset 123 under law E, any tableau, 10 % fillers; tested with law D: raw 26.8 at offset 123, other offsets at most 22.8
+control: key phi(p_n) * sigma(n+1) at offset 123 under law D, any tableau, 10 % fillers; tested with law R: raw 2.6 at offset 163, other offsets at most 2.6
+control: key phi(p_n) * sigma(n+1) at offset 123 under law D, any tableau, 10 % fillers; tested with law A: raw 3.2 at offset 254, other offsets at most 2.7
+control: key phi(p_n) * sigma(n+1) at offset 123 under law D, any tableau, 10 % fillers; tested with law E: raw 20.0 at offset 123, other offsets at most 15.4
+control: key phi(p_n) * sigma(n+1) at offset 123 under law D, any tableau, 10 % fillers; tested with law D: raw 97.3 at offset 123, other offsets at most 6.6
+[103s]

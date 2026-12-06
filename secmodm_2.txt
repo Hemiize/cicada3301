@@ -1,0 +1,34 @@
+  5 / 38 streams  [482s]
+  10 / 38 streams  [770s]
+  15 / 38 streams  [1286s]
+  20 / 38 streams  [1692s]
+  25 / 38 streams  [2150s]
+  30 / 38 streams  [2473s]
+  35 / 38 streams  [2878s]
+key classes mod [26, 28, 30, 31, 58, 59, 109], part 2/4, offsets 0-2000 (section 0 = sections 7-15 as one text): 17,877,181 tests in 252 cells; largest standardised scores:
+     6.56  section 13 law B test rune mod 58  L1 Omega(squarefree_n)  offset 977
+     6.51  section 13 law B test rune mod 31  L1 Omega(squarefree_n)  offset 977
+     6.44  section 13 law B test rune mod 28  L1 Omega(squarefree_n)  offset 977
+     6.31  section 13 law B test rune mod 109  L1 Omega(squarefree_n)  offset 977
+     6.28  section 13 law B test rune mod 59  L1 Omega(squarefree_n)  offset 977
+     6.25  section 13 law B test rune mod 26  L1 Omega(squarefree_n)  offset 977
+     6.17  section  9 law C test rune mod 30  L1 gpf(composite_n)  offset 1861
+     6.16  section 15 law C test rune mod 26  L1 sopfr(composite_n)  offset 1718
+     6.15  section 13 law B test rune mod 30  L1 Omega(squarefree_n)  offset 977
+     6.07  section  9 law R test rune mod 28  L1 Omega(squarefree_n)  offset 232
+     6.02  section  9 law C test rune mod 31  L1 phi(semiprime_n)  offset 1845
+     5.97  section  9 law R test rune mod 31  L1 Omega(squarefree_n)  offset 232
+the same for the non-zero steps c_i - c_(i-1), law R: 4,467,141 tests in 63 cells; largest standardised scores:
+     5.69  section  9 law R test step mod 59  L1 x(x+1)/2(composite_n)  offset 1983
+     5.53  section  7 law R test step mod 31  L1 prime(squarefree_n)  offset 438
+     5.48  section 12 law R test step mod 58  n-th prime of form 29k+r order  offset 1730
+     5.41  section 11 law R test step mod 109  L1 Omega(squarefree_n)  offset 335
+     5.30  section 14 law R test step mod 58  L1 gpf(composite_n)  offset 321
+     5.26  section 11 law R test step mod 30  L1 Omega(squarefree_n)  offset 335
+     5.22  section 12 law R test step mod 59  n-th prime of form 29k+r order  offset 1730
+     5.16  section 13 law R test step mod 28  L1 p_n  offset 1136
+     5.16  section 13 law R test step mod 28  L1 x-1(p_n)  offset 1136
+     5.15  section  8 law R test step mod 109  L1 sopfr(composite_n)  offset 1986
+     5.11  section  8 law R test step mod 109  L1 Omega(squarefree_n)  offset 1485
+     5.09  section 11 law R test step mod 28  L1 Omega(squarefree_n)  offset 335
+[3079s]

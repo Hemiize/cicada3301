@@ -13,3 +13,18 @@
   325 / 401 streams  [3606s]
   350 / 401 streams  [3925s]
   375 / 401 streams  [4156s]
+  400 / 401 streams  [4475s]
+two-level sequences part 0/4, offsets 0-3000: 144,408,120 tests in 120 cells; largest standardised scores:
+     9.92  section  8 law A test tab    x^2(tau(semiprime_n))  offset 2960
+     9.92  section  8 law A test tab    x-1(tau(semiprime_n))  offset 2960
+     9.92  section  8 law A test tab    x+1(tau(semiprime_n))  offset 2960
+     9.92  section  8 law A test tab    x(x+1)/2(tau(semiprime_n))  offset 2960
+     9.92  section  8 law A test tab    x div 2(tau(semiprime_n))  offset 2960
+     9.92  section  8 law A test tab    sopfr(tau(semiprime_n))  offset 2960
+     9.92  section  8 law A test tab    rad(tau(semiprime_n))  offset 2960
+     9.92  section  8 law A test tab    prime(tau(semiprime_n))  offset 2960
+     9.92  section  8 law A test tab    Omega(rad(semiprime_n))  offset 2960
+     9.86  section  7 law C test tab    x^2(tau(semiprime_n))  offset 1235
+     9.86  section  7 law C test tab    x-1(tau(semiprime_n))  offset 1235
+     9.86  section  7 law C test tab    x+1(tau(semiprime_n))  offset 1235
+[4488s]

@@ -1,0 +1,34 @@
+  5 / 38 streams  [420s]
+  10 / 38 streams  [709s]
+  15 / 38 streams  [1167s]
+  20 / 38 streams  [1683s]
+  25 / 38 streams  [2141s]
+  30 / 38 streams  [2542s]
+  35 / 38 streams  [3001s]
+key classes mod [26, 28, 30, 31, 58, 59, 109], part 0/4, offsets 0-2000 (section 0 = sections 7-15 as one text): 18,293,919 tests in 252 cells; largest standardised scores:
+     6.63  section 13 law B test rune mod 31  L1 tau(squarefree_n)  offset 977
+     6.57  section 13 law B test rune mod 59  L1 tau(squarefree_n)  offset 977
+     6.56  section 13 law B test rune mod 26  L1 tau(squarefree_n)  offset 977
+     6.51  section 13 law B test rune mod 58  L1 tau(squarefree_n)  offset 977
+     6.34  section 13 law B test rune mod 109  L1 tau(squarefree_n)  offset 977
+     5.86  section  9 law R test rune mod 26  L1 tau(squarefree_n)  offset 232
+     5.77  section  9 law R test rune mod 31  L1 tau(squarefree_n)  offset 232
+     5.68  section 11 law A test rune mod 26  L1 digsum(semiprime_n)  offset 510
+     5.67  section  9 law R test rune mod 58  L1 tau(squarefree_n)  offset 232
+     5.63  section  9 law R test rune mod 59  L1 tau(squarefree_n)  offset 232
+     5.55  section 11 law B test rune mod 28  L1 tau(squarefree_n)  offset 469
+     5.55  section  0 law A test rune mod 59  L1 x div 2(semiprime_n)  offset 1907
+the same for the non-zero steps c_i - c_(i-1), law R: 4,572,169 tests in 63 cells; largest standardised scores:
+     6.11  section  9 law R test step mod 31  L1 lpf(n)  offset 1070
+     5.39  section  7 law R test step mod 109  squarefree  offset 1192
+     5.36  section 11 law R test step mod 109  L1 tau(squarefree_n)  offset 335
+     5.35  section 13 law R test step mod 58  n! mod p_n  offset 1133
+     5.33  section 13 law R test step mod 31  n! mod p_n  offset 1133
+     5.33  section  7 law R test step mod 58  L1 digrev(composite_n)  offset 826
+     5.32  section  7 law R test step mod 26  squarefree  offset 1192
+     5.28  section  9 law R test step mod 30  L1 phi(n)  offset 1553
+     5.27  section 11 law R test step mod 109  Collatz steps  offset 542
+     5.23  section 13 law R test step mod 26  n! mod p_n  offset 1133
+     5.23  section  7 law R test step mod 58  squarefree  offset 1192
+     5.23  section 12 law R test step mod 58  L1 phi(n)  offset 1540
+[3210s]

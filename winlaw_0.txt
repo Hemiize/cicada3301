@@ -1,1 +1,17 @@
   25 / 76 streams  [752s]
+  50 / 76 streams  [1309s]
+  75 / 76 streams  [2144s]
+window laws 1-6 = ['E1 s[w+j]', 'E2 s[2w+j]', 'E3 s[3w+j]', 'E4 s[4w+j]', "A' s[5w+4-j]", "E1' s[w+4-j]"]; main and one-level streams part 0/2, offsets 0-3000 (section 0 = sections 7-15 as one text): 35,875,056 tests in 162 cells; largest standardised scores:
+     8.14  section  9 law 4 test minus  L1 digrev(squarefree_n)  offset 168
+     8.05  section  7 law 3 test minus  L1 x(x+1)/2(squarefree_n)  offset 1879
+     7.91  section  7 law 4 test plus   L1 sigma(semiprime_n)  offset 10
+     7.63  section 15 law 2 test minus  L1 sopfr(composite_n)  offset 584
+     7.40  section 15 law 1 test plus   phi(n)  offset 2994
+     7.40  section 15 law 1 test plus   L1 phi(n)  offset 2994
+     7.31  section 11 law 6 test minus  squarefree  offset 2825
+     7.31  section 11 law 6 test minus  L1 x-1(squarefree_n)  offset 2825
+     7.27  section  7 law 2 test minus  p_n + n  offset 1789
+     7.27  section  0 law 1 test plus   L1 x-1(squarefree_n)  offset 1714
+     7.27  section  0 law 1 test plus   squarefree  offset 1714
+     7.14  section  0 law 2 test minus  cumsum gaps^2  offset 1326
+[2165s]
