@@ -1,0 +1,6 @@
+control (2,000 runes, 29 unrelated alphabets, right offset): z = 47.6; the whole text has 6.5 times as many runes
+  pair 3/5151: 2 streams, best z 4.01 ('n * rad(n)', 'V3', 1595)  [89s]
+  pair 403/5151: 302 streams, best z 5.23 ('phi(n) * x(x+1)/2(squarefree_n)', 'V3', 2683)  [628s]
+  pair 803/5151: 595 streams, best z 5.23 ('phi(n) * x(x+1)/2(squarefree_n)', 'V3', 2683)  [1157s]
+  pair 1203/5151: 893 streams, best z 5.23 ('phi(n) * x(x+1)/2(squarefree_n)', 'V3', 2683)  [1750s]
+  pair 1603/5151: 1191 streams, best z 5.23 ('phi(n) * x(x+1)/2(squarefree_n)', 'V3', 2683)  [2457s]

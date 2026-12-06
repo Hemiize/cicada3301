@@ -1,0 +1,17 @@
+control (phi(p_n) + sigma(n) from offset 123, negated, shift 5, one skipped key element): -183.1  off=123 c-1 s-1 shift=5 slip=1: TFIELDFLAGTHATSHOULDBEPASSEDINTH|WEAYAELIUUBEOMENTTOTHEBUILTINFUNCT
+singles done: 1281 streams  [139s]
+  pair 0/5151: 1281 streams, best -197.8  [139s]
+  pair 1200/5151: 2433 streams, best -197.8  [266s]
+  pair 2400/5151: 3585 streams, best -197.8  [395s]
+  pair 3600/5151: 4785 streams, best -197.8  [561s]
+  pair 4800/5151: 5985 streams, best -196.1  [704s]
+
+6328 streams. Best per section (English about -151 +- 12, a hit about -170 or better):
+  sec  7:  -196.1  tau(semiprime_n) * x^2(squarefree_n)  off=177 c-1 s-1 shift=28 slip=2: PTOEOIARIORUXPETHENTABMEPRATUSORS|NTHODGRFPOFIDINGELIIYBUESTFMUFME
+  sec  8:  -198.6  phi(p_n) * x^2(composite_n)  off=247 c-1 s-1 shift=11 slip=2: WJFTHMASTAPIEXLSUBNOMDRYCAOETHIR|ITLIORGONUSURDITITTHAXTLDPAGASJ
+  sec  9:  -197.8  x(x+1)/2(composite_n) * x^2(squarefree_n)  off=115 c-1 s+1 shift=13 slip=1: OETERWNFUMFNTRURARFTHANFYIBMPSTI|ICCHJNAGRMBPYEAATMLIUSWAYAECNFAP
+  sec 11:  -195.9  digrev(semiprime_n) - lpf(squarefree_n)  off=221 c-1 s-1 shift=12 slip=2: NGEYUPRTHENXPRGDFFENYOTHRRMPRRIUR|XNGLTCEMASABTRYWHFAFRREADHTXNINGI
+  sec 12:  -198.0  n - semiprime_n  off=163 c-1 s-1 shift=23 slip=0: IMHAICAEXSNTETBAXBJOANTNPTHINTBE|OEFATYMTHHACOAHXTEEDAEOBETWUSWUI
+  sec 13:  -199.6  sopfr(semiprime_n) * lpf(squarefree_n)  off=53 c+1 s+1 shift=3 slip=0: AIDOEUECECETWECTYYNCTETTHEOXPELUS|PLLALNEOAEJEONGJOPSYLYMFITYWTHUGITS
+  sec 14:  -198.3  prime(gpf(semiprime_n))  off=156 c+1 s-1 shift=8 slip=0: IPHINGYMAYESDRASASDNTHIFNUMPYCUL|IAGPEASTNCREDUHHBONWAIMURCHOABF
+  sec 15:  -196.6  lpf(composite_n) + gpf(squarefree_n)  off=57 c-1 s-1 shift=1 slip=1: AEUMEHTTPRALLNMIUNARTYREAINFNFST|IONUTSBLEOTBTFGEDEOCWIAEUNOMFLXT

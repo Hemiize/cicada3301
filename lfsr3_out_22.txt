@@ -2,3 +2,7 @@ self-test (tribonacci, state 7777): score -163, best other -163
 a=22 done: 19803868 candidates so far, best -199 at a=22 b=23 d=21 state=(11,14,5) section 11 sign +  [478s]
 a=23 done: 39607736 candidates so far, best -198 at a=23 b=25 d=18 state=(8,21,5) section 11 sign -  [945s]
 a=24 done: 59411604 candidates so far, best -197 at a=24 b=20 d=11 state=(14,6,3) section 8 sign +  [1421s]
+a=25 done: 79215472 candidates so far, best -197 at a=24 b=20 d=11 state=(14,6,3) section 8 sign +  [1855s]
+a=26 done: 99019340 candidates so far, best -193 at a=26 b=9 d=16 state=(8,22,11) section 8 sign -  [2301s]
+a=27 done: 118823208 candidates so far, best -193 at a=26 b=9 d=16 state=(8,22,11) section 8 sign -  [2724s]
+a=28 done: 138627076 candidates so far, best -193 at a=26 b=9 d=16 state=(8,22,11) section 8 sign -  [3188s]

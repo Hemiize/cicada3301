@@ -1,0 +1,67 @@
+31 streams of up to 20,200 values
+control V1 (729 runes, 29 unrelated alphabets): z = 15.0 at offset 777 (true 777)
+control V2 (3,316 runes, alphabet from key and previous cipher rune): z = 13.3 at offset 778 (true 777/778)
+control V3 (729 runes, autokey over 29 unrelated alphabets): z = 15.1 at offset 778 (true 777/778)
+  primes done [45s]
+  phi(n) done [90s]
+  sigma(n) done [135s]
+  prime gaps done [180s]
+  p_n + n done [225s]
+  p_n - n done [269s]
+  p_n * n done [315s]
+  p_n^2 done [363s]
+  p_n^3 done [426s]
+  cumsum primes done [496s]
+  cumsum phi(n) done [561s]
+  cumsum gaps^2 done [625s]
+  semiprimes done [691s]
+  squarefree done [772s]
+  phi(p_n - 1) done [899s]
+  phi(p_n + 1) done [1038s]
+  p_n * p_(n+1) done [1160s]
+  p_(n+1)^2 - p_n^2 done [1272s]
+  composites done [1371s]
+  p_n mod n done [1483s]
+  n-th prime of form 29k+r order done [1614s]
+  p_(2n) done [1716s]
+  partitions p(n) done [1853s]
+  Carmichael lambda(n) done [2011s]
+  rad(n) done [2149s]
+  sigma_2(n) done [2274s]
+  n*phi(n) done [2399s]
+  2^n mod p_n done [2540s]
+  p_n^2 mod p_(n+1) done [2697s]
+  Collatz steps done [2853s]
+  lucky numbers done [3017s]
+
+best z per window and variant (noise maximum about 5-5.5):
+  sec 7                      V1: z =   5.8  p_n^2 mod p_(n+1) dir +1 offset 8
+  sec 7                      V2: z =   5.9  phi(p_n + 1) dir +1 offset 18764
+  sec 7                      V3: z =   6.0  p_n^2 mod p_(n+1) dir -1 offset 19472
+  sec 8                      V1: z =   7.0  Carmichael lambda(n) dir -1 offset 18225
+  sec 8                      V2: z =   5.9  rad(n) dir -1 offset 13604
+  sec 8                      V3: z =   5.8  p_n mod n dir -1 offset 5638
+  sec 9                      V1: z =   5.4  Carmichael lambda(n) dir +1 offset 344
+  sec 9                      V2: z =   5.4  cumsum primes dir +1 offset 11937
+  sec 9                      V3: z =   5.6  Carmichael lambda(n) dir +1 offset 55
+  sec 11                     V1: z =   5.5  semiprimes dir -1 offset 5666
+  sec 11                     V2: z =   5.1  squarefree dir -1 offset 12835
+  sec 11                     V3: z =   5.6  p_(n+1)^2 - p_n^2 dir -1 offset 8646
+  sec 12                     V1: z =   5.2  Carmichael lambda(n) dir -1 offset 19169
+  sec 12                     V2: z =   5.5  2^n mod p_n dir -1 offset 2239
+  sec 12                     V3: z =   5.5  n-th prime of form 29k+r order dir -1 offset 18497
+  sec 13                     V1: z =   5.1  Carmichael lambda(n) dir +1 offset 148
+  sec 13                     V2: z =   5.3  sigma(n) dir +1 offset 83
+  sec 13                     V3: z =   5.6  Carmichael lambda(n) dir +1 offset 69
+  sec 14                     V1: z =   5.1  n*phi(n) dir -1 offset 9267
+  sec 14                     V2: z =   5.2  p_(n+1)^2 - p_n^2 dir +1 offset 16680
+  sec 14                     V3: z =   5.4  phi(p_n - 1) dir +1 offset 11075
+  sec 15                     V1: z =   5.3  p_(2n) dir -1 offset 9314
+  sec 15                     V2: z =   5.0  semiprimes dir -1 offset 15969
+  sec 15                     V3: z =   4.9  p_n + n dir +1 offset 10487
+  whole text 7-15            V1: z =   5.2  p_n + n dir -1 offset 5799
+  whole text 7-15            V2: z =   4.5  p_n + n dir -1 offset 4870
+  whole text 7-15            V3: z =   5.1  semiprimes dir -1 offset 2654
+  whole text without sec 10  V1: z =   4.9  lucky numbers dir -1 offset 5561
+  whole text without sec 10  V2: z =   4.8  p_n + n dir -1 offset 4300
+  whole text without sec 10  V3: z =   5.1  squarefree dir -1 offset 2580

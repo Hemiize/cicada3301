@@ -1,0 +1,6 @@
+control (2,000 runes, 29 unrelated alphabets, right offset): z = 47.6; the whole text has 6.5 times as many runes
+  pair 1/5151: 3 streams, best z 4.12 ('n * sigma(n)', 'V1', 3896)  [94s]
+  pair 401/5151: 302 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [629s]
+  pair 801/5151: 602 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [1177s]
+  pair 1201/5151: 901 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [1767s]
+  pair 1601/5151: 1200 streams, best z 5.51 ('tau(n) - tau(squarefree_n)', 'V1', 2520)  [2474s]

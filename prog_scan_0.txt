@@ -1,0 +1,40 @@
+control (1,145 runes, period 241, progression 3): [(8.37, 241, 3, 146, 2170), (4.91, 668, 11, 36, 477), (4.7, 482, 6, 54, 844)]
+sec 7: z=4.78 L=577 v=23 16/152 (1 multiples); z=4.68 L=362 v=23 29/367 (1 multiples); z=4.47 L=127 v=18 94/1740 (5 multiples); z=3.93 L=274 v=13 40/636 (2 multiples); z=3.89 L=106 v=22 107/2148 (6 multiples)
+sec 8: z=5.43 L=241 v=3 121/2170 (4 multiples); z=4.92 L=892 v=24 23/253 (1 multiples); z=4.73 L=352 v=24 77/1323 (3 multiples); z=4.10 L=273 v=2 96/1850 (4 multiples); z=4.10 L=192 v=6 138/2845 (5 multiples)
+sec 9: z=4.77 L=1485 v=9 22/244 (1 multiples); z=4.38 L=1532 v=0 18/197 (1 multiples); z=4.31 L=183 v=0 320/7326 (9 multiples); z=4.31 L=1393 v=15 26/336 (1 multiples); z=4.20 L=1037 v=25 44/692 (1 multiples)
+sec 11: z=5.01 L=778 v=7 85/1454 (2 multiples); z=4.54 L=81 v=15 852/21206 (23 multiples); z=4.25 L=1739 v=8 15/155 (1 multiples); z=4.21 L=255 v=19 271/6118 (7 multiples); z=4.14 L=286 v=9 240/5358 (6 multiples)
+sec 12: z=4.35 L=328 v=8 64/1095 (3 multiples); z=4.35 L=596 v=1 31/425 (1 multiples); z=4.15 L=407 v=3 50/821 (2 multiples); z=4.02 L=809 v=20 18/212 (1 multiples); z=3.89 L=210 v=4 100/1984 (4 multiples)
+sec 13: z=4.79 L=1265 v=11 23/259 (1 multiples); z=4.53 L=1269 v=3 22/255 (1 multiples); z=4.02 L=1243 v=16 22/281 (1 multiples); z=3.99 L=337 v=8 132/2726 (4 multiples); z=3.90 L=364 v=10 120/2456 (4 multiples)
+sec 14: z=6.34 L=1265 v=1 32/324 (1 multiples); z=4.86 L=596 v=24 81/1390 (2 multiples); z=4.85 L=1439 v=12 16/150 (1 multiples); z=4.82 L=1106 v=20 36/483 (1 multiples); z=4.81 L=176 v=24 290/6376 (8 multiples)
+sec 15: z=5.79 L=2096 v=23 79/1220 (1 multiples); z=4.83 L=2702 v=6 43/614 (1 multiples); z=4.62 L=2085 v=22 72/1231 (1 multiples); z=4.56 L=2478 v=23 53/838 (1 multiples); z=4.44 L=476 v=1 422/9900 (6 multiples)
+real text: largest z = 6.34
+sim 0: largest z = 4.86; per section 4.63 4.86 4.49 4.71 4.20 4.32 4.30 4.64
+sim 1: largest z = 5.08; per section 5.08 4.47 4.77 4.09 4.54 4.72 4.90 4.55
+sim 2: largest z = 5.50; per section 4.98 4.72 5.35 4.48 4.40 5.50 5.35 4.43
+sim 3: largest z = 5.47; per section 4.63 4.29 4.60 4.73 5.47 4.34 4.78 5.43
+sim 4: largest z = 5.43; per section 5.43 4.47 4.78 4.55 4.29 4.73 4.91 4.61
+sim 5: largest z = 5.00; per section 4.81 4.59 4.45 4.41 4.49 4.80 5.00 4.53
+sim 6: largest z = 5.09; per section 4.87 4.87 5.08 5.08 4.67 4.15 4.57 5.09
+sim 7: largest z = 5.69; per section 4.52 4.55 5.69 4.50 5.08 4.23 4.57 4.77
+sim 8: largest z = 5.08; per section 4.03 5.08 4.36 4.85 4.28 4.34 4.43 4.44
+sim 9: largest z = 5.51; per section 4.28 5.51 5.07 4.15 4.93 5.17 4.65 4.37
+sim 10: largest z = 5.30; per section 4.48 4.73 4.21 5.30 4.73 4.65 5.19 4.68
+sim 11: largest z = 5.41; per section 4.26 4.50 4.33 4.61 4.42 4.80 4.65 5.41
+sim 12: largest z = 5.89; per section 4.31 5.89 4.74 4.97 4.99 5.49 4.49 4.38
+sim 13: largest z = 5.33; per section 4.72 5.33 4.69 4.82 4.65 4.52 4.28 4.50
+sim 14: largest z = 5.23; per section 4.85 4.29 4.75 5.19 4.48 4.66 4.15 5.23
+sim 15: largest z = 5.86; per section 5.22 5.31 4.77 4.71 5.06 4.55 5.11 5.86
+sim 16: largest z = 5.54; per section 5.54 3.98 4.86 4.37 5.11 4.47 4.37 4.44
+sim 17: largest z = 5.68; per section 4.57 5.68 5.47 4.78 5.04 5.40 4.70 4.75
+sim 18: largest z = 5.43; per section 4.65 4.37 4.76 5.12 4.13 4.42 5.21 5.43
+sim 19: largest z = 5.08; per section 4.11 4.92 5.08 4.60 5.07 4.20 4.77 4.45
+sim 20: largest z = 5.03; per section 4.38 4.68 4.60 4.16 4.86 4.61 4.24 5.03
+sim 21: largest z = 5.24; per section 4.53 5.24 4.92 4.50 4.69 4.75 4.04 5.10
+sim 22: largest z = 5.14; per section 4.26 4.48 4.66 4.42 4.70 4.77 5.14 4.50
+sim 23: largest z = 5.24; per section 4.11 4.66 4.35 4.72 4.87 4.52 4.60 5.24
+sim 24: largest z = 4.66; per section 4.03 4.56 4.27 4.42 4.23 4.12 4.43 4.66
+sim 25: largest z = 4.96; per section 4.52 4.47 4.78 4.96 4.19 4.23 4.68 4.85
+sim 26: largest z = 5.93; per section 4.53 4.50 4.87 5.14 4.65 5.13 4.72 5.93
+sim 27: largest z = 4.90; per section 4.63 4.90 4.83 4.55 4.29 4.72 4.23 4.80
+sim 28: largest z = 5.11; per section 4.27 4.59 4.96 4.40 4.69 5.11 4.55 4.53
+sim 29: largest z = 5.55; per section 4.35 5.55 4.63 4.53 5.04 4.47 4.29 4.40

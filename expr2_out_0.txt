@@ -1,0 +1,1 @@
+control (2,000 runes, 29 unrelated alphabets, right offset): z = 47.6; the whole text has 6.5 times as many runes

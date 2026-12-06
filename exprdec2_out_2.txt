@@ -1,0 +1,2 @@
+  2208 streams, best -195.9 pi(n) + x(x+1)/2(p_n)  off=77 c-1 s-1 shift=2 slip=1: OEECSFXBTWISCOCLEARUNARDNAEGITFAB|EEOMPDYYPTHEMPRISEIUTC  [300s]
+  4368 streams, best -192.6 2x+1(p_n) + phi(semiprime_n)  off=221 c-1 s-1 shift=7 slip=2: OEIANGNTTEFFSTRTWOWOCRACEGSALOIDE|AECCUAWELAEBUS  [601s]

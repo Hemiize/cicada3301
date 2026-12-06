@@ -1,0 +1,8 @@
+46 streams, first 120 runes of every section, runes and differences  [118s]
+control (English, 8 % nulls, 3 % key skips, key from offset 777): -313.1, ends at key index 895
+   OPERATIONSWILLAUTOMATICALLY[NG][L]CABLOWSUITAMUTABLESETISAFINITEITERABU_ECO[B]NTAINERTHIS_ELASSPROUIDESCONCRETEGENERICIMPLEMENTATI
+control without interrupters: -299.1
+noise (random key, 20,400 offsets): -401.8, -404.6, -406.2, -406.9
+  1/3301 b29 done, best so far -409.0  [216s]
+  2^n mod p_n done, best so far -400.5  [405s]
+  Bell numbers done, best so far -400.5  [431s]

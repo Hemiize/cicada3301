@@ -1,0 +1,3 @@
+86 doubles; whole text 12956 runes
+control (doubles only where key mod 29 is in a set of 6, offset 777): chi2 = 344 at offset 777, z = 14.8; typical other offset 27
+1731 sequences  [8s]

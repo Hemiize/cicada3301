@@ -1,0 +1,1 @@
+control (729 runes, 13-rune keyword plus phi(p_n) from offset 77): z = 11.8 at offset 77

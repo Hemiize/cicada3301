@@ -1,0 +1,16 @@
+control (phi(p_n) + sigma(n) from offset 123, negated, shift 5, one skipped key element): -183.1  off=123 c-1 s-1 shift=5 slip=1: TFIELDFLAGTHATSHOULDBEPASSEDINTH|WEAYAELIUUBEOMENTTOTHEBUILTINFUNCT
+  pair 2/5151: 0 streams, best -1000000000.0  [0s]
+  pair 1202/5151: 1152 streams, best -196.6  [127s]
+  pair 2402/5151: 2304 streams, best -196.6  [253s]
+  pair 3602/5151: 3504 streams, best -192.9  [386s]
+  pair 4802/5151: 4656 streams, best -192.9  [544s]
+
+5025 streams. Best per section (English about -151 +- 12, a hit about -170 or better):
+  sec  7:  -197.0  tau(composite_n) + digsum(semiprime_n)  off=286 c-1 s+1 shift=10 slip=2: EOEAEORGSTIDEBAILXTROPOFTLEIUIPPO|EOMEWHANGTADJPEAPEMBJIADHUESHTSRCO
+  sec  8:  -197.6  digsum(p_n) + digrev(squarefree_n)  off=296 c-1 s+1 shift=17 slip=1: LUOONYSBLAUENDDEEATIDUTTCEAETYSU|AECYISENDFACWNREOANDSOEAEEONGIOHAECI
+  sec  9:  -194.7  pi(semiprime_n) + prime(squarefree_n)  off=63 c-1 s+1 shift=26 slip=2: EOAYTHOOEDEDANGPALTASDSFIDIGSCOWET|JSWIXRTMDIALDJUBTHDAWACONISNFPWE
+  sec 11:  -192.9  2x+1(p_n) - nextprime(semiprime_n)  off=289 c-1 s+1 shift=26 slip=0: CNUMUUBDTHEPWASYNICLSNATPTSEWII|DNDEREXCNUAGGGNCSEEAGEALPIUIMMA
+  sec 12:  -194.2  x-1(semiprime_n) * rad(squarefree_n)  off=31 c+1 s+1 shift=4 slip=0: EAIAMWITUEPOIONIYARMMPIAXHORDCNCE|STETLDAFMUJCHALTEGETOPPYYTOTTN
+  sec 13:  -201.3  phi(composite_n) + rad(semiprime_n)  off=119 c-1 s-1 shift=4 slip=0: EDTICMATCYTHLSFBEHTEDOWITHCLSCTA|THDPYPJXPPDEHORCNGRCRMATHNDTEMETR
+  sec 14:  -199.9  sigma(n) * Omega(squarefree_n)  off=169 c-1 s+1 shift=12 slip=2: AEHETHAYRTTWIULXIAACJANERMNLIDMA|BLXTESITMEEWTHRUIDCTIGUNCWHDLUD
+  sec 15:  -198.9  Omega(n) * digsum(semiprime_n)  off=215 c+1 s+1 shift=22 slip=0: UOSIENTHEYTECJAEJARASNOXDEOLOCMSO|CHOLEHISNICAPRSYTHTHMEDYSRAITLEC

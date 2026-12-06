@@ -1,0 +1,26 @@
+102 one-level and 1633 two-level sequences  [0s]
+control (729 runes, 29 unrelated alphabets, phi(p_n) from offset 77): [(15.4696988288384, 'control', 'V1', 77), (3.2998797634650034, 'control', 'V3', 211)]
+  pair 1/5151: 3 streams, best z 5.06 ('n - sigma(n)', 'sec 7', 'V3', 298)  [67s]
+  pair 801/5151: 602 streams, best z 5.77 ('n + digsum(squarefree_n)', 'sec 9', 'V3', 200)  [169s]
+  pair 1601/5151: 1200 streams, best z 5.77 ('n + digsum(squarefree_n)', 'sec 9', 'V3', 200)  [257s]
+  pair 2401/5151: 1787 streams, best z 5.77 ('n + digsum(squarefree_n)', 'sec 9', 'V3', 200)  [343s]
+  pair 3201/5151: 2386 streams, best z 7.16 ('2x+1(p_n) * x-1(semiprime_n)', 'sec 7', 'V3', 291)  [452s]
+  pair 4001/5151: 2985 streams, best z 7.16 ('2x+1(p_n) * x-1(semiprime_n)', 'sec 7', 'V3', 291)  [639s]
+  pair 4801/5151: 3584 streams, best z 7.16 ('2x+1(p_n) * x-1(semiprime_n)', 'sec 7', 'V3', 291)  [818s]
+
+3844 streams tested. Largest z (noise maximum about 5.5; a hit is 12 or more on a section, far more on the whole text):
+  z =  7.16  2x+1(p_n) * x-1(semiprime_n)  window sec 7  V3  offset 291
+  z =  6.05  2x+1(p_n) - x(x+1)/2(semiprime_n)  window sec 9  V1  offset 270
+  z =  6.03  prime(p_n) + pi(composite_n)  window sec 15  V1  offset 97
+  z =  5.85  nextprime(semiprime_n) - digsum(semiprime_n)  window sec 12  V3  offset 35
+  z =  5.77  n + digsum(squarefree_n)  window sec 9  V3  offset 200
+  z =  5.54  x(x+1)/2(n) * gpf(squarefree_n)  window sec 12  V3  offset 274
+  z =  5.52  digrev(n) * x+1(composite_n)  window sec 11  V3  offset 150
+  z =  5.43  Omega(squarefree_n) + digsum(squarefree_n)  window sec 8  V3  offset 101
+  z =  5.41  x^2(n) * digsum(semiprime_n)  window sec 12  V1  offset 124
+  z =  5.36  gpf(n) - sopfr(n)  window sec 15  V3  offset 273
+  z =  5.34  x(x+1)/2(n) * x^2(squarefree_n)  window sec 12  V3  offset 100
+  z =  5.34  x div 2(n) * x div 2(squarefree_n)  window sec 7  V3  offset 291
+  z =  5.33  sigma(n) + x+1(p_n)  window sec 9  V1  offset 251
+  z =  5.27  nextprime(composite_n) - Omega(squarefree_n)  window sec 8  V3  offset 69
+  z =  5.24  prime(composite_n) - nextprime(composite_n)  window sec 12  V1  offset 281

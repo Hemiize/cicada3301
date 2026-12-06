@@ -1,0 +1,2 @@
+control (729 runes, 13-rune keyword plus phi(p_n) from offset 77): z = 11.8 at offset 77
+  pair 1/5151: 3 streams, best z 5.34 ('n - sigma(n)', 'sec 11', 'dc+s', 298)  [115s]

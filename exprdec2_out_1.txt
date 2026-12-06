@@ -1,0 +1,2 @@
+  2208 streams, best -194.4 phi(sigma(composite_n))  off=130 c-1 s+1 shift=13 slip=2: EACHONISHSALDACGDSAFCOFEOEODEBYLY|NTNNAIULENTABDWUBY  [303s]
+  4368 streams, best -194.4 phi(sigma(composite_n))  off=130 c-1 s+1 shift=13 slip=2: EACHONISHSALDACGDSAFCOFEOEODEBYLY|NTNNAIULENTABDWUBY  [605s]

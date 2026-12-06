@@ -1,0 +1,2 @@
+  2208 streams, best -196.9 digrev(n) - Omega(squarefree_n)  off=187 c+1 s+1 shift=7 slip=1: HURWLTEASEDRSCAEHFCFOWDIAWATITCO|IANINCHOICPI  [304s]
+  4368 streams, best -192.6 gpf(composite_n) * sigma(squarefree_n)  off=33 c-1 s+1 shift=21 slip=2: AHAEMAICANTHNOEEOAEPOBMETUTONRINGDI|EA  [608s]
