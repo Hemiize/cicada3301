@@ -1,3 +1,22 @@
 31 streams, 8 orders, offsets 0-3000
 control (English in section 8 layout, primes from offset 500 along lines right-to-left): (122.7825584110172, 500, 'c-s') | in published order: (4.773339945187013, 2631, 'c-s')
 section backwards: best (7.222531420309602, 'phi(p_n - 1)', 14, 383, 'c-s')  [35s]
+lines right-to-left: best (7.34451090408999, 'p_(2n)', 14, 2630, 'c-s')  [72s]
+words right-to-left: best (8.447083655096462, 'p_n^2', 15, 2831, 'c+s')  [108s]
+boustrophedon: best (6.86184482101697, 'p_n - n', 12, 1078, 'c-s')  [144s]
+lines in reverse sequence: best (6.562117995952821, 'rad(n)', 7, 1178, 'c-s')  [180s]
+pages in reverse sequence: best (7.280910685747083, 'phi(p_n + 1)', 11, 501, 'c-s')  [215s]
+words in reverse sequence: best (6.740035922890155, 'phi(n)', 13, 36, 'c+s')  [252s]
+columns (line position first): best (7.413245281166136, 'partitions p(n)', 7, 2505, 'c-s')  [289s]
+largest overall:
+  z = 8.45  words right-to-left  p_n^2  sec 15  offset 2831  c+s
+  z = 7.41  columns (line position first)  partitions p(n)  sec 7  offset 2505  c-s
+  z = 7.34  lines right-to-left  p_(2n)  sec 14  offset 2630  c-s
+  z = 7.28  pages in reverse sequence  phi(p_n + 1)  sec 11  offset 501  c-s
+  z = 7.22  section backwards  phi(p_n - 1)  sec 14  offset 383  c-s
+  z = 7.17  section backwards  phi(n)  sec 9  offset 1549  c+s
+  z = 7.00  section backwards  rad(n)  sec 13  offset 2486  c-s
+  z = 6.96  words right-to-left  2^n mod p_n  sec 12  offset 1597  c+s
+  z = 6.86  boustrophedon  p_n - n  sec 12  offset 1078  c-s
+  z = 6.86  section backwards  cumsum gaps^2  sec 15  offset 2639  c-s
+noise (random runes, section sizes, 50 streams): 6.77

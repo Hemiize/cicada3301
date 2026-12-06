@@ -18,3 +18,7 @@ noise (random key): -397.7, -402.3, -404.2
   12 streams (ln2 b29), best so far -392.2  [2089s]
   13 streams (lucky numbers), best so far -392.2  [2244s]
   14 streams (n! mod p_n), best so far -392.2  [2250s]
+  15 streams (n*phi(n)), best so far -392.2  [2427s]
+  16 streams (n-th prime of form 29k+r order), best so far -392.2  [2600s]
+  17 streams (p_(2n)), best so far -392.2  [2729s]
+  18 streams (p_(n+1)^2 - p_n^2), best so far -392.2  [2876s]
