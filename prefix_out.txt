@@ -1,0 +1,48 @@
+sec  7 page 2: prefix 25 runes in words, best hit  5 (20%)  sqrt2 digits off=319 sign=-1 atb=0 -> THINC STTHUUXSAE BTOETPLRJ CEAIA L
+sec  7 page 3: prefix 40 runes in words, best hit  5 (12%)  primes off=195 sign=+1 atb=1 -> ING OE MB OEFIAWOEOEO WHY JTNEOWO IAGAEYMOEP OETH RWNGMD WEOEG
+sec  8 page 1: prefix 27 runes in words, best hit  5 (19%)  pi digits off=182 sign=+1 atb=0 -> AS EIDXGACTLDJ TRU TOEII UJOXPNGE
+sec  8 page 2: prefix 10 runes in words, best hit  2 (20%)  primes off=1 sign=+1 atb=0 -> DO RAIAIAYPCEO
+sec  8 page 4: prefix 36 runes in words, best hit  6 (17%)  kw CABAL off=3 sign=-1 atb=1 -> MOWAEBNG DGC SAY AND SNT GL YIAAEEIAPGEAEF GXYFBJ
+sec  8 page 5: prefix 23 runes in words, best hit  6 (26%)  phi digits off=255 sign=+1 atb=0 -> EOAE DIE MXHIJC LGP TAEOTX W MEN
+sec  9 page 1: prefix 33 runes in words, best hit  5 (15%)  primes off=311 sign=-1 atb=0 -> RBML FOAENMEAEOOE UTHU AS IAN EAEAEUTEAOUC MRIAEO
+sec  9 page 2: prefix 23 runes in words, best hit  5 (22%)  pi digits off=173 sign=-1 atb=0 -> AGAGG TXSUN LAW JESIXB G C AM
+sec  9 page 3: prefix 40 runes in words, best hit  5 (12%)  primes-1 (totient) off=163 sign=+1 atb=0 -> E RY BYHIANG JBSX OENGSINYTH EA T DEATH FRLTHXUX W CHF LBH UP
+sec  9 page 4: prefix 13 runes in words, best hit  5 (38%)  primes+1 off=394 sign=-1 atb=1 -> SAEFG SA AND OPIS
+sec  9 page 5: prefix 35 runes in words, best hit  5 (14%)  primes off=0 sign=-1 atb=0 -> OW EAIAAE SAY HCGOE SOER JJI NGFT XUEAXC LXAEAOEPTHOER
+sec 11 page 0: prefix  6 runes in words, best hit  4 (67%)  e digits off=392 sign=-1 atb=1 -> HERE DY
+sec 11 page 1: prefix 40 runes in words, best hit  6 (15%)  prime gaps off=106 sign=-1 atb=1 -> REATHYGNGIAIAMEOMDG DOEMDJPE EA Y TEOMPF FMWNOE XOE OFF ITY
+sec 11 page 2: prefix 39 runes in words, best hit  7 (18%)  primes+1 off=26 sign=+1 atb=1 -> AEE NO NOR AENEB NO DAEEMEOTHNR EAEA GHYYOE RREAD EOI WHEA NOE
+sec 11 page 3: prefix 38 runes in words, best hit  8 (21%)  phi digits off=275 sign=-1 atb=1 -> FEANHOEEA MEN TNGRX LNG XEAT THRE P EABDRXM IT YIA OLLAEJY
+sec 11 page 5: prefix 32 runes in words, best hit  6 (19%)  e digits off=114 sign=-1 atb=1 -> EO BOETH PTS WPA JCDFSDIAEA IAUWC SMUC GO UP ING
+sec 11 page 6: prefix 37 runes in words, best hit  6 (16%)  pi digits off=223 sign=+1 atb=0 -> NOR FNX CPS TUEORPCGH AEA LAEM P NIHEBFOEEWEE THNG
+sec 11 page 7: prefix 12 runes in words, best hit  4 (33%)  primes off=71 sign=+1 atb=0 -> ON GH BE AEIACTHBW
+sec 12 page 1: prefix 37 runes in words, best hit  5 (14%)  primes off=89 sign=-1 atb=0 -> THNG NGIAHHPM JTL TICNGG THEATHG NGNSL THEN THEAA XCJLIPNG
+sec 12 page 3: prefix 39 runes in words, best hit  5 (13%)  primes-1 (totient) off=266 sign=+1 atb=0 -> CE B EAXJYS OEYOEEOG FNGXJOEL DOES MN GN EAIANG YNGXUO HYJEAP
+sec 12 page 4: prefix 35 runes in words, best hit  6 (17%)  primes off=385 sign=-1 atb=1 -> G OEIXG AEGXRSBH TFNGY BBIAAE L DOWN DO EAOEFTEYCEO
+sec 13 page 1: prefix 26 runes in words, best hit  4 (15%)  primes off=215 sign=+1 atb=0 -> GGA AAENGTHPIYYAEATNG DAYS P TTSEJT
+sec 13 page 2: prefix 40 runes in words, best hit  5 (12%)  primes-1 (totient) off=291 sign=+1 atb=1 -> WNG RSTAENG JGIAAIAOEB WPBEOEA SXGAE HAS BWIATHPN O OLAESEA IF
+sec 13 page 3: prefix 38 runes in words, best hit  9 (24%)  primes+1 off=97 sign=-1 atb=0 -> THNGS RNWYC OP NGTHTHB GOES THRE WC NGYPNGIA RWU BTL BEOPE
+sec 13 page 4: prefix 35 runes in words, best hit  4 (11%)  primes off=85 sign=+1 atb=0 -> THNGS E BJJII EAPNGIA DAMPB B STHNG OEGYCTHS NUEOOG
+sec 13 page 5: prefix 10 runes in words, best hit  2 (20%)  primes off=3 sign=-1 atb=1 -> MEOIAMOELUO CE
+sec 13 page 6: prefix 25 runes in words, best hit  3 (12%)  primes off=202 sign=-1 atb=1 -> E ALL FLTHSTH AENEWATSTHFFD EMLEOEA
+sec 14 page 1: prefix 40 runes in words, best hit  7 (18%)  e digits off=386 sign=-1 atb=1 -> FC IP NO LFCB FEX THRE IEPWWM JTNGAIA ROEOW IS EATNGGPFS
+sec 14 page 2: prefix 34 runes in words, best hit  7 (21%)  primes off=371 sign=-1 atb=1 -> TSAEA THNGI AMEAAEMFEODANG GETH AP A OW TH RED IANGEOP
+sec 14 page 3: prefix 17 runes in words, best hit  6 (35%)  primes off=127 sign=-1 atb=1 -> HB MWED MAN GX DOES IXF
+sec 14 page 4: prefix 39 runes in words, best hit  6 (15%)  pi digits off=114 sign=+1 atb=0 -> JFEL SCNGI UMNGJMO THEM AS MBGIABOEDNG HJXEO EUCYGEOP
+sec 14 page 5: prefix  6 runes in words, best hit  0 (0%)  
+sec 14 page 6: prefix 38 runes in words, best hit  6 (16%)  prime gaps off=242 sign=-1 atb=0 -> NO AE UJTHRO IOEM PAETLE AIAUAL W PPI SEEN LONGSRFEAU
+sec 15 page 2: prefix 24 runes in words, best hit  6 (25%)  primes off=87 sign=-1 atb=0 -> GPAE EOJAEAELC UAIR WORTH XIAX LT TH
+sec 15 page 3: prefix  8 runes in words, best hit  4 (50%)  sqrt2 digits off=179 sign=+1 atb=0 -> O DEATH SJC
+sec 15 page 4: prefix 23 runes in words, best hit  4 (17%)  primes-1 (totient) off=177 sign=+1 atb=0 -> AF CTHRB FIND AEIASJSAESA NTHLCY
+sec 15 page 5: prefix 28 runes in words, best hit  5 (18%)  primes off=156 sign=+1 atb=1 -> LEA THING OEFLOEOESTH EOJXHPOEAEEOPRIA YYAE NO
+sec 15 page 6: prefix 10 runes in words, best hit  5 (50%)  e digits off=249 sign=+1 atb=0 -> P THEAA DEC TO T
+sec 15 page 7: prefix  7 runes in words, best hit  0 (0%)  
+sec 15 page 8: prefix 11 runes in words, best hit  3 (27%)  primes off=74 sign=+1 atb=1 -> THAN THAJINUTL
+sec 15 page 9: prefix 16 runes in words, best hit  7 (44%)  primes-1 (totient) off=31 sign=-1 atb=0 -> DXBEA GA RYO DID THING
+sec 15 page 14: prefix 39 runes in words, best hit  3 (8%)  primes off=7 sign=-1 atb=1 -> YNFUD SAY MBAIEOLIA YOT TTU EO NEAN BAEGXIOECE OEMNGLJJ
+sec 15 page 15: prefix 40 runes in words, best hit  7 (18%)  phi digits off=158 sign=-1 atb=1 -> U GRYNGYGEOR NGFGRETAEW OR TH UDOEEJE EOB THEOTHPT WITH UAE IS
+sec 15 page 16: prefix 15 runes in words, best hit  4 (27%)  primes off=135 sign=-1 atb=0 -> G GSAEI TH OR IAXDWPO
+sec 16 page 1: prefix 34 runes in words, best hit 29 (85%)  primes-1 (totient) off=0 sign=-1 atb=0 -> AN END WITHIN THE DEEP WEB TH ERE EXISTS A PAGE
+sec  1 page 2: prefix 33 runes in words, best hit 25 (76%)  kw DIUINITY off=4 sign=-1 atb=0 -> IT IS THROUGH THIS PILGRIM AGE THAT WE SHAPE
+sec  5 page 1: prefix 10 runes in words, best hit  8 (80%)  kw FIRFUMFERENFE off=0 sign=-1 atb=0 -> A COAN DURNG A
+sec  5 page 2: prefix 40 runes in words, best hit 37 (92%)  kw FIRFUMFERENFE off=3 sign=-1 atb=0 -> PED THE STUDENT AND SAID THE UOICE THAT JUST SAID YOU
