@@ -1,0 +1,43 @@
+{'emerson essays I': 310361, 'LP solved plaintext': 2977} runes of key text
+sec 16 page  1:  7/34 = 21%  LP solved plaintext off=2878 text+1 e digits+1: IN SEE TNGBPN IF SYPF TWJ AE IFW ASIXTP D CFEL
+sec  7 page  2:  3/25 = 12%  emerson essays I off=11837 text+1 none+1: JSSPL GMAGIANGEN THFICLEYG THAT A
+sec  7 page  3:  5/40 = 12%  emerson essays I off=193193 text+1 primes-1 (totient)+1: EH H TO SWWNGSUB DEC GGYALY DTHOOMLC IAGO GTTHEF SAPNG
+sec  8 page  1:  4/27 = 15%  LP solved plaintext off=1516 text+1 primes-1 (totient)+1: IAL BTOEGEOEOHSFRE XYA LUCC ESFCHHW
+sec  8 page  2:  2/10 = 20%  emerson essays I off=268007 text+1 none+1: BE INMALOTHA
+sec  8 page  4:  5/36 = 14%  emerson essays I off=156448 text-1 primes-1 (totient)+1: EAMWJEE FBM UJI NGFS ING HE TEDAMBHSOU RMSTWU
+sec  8 page  5:  8/23 = 35%  emerson essays I off=275562 text-1 pi digits-1: IN MEN EAHIAWUE GOD EWEDB M ORS
+sec  9 page  1:  5/33 = 15%  emerson essays I off=179814 text-1 none+1: BMEH ASASDURR THRE BE PWU MSEATTSHNI FCAEH
+sec  9 page  2:  5/23 = 22%  emerson essays I off=191134 text-1 primes+1: AWARE DOINGD HAS FRSENT Y U AN
+sec  9 page  3:  5/40 = 12%  emerson essays I off=239535 text+1 pi digits+1: IA TO DGTHID IAEATN SLETHTHUR T W YFEO THSMWLEC O WHO PLT ETH
+sec  9 page  4:  5/13 = 38%  emerson essays I off=122214 text-1 none+1: WODD THE AND LGED
+sec  9 page  5:  8/35 = 23%  LP solved plaintext off=1391 text+1 none+1: UP TTHP THING SAOEJ NOR SSG OEES NDFFS EAESCYLLMC
+sec 11 page  1:  5/40 = 12%  emerson essays I off=180614 text-1 e digits-1: WMFDRTRWLJENO RUAEJNGSEO Y R BPEATW YEANDC IN CAN THIX
+sec 11 page  2:  7/39 = 18%  LP solved plaintext off=1150 text-1 primes+1: HD DO NOW TREOY MR DNGUCWMPR HE REAEAJOE FAAN UL FDN OH
+sec 11 page  3:  8/38 = 21%  emerson essays I off=70371 text-1 phi(n)+1: OEIMAECH HER MOTW IIA END TST Y LLEAEND STH SA PYGDWP
+sec 11 page  5:  7/32 = 22%  emerson essays I off=196956 text+1 none+1: EO LAEA YDA AND DRTIFINN EOJYD WOEAEJ EN DO ME
+sec 11 page  6:  6/37 = 16%  emerson essays I off=157984 text-1 pi digits+1: GDE ARF THIS NEXMTFIO WW TWO I RTHDNGHILGWLL RIAB
+sec 11 page  7:  6/12 = 50%  emerson essays I off=245790 text-1 primes-1 (totient)-1: BY ON AM AUPLOL
+sec 12 page  1:  6/37 = 16%  emerson essays I off=166470 text+1 pi b29-1: THE SMPROT RIC FEMMC DOING GEAXP CTI TMA TTHCCICT
+sec 12 page  3:  6/39 = 15%  emerson essays I off=142334 text+1 e digits-1: WS E CNEFI THYOND EOIAWEOEA DEC IA UR WHY TATGD BOELGE
+sec 12 page  4:  6/35 = 17%  LP solved plaintext off=672 text+1 primes-1 (totient)+1: B SEENG DDAEEOALU HSAL TDEAJ P DRSS IS DTHIADIXET
+sec 13 page  1:  3/26 = 12%  emerson essays I off=158783 text+1 none+1: SAC ELDUENSNDARB LPTI W MTHUARL
+sec 13 page  2:  5/40 = 12%  emerson essays I off=275780 text+1 phi(n)+1: NA DMMMY EOOEOETHIGI PFPOAE PISE DONG XPESSO G GRIFI THE
+sec 13 page  3:  6/38 = 16%  emerson essays I off=34258 text+1 pi b29-1: LDH EFLING EOJ CAEEOEO ETHAE HER MT ENDDWH EBP WAS HDTHI
+sec 13 page  4:  4/35 = 11%  emerson essays I off=69477 text-1 pi b29+1: LSHC C HUTAF FOUR RSIANL X TUAE RAFOLTOE LEGNR
+sec 13 page  5:  2/10 = 20%  emerson essays I off=20229 text+1 none+1: WURUMLND CE
+sec 13 page  6:  3/25 = 12%  emerson essays I off=180674 text+1 none+1: C SEE LGRETH LAMLSUADODR RWPOU
+sec 14 page  1:  7/40 = 18%  emerson essays I off=121474 text+1 primes-1: OF XC HEA SDAF ANG MEN NATHAID NINGRN HINN UP OGEEWYR
+sec 14 page  2:  7/34 = 21%  emerson essays I off=265638 text+1 pi b29-1: NGGROE PIS SINGRELYIXT OUR EP O IN IS THJAE EOLAEAE
+sec 14 page  3:  8/17 = 47%  emerson essays I off=282982 text-1 primes-1 (totient)-1: RM PTHIS HAS OF THAT THSD
+sec 14 page  4:  6/39 = 15%  emerson essays I off=258147 text-1 pi b29-1: EATIAJ DFUN LMEATD JLYJ AR PARUEOEOND EACH TRNXPEG
+sec 14 page  6:  5/38 = 13%  emerson essays I off=297933 text+1 primes+1: IAN I NGEYIN CRI SHLNTHN WEOOWD I CAN DLFD GRBAEIABJM
+sec 15 page  2:  7/24 = 29%  emerson essays I off=127027 text+1 primes-1 (totient)-1: AEOR UTWOFC TCHAE OEMTHI THAN AS THNG
+sec 15 page  3:  7/8 = 88%  emerson essays I off=182637 text+1 n+1: H ATTA RED
+sec 15 page  4:  4/23 = 17%  emerson essays I off=26135 text+1 primes+1: AEO FOUR ORJF OEGTISYCI EYDCI
+sec 15 page  5:  5/28 = 18%  emerson essays I off=213538 text+1 phi(n)+1: NI SGIA LNTTHSPD EDHFEOLALSA OUR OR
+sec 15 page  6:  5/10 = 50%  emerson essays I off=67360 text-1 none+1: D EFAE HER THE F
+sec 15 page  8:  3/11 = 27%  emerson essays I off=171527 text-1 none+1: ONE DDILLUEU
+sec 15 page  9:  7/16 = 44%  emerson essays I off=163460 text-1 pi digits-1: MADE YE OMI MAN DCENG
+sec 15 page 14:  6/39 = 15%  emerson essays I off=247970 text+1 e digits+1: UAMWC OESU IPOESPWI BENG RED S ICE LTWELFXAE THANUUG
+sec 15 page 15:  6/40 = 15%  emerson essays I off=197551 text-1 pi digits-1: C OEXCWUMLI MMTITHRTY OEOE X XHEALDE ME ESXCN EONGW OR GO
+sec 15 page 16:  6/15 = 40%  emerson essays I off=71317 text-1 pi digits+1: Y COME AN EU MSTEPY
