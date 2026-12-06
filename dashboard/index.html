@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liber Primus · progress</title>
+<style>
+:root{
+  --ink:#0f0e0c; --panel:#171512; --panel2:#1d1a16; --line:#2b2721; --line2:#3a342b;
+  --text:#ebe4d5; --muted:#a1977f; --faint:#6f6757;
+  --red:#d4563b; --red-soft:rgba(212,86,59,.14); --gold:#c9a65a; --gold-soft:rgba(201,166,90,.12);
+  --ok:#86b577; --bar:#5d564a;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --mono:"Cascadia Mono","Cascadia Code",Consolas,"SF Mono",Menlo,monospace;
+  --rune:"Segoe UI Historic","Noto Sans Runic","Segoe UI Symbol",serif;
+  --r:12px; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{background:var(--ink);overflow-x:hidden}
+body{margin:0;color:var(--text);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased;
+  background:radial-gradient(1200px 520px at 50% -180px,#221d15 0%,rgba(15,14,12,0) 70%),var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:36px 28px 72px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;letter-spacing:.005em}
+.over{font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.muted{color:var(--muted)} .num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* header */
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+header h1{font-size:44px;line-height:1.05;margin-top:10px}
+header h1 span{color:var(--muted)}
+.live{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid var(--line2);border-radius:999px;font-size:13px;color:var(--muted);background:var(--panel)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(134,181,119,.6);animation:pulse 2.4s var(--ease) infinite}
+.live.off .dot{background:var(--red);animation:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(134,181,119,.55)}70%{box-shadow:0 0 0 9px rgba(134,181,119,0)}100%{box-shadow:0 0 0 0 rgba(134,181,119,0)}}
+
+/* hero */
+.hero{margin-top:28px;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,var(--panel2),var(--panel));overflow:hidden;position:relative}
+.ribbon{position:relative;overflow:hidden;padding:26px 0 8px;mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.track{display:flex;gap:34px;width:max-content;animation:drift 150s linear infinite}
+.ribbon:hover .track{animation-play-state:paused}
+@keyframes drift{to{transform:translateX(-50%)}}
+.word{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.word .c{font-family:var(--rune);font-size:30px;line-height:1;letter-spacing:.14em;color:var(--red)}
+.word .p{font-family:var(--mono);font-size:12px;letter-spacing:.62em;color:var(--faint);padding-left:2px}
+.hero-foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;padding:14px 24px 18px;border-top:1px solid var(--line);margin-top:14px}
+.status{display:flex;gap:12px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:5px 11px;border-radius:999px;font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.pill.unsolved{color:var(--gold);background:var(--gold-soft);border:1px solid rgba(201,166,90,.35)}
+.pill.solved{color:var(--ok);background:rgba(134,181,119,.12);border:1px solid rgba(134,181,119,.4)}
+.readbar{min-width:260px;flex:1;max-width:420px}
+.readbar .lbl{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:7px}
+.meter{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.meter i{display:block;height:100%;width:0;border-radius:3px;background:var(--gold);transition:width .8s var(--ease)}
+
+/* kpis */
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:14px}
+.kpi{padding:18px 20px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+.kpi .v{font:500 30px/1.1 var(--serif);font-variant-numeric:tabular-nums}
+.kpi .k{font-size:12px;color:var(--muted);margin-top:6px}
+
+/* layout */
+section{margin-top:44px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px}
+.sh h2{font-size:26px}
+.sh p{margin:0;font-size:13px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px}
+.card{border:1px solid var(--line);border-radius:var(--r);background:var(--panel);padding:22px;min-width:0}
+.card h3{font-size:19px;margin-bottom:6px}
+
+/* now */
+.nowtext{font:400 21px/1.4 var(--serif);margin:6px 0 4px;transition:opacity .35s}
+.since{font-size:12px;color:var(--muted)}
+.sub{font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin:22px 0 10px}
+.job,.file{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:11px 0;border-top:1px solid var(--line);align-items:baseline}
+.job:first-child,.file:first-child{border-top:0}
+.job .n,.file .n{font-family:var(--mono);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.job .a{color:var(--muted)} .job .t,.file .t{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+.file .l{grid-column:1/-1;font-family:var(--mono);font-size:11.5px;color:var(--faint);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.file .pb{grid-column:1/-1;height:4px;border-radius:2px;background:var(--line);overflow:hidden;margin-top:4px}
+.file .pb i{display:block;height:100%;border-radius:2px;background:var(--red);transition:width 1s var(--ease);position:relative}
+.file.active .pb i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);animation:sheen 1.8s linear infinite}
+@keyframes sheen{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.tag{font:600 10px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:3px 6px;border-radius:4px;margin-left:8px;vertical-align:1px}
+.tag.run{color:var(--red);background:var(--red-soft)} .tag.done{color:var(--muted);background:var(--line)}
+.empty{color:var(--faint);font-size:13px;padding:6px 0}
+
+/* feed */
+.feed{max-height:520px;overflow:auto;margin:0 -8px;padding:0 8px;scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
+.ev{display:grid;grid-template-columns:22px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line);animation:rise .5s var(--ease) both}
+.ev:first-child{border-top:0}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ev .g{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:600 12px/1 var(--mono);margin-top:1px}
+.ev.neg .g{color:var(--muted);background:var(--line)} .ev.clue .g{color:var(--ink);background:var(--gold)} .ev.info .g{color:var(--muted);border:1px solid var(--line2)}
+.ev .x{font-size:14px} .ev .w{font-size:11.5px;color:var(--faint);margin-top:2px}
+.ev .w b{font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-size:10px;margin-right:8px}
+
+/* clues */
+.clues{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.clue{grid-column:span 2;display:flex;flex-direction:column}
+.clue.wide{grid-column:span 3}
+.clue p{margin:6px 0 0;color:var(--muted);font-size:14px}
+.weight{display:flex;align-items:center;gap:8px;font:600 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.pips{display:flex;gap:3px} .pips i{width:14px;height:4px;border-radius:2px;background:var(--line2)} .pips i.on{background:var(--gold)}
+.chart{margin-top:16px} svg text{font-family:var(--sans);fill:var(--muted);font-size:11px}
+.big{margin-top:auto;padding-top:22px;display:flex;align-items:baseline;gap:14px}
+.big b{font:500 54px/1 var(--serif);color:var(--red);font-variant-numeric:tabular-nums}
+.big span{color:var(--muted);font-size:13.5px;max-width:230px;line-height:1.4}
+.cmp{margin-top:18px;display:grid;gap:10px}
+.cmp .row{display:grid;grid-template-columns:86px 1fr 44px;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
+.cmp .b{height:10px;border-radius:0 4px 4px 0;background:var(--bar);width:0;transition:width 1s var(--ease)} .cmp .b.hot{background:var(--red)}
+.cmp .n{font-family:var(--mono);color:var(--text);text-align:right}
+
+/* book */
+.book{display:flex;gap:3px;height:74px}
+.sec{position:relative;min-width:22px;border-radius:5px;display:flex;align-items:flex-end;padding:6px 7px;font:600 11px/1 var(--mono);cursor:default;transition:transform .25s var(--ease),filter .25s}
+.sec:hover{transform:translateY(-3px);filter:brightness(1.18)}
+.sec.s{background:rgba(134,181,119,.2);color:var(--ok);border:1px solid rgba(134,181,119,.35)}
+.sec.u{background:var(--red-soft);color:var(--red);border:1px solid rgba(212,86,59,.4)}
+.legend{display:flex;gap:22px;margin-top:12px;font-size:12px;color:var(--muted)} .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+
+/* rounds */
+.rounds{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 40px}
+.rd{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+.rd .i{font:500 22px/1 var(--serif);color:var(--faint);text-align:right;padding-top:2px}
+.rd.cur .i{color:var(--red)} .rd b{font-weight:600} .rd div span{display:block;color:var(--muted);font-size:13.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12.5px;color:var(--muted);padding:6px 12px 6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+.chip::before{content:"×";color:var(--faint);margin-right:7px;font-family:var(--mono)}
+.commit{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:13px}
+.commit:first-child{border-top:0} .commit code{font-family:var(--mono);color:var(--gold);font-size:12px} .commit .t{color:var(--faint);font-size:12px;white-space:nowrap}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+#tip{position:fixed;pointer-events:none;z-index:9;background:#26221c;border:1px solid var(--line2);border-radius:8px;padding:9px 12px;font-size:12.5px;line-height:1.45;max-width:270px;opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s;box-shadow:0 8px 28px rgba(0,0,0,.45)}
+#tip.on{opacity:1;transform:none} #tip b{display:block;font-weight:600;margin-bottom:2px}
+.enter{animation:rise .7s var(--ease) both}
+@media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.kpi:last-child{grid-column:span 2}.wrap{padding:24px 16px 56px}.hero-foot{padding:14px 16px 16px}.status{align-items:flex-start;flex-direction:column;gap:8px}.cols,.rounds{grid-template-columns:minmax(0,1fr)}.readbar{min-width:0;max-width:none;flex-basis:100%}.sh{flex-direction:column;gap:4px}.commit{grid-template-columns:60px minmax(0,1fr)}.commit .t{display:none}.book{gap:2px}.sec{min-width:0;padding:5px 0;justify-content:center;font-size:8.5px;overflow:hidden;letter-spacing:-.04em}.clue,.clue.wide{grid-column:span 6}header h1{font-size:34px}.book{height:60px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="enter">
+    <div>
+      <div class="over">Cicada 3301 · Liber Primus</div>
+      <h1>Sections 7–15 <span>· the unread pages</span></h1>
+    </div>
+    <div class="live" id="live"><span class="dot"></span><span id="livetxt">connecting…</span></div>
+  </header>
+
+  <div class="hero enter" style="animation-delay:.08s">
+    <div class="ribbon" aria-hidden="true"><div class="track" id="track"></div></div>
+    <div class="hero-foot">
+      <div class="status"><span class="pill unsolved" id="pill">Unsolved</span><span class="muted" id="statustext" style="font-size:13.5px"></span></div>
+      <div class="readbar">
+        <div class="lbl"><span>Runes read</span><span class="num" id="readnum">0 / 0</span></div>
+        <div class="meter"><i id="readbar"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="kpis enter" style="animation-delay:.14s">
+    <div class="kpi"><div class="v" id="k-rounds">–</div><div class="k">attack rounds</div></div>
+    <div class="kpi"><div class="v" id="k-excl">–</div><div class="k">cipher families ruled out</div></div>
+    <div class="kpi"><div class="v" id="k-scripts">–</div><div class="k">analysis scripts</div></div>
+    <div class="kpi"><div class="v" id="k-results">–</div><div class="k">result files</div></div>
+    <div class="kpi"><div class="v" id="k-clues">–</div><div class="k">clues that held up</div></div>
+  </div>
+
+  <section class="enter" style="animation-delay:.2s">
+    <div class="cols">
+      <div class="card">
+        <div class="over">Right now</div>
+        <div class="nowtext" id="now" aria-live="polite">–</div>
+        <div class="since" id="since"></div>
+        <div class="sub">Running jobs</div>
+        <div id="jobs"><div class="empty">No analysis job is running.</div></div>
+        <div class="sub">Newest results</div>
+        <div id="files"></div>
+      </div>
+      <div class="card">
+        <div class="over">Findings as they come in</div>
+        <div class="feed" id="feed" style="margin-top:10px"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sh"><h2>Clues that held up</h2><p>Everything else below was tested and ruled out.</p></div>
+    <div class="clues" id="clues"></div>
+  </section>
+
+  <section>
+    <div class="sh"><h2>The book</h2><p>Width follows the number of runes. Hover a section.</p></div>
+    <div class="card">
+      <div class="book" id="book"></div>
+      <div class="legend"><span><i style="background:rgba(134,181,119,.55)"></i>read, reproduced in code</span><span><i style="background:rgba(212,86,59,.6)"></i>unread</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sh"><h2>Attack rounds</h2><p id="roundsub"></p></div>
+    <div class="card"><div class="rounds" id="rounds"></div></div>
+  </section>
+
+  <section>
+    <div class="cols">
+      <div>
+        <div class="sh"><h2>Ruled out</h2></div>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div>
+        <div class="sh"><h2>Latest commits</h2></div>
+        <div class="card" id="commits" style="padding:12px 22px"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer><span>Local page · refreshes every 4 seconds · data from <span class="num">progress.json</span>, the running jobs and the result files.</span><span id="foot"></span></footer>
+</div>
+<div id="tip"></div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = n => Number(n).toLocaleString("en-US");
+let state = null, lastOk = 0, skew = 0, seenEvents = new Set(), first = true, sig = {};
+const changed = (k, v) => { const s = JSON.stringify(v); if (sig[k] === s) return false; sig[k] = s; return true; };
+
+function ago(t){ const s = Math.max(0, Date.now()/1000 - skew - t);
+  if (s < 50) return Math.round(s) + " s ago"; if (s < 3000) return Math.round(s/60) + " min ago";
+  if (s < 86400) return (s/3600).toFixed(1) + " h ago"; return Math.round(s/86400) + " d ago"; }
+function dur(s){ s = Math.max(0, Math.round(s)); const h = Math.floor(s/3600), m = Math.floor(s%3600/60), x = s%60;
+  return (h ? h + ":" + String(m).padStart(2,"0") : m) + ":" + String(x).padStart(2,"0"); }
+function clock(t){ return new Date(t*1000).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"}); }
+function count(el, to){ const from = Number(el.dataset.v || 0); if (from === to && el.textContent !== "–") return; el.dataset.v = to;
+  const t0 = performance.now(), d = 700; (function step(t){ const p = Math.min(1,(t-t0)/d), e = 1-Math.pow(1-p,3);
+    el.textContent = fmt(Math.round(from + (to-from)*e)); if (p < 1) requestAnimationFrame(step); })(t0); }
+
+const tip = $("tip");
+function bindTip(el, html){ el.addEventListener("mousemove", e => { tip.innerHTML = html; tip.classList.add("on");
+    const w = tip.offsetWidth, x = Math.min(window.innerWidth - w - 12, e.clientX + 14); tip.style.left = x + "px"; tip.style.top = (e.clientY + 16) + "px"; });
+  el.addEventListener("mouseleave", () => tip.classList.remove("on")); }
+
+function echoChart(d, chance){
+  const W = 520, H = 190, L = 34, B = 26, T = 14, max = 7, bw = (W - L - 8) / d.length;
+  const y = v => T + (H - T - B) * (1 - v / max);
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Share of equal runes inside one word by distance">`;
+  for (const g of [0, 2, 4, 6]) s += `<line x1="${L}" x2="${W}" y1="${y(g)}" y2="${y(g)}" stroke="#2b2721"/><text x="${L-8}" y="${y(g)+4}" text-anchor="end">${g} %</text>`;
+  d.forEach((p, i) => { const x = L + i*bw + bw*0.2, w = bw*0.6, h = y(0) - y(p.rate), hot = p.d === 5;
+    s += `<path class="bar" data-i="${i}" d="M${x},${y(0)} v${-(h-4)} q0,-4 4,-4 h${w-8} q4,0 4,4 v${h-4} z" fill="${hot ? "#d4563b" : "#5d564a"}"/>`;
+    s += `<text x="${x+w/2}" y="${H-8}" text-anchor="middle">${p.d}</text>`;
+    if (hot) s += `<text x="${x+w/2}" y="${y(p.rate)-7}" text-anchor="middle" style="fill:#ebe4d5;font-weight:600">${p.rate.toFixed(2)} %</text>`; });
+  s += `<line x1="${L}" x2="${W}" y1="${y(chance)}" y2="${y(chance)}" stroke="#c9a65a" stroke-dasharray="4 4"/><text x="${W}" y="${y(chance)-6}" text-anchor="end" style="fill:#c9a65a">chance ${chance} %</text>`;
+  return s + `</svg><div class="muted" style="font-size:12px;margin-top:2px">Distance between the two runes, inside one word</div>`;
+}
+
+function render(st){
+  const lv = st.live || {}; skew = lv.server_time ? Date.now()/1000 - lv.server_time : 0;
+  // hero
+  if (changed("sample", st.sample)) { const one = st.sample.map(w => `<div class="word"><span class="c">${esc(w)}</span><span class="p">${"·".repeat([...w].length)}</span></div>`).join("");
+    $("track").innerHTML = one + one; }
+  $("statustext").textContent = st.status_text || "";
+  const pill = $("pill"); pill.className = "pill " + (st.status === "solved" ? "solved" : "unsolved"); pill.textContent = st.status === "solved" ? "Solved" : "Unsolved";
+  $("readnum").textContent = fmt(st.runes_read) + " / " + fmt(st.runes_total);
+  $("readbar").style.width = (100 * st.runes_read / Math.max(1, st.runes_total)) + "%";
+  // kpis
+  count($("k-rounds"), st.rounds.length); count($("k-excl"), st.excluded.length); count($("k-clues"), st.clues.length);
+  if (lv.counts) { count($("k-scripts"), lv.counts.scripts); count($("k-results"), lv.counts.results); }
+  // now
+  if (changed("now", st.now.text)) { const n = $("now"); n.style.opacity = 0; setTimeout(() => { n.textContent = st.now.text; n.style.opacity = 1; }, first ? 0 : 300); }
+  // jobs
+  const jobs = lv.jobs || [];
+  if (changed("jobs", jobs.map(j => j.pid))) $("jobs").innerHTML = jobs.length ? jobs.map(j =>
+    `<div class="job"><div class="n">${esc(j.script)} <span class="a">${esc(j.args)}</span></div><div class="t" data-start="${j.started || ""}"></div></div>`).join("")
+    : `<div class="empty">No analysis job is running.</div>`;
+  // files
+  const files = (lv.outputs || []).slice(0, 5);
+  if (changed("files", files)) $("files").innerHTML = files.length ? files.map(f => { const p = f.progress ? 100*f.progress[0]/f.progress[1] : null;
+    return `<div class="file ${f.active ? "active" : ""}"><div class="n">${esc(f.name)}<span class="tag ${f.active ? "run" : "done"}">${f.active ? "writing" : (f.done ? "finished" : "idle")}</span></div><div class="t" data-ago="${f.mtime}"></div>
+      <div class="l">${esc(f.last)}</div>${p !== null ? `<div class="pb"><i style="width:${p.toFixed(1)}%"></i></div>` : ""}</div>`; }).join("") : `<div class="empty">No result files in the last 12 hours.</div>`;
+  // feed
+  const evs = (st.events || []).slice().reverse();
+  if (changed("events", evs.length + ":" + (evs[0] ? evs[0].t : 0))) { const G = {neg:"−", clue:"+", info:"·"}, N = {neg:"ruled out", clue:"finding", info:"note"};
+    $("feed").innerHTML = evs.length ? evs.map(e => { const fresh = !first && !seenEvents.has(e.t); seenEvents.add(e.t);
+      return `<div class="ev ${esc(e.kind)}" ${fresh ? "" : 'style="animation:none"'}><div class="g">${G[e.kind] || "·"}</div><div><div class="x">${esc(e.text)}</div><div class="w"><b>${N[e.kind] || "note"}</b><span data-ago="${e.t}"></span> · ${clock(e.t)}</div></div></div>`; }).join("")
+      : `<div class="empty">Nothing logged yet.</div>`; }
+  // clues
+  if (changed("clues", [st.clues, st.charts])) { $("clues").innerHTML = st.clues.map((c, i) => { const wide = c.id === "echo" || c.id === "doubles";
+      let extra = ""; if (c.id === "echo") extra = `<div class="chart" id="echochart">${echoChart(st.charts.echo, st.charts.chance)}</div>`;
+      if (c.id === "doubles") { const d = st.charts.doubles; extra = `<div class="big"><b>−${Math.round(100 * (1 - d.found / d.expected))} %</b><span>of the doubled runes that chance would produce are gone</span></div><div class="cmp"><div class="row"><span>chance</span><div><div class="b" data-w="100"></div></div><span class="n">${d.expected}</span></div><div class="row"><span>found</span><div><div class="b hot" data-w="${100*d.found/d.expected}"></div></div><span class="n">${d.found}</span></div></div>`; }
+      return `<div class="card clue ${wide ? "wide" : ""}"><div class="weight"><span class="pips">${[1,2,3].map(k => `<i class="${k <= c.weight ? "on" : ""}"></i>`).join("")}</span>${esc(c.weight_label)}</div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p>${extra}</div>`; }).join("");
+    requestAnimationFrame(() => document.querySelectorAll(".cmp .b").forEach(b => b.style.width = b.dataset.w + "%"));
+    document.querySelectorAll("#echochart .bar").forEach(b => { const p = st.charts.echo[+b.dataset.i];
+      bindTip(b, `<b>${p.d} places apart</b>${p.rate.toFixed(2)} % equal runes${p.pairs ? " · " + fmt(p.pairs) + " pairs" : ""}<br>${p.z > 0 ? "+" : "−"}${Math.abs(p.z).toFixed(1)} standard deviations from chance`); }); }
+  // book
+  if (changed("book", st.sections)) { $("book").innerHTML = st.sections.map(s => `<div class="sec ${s.solved ? "s" : "u"}" style="flex:${Math.max(s.runes, 60)} 1 0" data-n="${s.n}">${s.n}</div>`).join("");
+    document.querySelectorAll(".sec").forEach(el => { const s = st.sections[+el.dataset.n];
+      bindTip(el, `<b>Section ${s.n} · ${s.solved ? "read" : "unread"}</b>${fmt(s.runes)} runes · ${fmt(s.words)} words<br>${s.solved ? esc(s.method) : (s.echo ? "five-apart echo " + s.echo.toFixed(1) + " % (chance 3.45 %)" : "nine runes above a number square")}`); }); }
+  // rounds
+  if (changed("rounds", st.rounds)) { const cur = Math.max(...st.rounds.map(r => r.n));
+    $("rounds").innerHTML = st.rounds.slice().reverse().map(r => `<div class="rd ${r.n === cur ? "cur" : ""}"><div class="i">${r.n}</div><div><b>${esc(r.title)}</b><span>${esc(r.outcome)}</span></div></div>`).join("");
+    $("roundsub").textContent = "Newest first · since " + st.started; }
+  if (changed("chips", st.excluded)) $("chips").innerHTML = st.excluded.map(x => `<span class="chip">${esc(x)}</span>`).join("");
+  const cm = lv.commits || [];
+  if (changed("commits", cm)) $("commits").innerHTML = cm.length ? cm.map(c => `<div class="commit"><code>${esc(c.hash)}</code><span>${esc(c.subject)}</span><span class="t" data-ago="${c.time}"></span></div>`).join("") : `<div class="empty">No commits found.</div>`;
+  first = false; tick();
+}
+function tick(){
+  document.querySelectorAll("[data-ago]").forEach(e => e.textContent = ago(+e.dataset.ago));
+  document.querySelectorAll("[data-start]").forEach(e => { if (e.dataset.start) e.textContent = dur(Date.now()/1000 - skew - +e.dataset.start); });
+  if (state) { $("since").textContent = "since " + clock(state.now.since) + " · " + ago(state.now.since);
+    const stale = Date.now() - lastOk > 15000; $("live").classList.toggle("off", stale);
+    $("livetxt").textContent = stale ? "server not reachable · showing last data" : "live · " + new Date().toLocaleTimeString("en-GB");
+    $("foot").textContent = "progress log updated " + ago(state.updated); }
+}
+async function poll(){
+  try { const r = await fetch("/api/state", {cache:"no-store"}); state = await r.json(); lastOk = Date.now(); render(state); }
+  catch (e) { tick(); }
+}
+poll(); setInterval(poll, 4000); setInterval(tick, 1000);
+</script>
+</body>
+</html>

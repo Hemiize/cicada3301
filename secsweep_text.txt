@@ -1,0 +1,15 @@
+77939 key words  [4s]
+Emerson word values, one per cipher word, every offset: 13,032,978 tests in 24 cells; largest standardised scores:
+    10.21  section  8 law D test plus   Emerson last rune  offset 68979
+     7.65  section 13 law D test minus  Emerson prime sum  offset 47603
+     7.18  section 11 law D test plus   Emerson last rune  offset 36463
+     7.16  section  9 law D test minus  Emerson first rune  offset 5870
+     7.06  section 11 law D test minus  Emerson running rune sum  offset 15712
+     6.90  section  8 law D test minus  Emerson rune sum  offset 17625
+     6.87  section 12 law D test plus   Emerson first rune  offset 21875
+     6.85  section 13 law D test plus   Emerson running prime sum  offset 71277
+     6.83  section  9 law D test minus  Emerson running prime sum  offset 67473
+     6.81  section  7 law D test minus  Emerson running rune sum  offset 849
+     6.74  section  9 law D test plus   Emerson rune sum  offset 4185
+     6.65  section 12 law D test plus   Emerson rune sum  offset 76512
+[405s]

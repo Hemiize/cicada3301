@@ -1,0 +1,30 @@
+  25 / 401 streams  [17s]
+  50 / 401 streams  [31s]
+  75 / 401 streams  [45s]
+  100 / 401 streams  [59s]
+  125 / 401 streams  [72s]
+  150 / 401 streams  [86s]
+  175 / 401 streams  [100s]
+  200 / 401 streams  [114s]
+  225 / 401 streams  [128s]
+  250 / 401 streams  [142s]
+  275 / 401 streams  [156s]
+  300 / 401 streams  [169s]
+  325 / 401 streams  [183s]
+  350 / 401 streams  [197s]
+  375 / 401 streams  [211s]
+  400 / 401 streams  [225s]
+two-level sequences part 1/4, offsets 0-300: 14,484,120 tests in 120 cells; largest standardised scores:
+     7.82  section 15 law B test plus   2x+1(digsum(p_n))  offset 11
+     7.73  section  9 law A test minus  phi(rad(composite_n))  offset 85
+     7.42  section  8 law B test plus   rad(2x+1(p_n))  offset 139
+     7.17  section 14 law B test plus   nextprime(phi(squarefree_n))  offset 87
+     7.15  section  9 law D test plus   gpf(sigma(n))  offset 49
+     7.11  section 14 law A test tab    2x+1(tau(semiprime_n))  offset 127
+     7.11  section 14 law A test tab    tau(rad(semiprime_n))  offset 127
+     7.11  section 14 law A test tab    lpf(tau(semiprime_n))  offset 127
+     7.11  section 14 law A test tab    Omega(tau(semiprime_n))  offset 127
+     7.08  section  9 law R test plus   nextprime(digrev(n))  offset 199
+     7.00  section  9 law D test minus  prime(prevprime(composite_n))  offset 41
+     6.98  section 12 law R test minus  rad(digrev(p_n))  offset 0
+[226s]

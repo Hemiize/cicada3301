@@ -1,0 +1,21 @@
+151 streams (main and one-level), offsets 0-3000  [164s]
+  25 / 151 streams  [302s]
+  50 / 151 streams  [438s]
+  75 / 151 streams  [588s]
+  100 / 151 streams  [736s]
+  125 / 151 streams  [872s]
+  150 / 151 streams  [1005s]
+main and one-level streams, offsets 0-3000: 45,267,929 tests in 104 cells; largest standardised scores:
+     9.59  section  8 law A test tab    L1 tau(semiprime_n)  offset 2960
+     9.43  section  7 law C test tab    L1 tau(semiprime_n)  offset 1235
+     9.40  section 12 law A test tab    L1 tau(semiprime_n)  offset 2935
+     8.76  section 12 law C test tab    L1 tau(semiprime_n)  offset 1500
+     8.68  section 13 law C test tab    L1 tau(semiprime_n)  offset 2646
+     8.51  section  7 law B test plus   Ulam numbers  offset 597
+     8.47  section 12 law B test minus  semiprimes  offset 2237
+     8.47  section 12 law B test minus  L1 x+1(semiprime_n)  offset 2237
+     8.47  section 12 law B test minus  L1 semiprime_n  offset 2237
+     8.47  section 12 law B test minus  L1 x-1(semiprime_n)  offset 2237
+     8.47  section  7 law B test plus   L1 rad(composite_n)  offset 2701
+     8.42  section 13 law B test plus   primes  offset 1360
+[1010s]

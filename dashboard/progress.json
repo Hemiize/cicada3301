@@ -1,0 +1,425 @@
+{
+ "title": "Liber Primus",
+ "subtitle": "Sections 7–15",
+ "status": "unsolved",
+ "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
+ "started": "2026-12-06",
+ "now": {
+  "text": "Building the live progress page; per-section key sweeps are finishing in the background.",
+  "since": 1796582858.7362287
+ },
+ "runes_total": 12956,
+ "runes_read": 0,
+ "sample": [
+  "ᛋᚻᛖᚩᚷᛗᛡᚠ",
+  "ᛋᚣᛖᛝᚳ",
+  "ᚦᛄᚷᚫ",
+  "ᚠᛄᛟ",
+  "ᚩᚾᚦ",
+  "ᚾᛖᚹᛒᚪᛋᛟᛇᛁᛝᚢ",
+  "ᚾᚫᚷᛁᚦ",
+  "ᚻᛒᚾᛡ",
+  "ᛈᛒᚾ",
+  "ᛇᛄᚦ",
+  "ᚪᛝᚣᛉ",
+  "ᛒᛞᛈ",
+  "ᛖᛡᚠᛉᚷᚠ",
+  "ᛋᛈᛏᚠᛈᚢᛝᚣᛝᛉᛡ",
+  "ᚣᚻ",
+  "ᛒᚢ",
+  "ᚷᚩᛈ",
+  "ᛝᚫᚦ",
+  "ᛁᚫᚻᛉᚦᛈᚷ",
+  "ᚣᚠᛝᚳᛄ",
+  "ᚦᚪᛗᛁᛝᛁᛡᚣ",
+  "ᚻᛇ",
+  "ᛏᚻᚫᛡ",
+  "ᛉᚣ",
+  "ᛖᚢᛝ",
+  "ᚳᚠᚾ",
+  "ᛇᚦᛄᛁᚦ",
+  "ᚦᛈ",
+  "ᚣᛝᛠ",
+  "ᚣᚾᛖᚣ",
+  "ᛞᛉᛝᚹ",
+  "ᛒᚳᛉᛞᛒᚠ",
+  "ᛗᛏᚾᛖ",
+  "ᛠᛄᚾᛚᚷᛒ",
+  "ᛉᚷᚦ",
+  "ᚣᛁᛞᚪ",
+  "ᛝᚷᛗᛄᚱᚩᛚᛇ",
+  "ᚣᛏᛈᛁᚦᛞᛄ",
+  "ᛟᚻᛚ",
+  "ᛠ",
+  "ᚠᛉᚫᛈᚷᛉ",
+  "ᚠᛚᚹᛇᛏᚫ"
+ ],
+ "sections": [
+  {
+   "n": 0,
+   "runes": 184,
+   "words": 45,
+   "solved": true,
+   "method": "Atbash",
+   "echo": null
+  },
+  {
+   "n": 1,
+   "runes": 515,
+   "words": 124,
+   "solved": true,
+   "method": "Vigenère, key DIVINITY",
+   "echo": null
+  },
+  {
+   "n": 2,
+   "runes": 157,
+   "words": 31,
+   "solved": true,
+   "method": "plain text",
+   "echo": null
+  },
+  {
+   "n": 3,
+   "runes": 778,
+   "words": 208,
+   "solved": true,
+   "method": "Atbash, then shift 3",
+   "echo": null
+  },
+  {
+   "n": 4,
+   "runes": 755,
+   "words": 181,
+   "solved": true,
+   "method": "plain text",
+   "echo": null
+  },
+  {
+   "n": 5,
+   "runes": 319,
+   "words": 87,
+   "solved": true,
+   "method": "Vigenère, key FIRFUMFERENFE",
+   "echo": null
+  },
+  {
+   "n": 6,
+   "runes": 89,
+   "words": 18,
+   "solved": true,
+   "method": "plain text",
+   "echo": null
+  },
+  {
+   "n": 7,
+   "runes": 729,
+   "words": 158,
+   "solved": false,
+   "method": "unknown",
+   "echo": 5.19
+  },
+  {
+   "n": 8,
+   "runes": 1145,
+   "words": 255,
+   "solved": false,
+   "method": "unknown",
+   "echo": 2.73
+  },
+  {
+   "n": 9,
+   "runes": 1729,
+   "words": 383,
+   "solved": false,
+   "method": "unknown",
+   "echo": 6.19
+  },
+  {
+   "n": 10,
+   "runes": 9,
+   "words": 2,
+   "solved": false,
+   "method": "unknown",
+   "echo": null
+  },
+  {
+   "n": 11,
+   "runes": 1894,
+   "words": 435,
+   "solved": false,
+   "method": "unknown",
+   "echo": 6.1
+  },
+  {
+   "n": 12,
+   "runes": 1021,
+   "words": 224,
+   "solved": false,
+   "method": "unknown",
+   "echo": 4.76
+  },
+  {
+   "n": 13,
+   "runes": 1524,
+   "words": 349,
+   "solved": false,
+   "method": "unknown",
+   "echo": 3.73
+  },
+  {
+   "n": 14,
+   "runes": 1589,
+   "words": 355,
+   "solved": false,
+   "method": "unknown",
+   "echo": 5.2
+  },
+  {
+   "n": 15,
+   "runes": 3316,
+   "words": 735,
+   "solved": false,
+   "method": "unknown",
+   "echo": 4.8
+  },
+  {
+   "n": 16,
+   "runes": 85,
+   "words": 25,
+   "solved": true,
+   "method": "prime stream φ(p) = p − 1",
+   "echo": null
+  },
+  {
+   "n": 17,
+   "runes": 95,
+   "words": 20,
+   "solved": true,
+   "method": "plain text",
+   "echo": null
+  }
+ ],
+ "clues": [
+  {
+   "id": "doubles",
+   "title": "Doubled runes are missing",
+   "weight": 3,
+   "weight_label": "certain",
+   "text": "Two equal runes in a row occur 86 times where chance gives 447. No ordinary cipher does that by itself."
+  },
+  {
+   "id": "echo",
+   "title": "Five-apart echo inside words",
+   "weight": 2,
+   "weight_label": "strong",
+   "text": "Inside one word a rune equals the rune five places later too often, and never across a word break. It fits five fresh alphabets per word, reused from the sixth rune on."
+  },
+  {
+   "id": "flat",
+   "title": "Perfectly flat rune counts",
+   "weight": 3,
+   "weight_label": "certain",
+   "text": "All 29 runes are equally frequent. The key values must be spread evenly, so a key made of ordinary text letters is out."
+  },
+  {
+   "id": "titles",
+   "title": "Section titles show through",
+   "weight": 2,
+   "weight_label": "strong",
+   "text": "Six of eight sections open with a short clause shaped like the titles of the solved pages (chance 0.0008). The word breaks are real."
+  },
+  {
+   "id": "lengths",
+   "title": "Too few two-rune words",
+   "weight": 1,
+   "weight_label": "moderate",
+   "text": "15.5 % of the words have two runes against 24 % on the solved pages. About 10 % filler runes, or THE written as three runes, would explain it."
+  }
+ ],
+ "charts": {
+  "echo": [
+   {
+    "d": 2,
+    "rate": 3.48,
+    "z": 0.1,
+    "pairs": 7247
+   },
+   {
+    "d": 3,
+    "rate": 3.71,
+    "z": 1.0,
+    "pairs": 4882
+   },
+   {
+    "d": 4,
+    "rate": 4.05,
+    "z": 1.9,
+    "pairs": 3237
+   },
+   {
+    "d": 5,
+    "rate": 4.94,
+    "z": 3.8,
+    "pairs": 2105
+   },
+   {
+    "d": 6,
+    "rate": 2.48,
+    "z": -1.9,
+    "pairs": 1290
+   },
+   {
+    "d": 7,
+    "rate": 4.1,
+    "z": 1.0,
+    "pairs": 731
+   },
+   {
+    "d": 8,
+    "rate": 2.58,
+    "z": -0.9,
+    "pairs": null
+   },
+   {
+    "d": 9,
+    "rate": 2.49,
+    "z": -0.7,
+    "pairs": null
+   }
+  ],
+  "chance": 3.45,
+  "doubles": {
+   "found": 86,
+   "expected": 447
+  }
+ },
+ "rounds": [
+  {
+   "n": 1,
+   "title": "Classic ciphers",
+   "outcome": "Periodic keys, shifts, Atbash, simple running keys: nothing."
+  },
+  {
+   "n": 2,
+   "title": "Fingerprint of the cipher",
+   "outcome": "Only a random-looking key with suppressed doubles matches the statistics."
+  },
+  {
+   "n": 3,
+   "title": "Attack on the fitted family",
+   "outcome": "Number streams with a skip-on-repeat rule: no page opens."
+  },
+  {
+   "n": 4,
+   "title": "Autokeys with any table",
+   "outcome": "Cipher-text and plain-text autokeys ruled out statistically."
+  },
+  {
+   "n": 5,
+   "title": "Aperiodic number streams",
+   "outcome": "Base-29 digits of π, e, roots and 17 other streams: negative."
+  },
+  {
+   "n": 6,
+   "title": "Hash chains",
+   "outcome": "672 hash streams from the book's own words and its page hash: negative."
+  },
+  {
+   "n": 7,
+   "title": "Structure of the text",
+   "outcome": "No unencrypted runes; Emerson as key text gives only chance hits."
+  },
+  {
+   "n": 8,
+   "title": "Deep offsets and archive material",
+   "outcome": "Keys running through the whole book, hidden image data, random generators: negative."
+  },
+  {
+   "n": 9,
+   "title": "Shift-invariant sweeps",
+   "outcome": "36 streams with every constant shift; the doubles sit at random places."
+  },
+  {
+   "n": 10,
+   "title": "Generator families",
+   "outcome": "Small modular generators, passphrases, tests free of any alphabet order: negative."
+  },
+  {
+   "n": 11,
+   "title": "Chain ciphers and reading orders",
+   "outcome": "The cipher looks at the previous cipher rune, or never repeats and carries 10 % fillers."
+  },
+  {
+   "n": 12,
+   "title": "Titles and the five-apart echo",
+   "outcome": "First positive structure since the doubles. Every simple source of the per-word alphabets excluded."
+  },
+  {
+   "n": 13,
+   "title": "One section at a time",
+   "outcome": "Each section tested alone, neighbouring text and line starts checked. In progress."
+  }
+ ],
+ "excluded": [
+  "periodic keys 1–4,000",
+  "number streams (1,700+)",
+  "hash chains",
+  "random generators",
+  "autokeys",
+  "Hill 2–5",
+  "Quagmire I–III",
+  "affine from streams",
+  "key from preceding cipher text",
+  "key from neighbouring lines",
+  "Emerson as key text",
+  "the book as its own key",
+  "hidden image payloads",
+  "5×5 square powers",
+  "keys restarting per line, clause, page",
+  "other reading orders"
+ ],
+ "events": [
+  {
+   "t": 1796582859.3389785,
+   "kind": "clue",
+   "text": "Five-apart echo is spread evenly over all sections, word lengths and places in the word (heterogeneity chi-square 4.5 on 8)."
+  },
+  {
+   "t": 1796582859.7217627,
+   "kind": "neg",
+   "text": "A word's alphabets do not come from the cipher runes before or after it, nor from the lines above or below (514 contexts, largest z 2.9)."
+  },
+  {
+   "t": 1796582860.34555,
+   "kind": "neg",
+   "text": "Keys built from powers of the two printed 5x5 squares: they repeat after 28 or 56 words, and no such period exists in any section."
+  },
+  {
+   "t": 1796582860.71775,
+   "kind": "neg",
+   "text": "Keys that restart at every line, clause or page (word-indexed): control z 86, real text at most 1.1."
+  },
+  {
+   "t": 1796582861.355485,
+   "kind": "info",
+   "text": "First rune of the lines is unevenly spread (chi-square 78.7 on 28), but it is typesetting: wide runes such as EA get pushed to the next line. Fitted rune widths explain it (r = +0.76). Not a clue."
+  },
+  {
+   "t": 1796582861.7122166,
+   "kind": "neg",
+   "text": "Key streams tested on each section alone (151 streams, offsets 0-3000, 45 million tests): largest score 9.6 from a degenerate stream; a real key would give 13-48."
+  },
+  {
+   "t": 1796582862.3125157,
+   "kind": "neg",
+   "text": "Emerson's Essays word by word against each section alone (13 million tests): one score of 10.2 deciphers to noise."
+  },
+  {
+   "t": 1796582862.6709692,
+   "kind": "neg",
+   "text": "Cipher word, clause, line and page sums are not prime more often than chance."
+  }
+ ],
+ "updated": 1796582862.6709714
+}
