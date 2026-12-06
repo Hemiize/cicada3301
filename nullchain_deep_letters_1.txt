@@ -6,3 +6,18 @@
   5 streams (p_(n+1)^2 - p_n^2), best so far -393.4  [752s]
   6 streams (p_n - n), best so far -393.4  [965s]
   7 streams (p_n^3), best so far -390.3  [1176s]
+  8 streams (phi(p_n + 1)), best so far -390.3  [1356s]
+  9 streams (primes), best so far -390.3  [1539s]
+  10 streams (sigma(n)), best so far -390.3  [1690s]
+  11 streams (sqrt3301 b29), best so far -390.3  [1698s]
+  12 streams (twin primes), best so far -390.3  [1705s]
+
+12 streams. Best per window:
+  sec 7   :  -395.6  p_n^3 ('M', 1, -1) t=21 end 368
+  sec 8   :  -393.7  p_n^3 ('M', 1, 1) t=21 end 6759
+  sec 9   :  -390.3  p_n^3 ('M', 1, -1) t=11 end 15560
+  sec 11  :  -396.4  primes ('A', 1, -1) t=13 end 3805
+  sec 12  :  -395.9  p_(n+1)^2 - p_n^2 ('A', -1, -1) t=9 end 7998
+  sec 13  :  -393.1  twin primes ('A', 1, -1) t=23 end 1093
+  sec 14  :  -393.4  p_(n+1)^2 - p_n^2 ('A', -1, -1) t=18 end 1722
+  sec 15  :  -392.9  primes ('M', 1, 1) t=28 end 18557

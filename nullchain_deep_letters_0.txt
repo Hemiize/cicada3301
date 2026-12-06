@@ -9,3 +9,18 @@ noise (random key): -399.3, -400.0, -397.0
   3 streams (cumsum phi(n)), best so far -395.3  [665s]
   4 streams (lucky numbers), best so far -395.3  [880s]
   5 streams (p_(2n)), best so far -392.3  [1058s]
+  6 streams (p_n + n), best so far -392.3  [1255s]
+  7 streams (phi(n)), best so far -392.3  [1437s]
+  8 streams (semiprimes), best so far -392.3  [1614s]
+  9 streams (sqrt3 b29), best so far -392.3  [1622s]
+  10 streams (super-primes p_p), best so far -392.3  [1629s]
+
+10 streams. Best per window:
+  sec 7   :  -392.3  p_(2n) ('M', -1, 1) t=6 end 15728
+  sec 8   :  -397.2  p_n + n ('A', 1, -1) t=2 end 6431
+  sec 9   :  -396.2  lucky numbers ('A', 1, 1) t=15 end 19244
+  sec 11  :  -395.3  Collatz steps ('M', 1, -1) t=12 end 19009
+  sec 12  :  -396.0  p_(2n) ('M', 1, 1) t=25 end 13613
+  sec 13  :  -398.5  sqrt3 b29 ('A', 1, -1) t=18 end 1562
+  sec 14  :  -396.0  semiprimes ('A', 1, -1) t=23 end 2674
+  sec 15  :  -396.8  p_n + n ('A', -1, -1) t=0 end 7915

@@ -1,0 +1,11 @@
+control (tau(n), law A sec, offset 777, 10 % nulls): z = 187.0 at offset 777; other offsets: median 6.82, max 34.63
+50 main streams, shortest 179  [185s]
+main streams, offsets 0-3000: 50 streams x 6 index laws; largest z:
+   z =  5.34  ln2 b29  law B sec  offset 594 (of 874)
+   z =  5.01  lucky numbers  law A all  offset 1024 (of 3001)
+   z =  4.77  composites  law B all  offset 1449 (of 3001)
+   z =  4.72  semiprimes  law C all  offset 217 (of 3001)
+   z =  4.55  Carmichael lambda(n)  law B sec  offset 2690 (of 3001)
+   z =  4.54  n-th prime of form 29k+r order  law B all  offset 2536 (of 3001)
+   z =  4.54  cumsum phi(n)  law B all  offset 1674 (of 3001)
+   z =  4.47  sigma_2(n)  law A sec  offset 809 (of 3001)

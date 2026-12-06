@@ -6,3 +6,17 @@
   5 streams (p_n * n), best so far -393.0  [771s]
   6 streams (p_n mod n), best so far -392.3  [986s]
   7 streams (partitions p(n)), best so far -392.3  [1195s]
+  8 streams (phi(p_n - 1)), best so far -392.3  [1378s]
+  9 streams (primes with prime index + n), best so far -392.3  [1385s]
+  10 streams (sigma_2(n)), best so far -392.3  [1572s]
+  11 streams (sqrt5 b29), best so far -392.3  [1581s]
+
+11 streams. Best per window:
+  sec 7   :  -395.4  primes with prime index + n ('A', -1, -1) t=18 end 2070
+  sec 8   :  -398.6  partitions p(n) ('A', -1, -1) t=15 end 7685
+  sec 9   :  -396.8  partitions p(n) ('A', 1, 1) t=5 end 18808
+  sec 11  :  -392.6  primes with prime index + n ('A', -1, 1) t=25 end 1412
+  sec 12  :  -393.0  composites ('A', -1, -1) t=7 end 7337
+  sec 13  :  -398.1  phi(p_n - 1) ('A', 1, -1) t=23 end 17190
+  sec 14  :  -397.1  n*phi(n) ('A', -1, -1) t=5 end 11112
+  sec 15  :  -392.3  p_n mod n ('A', -1, 1) t=17 end 17646

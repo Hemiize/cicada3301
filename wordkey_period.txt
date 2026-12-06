@@ -1,0 +1,21 @@
+control (period 733, law A sec): z = 42.2 at 733, 30.0 at 1466; largest other 18.78
+      all periods: mean z +0.50, sd 0.66; periods above 2000: mean +0.68
+law A sec: periods 1-4000, largest z: 3.67 (P = 899), 2.94 (P = 660), 2.90 (P = 1109), 2.68 (P = 1456), 2.64 (P = 1562), 2.48 (P = 479)  [2s]
+      all periods: mean z +0.54, sd 0.64; periods above 2000: mean +0.73
+law B sec: periods 1-4000, largest z: 2.93 (P = 1337), 2.90 (P = 45), 2.81 (P = 225), 2.50 (P = 446), 2.43 (P = 1124), 2.41 (P = 149)  [3s]
+      all periods: mean z -0.68, sd 0.53; periods above 2000: mean -0.76
+law C sec: periods 1-4000, largest z: 2.20 (P = 316), 2.07 (P = 356), 1.92 (P = 211), 1.84 (P = 75), 1.82 (P = 402), 1.78 (P = 89)  [4s]
+      all periods: mean z +0.66, sd 1.07; periods above 2000: mean +0.98
+law A all: periods 1-4000, largest z: 4.76 (P = 2922), 4.43 (P = 3866), 4.29 (P = 3484), 4.01 (P = 3626), 4.00 (P = 2894), 3.93 (P = 2663)  [5s]
+      all periods: mean z +0.72, sd 1.04; periods above 2000: mean +1.02
+law B all: periods 1-4000, largest z: 3.92 (P = 1851), 3.90 (P = 2468), 3.89 (P = 3882), 3.87 (P = 2565), 3.86 (P = 3702), 3.78 (P = 2801)  [6s]
+      all periods: mean z +0.73, sd 1.04; periods above 2000: mean +1.04
+law C all: periods 1-4000, largest z: 4.26 (P = 3892), 4.11 (P = 3319), 4.01 (P = 3374), 4.01 (P = 3555), 3.82 (P = 2236), 3.79 (P = 1658)  [8s]
+2977 runes of solved plaintext: AWARNNGBELIEUENOTHNGFROMTHISBOOCEXCEPTWHATYOUCNOWTOBETRUETESTTHEC
+solved ciphertext (2977 runes) as word-indexed key: largest z 3.97 (law C all, offset 1726); other laws: 3.83, 3.76, 3.75, 3.72, 3.43  [10s]
+solved ciphertext reversed (2977 runes) as word-indexed key: largest z 5.11 (law A sec, offset 596); other laws: 4.56, 4.31, 3.71, 3.46, 3.31  [13s]
+whole book ciphertext (15933 runes) as word-indexed key: largest z 45.61 (law B sec, offset 3526); other laws: 6.93, 4.82, 4.27, 4.14, 3.76  [26s]
+unsolved ciphertext (12956 runes) as word-indexed key: largest z 45.61 (law B sec, offset 729); other laws: 6.96, 4.85, 4.27, 3.95, 3.76  [37s]
+unsolved ciphertext reversed (12956 runes) as word-indexed key: largest z 5.54 (law B all, offset 5114); other laws: 5.26, 4.99, 3.96, 3.91, 3.88  [47s]
+solved plaintext (2977 runes) as word-indexed key: largest z 4.48 (law B all, offset 1322); other laws: 4.16, 3.72, 3.62, 3.50, 3.46  [50s]
+solved plaintext reversed (2977 runes) as word-indexed key: largest z 4.95 (law A sec, offset 2298); other laws: 4.04, 3.74, 3.74, 3.67, 3.51  [52s]

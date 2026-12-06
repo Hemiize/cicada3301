@@ -7,3 +7,16 @@
   6 streams (p_n^2), best so far -393.4  [1180s]
   7 streams (phi b29), best so far -393.4  [1188s]
   8 streams (pi b29), best so far -393.4  [1196s]
+  9 streams (rad(n)), best so far -390.1  [1379s]
+  10 streams (sqrt2 b29), best so far -390.1  [1388s]
+  11 streams (squarefree), best so far -390.1  [1574s]
+
+11 streams. Best per window:
+  sec 7   :  -390.1  rad(n) ('A', 1, -1) t=7 end 5932
+  sec 8   :  -393.4  p_n * p_(n+1) ('M', 1, 1) t=21 end 10588
+  sec 9   :  -395.4  squarefree ('A', -1, 1) t=0 end 10068
+  sec 11  :  -395.1  n-th prime of form 29k+r order ('A', -1, 1) t=22 end 14198
+  sec 12  :  -396.6  p_n * p_(n+1) ('M', -1, 1) t=2 end 10767
+  sec 13  :  -396.3  rad(n) ('A', 1, 1) t=23 end 10750
+  sec 14  :  -394.2  Carmichael lambda(n) ('A', 1, -1) t=10 end 4038
+  sec 15  :  -395.6  p_n^2 ('M', 1, 1) t=28 end 2786
