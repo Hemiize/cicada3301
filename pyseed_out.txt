@@ -1,0 +1,15 @@
+stage 1: 58589 passphrases
+seed=py2 hash64, randrange style py2: best -204 at 'Blade' section 12 sign -; self-test -163  [2s]
+seed=py2 hash64, randrange style py3: best -212 at '8290' section 8 sign +; self-test -163  [2s]
+seed=py2 hash32, randrange style py2: best -213 at '1188' section 11 sign -; self-test -163  [2s]
+seed=py2 hash32, randrange style py3: best -210 at 'Tablets' section 8 sign +; self-test -163  [2s]
+seed=py3 str, randrange style py2: best -202 at 'INSTAR TUNNELING TO' section 14 sign +; self-test -163  [2s]
+seed=py3 str, randrange style py3: best -210 at '8087' section 12 sign +; self-test -163  [2s]
+stage 2: 402443 passphrases
+seed=py2 hash64, randrange style py2: best -204 at 'were koan' section 13 sign +; self-test -163  [16s]
+seed=py2 hash64, randrange style py3: best -209 at 'Goingneed' section 9 sign +; self-test -163  [18s]
+seed=py2 hash32, randrange style py2: best -205 at 'Realitiespreservation' section 13 sign +; self-test -163  [16s]
+seed=py2 hash32, randrange style py3: best -206 at 'Trailedeither' section 14 sign +; self-test -163  [18s]
+seed=py3 str, randrange style py2: best -204 at 'Tripconsume' section 13 sign -; self-test -163  [16s]
+seed=py3 str, randrange style py3: best -206 at 'YOUR PRACTICES' section 11 sign -; self-test -163  [18s]
+English 60-rune text scores about -151 +- 12; anything above about -170 would be a hit.

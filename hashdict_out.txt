@@ -1,0 +1,25 @@
+stage 1: 58589 passphrases
+md5 iter: 175767 streams, best -209 at 'peddled' map=b29 section 7 sign +; self-test -163  [9s]
+md5 ctr0: 175767 streams, best -205 at '15447' map=rej section 14 sign -; self-test -163  [9s]
+md5 ctr1: 175767 streams, best -202 at 'REBEL' map=b29 section 15 sign -; self-test -163  [9s]
+sha1 iter: 175767 streams, best -211 at 'thomas' map=mod section 9 sign -; self-test -163  [9s]
+sha1 ctr0: 175767 streams, best -206 at 'PIECES' map=mod section 9 sign +; self-test -163  [9s]
+sha1 ctr1: 175767 streams, best -204 at '1579' map=mod section 11 sign -; self-test -163  [9s]
+sha256 iter: 175767 streams, best -210 at 'INHERITANCE' map=mod section 8 sign -; self-test -163  [9s]
+sha256 ctr0: 175767 streams, best -206 at '9756' map=b29 section 11 sign +; self-test -163  [9s]
+sha256 ctr1: 175767 streams, best -206 at 'Whaling' map=b29 section 15 sign -; self-test -163  [9s]
+sha512 iter: 175767 streams, best -209 at 'INHABITINGANARBITRARY' map=mod section 8 sign -; self-test -163  [11s]
+sha512 ctr0: 175767 streams, best -205 at '6745' map=mod section 15 sign -; self-test -163  [11s]
+sha512 ctr1: 175767 streams, best -211 at '3070' map=mod section 9 sign +; self-test -163  [11s]
+RC4 drop 0: 117178 streams, best -210 at 'BATTERED' map=rej section 15 sign +; self-test -163  [3s]
+RC4 drop 256: 117178 streams, best -201 at '14125' map=mod section 13 sign +; self-test -163  [4s]
+RC4 drop 768: 117178 streams, best -211 at '6802' map=mod section 14 sign -; self-test -163  [5s]
+RC4 drop 3072: 117178 streams, best -210 at '2004' map=mod section 11 sign -; self-test -163  [9s]
+stage 1 overall best -201: '14125' map=mod section 13 sign +
+English 60-rune text scores about -151 +- 12; anything above about -170 would be a hit.
+stage 2: 402443 passphrases
+sha256 iter: 1207329 streams, best -199 at 'THERE HASHES' map=mod section 15 sign +; self-test -163  [72s]
+sha512 iter: 1207329 streams, best -202 at 'havepreservation' map=mod section 7 sign -; self-test -163  [88s]
+RC4 drop 0: 804886 streams, best -202 at 'BOOK EXPERIENCE' map=rej section 12 sign +; self-test -163  [27s]
+stage 2 overall best -199: 'THERE HASHES' map=mod section 15 sign +
+English 60-rune text scores about -151 +- 12; anything above about -170 would be a hit.

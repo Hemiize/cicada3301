@@ -1,0 +1,4 @@
+self-test (tribonacci, state 7777): score -163, best other -163
+a=0 done: 19803868 candidates so far, best -193 at a=0 b=17 d=12 state=(5,4,0) section 7 sign +  [477s]
+a=1 done: 39607736 candidates so far, best -193 at a=0 b=17 d=12 state=(5,4,0) section 7 sign +  [944s]
+a=2 done: 59411604 candidates so far, best -193 at a=0 b=17 d=12 state=(5,4,0) section 7 sign +  [1421s]

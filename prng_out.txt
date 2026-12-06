@@ -1,3 +1,7 @@
 python MT randrange (py3): self-test score at right seed -150 (wrong seeds -256, -265); 735901 seeds, best real score -193 at seed 1388968748 (unix seconds 2014-01-01..01-08) section 9 sign -  [23s]
 python MT int(random()*29) (py2): self-test score at right seed -150 (wrong seeds -248, -242); 735901 seeds, best real score -206 at seed 1388753115 (unix seconds 2014-01-01..01-08) section 15 sign -  [19s]
 numpy RandomState.randint: self-test score at right seed -150 (wrong seeds -249, -257); 131101 seeds, best real score -209 at seed 75461 (small+special) section 7 sign +  [12s]
+MSVC rand()%29: self-test score at right seed -150 (wrong seeds -243, -244); 20191517 seeds, best real score -193 at seed 13989991 (0..2^24) section 12 sign -  [449s]
+glibc rand()%29: self-test score at right seed -150 (wrong seeds -252, -243); 20191517 seeds, best real score -195 at seed 7800271 (0..2^24) section 13 sign +  [409s]
+java Random.nextInt(29): self-test score at right seed -150 (wrong seeds -244, -245); 20191517 seeds, best real score -193 at seed 1697985 (0..2^24) section 14 sign -  [459s]
+English 60-rune text scores about -151 ± 12; anything above about -170 would be a hit.
