@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Mixed alphabets on both sides: giving the dictionary-guided search enough power to find a planted alphabet",
-  "since": 1796658536.564693
+  "text": "Paused on request. Next: finish the power-map exponents, then run the exact search for one re-ordered alphabet on both sides",
+  "since": 1796659053.1068666
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1369,9 +1369,14 @@
    "t": 1796658535.7142797,
    "kind": "neg",
    "text": "Eighth batch: mixed cipher alphabet (plain normal), affine period five, running keys from text and number sequences all rejected with planted controls."
+  },
+  {
+   "t": 1796659052.8190317,
+   "kind": "info",
+   "text": "Stopped on request at 16:57. Open: seven power-map exponents; exact search for one re-ordered alphabet on both sides (written, not run)."
   }
  ],
- "updated": 1796658536.5646942,
+ "updated": 1796659053.1068683,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -3393,6 +3398,15 @@
    "control": "planted alphabet NOT found (-1435 against true -1043)",
    "verdict": "open",
    "detail": "No power yet at 60,000 steps x 24 runs with 60 % dictionary coverage."
+  },
+  {
+   "round": 14,
+   "what": "Power map x^e before the shifts, any fixed alphabet after (dictionary-guided annealing)",
+   "tests": 3200000,
+   "top": "exponents 3, 5, 9, 11: even-sum best -1412 to -1422, odd-sum -1315 to -1319",
+   "control": "planted exponent 3 rebuilt, 95 of 95 words",
+   "verdict": "open",
+   "detail": "Stopped on request: exponents 13, 15, 17, 19, 23, 25, 27 not run."
   }
  ]
 }

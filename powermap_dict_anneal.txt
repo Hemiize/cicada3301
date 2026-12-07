@@ -1,0 +1,7 @@
+words of 9+ runes; 100000 steps x 16 runs per case
+
+planted, power 3: true alphabet scores -682.2; best run -682.2; words read without a mismatch 95 of 95; runs that reach the true score: 3 of 16
+power  3: even-sum: best -1411.7, next -1422.5, words read without a mismatch 2 of 95 (PLEASANTLY, UNDERSTAND) | odd-sum: best -1314.9, next -1322.0, words read without a mismatch 1 of 92 (WHOREDOMS)
+power  5: even-sum: best -1419.4, next -1426.4, words read without a mismatch 0 of 95 | odd-sum: best -1318.3, next -1326.8, words read without a mismatch 1 of 92 (STEDFASTLY)
+power  9: even-sum: best -1422.3, next -1422.6, words read without a mismatch 2 of 95 (LIMITATIAN, INSTRUCTED) | odd-sum: best -1318.8, next -1319.8, words read without a mismatch 1 of 92 (OBLIGATIAN)
+power 11: even-sum: best -1418.6, next -1421.5, words read without a mismatch 3 of 95 (DISCOUERNG, CHILDBIRTH, OPPRESSORS) | odd-sum: best -1316.2, next -1322.4, words read without a mismatch 1 of 92 (COMMANDED)
