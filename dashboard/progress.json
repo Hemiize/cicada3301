@@ -1167,9 +1167,19 @@
    "t": 1796612834.6945536,
    "kind": "neg",
    "text": "The cipher's own earlier runes as key (9,992 lags and word offsets, any alphabets): at chance, planted z above 200."
+  },
+  {
+   "t": 1796613931.4715123,
+   "kind": "neg",
+   "text": "Additive or multiplicative key reuse five apart is out even at half strength (z +0.4; planted +4.5 at half). If the echo is key reuse, the alphabets are scrambled."
+  },
+  {
+   "t": 1796613932.334489,
+   "kind": "neg",
+   "text": "The book's own runes as key in blocks of five per word (6.4 million alignments, forward and backward): at chance."
   }
  ],
- "updated": 1796612834.694556,
+ "updated": 1796613932.3344917,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1916,6 +1926,24 @@
    "control": "planted z 255, 212, 253",
    "verdict": "negative",
    "detail": "Full table of (key rune, cipher rune) instead of only equal runes."
+  },
+  {
+   "round": 14,
+   "what": "Key reuse five apart at partial strength (matched filter, add or multiply)",
+   "tests": 56,
+   "top": "addition z +0.4 / +0.6; best multiplier +2.0 (shuffled +2.0 ± 0.5)",
+   "control": "planted: +9.6 full, +4.5 at half, +3.0 at three tenths",
+   "verdict": "negative",
+   "detail": "Additive or multiplicative keys in Gematria numbering are out even if only half of the pairs share a key. A scrambled alphabet stays open."
+  },
+  {
+   "round": 14,
+   "what": "The book's own rune stream as block key per word (forward and backward)",
+   "tests": 6453090,
+   "top": "z 5.6 besides the trivial self-alignment; random order 5.3",
+   "control": "planted z 257",
+   "verdict": "negative",
+   "detail": "All index laws of the five-cycle model, every offset, whole text and each section, any tableau."
   }
  ]
 }

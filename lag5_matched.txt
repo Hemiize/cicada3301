@@ -1,0 +1,11 @@
+real pages: 2105 pairs, 104 equal
+rune spelling: English non-zero differences range 0.61 to 1.60 of flat; real pages, 28 multipliers: z at a = 1: +0.42, at a = 28: -0.05; largest: a=2: +1.73, a=18: +1.24, a=22: +1.23, a=24: +1.09
+   null (second runes shuffled): largest of the 28: +2.00 +- 0.51
+   planted, share 1.0 of the words keep the five-cycle: z +9.60 (range +7.27 to +12.22); equal pairs 6.82 %
+   planted, share 0.5 of the words keep the five-cycle: z +4.52 (range +2.43 to +7.12); equal pairs 4.97 %
+   planted, share 0.3 of the words keep the five-cycle: z +2.97 (range +0.47 to +5.09); equal pairs 4.29 %
+letter spelling: English non-zero differences range 0.65 to 1.47 of flat; real pages, 28 multipliers: z at a = 1: +0.62, at a = 28: -0.17; largest: a=2: +1.98, a=22: +1.44, a=24: +1.26, a=18: +1.26
+   null (second runes shuffled): largest of the 28: +1.99 +- 0.54
+   planted, share 1.0 of the words keep the five-cycle: z +9.52 (range +7.94 to +12.22); equal pairs 6.96 %
+   planted, share 0.5 of the words keep the five-cycle: z +4.83 (range +2.46 to +6.95); equal pairs 5.14 %
+   planted, share 0.3 of the words keep the five-cycle: z +2.93 (range +0.72 to +4.73); equal pairs 4.52 %
