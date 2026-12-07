@@ -1,0 +1,19 @@
+0. histogram of the unsolved word lengths against Emerson: letter spelling chi-square 64 on 12 (mean 4.37), rune spelling 225 on 12 (mean 4.17); unsolved mean 4.47
+   per cent 1..12, 13+: unsolved  2.9 15.5 24.9 17.7 10.9  8.8  7.5  5.4  2.7  1.8  1.1  0.6  0.2
+                        letters   3.0 19.9 23.9 15.9 10.8  8.1  6.6  4.0  3.4  2.2  1.1  0.7  0.5
+   Emerson samples of 2,896 words against the whole book (letter spelling): chi-square mean 24, largest 42
+1. autocorrelation scan (z per lag; P = share of shuffled orders with an extreme at least as large)
+   all sections in a row   2896 words, lags 1-600: most negative z -3.14 at lag 436 (P 0.46); most positive +3.74 at lag 12 (P 0.10); lag 1: -0.81
+   section 7                158 words, lags 1-79: most negative z -2.66 at lag 66 (P 0.24); most positive +1.93 at lag 31 (P 0.80); lag 1: +0.09
+   section 8                255 words, lags 1-127: most negative z -2.78 at lag 73 (P 0.21); most positive +2.28 at lag 84 (P 0.73); lag 1: -1.44
+   section 9                383 words, lags 1-191: most negative z -2.81 at lag 84 (P 0.34); most positive +3.19 at lag 69 (P 0.14); lag 1: +2.18
+   section 11               435 words, lags 1-217: most negative z -2.33 at lag 192 (P 0.88); most positive +3.31 at lag 12 (P 0.11); lag 1: -0.07
+   section 12               224 words, lags 1-112: most negative z -3.46 at lag 71 (P 0.04); most positive +2.50 at lag 81 (P 0.50); lag 1: -0.46
+   section 13               349 words, lags 1-174: most negative z -2.24 at lag 7 (P 0.87); most positive +2.55 at lag 12 (P 0.57); lag 1: -0.49
+   section 14               355 words, lags 1-177: most negative z -2.39 at lag 48 (P 0.72); most positive +2.02 at lag 105 (P 0.96); lag 1: -0.78
+   section 15               735 words, lags 1-367: most negative z -3.10 at lag 120 (P 0.25); most positive +2.80 at lag 96 (P 0.61); lag 1: -1.43
+2. control: Emerson, 1,729 words, natural and in a columnar word transposition (11 columns, keyed)
+   natural                 1729 words, lags 1-600: most negative z -6.85 at lag 1 (P 0.00); most positive +3.63 at lag 73 (P 0.10); lag 1: -6.85
+   11 keyed columns        1729 words, lags 1-600: most negative z -3.16 at lag 469 (P 0.37); most positive +3.45 at lag 210 (P 0.11); lag 1: -1.34
+      column height 158; z at lags 157, 158, 159: -0.62 -0.80 -0.85; at 2 x height: -0.22
+3. the same scan on the count of words between stops and on lines: words per printed line (lag structure)

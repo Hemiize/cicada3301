@@ -5,3 +5,20 @@
   6222 sequences tested, 2058 skipped  [3001s]
   7093 sequences tested, 2072 skipped  [3602s]
   7984 sequences tested, 2086 skipped  [4202s]
+  8839 sequences tested, 2100 skipped  [4802s]
+  9697 sequences tested, 2129 skipped  [5403s]
+  10525 sequences tested, 2141 skipped  [6003s]
+three-level, triple and pair sequences part 3/6: 10972 sequences (2143 skipped as too uneven or too short), laws R, A, E, D on sections 7-15 as one text, non-zero steps instead of runes, offsets 0-300: 13,210,288 tests in 4 cells; largest standardised scores:
+     6.69  section  0 law E test tab    lpf(semiprime_n) + sopfr(semiprime_n)  offset 152
+     5.63  section  0 law A test tab    nextprime(semiprime_n) * x-1(semiprime_n)  offset 155
+     5.59  section  0 law R test tab    nextprime(rad(digrev(composite_n)))  offset 250
+     5.44  section  0 law E test tab    gpf(semiprime_n) + semiprime_n[n+1]  offset 36
+     5.37  section  0 law R test tab    x(x+1)/2(x div 2(phi(composite_n)))  offset 7
+     5.34  section  0 law A test tab    x+1(semiprime_n) * sopfr(squarefree_n)  offset 68
+     5.30  section  0 law E test tab    digsum(semiprime_n) - x^2(squarefree_n)  offset 104
+     5.30  section  0 law A test tab    x-1(nextprime(sigma(composite_n)))  offset 252
+     5.27  section  0 law D test tab    prevprime(composite_n) - gpf(p_n)[n+1]  offset 240
+     5.24  section  0 law R test tab    gpf(squarefree_n) * pi(squarefree_n)  offset 285
+     5.22  section  0 law R test tab    pi(nextprime(sopfr(semiprime_n)))  offset 170
+     5.21  section  0 law E test tab    tau(n) * digrev(n)  offset 263
+[6314s]

@@ -1,0 +1,56 @@
+p0: lines 12, no quotes
+p1: lines 12, no quotes
+p2: lines 9, no quotes
+p3: lines 11, no quotes
+p4: lines 12, no quotes
+p5: lines 12, no quotes
+p6 (transcription page 21): H 114, lines 10, runes/line [20, 24, 24, 3, 17, 19, 19, 24, 22, 22]; quotes (line index, runes before on line, runes on line, x): [(9, 15, 22, 1438)]
+p7 (transcription page 22): H 114, lines 10, runes/line [20, 21, 21, 22, 21, 23, 21, 23, 21, 14]; quotes (line index, runes before on line, runes on line, x): [(0, 11, 20, 1164)]
+p8: lines 12, no quotes
+p9: lines 12, no quotes
+p10: lines 12, no quotes
+p11: lines 12, no quotes
+p12: lines 12, no quotes
+p13: lines 12, no quotes
+p14: lines 7, no quotes
+p15: lines 8, no quotes
+p16: lines 12, no quotes
+p17: lines 12, no quotes
+p18: lines 12, no quotes
+p19: lines 12, no quotes
+p20: lines 12, no quotes
+p21: lines 12, no quotes
+p22 (transcription page 37): H 114, lines 6, runes/line [22, 24, 23, 23, 19, 20]; quotes (line index, runes before on line, runes on line, x): [(3, 15, 23, 1295), (4, 11, 19, 1256)]
+p23: lines 10, no quotes
+p24: lines 12, no quotes
+p25: lines 12, no quotes
+p26: lines 12, no quotes
+p27: lines 11, no quotes
+p28: lines 12, no quotes
+p29: lines 12, no quotes
+p30: lines 12, no quotes
+p31: lines 12, no quotes
+p32: lines 6, no quotes
+p33: lines 11, no quotes
+p34: lines 12, no quotes
+p35: lines 12, no quotes
+p36: lines 11, no quotes
+p37: lines 11, no quotes
+p38: lines 11, no quotes
+p39: lines 12, no quotes
+p40 (transcription page 55): H 114, lines 11, runes/line [18, 19, 21, 20, 21, 23, 22, 24, 20, 23, 19]; quotes (line index, runes before on line, runes on line, x): [(3, 17, 20, 1555), (4, 9, 21, 1073), (8, 2, 20, 721), (10, 17, 19, 1559)]
+p41: lines 12, no quotes
+p42 (transcription page 57): H 114, lines 12, runes/line [24, 26, 22, 24, 22, 20, 24, 22, 23, 24, 20, 23]; quotes (line index, runes before on line, runes on line, x): [(2, 19, 22, 1622), (5, 19, 20, 1595), (5, 19, 20, 1698)]
+p43 (transcription page 58): H 114, lines 12, runes/line [23, 26, 23, 22, 22, 25, 20, 23, 23, 25, 22, 22]; quotes (line index, runes before on line, runes on line, x): [(0, 23, 23, 1735)]
+p44: lines 12, no quotes
+p45: lines 12, no quotes
+p46: lines 12, no quotes
+p47: lines 12, no quotes
+p48: lines 12, no quotes
+p49: lines 10, no quotes
+p50: lines 14, no quotes
+p51: lines 9, no quotes
+p52: lines 12, no quotes
+p53 (transcription page 68): H 114, lines 9, runes/line [22, 24, 20, 23, 23, 19, 24, 22, 4]; quotes (line index, runes before on line, runes on line, x): [(2, 9, 20, 1123), (5, 13, 19, 1305)]
+p54: lines 11, no quotes
+p55: lines 4, no quotes

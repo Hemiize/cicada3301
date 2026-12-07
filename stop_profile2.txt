@@ -1,0 +1,28 @@
+1. stops split by classes (difference = word before minus word after; English: about +1.6 to +2.4)
+   solved pages, all                    86 stops: before 5.59  after 3.95  difference +1.64 (z +4.9)
+   unsolved, all                       159 stops: before 4.21  after 4.47  difference -0.25 (z -1.0)
+   unsolved, line in page even          86 stops: before 4.19  after 4.42  difference -0.23 (z -0.7)
+   unsolved, line in page odd           73 stops: before 4.25  after 4.52  difference -0.27 (z -0.7)
+   unsolved, line in section even       81 stops: before 4.15  after 4.49  difference -0.35 (z -0.9)
+   unsolved, line in section odd        78 stops: before 4.28  after 4.44  difference -0.15 (z -0.4)
+   unsolved, page in section even       73 stops: before 4.37  after 4.53  difference -0.16 (z -0.4)
+   unsolved, page in section odd        86 stops: before 4.08  after 4.41  difference -0.33 (z -0.9)
+   unsolved, clause number even         80 stops: before 4.33  after 4.64  difference -0.31 (z -0.9)
+   unsolved, clause number odd          79 stops: before 4.10  after 4.29  difference -0.19 (z -0.5)
+   unsolved, line in page mod 3 = 0     58 stops: before 4.34  after 4.50  difference -0.16 (z -0.4)
+   unsolved, line in page mod 3 = 1     53 stops: before 4.00  after 4.87  difference -0.87 (z -1.9)
+   unsolved, line in page mod 3 = 2     48 stops: before 4.29  after 3.98  difference +0.31 (z +0.7)
+   unsolved, line in page mod 4 = 0     56 stops: before 4.05  after 4.11  difference -0.05 (z -0.1)
+   unsolved, line in page mod 4 = 1     38 stops: before 4.29  after 4.42  difference -0.13 (z -0.2)
+   unsolved, line in page mod 4 = 2     30 stops: before 4.43  after 5.00  difference -0.57 (z -0.9)
+   unsolved, line in page mod 4 = 3     35 stops: before 4.20  after 4.63  difference -0.43 (z -0.8)
+   solved pages: correlation of the two lengths over the stops +0.085 (shuffled sd 0.106); exactly one of the two has at most 2 runes: 0.337, both: 0.023
+   unsolved: correlation of the two lengths over the stops -0.108 (shuffled sd 0.078); exactly one of the two has at most 2 runes: 0.365, both: 0.031
+   Emerson (letter spelling), natural: correlation -0.030; exactly one short 0.356, both 0.025
+   Emerson with half of the stops mirrored (mixture of directions): correlation -0.228; before 4.55, after 4.70; exactly one short 0.356
+2. correlation of word lengths inside clauses at lags 1-5 (+- one standard error)
+   unsolved                   -0.009 +-0.019  +0.021 +-0.020  -0.012 +-0.020  -0.008 +-0.021  +0.023 +-0.022
+   solved pages               -0.111 +-0.039  +0.046 +-0.042  +0.034 +-0.046  +0.031 +-0.050  +0.027 +-0.054
+   Emerson, rune spelling     -0.138 +-0.004  +0.006 +-0.004  +0.052 +-0.004  +0.012 +-0.004  +0.006 +-0.004
+   Emerson, letter spelling   -0.132 +-0.004  +0.014 +-0.004  +0.049 +-0.004  +0.013 +-0.004  +0.008 +-0.004
+   Emerson in 20 samples of 168 sentences: lag-1 correlation -0.138 (sd 0.017, range -0.166 to -0.100); before minus after +2.39 (sd 0.32, smallest +1.59)

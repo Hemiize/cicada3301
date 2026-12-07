@@ -1,0 +1,25 @@
+Texts as key, one word value per cipher word: 397,718 start words, 15 shapes
+sec 7                                                        max z   8.54 (('Mabinogion', 'G', 12316), p = c - (phi(a)))  99.99%  8.54
+        DTYJXIAGH LTHDYI HBEOTH AEWE MAEE CXOPLJEHGBY STHEOTH POEXO THGIA MEN HCIIA AUL XDAEITHAE NGMOEGMWIAOIALR SY UX JHE THGEO GNGRIIANTH GNUXL IALSGBGDOE XE XGDAE LO XYB EADO BWTSW WE CFW LOEOL EAMYEO JEA
+sec 8                                                        max z   9.03 (('Mabinogion', 'G', 45397), p = (a-1) - c)  99.99%  7.92
+        AEC TLWDYEOOBEOXL SUN MNGUEA JEAPTHAETEA NGEATHMJFU EOTEAUIGH INIIA IAPYNGITH NOEOEAAEGRCDPLAE G RPITHSAENGED AEW YMHB ULAE XTEDIRIO IDWNTJ OEGIA GFLGPNG AEMHU STIR SILJFOE SCY APA BOEH WOE EOO XTHAML
+sec 9                                                        max z   9.98 (('Mabinogion', 'G', 41738), p = c - (a))  99.99%  8.02
+        MSMA TFCLBEAEO PATH AEJ PRY DAEMIEOYCJNG FEAJ APC PEWNG JIA OEG AESEAHOD THWL PXGOTHIC ISD TART TSIA BUSYXDJY GFDF AEETH FDEAAE EOHBIAC EABIOOE EF ENGP HNGCC NTHAF NBAEEOSNEA RXIAOEJ TWNBAECEATAED EFB
+sec 11                                                       max z   9.55 (('Mabinogion', 'R', 27837), p = c + (prime(a)))  99.99%  7.94
+        FIUE AL AEBAHF IUIU URMHR AFHGWH JPCNEA THNGAETHOE UTY DEATH IAODTBSAEOE GFWTHAMAE CRY OGULI EACFAESGHOE BH NADI JTH MAE DOTHRD IAWTH RTHRDT DXSAE YHEIOEOWS NGWGX LMEOI RIAC THEG XI B WEOEAJ SGDNAEH P
+sec 12                                                       max z   9.86 (('Mabinogion', 'G', 26588), p = (a) - c)  99.99%  7.79
+        YO OEHDSGD UDU FAEATHS EOCAESIARNGEO HNH MET FWECNIAN NDFYS NXEOXP XSGEOEAD WEAEOYEAE OTEOC HTHCOE ESEB SHPTOE TEOTHXEAGJOIA XIAEOM AIM GPEAYFAEO BSEO DEALAETHGANGEEA RING XFWISGIY AEFLL L UNGCSIATHJ 
+sec 13                                                       max z  11.83 (('Mabinogion', 'R', 68999), p = (a) - c)  99.99%  7.79
+        NSTH RNNGFEATRGEOXCR SLUOE TBMAIABA LH EOAC THUN EOH G AWE SFEAX BEAHSGBN EAE ULOENGSOXAL IBAAE SJ AEHOE AERNR WFBS EYNGSIAIAAEGEOREOEO OS CN AGO THAN DREAJ LEAF GOT ARND PNGWIR XS EAEAJP DULIAIAE XOE
+sec 14                                                       max z  10.58 (('Liber AL', 'R', 2965), p = (a-1) - c)  99.99%  7.98
+        BWY OPHLU RIUFUY NYRTHBTAE YSCTH ANGU NOTM EL FM WAY WA COELS OH C LAEIAGTHHIBTH DHIYYPEOTH YNGGB XYOEC NGGOEEYEANGJX APXEOA XEOLRR TR EOBAER PD NGGJX FAN UIHSCOY EONGEO OROEGC IAAEIA THO XO TCRX OOEN
+sec 15                                                       max z  10.58 (('Mabinogion', 'G', 35262), p = (phi(a)) - c)  99.99%  7.84
+        ASC NGEOAOEI JOENGNIA EOAENGG NRY IAHTHTE AMNAE YS DGBRJUXOENNGOEN AEIAC PRY LB THINW LTIUHYEA MPOEUEOP TBI LNIO YEOC FLOPNATHCM NCFJL SPHIA NNGNHO PCTHM BMJAUN RN LAE NGSIA IEADTHS PTRIA ACIW SISRNG 
+NULL 0                                                       max z   8.49 (('Mabinogion', 'G', 3667), p = c - (prime(a)))  99.99%  8.49
+NULL 1                                                       max z  10.08 (('Blake Songs', 'R', 4187), p = c + (a))  99.99%  8.09
+NULL 2                                                       max z   9.52 (('Mabinogion', 'R', 14825), p = c + (a))  99.99%  7.74
+PLANT p = c - (a) key ('Emerson', 'G', 32150)                max z  31.73 (('Emerson', 'G', 32150), p = c - (a))  99.99%  9.07  | planted z 31.73 rank 1
+PLANT p = c + (a) key ('Mabinogion', 'G', 37444)             max z  30.99 (('Mabinogion', 'G', 37444), p = c + (a))  99.99%  7.48  | planted z 30.99 rank 1
+PLANT p = (a) - c key ('Liber AL', 'G', 5201)                max z  32.26 (('Liber AL', 'G', 5201), p = (a) - c)  99.99%  7.48  | planted z 32.26 rank 1
+PLANT p = c - (phi(a)) key ('Mabinogion', 'R', 67324)        max z  31.81 (('Mabinogion', 'R', 67324), p = c - (phi(a)))  99.99%  8.22  | planted z 31.81 rank 1
+PLANT p = c - (prime(a)) key ('Emerson', 'R', 23337)         max z  33.43 (('Emerson', 'R', 23337), p = c - (prime(a)))  99.99%  6.27  | planted z 33.43 rank 1

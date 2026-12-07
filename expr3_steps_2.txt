@@ -5,3 +5,20 @@
   6221 sequences tested, 1462 skipped  [3002s]
   7070 sequences tested, 1473 skipped  [3602s]
   7927 sequences tested, 1481 skipped  [4202s]
+  8788 sequences tested, 1487 skipped  [4803s]
+  9623 sequences tested, 1495 skipped  [5403s]
+  10582 sequences tested, 1506 skipped  [6004s]
+three-level, triple and pair sequences part 2/6: 11221 sequences (1510 skipped as too uneven or too short), laws R, A, E, D on sections 7-15 as one text, non-zero steps instead of runes, offsets 0-300: 13,510,084 tests in 4 cells; largest standardised scores:
+     5.49  section  0 law D test tab    x div 2(x(x+1)/2(digsum(semiprime_n)))  offset 202
+     5.43  section  0 law R test tab    gpf(n) * Omega(composite_n)  offset 77
+     5.34  section  0 law A test tab    digrev(x(x+1)/2(phi(composite_n)))  offset 0
+     5.30  section  0 law A test tab    x div 2(nextprime(sigma(composite_n)))  offset 252
+     5.30  section  0 law A test tab    sopfr(nextprime(sigma(composite_n)))  offset 252
+     5.30  section  0 law A test tab    sigma(nextprime(sigma(composite_n)))  offset 252
+     5.27  section  0 law D test tab    prevprime(composite_n) - rad(p_n)[n+1]  offset 240
+     5.24  section  0 law D test tab    sigma(composite_n) - 2x+1(semiprime_n)  offset 282
+     5.19  section  0 law R test tab    digrev(n) - 2x+1(semiprime_n)[n+1]  offset 197
+     5.14  section  0 law R test tab    phi(semiprime_n) - prime(squarefree_n)  offset 253
+     5.12  section  0 law A test tab    nextprime(composite_n) + sigma(squarefree_n)  offset 196
+     5.10  section  0 law E test tab    x div 2(sigma(digsum(n)))  offset 175
+[6407s]

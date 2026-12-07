@@ -1,0 +1,15 @@
+dictionary: rune spelling 7641/6111/4163/2493/1425/799, letter spelling 7963/6415/4665/2757/1623/933 patterns for 8..13 runes
+cipher words of 8-13 runes in sections 7-15: 340 (8: 156, 9: 78, 10: 52, 11: 32, 12: 18, 13: 4)
+key texts as rune streams, cipher words of 9-13 runes: 184
+  Emerson, Essays I  as rune   stream (310076 runes): word hits r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0   | shuffled stream: r:c-k 2  l:c-k 2  r:-c-k 1  l:-c-k 1  [22s]
+  Emerson, Essays I  as letter stream (325286 runes): word hits l:-c-k 1  r:c+k 0  r:-c-k 0  r:c-k 0   | shuffled stream: l:-c-k 1  r:c+k 0  r:-c-k 0  r:c-k 0  [46s]
+  Mabinogion         as rune   stream (413455 runes): word hits r:c-k 1  r:k-c 1  l:-c-k 1  l:c-k 1   | shuffled stream: r:c+k 1  r:-c-k 1  r:c-k 1  l:c+k 1  [71s]
+  Mabinogion         as letter stream (439100 runes): word hits r:c-k 4  r:k-c 1  l:c-k 1  l:k-c 1   | shuffled stream: r:c+k 2  l:c+k 2  r:-c-k 0  r:c-k 0  [98s]
+  Blake, Marriage    as rune   stream (18814 runes): word hits r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0   | shuffled stream: r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0  [99s]
+  Blake, Marriage    as letter stream (19945 runes): word hits r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0   | shuffled stream: r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0  [100s]
+  Blake, Songs       as rune   stream (21427 runes): word hits r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0   | shuffled stream: r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0  [101s]
+  Blake, Songs       as letter stream (22766 runes): word hits r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0   | shuffled stream: r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0  [102s]
+  Liber AL           as rune   stream (107875 runes): word hits r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0   | shuffled stream: r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0  [106s]
+  Liber AL           as letter stream (112073 runes): word hits l:-c-k 2  r:c+k 0  r:-c-k 0  r:c-k 0   | shuffled stream: r:c-k 1  l:c+k 1  l:c-k 1  r:c+k 0  [111s]
+  solved LP cipher runes as stream (2977 runes): r:c+k 0  r:-c-k 0  r:c-k 0  r:k-c 0
+[111s]

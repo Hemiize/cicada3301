@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Three passes of 66,000 composed sequences still running. Three subagents work in parallel: cipher mechanism, audit and cribs, and the OEIS plus texts that were just downloaded.",
-  "since": 1796598238.1861174
+  "text": "Testing whether the runes, or the never-zero steps between them, are digits of binary data (base 29 / base 28) instead of letters",
+  "since": 1796602118.1885607
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -358,6 +358,13 @@
    "text": "Inside one word a rune equals the rune five places later too often (104 of 2,105 pairs, strongest in 10-rune words), and not across word breaks. Tested since: no shared shift, no fixed alphabets behind it. With all the distances looked at, it may still be chance."
   },
   {
+   "id": "order",
+   "title": "Word order carries nothing",
+   "weight": 3,
+   "weight_label": "certain",
+   "text": "In English a sentence ends on a long word and a long word is followed by a short one. The read pages show both clearly; any 2,900 words of Emerson show them at 16 to 24 standard deviations. The unread pages show neither (z -1.2), at no distance and in no section. Either the words stand in another order than the text was written in, or the layout is not the plaintext's."
+  },
+  {
    "id": "flat",
    "title": "Perfectly flat rune counts",
    "weight": 3,
@@ -366,17 +373,17 @@
   },
   {
    "id": "titles",
-   "title": "Section titles show through",
+   "title": "A carefully made layout",
    "weight": 2,
    "weight_label": "strong",
-   "text": "Six of eight sections open with a short clause shaped like the titles of the solved pages (chance 0.0008). The word breaks are real."
+   "text": "14 segments open with a drop cap and a red title clause shaped like the titles of the read pages; there is a numbered list, red closing lines, and 13 quotation marks that all sit exactly on word boundaries (chance 0.22 each). The layout was composed, not strewn."
   },
   {
    "id": "lengths",
-   "title": "Too few two-rune words",
+   "title": "Word lengths: English in letters",
    "weight": 1,
    "weight_label": "moderate",
-   "text": "Two-rune words are much rarer than on the read pages. Either about one rune in ten is a filler, or the text is spelled letter by letter (TH as two runes). Both fit equally well, so the fillers have no support of their own."
+   "text": "The lengths match English words counted letter by letter (TH as two runes), not rune by rune as on the read pages. Fillers are not needed to explain the missing two-rune words."
   }
  ],
  "charts": {
@@ -545,6 +552,108 @@
     460
    ],
    "mean": 446.8
+  },
+  "order": {
+   "pos": [
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "unsolved": [
+    4.34,
+    4.34,
+    4.3,
+    4.43,
+    4.39,
+    4.23,
+    4.4,
+    4.8,
+    4.59,
+    4.23,
+    4.29,
+    4.74
+   ],
+   "solved": [
+    4.12,
+    3.98,
+    4.18,
+    4.18,
+    3.53,
+    5.57,
+    3.92,
+    3.92,
+    4.32,
+    3.89,
+    4.41,
+    4.19
+   ],
+   "emerson": [
+    4.3,
+    4.33,
+    4.42,
+    4.22,
+    3.99,
+    5.79,
+    3.45,
+    4.35,
+    4.22,
+    4.4,
+    4.38,
+    4.42
+   ],
+   "z": {
+    "unsolved": [
+     -0.8,
+     -0.8,
+     -1.0,
+     -0.2,
+     -0.5,
+     -1.4,
+     -0.4,
+     1.8,
+     0.6,
+     -1.3,
+     -1.0,
+     1.5
+    ],
+    "solved": [
+     0.4,
+     -0.2,
+     0.7,
+     0.7,
+     -2.2,
+     6.8,
+     -0.5,
+     -0.5,
+     1.3,
+     -0.6,
+     1.7,
+     0.7
+    ],
+    "emerson": [
+     -1.8,
+     -1.0,
+     1.4,
+     -3.8,
+     -9.7,
+     36.5,
+     -23.4,
+     -0.4,
+     -3.7,
+     0.8,
+     0.3,
+     1.2
+    ]
+   }
   }
  },
  "rounds": [
@@ -802,9 +911,64 @@
    "t": 1796598711.7679384,
    "kind": "neg",
    "text": "Mechanism track: 24 concrete enciphering procedures simulated on English. Plain Vigenere, strict no-repeat chains, hidden steps at word breaks, digraph ciphers and a 'skip every fifth check' device all miss the fingerprint. The one model that fits every number needs a pad-like key, so it gives no decoder."
+  },
+  {
+   "t": 1796600732.3526442,
+   "kind": "clue",
+   "text": "The layout carries no word order: on the unread pages the word before a full stop is not long (4.23 runes, all words 4.47; English 5.6-5.8), neighbouring word lengths are uncorrelated (-0.009 +- 0.019; English -0.138), and no other distance shows the English pattern. Verified with six scripts."
+  },
+  {
+   "t": 1796600734.6741846,
+   "kind": "clue",
+   "text": "The word lengths are those of English counted letter by letter (chi-square 61-67 against Emerson and Blake in letters, 224-259 in runes), but their order carries nothing, and stops are strewn like random marks (clause lengths geometric)."
+  },
+  {
+   "t": 1796600737.793429,
+   "kind": "clue",
+   "text": "Yet the layout is carefully made: all 13 quotation marks seen on the page images sit exactly on printed word boundaries (chance 0.22 each), 9 right after a full stop. With 14 titled segments, red lines and a numbered list it looks like composed text. Reading 1: real text with its words in another order. Reading 2: a layout that has nothing to do with the plaintext's words."
+  },
+  {
+   "t": 1796600740.194658,
+   "kind": "neg",
+   "text": "Breaks tell nothing about the runes: 21 statistics against 1,000 re-placements of the word breaks, mean z +0.10; only the known echo stands out (distance 5 z +3.27, distance 6 z -2.21)."
+  },
+  {
+   "t": 1796600742.4932857,
+   "kind": "clue",
+   "text": "Page images: five paragraph starts are really titled starts (drop cap + red title): section 8 at 119 and 812, 13 at 1433, 14 at 1468, 15 at 3008. 14 titled segments instead of 9."
+  },
+  {
+   "t": 1796600745.9849453,
+   "kind": "neg",
+   "text": "One number per cipher word (13 word functions x moduli 2-60, 767 combinations) is not language-like: largest z +3.54, mean +0.16."
+  },
+  {
+   "t": 1796600747.3324368,
+   "kind": "info",
+   "text": "New test built for reading 1, the word drag: every long cipher word is slid along a key stream at every offset and looked up in a dictionary. Control finds 349 of 349 words in a planted text with shuffled words; noise about 1. Downloaded for it: count_1w.txt (4.96 MB, verified)."
+  },
+  {
+   "t": 1796601453.0487745,
+   "kind": "neg",
+   "text": "Formula keys on the cipher steps finished: 66,524 sequences, 80 million values, largest 6.69 (a true key gives about 200). Checked closely: no shape in the table, and the key-free consequence of that index law fails (3.1 % coincidences where a real key gives 6 %). Tail of the distribution."
+  },
+  {
+   "t": 1796601455.0288458,
+   "kind": "neg",
+   "text": "Word drag over five key texts in both spellings (1.8 million offsets): at most 4 words with a hit, same as with shuffled streams."
+  },
+  {
+   "t": 1796602116.3449934,
+   "kind": "neg",
+   "text": "Word drag over 4,815 number streams (the enumerated sequences, their running sums and differences), 13 million word-stream tests: at most 6 words with a hit. Noise is 0-6; the right stream gives over 150."
+  },
+  {
+   "t": 1796602210.5668375,
+   "kind": "neg",
+   "text": "Runes or steps as digits of binary data (base 29 / base 28, six kinds of unit, both digit orders): bytes are even, no file signature, 88 statistics with largest z 3.9 (a 14-byte printable run that is junk)."
   }
  ],
- "updated": 1796598716.9352992,
+ "updated": 1796602211.2059615,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -856,9 +1020,10 @@
   "know": [
    "Sections 0-6 and 16-17 are read, and our code reproduces their text from the raw runes. Sections 7-15 (12,956 runes) are not read. Nobody has read them since 2014.",
    "All 29 runes are equally frequent. Whatever the key is, it behaves like random numbers; a key made of ordinary words is out.",
-   "A rune almost never follows itself: 86 times where chance gives 447. The cipher either avoids repeating the previous rune, or it never repeats and about one rune in ten is a filler.",
-   "The word breaks are real: six of eight sections open with a short clause shaped like the titles on the read pages.",
-   "A weaker lead: inside a word, a rune tends to come back five places later. It may still be chance."
+   "A rune almost never follows itself: 86 times where chance gives 447, and this holds across word breaks just as inside words.",
+   "New: the word lengths are those of English words counted letter by letter, but their order carries nothing. The word before a full stop is not long, a long word is not followed by a short one, and no other distance shows the English pattern. On the read pages and in any English book these patterns are unmistakable.",
+   "New: the layout itself is carefully made. 14 titled segments with drop caps and red titles (not 9), a numbered list, red lines, and 13 quotation marks that all sit exactly on word boundaries.",
+   "A weaker lead: inside a word, a rune tends to come back five places later (z 3.3 against re-placed breaks). It is the only sign that the breaks matter to the runes at all."
   ],
   "out": [
    "Every repeating key (length 1 to 4,000), keys that restart per line, clause, page or section.",
@@ -868,9 +1033,9 @@
    "Matrix ciphers, moving-alphabet machines, disks, other reading orders, hidden-message walks."
   ],
   "open": [
-   "The key most likely comes from outside the book (a published text or number list) or from a rule nobody has guessed. Testing outside material needs downloads.",
-   "Mechanism track: which concrete enciphering procedure produces exactly this fingerprint?",
-   "Audit track: are the transcription, the section split and the word breaks right? Do known titles fit as cribs?"
+   "Two readings of the new finding. One: real text whose words stand in another order. If the shuffle came before the enciphering, the earlier key tests still count and the hidden text is word salad; if it came after, they were blind, and the new word drag is the right test. Two: the layout has nothing to do with the plaintext's words; then only tests on the bare rune stream count.",
+   "Word drag: every long cipher word slid along each candidate key at every offset. Running over 5,200 number sequences and five key texts.",
+   "The key most likely comes from outside the book (a published text or number list) or from a rule nobody has guessed. OEIS and four texts are downloaded; a subagent is testing them."
   ]
  },
  "asks": [],
@@ -887,17 +1052,17 @@
    "id": "mech",
    "name": "Cipher mechanism",
    "who": "subagent",
-   "status": "running",
-   "note": "First report in: 24 procedures simulated, simple fillers ruled out. Now testing whether the printed word breaks are real plaintext breaks, and comparing the surviving models.",
-   "t": 1796598712.9825284
+   "status": "finished",
+   "note": "Second report: word lengths carry no order (verified), joint fit, retry rules.",
+   "t": 1796600767.1299412
   },
   {
    "id": "audit",
    "name": "Audit and cribs",
    "who": "subagent",
-   "status": "running",
-   "note": "First report in: all figures confirmed, cribs at chance. Now downloading page images to check where sections really start.",
-   "t": 1796598713.9134834
+   "status": "finished",
+   "note": "Second report: five more titled starts on the page images (14 segments), 13 quotation marks, red lines; all verified.",
+   "t": 1796600763.8683264
   },
   {
    "id": "oeis",
@@ -977,6 +1142,12 @@
    "title": "Download log",
    "what": "Progress lines of the downloads.",
    "control": null
+  },
+  "word_drag": {
+   "total": 3600,
+   "title": "Word drag over number sequences",
+   "what": "Every cipher word of 8 runes or more is slid along each candidate key stream at every offset and looked up in an English dictionary (60,000 words, both spellings, any constant shift). Works whatever order the words stand in, and with interrupters or nulls.",
+   "control": "Emerson enciphered with the totient stream, words shuffled afterwards: 349 of 349 long words found; with 5 % damaged runes 226. Random key streams: about 1 word per variant, at most 5."
   }
  },
  "tests": [
@@ -1168,6 +1339,69 @@
    "control": "-",
    "verdict": "negative",
    "detail": "24 enciphering procedures run on English and compared with the fingerprint; none gives a decoder."
+  },
+  {
+   "round": 14,
+   "what": "Word-length order tests (stops, neighbours, all lags 1-600, clause lengths)",
+   "tests": null,
+   "top": "no English pattern anywhere",
+   "control": "Emerson samples z +24, solved pages +3.7 to +6.8",
+   "verdict": "open",
+   "detail": "Structural finding, not a decoder. The order of the word lengths carries nothing; the histogram is English in letter spelling."
+  },
+  {
+   "round": 14,
+   "what": "Breaks against runes, 21 statistics x 1,000 re-placements",
+   "tests": 21000,
+   "top": "z +3.27 (echo, distance 5)",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "Everything except the known echo is at chance."
+  },
+  {
+   "round": 14,
+   "what": "One number per cipher word as a symbol stream",
+   "tests": 767,
+   "top": "z +3.54",
+   "control": "-",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Word drag over number sequences and key texts",
+   "tests": 13100000,
+   "top": "6 words of 340",
+   "control": "349 of 349 words in a planted text with shuffled words",
+   "verdict": "negative",
+   "detail": "Robust to word order, interrupters, nulls and offsets. 4,815 number streams + five key texts."
+  },
+  {
+   "round": 14,
+   "what": "Formula keys on the non-zero steps (expr3 steps pass)",
+   "tests": 80000000,
+   "top": "6.69",
+   "control": "about 200",
+   "verdict": "negative",
+   "detail": "Top value examined with shuffles, index-law variants and a key-free check: chance."
+  },
+  {
+   "round": 14,
+   "what": "Word drag over key texts (Emerson, Mabinogion, Blake x2, Liber AL)",
+   "tests": 1800000,
+   "top": "4 words",
+   "control": "349 of 349 words",
+   "verdict": "negative",
+   "detail": "Words of 9+ runes, both spellings, four shapes, any constant."
+  },
+  {
+   "round": 14,
+   "what": "Runes / never-zero steps as base-29 / base-28 digits of data",
+   "tests": 88,
+   "top": "z 3.88 (junk run)",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "Whole text, sections, pages, lines, clauses, words; both digit orders; against random digit strings of the same lengths."
   }
  ]
 }

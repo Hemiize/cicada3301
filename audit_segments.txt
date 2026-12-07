@@ -1,0 +1,100 @@
+# section offset page kind   (offset = rune offset inside the section; page = transcription page index,
+#  image file pN.jpg = page N+15; kind 'section start' = '$' start, 'paragraph' = '&' start,
+#  'page start' = '%' start; '+titled' = drop cap + red title seen on the page image)
+7 0 15 section_start+titled
+7 262 16 page_start
+7 528 17 page_start
+8 0 18 section_start+titled
+8 119 18 paragraph+titled
+8 217 19 page_start
+8 478 20 page_start
+8 741 21 page_start
+8 812 21 paragraph+titled
+8 937 22 page_start
+9 0 23 section_start+titled
+9 255 24 page_start
+9 523 25 page_start
+9 786 26 page_start
+9 1059 27 page_start
+9 1320 28 page_start
+9 1592 29 page_start
+10 0 30 section_start+titled
+11 0 30 section_start+titled
+11 150 31 page_start
+11 417 32 page_start
+11 690 33 page_start
+11 950 34 page_start
+11 1221 35 page_start
+11 1490 36 page_start
+11 1763 37 page_start
+12 0 38 section_start+titled
+12 213 39 page_start
+12 483 40 page_start
+12 756 41 page_start
+13 0 42 section_start+titled
+13 234 43 page_start
+13 503 44 page_start
+13 780 45 page_start
+13 1043 46 page_start
+13 1312 47 page_start
+13 1433 48 paragraph+titled
+13 1433 48 page_start
+14 0 48 section_start+titled
+14 123 49 page_start
+14 384 50 page_start
+14 655 51 page_start
+14 893 52 page_start
+14 1121 53 page_start
+14 1349 54 page_start
+14 1468 54 paragraph+titled
+15 0 55 section_start+titled
+15 231 56 page_start
+15 504 57 page_start
+15 776 58 page_start
+15 1050 59 page_start
+15 1323 60 page_start
+15 1593 61 page_start
+15 1863 62 page_start
+15 2137 63 page_start
+15 2408 64 page_start
+15 2474 66 paragraph
+15 2474 66 page_start
+15 2566 67 page_start
+15 2829 68 page_start
+15 3008 69 paragraph+titled
+15 3008 69 page_start
+15 3240 70 page_start
+# visual marks not encoded in the transcription (from the images; quote offsets are +-1 rune):
+14 1307 53 red_paragraph_marker_in_margin(p38,paragraph after list item 5)
+15 2957 68 red_text_start(p53,last 3 lines,runs to offset 3008)
+8 1131 22 red_centred_line_start(p7,last line,14 runes)
+8 930 21 quote_mark(p6,line 9,after rune 15)
+8 948 22 quote_mark(p7,line 0,after rune 11)
+11 1847 37 quote_mark(p22,line 3,after rune 15)
+11 1866 37 quote_mark(p22,line 4,after rune 11)
+15 75 55 quote_mark(p40,line 3,after rune 17)
+15 87 55 quote_mark(p40,line 4,after rune 9)
+15 171 55 quote_mark(p40,line 8,after rune 2)
+15 229 55 quote_mark(p40,line 10,after rune 17)
+15 571 57 quote_mark(p42,line 2,after rune 19)
+15 639 57 quote_mark(p42,line 5,after rune 19)
+15 799 58 quote_mark(p43,line 0,after rune 23)
+15 2882 68 quote_mark(p53,line 2,after rune 9)
+15 2952 68 quote_mark(p53,line 5,after rune 13)
+#
+# per-segment statistics, segmentation = all titled starts (section starts + 5 titled paragraphs)
+# sec start end runes words doubles(adjacent equal, within segment) first-clause word lengths
+# s7 [0,729) runes 729 words 158 doubles 4 (0.55%) first clause [8, 5]
+# s8 [0,119) runes 119 words 22 doubles 1 (0.85%) first clause [2, 11, 3]
+# s8 [119,812) runes 693 words 154 doubles 4 (0.58%) first clause [3]
+# s8 [812,1145) runes 333 words 79 doubles 1 (0.30%) first clause [4, 1, 4, 2]
+# s9 [0,1729) runes 1729 words 383 doubles 9 (0.52%) first clause [4, 8, 3, 2, 3, 9, 4, 3, 4]
+# s10 [0,9) runes 9 words 2 doubles 0 (0.00%) first clause [4, 5]
+# s11 [0,1894) runes 1894 words 435 doubles 10 (0.53%) first clause [4, 2, 5]
+# s12 [0,1021) runes 1021 words 224 doubles 11 (1.08%) first clause [2, 6, 3, 5]
+# s13 [0,1433) runes 1433 words 326 doubles 13 (0.91%) first clause [3, 12, 4]
+# s13 [1433,1524) runes 91 words 23 doubles 0 (0.00%) first clause [2, 8]
+# s14 [0,1468) runes 1468 words 326 doubles 11 (0.75%) first clause [3, 5]
+# s14 [1468,1589) runes 121 words 29 doubles 1 (0.83%) first clause [3]
+# s15 [0,3008) runes 3008 words 669 doubles 18 (0.60%) first clause [3, 5, 5, 4, 3, 5, 4]
+# s15 [3008,3316) runes 308 words 66 doubles 3 (0.98%) first clause [1, 8]

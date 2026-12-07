@@ -1,0 +1,13 @@
+767 combinations (13 word functions x moduli 2-60); largest z of the unevenness against shuffled runes:
+  z +3.54  first + last mod 6: IoC x m 1.0062 (shuffled 1.0010); neighbour repeats z -0.0
+  z +3.50  sum of (index + 1) mod 53: IoC x m 1.0152 (shuffled 1.0015); neighbour repeats z -1.0
+  z +3.45  first + last mod 3: IoC x m 1.0027 (shuffled 1.0001); neighbour repeats z +1.1
+  z +3.11  sum of (index + 1) mod 21: IoC x m 1.0071 (shuffled 1.0002); neighbour repeats z -0.8
+  z +2.98  sum of (index + 1) mod 51: IoC x m 1.0115 (shuffled 1.0019); neighbour repeats z +0.3
+  z +2.96  sum of (index + 1) mod 10: IoC x m 1.0040 (shuffled 1.0000); neighbour repeats z -1.0
+  z +2.92  first + last mod 2: IoC x m 1.0039 (shuffled 1.0009); neighbour repeats z +0.3
+  z +2.72  weighted sum (place x prime) mod 46: IoC x m 1.0220 (shuffled 1.0124); neighbour repeats z +1.1
+  z +2.71  sum of indices mod 49: IoC x m 1.0100 (shuffled 1.0010); neighbour repeats z -2.2
+  z +2.67  first + last mod 10: IoC x m 1.0054 (shuffled 1.0006); neighbour repeats z -0.3
+  all z: mean +0.16, sd 1.01, share above 3: 0.005; neighbour-repeat z: largest +3.0, smallest -3.4
+control (English runes carried by the index sum of each word mod 29): IoC x 29 1.814, shuffled 1.000 +- 0.002, z +362.7

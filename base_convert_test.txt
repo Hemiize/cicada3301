@@ -1,0 +1,28 @@
+unit     digits order      bytes   byte chi-square        printable        below 128        longest printable run
+whole    runes  first=hi    7868     246.7 (z -0.04)   0.373 (z +0.42)   0.501 (z +0.10)    11 (z +2.01)
+      first bytes: 08 73 48 43 a5 51 93 dc bb 72 31 b5 64 a2 a0 88 fe 17 8b 43 | last: 16 97 70 4a 79 1e 02 ea
+whole    runes  first=lo    7868     269.1 (z +0.59)   0.375 (z +0.45)   0.506 (z +0.89)     9 (z +0.09)
+      first bytes: 05 e0 ca c7 aa 32 0a fb d8 41 0a 7e 6f 75 91 f0 63 37 46 ab | last: fa 02 ba fd 1e 31 aa 7a
+whole    steps  first=hi    7734     264.2 (z +0.36)   0.364 (z -1.48)   0.489 (z -2.06)     8 (z -0.44)
+      first bytes: 02 bf 8b 71 cd 48 51 88 fb 34 d4 ce 15 c5 4d ac f1 fa fe 33 | last: 33 f3 1a 5d 94 ba 25 84
+whole    steps  first=lo    7734     245.8 (z -0.56)   0.372 (z +0.20)   0.502 (z +0.52)     8 (z -0.40)
+      first bytes: 02 94 15 7a 90 9a 73 8b 29 0b 20 7a fb a5 2c a9 4d dd 1c b3 | last: 9c ea dd 53 b5 93 34 61
+section  runes  first=hi    7869     300.2 (z +2.09)   0.370 (z -0.03)   0.497 (z -0.51)     9 (z +0.46)
+section  runes  first=lo    7870     260.7 (z +0.37)   0.378 (z +1.25)   0.504 (z +0.64)    11 (z +1.87)
+section  steps  first=hi    7732     239.0 (z -0.73)   0.368 (z -0.30)   0.497 (z -0.49)     9 (z +0.26)
+section  steps  first=lo    7732     272.9 (z +0.98)   0.373 (z +0.38)   0.498 (z -0.48)    14 (z +3.88)
+page     runes  first=hi    7886     267.2 (z +0.44)   0.369 (z -0.18)   0.507 (z +0.68)     7 (z -1.30)
+page     runes  first=lo    7883     222.5 (z -1.48)   0.372 (z +0.26)   0.502 (z -0.29)     9 (z +0.23)
+page     steps  first=hi    7715     227.4 (z -1.51)   0.362 (z -1.55)   0.499 (z -0.67)    10 (z +0.96)
+page     steps  first=lo    7718     282.5 (z +1.01)   0.361 (z -1.71)   0.497 (z -1.13)     7 (z -1.24)
+line     runes  first=hi    8047     431.5 (z -1.71)   0.369 (z +1.27)   0.530 (z +0.62)     9 (z +0.41)
+line     runes  first=lo    8057     583.3 (z +1.71)   0.364 (z +0.35)   0.531 (z +0.81)     7 (z -1.15)
+line     steps  first=hi    7563     571.6 (z -0.92)   0.350 (z -1.82)   0.525 (z -1.24)     7 (z -1.14)
+line     steps  first=lo    7577     652.0 (z +0.53)   0.359 (z -0.05)   0.532 (z +0.11)     9 (z +0.49)
+clause   runes  first=hi    7929     309.8 (z +1.13)   0.365 (z -0.58)   0.504 (z -0.85)    10 (z +1.18)
+clause   runes  first=lo    7933     263.9 (z -0.89)   0.380 (z +2.02)   0.518 (z +1.69)     9 (z +0.30)
+clause   steps  first=hi    7685     264.5 (z -0.74)   0.361 (z -1.33)   0.504 (z -0.80)     7 (z -1.25)
+clause   steps  first=lo    7686     257.8 (z -0.91)   0.371 (z +0.68)   0.515 (z +1.38)    10 (z +1.18)
+word     runes  first=hi    8814    7864.3 (z +0.83)   0.347 (z +0.02)   0.645 (z +0.95)     9 (z +0.65)
+word     runes  first=lo    8838    7556.5 (z -0.07)   0.343 (z -0.83)   0.636 (z -0.71)     7 (z -0.80)
+largest |z| over all rows: 3.88 ('section', 'steps', False)

@@ -1,0 +1,19 @@
+Mabinogion: 108,215 words; first G values [np.int64(72), np.int64(380), np.int64(634), np.int64(164), np.int64(362), np.int64(409), np.int64(199), np.int64(316)]
+Blake MHH: 4,651 words; first G values [np.int64(72), np.int64(381), np.int64(9), np.int64(231), np.int64(215), np.int64(236), np.int64(72), np.int64(381)]
+Blake Songs: 5,648 words; first G values [np.int64(227), np.int64(283), np.int64(9), np.int64(311), np.int64(53), np.int64(296), np.int64(224), np.int64(9)]
+Liber AL: 6,014 words; first G values [np.int64(209), np.int64(72), np.int64(632), np.int64(9), np.int64(122), np.int64(72), np.int64(316), np.int64(9)]
+Emerson: 74,891 words; first G values [np.int64(426), np.int64(156), np.int64(282), np.int64(164), np.int64(247), np.int64(285), np.int64(305), np.int64(316)]
+texts G/R, laws R and D, every offset, each section alone: 5,146,797 tests in 48 cells; largest standardised scores:
+     7.05  section 13 law R test plus   Mabinogion R  offset 64037
+     6.93  section 14 law R test minus  Mabinogion R  offset 7401
+     6.58  section 15 law D test minus  Mabinogion R  offset 62589
+     6.45  section  9 law D test minus  Mabinogion R  offset 56724
+     6.44  section  7 law D test plus   Mabinogion R  offset 1565
+     6.42  section  9 law R test plus   Mabinogion R  offset 89995
+     6.38  section  8 law R test plus   Mabinogion R  offset 49835
+     6.37  section 15 law D test plus   Mabinogion R  offset 8429
+     6.37  section  8 law D test plus   Mabinogion R  offset 57622
+     6.30  section  8 law R test minus  Mabinogion R  offset 80986
+     6.27  section 12 law D test minus  Mabinogion R  offset 68976
+     6.27  section 11 law D test minus  Mabinogion R  offset 50849
+[610s]

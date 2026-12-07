@@ -1,2 +1,209 @@
 OEIS decode sweep: 278,885 sequences (>= 24 terms), 15 shapes, offsets 0-10, 138 windows
 LM per-rune noise mu -5.167 sd 2.559; English test text per rune: -2.621
+[  0] sec 7 start, runes                                   max z   5.66  median  2.84  99%  3.91  99.99%  4.76  rows 243,978  [36s]
+[  1] sec 7 start, steps                                   max z   4.88  median  2.39  99%  3.52  99.99%  4.37  rows 243,978  [40s]
+[  2] sec 7 page @262, runes                               max z   4.98  median  2.38  99%  3.49  99.99%  4.33  rows 243,342  [42s]
+[  3] sec 7 page @262, steps                               max z   4.92  median  2.38  99%  3.51  99.99%  4.36  rows 243,342  [45s]
+[  4] sec 7 page @528, runes                               max z   5.24  median  2.39  99%  3.51  99.99%  4.39  rows 243,342  [48s]
+[  5] sec 7 page @528, steps                               max z   4.89  median  2.38  99%  3.51  99.99%  4.42  rows 243,342  [51s]
+[  6] sec 8 start, runes                                   max z   5.25  median  2.61  99%  3.73  99.99%  4.61  rows 243,978  [63s]
+[  7] sec 8 start, steps                                   max z   4.76  median  2.40  99%  3.53  99.99%  4.39  rows 243,978  [66s]
+[  8] sec 8 page @217, runes                               max z   4.82  median  2.39  99%  3.51  99.99%  4.33  rows 243,342  [68s]
+[  9] sec 8 page @217, steps                               max z   5.41  median  2.39  99%  3.51  99.99%  4.34  rows 243,342  [70s]
+[ 10] sec 8 page @478, runes                               max z   4.83  median  2.38  99%  3.50  99.99%  4.36  rows 243,342  [74s]
+[ 11] sec 8 page @478, steps                               max z   4.82  median  2.38  99%  3.50  99.99%  4.33  rows 243,342  [77s]
+[ 12] sec 8 page @741, runes                               max z   4.76  median  2.39  99%  3.53  99.99%  4.34  rows 243,342  [80s]
+[ 13] sec 8 page @741, steps                               max z   4.75  median  2.39  99%  3.52  99.99%  4.38  rows 243,342  [83s]
+[ 14] sec 8 page @937, runes                               max z   4.76  median  2.39  99%  3.51  99.99%  4.34  rows 243,342  [86s]
+[ 15] sec 8 page @937, steps                               max z   4.71  median  2.40  99%  3.53  99.99%  4.39  rows 243,342  [89s]
+[ 16] sec 9 start, runes                                   max z   5.10  median  2.52  99%  3.63  99.99%  4.51  rows 243,978  [101s]
+[ 17] sec 9 start, steps                                   max z   4.97  median  2.39  99%  3.52  99.99%  4.38  rows 243,978  [104s]
+[ 18] sec 9 page @255, runes                               max z   5.10  median  2.39  99%  3.51  99.99%  4.32  rows 243,342  [108s]
+[ 19] sec 9 page @255, steps                               max z   4.91  median  2.38  99%  3.51  99.99%  4.39  rows 243,342  [112s]
+[ 20] sec 9 page @523, runes                               max z   4.68  median  2.40  99%  3.53  99.99%  4.37  rows 243,342  [116s]
+[ 21] sec 9 page @523, steps                               max z   4.90  median  2.39  99%  3.51  99.99%  4.36  rows 243,342  [118s]
+[ 22] sec 9 page @786, runes                               max z   4.89  median  2.40  99%  3.50  99.99%  4.34  rows 243,342  [122s]
+[ 23] sec 9 page @786, steps                               max z   4.73  median  2.39  99%  3.51  99.99%  4.29  rows 243,342  [126s]
+[ 24] sec 9 page @1059, runes                              max z   5.05  median  2.40  99%  3.51  99.99%  4.35  rows 243,342  [128s]
+[ 25] sec 9 page @1059, steps                              max z   4.85  median  2.40  99%  3.52  99.99%  4.40  rows 243,342  [131s]
+[ 26] sec 9 page @1320, runes                              max z   4.87  median  2.39  99%  3.50  99.99%  4.35  rows 243,342  [134s]
+[ 27] sec 9 page @1320, steps                              max z   4.81  median  2.40  99%  3.52  99.99%  4.33  rows 243,342  [138s]
+[ 28] sec 9 page @1592, runes                              max z   4.70  median  2.38  99%  3.50  99.99%  4.42  rows 243,342  [141s]
+[ 29] sec 9 page @1592, steps                              max z   4.99  median  2.40  99%  3.52  99.99%  4.42  rows 243,342  [146s]
+[ 30] sec 11 start, runes                                  max z   5.18  median  2.83  99%  3.90  99.99%  4.80  rows 243,978  [166s]
+[ 31] sec 11 start, steps                                  max z   4.89  median  2.39  99%  3.52  99.99%  4.42  rows 243,978  [169s]
+[ 32] sec 11 page @150, runes                              max z   5.12  median  2.38  99%  3.51  99.99%  4.46  rows 243,342  [173s]
+[ 33] sec 11 page @150, steps                              max z   4.94  median  2.39  99%  3.51  99.99%  4.32  rows 243,342  [175s]
+[ 34] sec 11 page @417, runes                              max z   4.85  median  2.38  99%  3.51  99.99%  4.36  rows 243,342  [179s]
+[ 35] sec 11 page @417, steps                              max z   5.05  median  2.40  99%  3.53  99.99%  4.37  rows 243,342  [182s]
+[ 36] sec 11 page @690, runes                              max z   4.70  median  2.38  99%  3.50  99.99%  4.34  rows 243,342  [184s]
+[ 37] sec 11 page @690, steps                              max z   4.84  median  2.39  99%  3.50  99.99%  4.33  rows 243,342  [187s]
+[ 38] sec 11 page @950, runes                              max z   5.22  median  2.39  99%  3.50  99.99%  4.35  rows 243,342  [189s]
+[ 39] sec 11 page @950, steps                              max z   4.82  median  2.38  99%  3.50  99.99%  4.38  rows 243,342  [192s]
+[ 40] sec 11 page @1221, runes                             max z   4.74  median  2.41  99%  3.52  99.99%  4.37  rows 243,342  [195s]
+[ 41] sec 11 page @1221, steps                             max z   4.82  median  2.38  99%  3.50  99.99%  4.38  rows 243,342  [199s]
+[ 42] sec 11 page @1490, runes                             max z   5.15  median  2.39  99%  3.51  99.99%  4.37  rows 243,342  [202s]
+[ 43] sec 11 page @1490, steps                             max z   4.72  median  2.38  99%  3.50  99.99%  4.31  rows 243,342  [205s]
+[ 44] sec 11 page @1763, runes                             max z   4.73  median  2.40  99%  3.53  99.99%  4.38  rows 243,342  [208s]
+[ 45] sec 11 page @1763, steps                             max z   4.90  median  2.41  99%  3.54  99.99%  4.42  rows 243,342  [211s]
+[ 46] sec 12 start, runes                                  max z   5.08  median  2.49  99%  3.62  99.99%  4.46  rows 243,978  [224s]
+[ 47] sec 12 start, steps                                  max z   5.10  median  2.40  99%  3.53  99.99%  4.35  rows 243,978  [227s]
+[ 48] sec 12 page @213, runes                              max z   4.98  median  2.39  99%  3.52  99.99%  4.45  rows 243,342  [230s]
+[ 49] sec 12 page @213, steps                              max z   5.06  median  2.41  99%  3.53  99.99%  4.41  rows 243,342  [233s]
+[ 50] sec 12 page @483, runes                              max z   4.80  median  2.39  99%  3.50  99.99%  4.35  rows 243,342  [236s]
+[ 51] sec 12 page @483, steps                              max z   4.89  median  2.39  99%  3.51  99.99%  4.36  rows 243,342  [239s]
+[ 52] sec 12 page @756, runes                              max z   4.77  median  2.39  99%  3.53  99.99%  4.40  rows 243,342  [243s]
+[ 53] sec 12 page @756, steps                              max z   4.67  median  2.40  99%  3.53  99.99%  4.36  rows 243,342  [246s]
+[ 54] sec 13 start, runes                                  max z   5.18  median  2.78  99%  3.93  99.99%  4.73  rows 243,978  [264s]
+[ 55] sec 13 start, steps                                  max z   5.00  median  2.39  99%  3.51  99.99%  4.36  rows 243,978  [267s]
+[ 56] sec 13 page @234, runes                              max z   5.31  median  2.40  99%  3.52  99.99%  4.34  rows 243,342  [270s]
+[ 57] sec 13 page @234, steps                              max z   5.26  median  2.38  99%  3.51  99.99%  4.35  rows 243,342  [273s]
+[ 58] sec 13 page @503, runes                              max z   4.87  median  2.37  99%  3.50  99.99%  4.40  rows 243,342  [276s]
+[ 59] sec 13 page @503, steps                              max z   4.90  median  2.39  99%  3.51  99.99%  4.39  rows 243,342  [278s]
+[ 60] sec 13 page @780, runes                              max z   5.39  median  2.39  99%  3.52  99.99%  4.42  rows 243,342  [280s]
+[ 61] sec 13 page @780, steps                              max z   4.76  median  2.39  99%  3.51  99.99%  4.36  rows 243,342  [283s]
+[ 62] sec 13 page @1043, runes                             max z   5.11  median  2.38  99%  3.49  99.99%  4.37  rows 243,342  [286s]
+[ 63] sec 13 page @1043, steps                             max z   4.99  median  2.39  99%  3.51  99.99%  4.40  rows 243,342  [288s]
+[ 64] sec 13 page @1312, runes                             max z   4.88  median  2.39  99%  3.51  99.99%  4.32  rows 243,342  [291s]
+[ 65] sec 13 page @1312, steps                             max z   4.74  median  2.39  99%  3.52  99.99%  4.35  rows 243,342  [294s]
+[ 66] sec 13 page @1433, runes                             max z   4.75  median  2.39  99%  3.51  99.99%  4.35  rows 243,342  [296s]
+[ 67] sec 13 page @1433, steps                             max z   5.25  median  2.38  99%  3.51  99.99%  4.41  rows 243,342  [300s]
+[ 68] sec 14 start, runes                                  max z   5.16  median  2.73  99%  3.82  99.99%  4.65  rows 243,978  [314s]
+[ 69] sec 14 start, steps                                  max z   4.90  median  2.39  99%  3.51  99.99%  4.37  rows 243,978  [317s]
+[ 70] sec 14 page @123, runes                              max z   4.92  median  2.38  99%  3.50  99.99%  4.44  rows 243,342  [320s]
+[ 71] sec 14 page @123, steps                              max z   4.73  median  2.40  99%  3.52  99.99%  4.36  rows 243,342  [323s]
+[ 72] sec 14 page @384, runes                              max z   5.05  median  2.39  99%  3.52  99.99%  4.40  rows 243,342  [327s]
+[ 73] sec 14 page @384, steps                              max z   5.21  median  2.38  99%  3.50  99.99%  4.35  rows 243,342  [331s]
+[ 74] sec 14 page @655, runes                              max z   4.87  median  2.38  99%  3.51  99.99%  4.39  rows 243,342  [334s]
+[ 75] sec 14 page @655, steps                              max z   4.85  median  2.38  99%  3.50  99.99%  4.34  rows 243,342  [337s]
+[ 76] sec 14 page @893, runes                              max z   4.73  median  2.38  99%  3.50  99.99%  4.31  rows 243,342  [340s]
+[ 77] sec 14 page @893, steps                              max z   4.94  median  2.39  99%  3.51  99.99%  4.37  rows 243,342  [344s]
+[ 78] sec 14 page @1121, runes                             max z   5.18  median  2.39  99%  3.51  99.99%  4.36  rows 243,342  [347s]
+[ 79] sec 14 page @1121, steps                             max z   4.91  median  2.39  99%  3.51  99.99%  4.38  rows 243,342  [350s]
+[ 80] sec 14 page @1349, runes                             max z   5.04  median  2.39  99%  3.53  99.99%  4.42  rows 243,342  [353s]
+[ 81] sec 14 page @1349, steps                             max z   4.74  median  2.38  99%  3.50  99.99%  4.33  rows 243,342  [356s]
+[ 82] sec 15 start, runes                                  max z   5.06  median  2.74  99%  3.81  99.99%  4.61  rows 243,978  [373s]
+[ 83] sec 15 start, steps                                  max z   4.85  median  2.39  99%  3.51  99.99%  4.37  rows 243,978  [376s]
+[ 84] sec 15 page @231, runes                              max z   5.16  median  2.38  99%  3.51  99.99%  4.36  rows 243,342  [379s]
+[ 85] sec 15 page @231, steps                              max z   5.18  median  2.38  99%  3.51  99.99%  4.40  rows 243,342  [382s]
+[ 86] sec 15 page @504, runes                              max z   4.90  median  2.38  99%  3.49  99.99%  4.33  rows 243,342  [385s]
+[ 87] sec 15 page @504, steps                              max z   4.85  median  2.38  99%  3.51  99.99%  4.32  rows 243,342  [388s]
+[ 88] sec 15 page @776, runes                              max z   4.72  median  2.39  99%  3.50  99.99%  4.37  rows 243,342  [391s]
+[ 89] sec 15 page @776, steps                              max z   4.71  median  2.40  99%  3.52  99.99%  4.39  rows 243,342  [394s]
+[ 90] sec 15 page @1050, runes                             max z   4.98  median  2.40  99%  3.52  99.99%  4.39  rows 243,342  [397s]
+[ 91] sec 15 page @1050, steps                             max z   5.17  median  2.39  99%  3.51  99.99%  4.39  rows 243,342  [400s]
+[ 92] sec 15 page @1323, runes                             max z   4.87  median  2.39  99%  3.50  99.99%  4.35  rows 243,342  [403s]
+[ 93] sec 15 page @1323, steps                             max z   4.99  median  2.38  99%  3.51  99.99%  4.37  rows 243,342  [406s]
+[ 94] sec 15 page @1593, runes                             max z   4.91  median  2.39  99%  3.50  99.99%  4.36  rows 243,342  [409s]
+[ 95] sec 15 page @1593, steps                             max z   4.93  median  2.39  99%  3.52  99.99%  4.37  rows 243,342  [413s]
+[ 96] sec 15 page @1863, runes                             max z   5.04  median  2.39  99%  3.51  99.99%  4.33  rows 243,342  [415s]
+[ 97] sec 15 page @1863, steps                             max z   4.87  median  2.39  99%  3.52  99.99%  4.43  rows 243,342  [418s]
+[ 98] sec 15 page @2137, runes                             max z   4.83  median  2.38  99%  3.50  99.99%  4.35  rows 243,342  [421s]
+[ 99] sec 15 page @2137, steps                             max z   4.70  median  2.38  99%  3.52  99.99%  4.42  rows 243,342  [424s]
+[100] sec 15 page @2408, runes                             max z   4.80  median  2.37  99%  3.50  99.99%  4.37  rows 243,342  [428s]
+[101] sec 15 page @2408, steps                             max z   5.14  median  2.39  99%  3.59  99.99%  4.69  rows 243,342  [431s]
+[102] sec 15 page @2474, runes                             max z   5.13  median  2.38  99%  3.50  99.99%  4.29  rows 243,342  [435s]
+[103] sec 15 page @2474, steps                             max z   5.40  median  2.39  99%  3.51  99.99%  4.35  rows 243,342  [438s]
+[104] sec 15 page @2566, runes                             max z   5.36  median  2.39  99%  3.52  99.99%  4.36  rows 243,342  [442s]
+[105] sec 15 page @2566, steps                             max z   4.92  median  2.40  99%  3.53  99.99%  4.41  rows 243,342  [444s]
+[106] sec 15 page @2829, runes                             max z   4.86  median  2.39  99%  3.51  99.99%  4.39  rows 243,342  [449s]
+[107] sec 15 page @2829, steps                             max z   5.08  median  2.39  99%  3.51  99.99%  4.32  rows 243,342  [451s]
+[108] sec 15 page @3008, runes                             max z   4.89  median  2.38  99%  3.50  99.99%  4.32  rows 243,342  [454s]
+[109] sec 15 page @3008, steps                             max z   4.80  median  2.39  99%  3.50  99.99%  4.35  rows 243,342  [456s]
+[110] sec 15 page @3240, runes                             max z   5.06  median  2.39  99%  3.51  99.99%  4.34  rows 243,342  [461s]
+[111] sec 15 page @3240, steps                             max z   5.03  median  2.39  99%  3.52  99.99%  4.39  rows 243,342  [465s]
+[112] CONTROL sec 16 (An End), runes                       max z   8.57  median  2.71  99%  3.92  99.99%  7.63  rows 243,813  | A000040 z 7.71 rank 13 shape p = c - (phi(a)) off 0  | A006093 z 7.71 rank 13 shape p = c - (a) off 0  [483s]
+[113] NULL shuffled 0, runes                               max z   5.44  median  2.86  99%  3.99  99.99%  4.85  rows 243,978  [499s]
+[114] NULL shuffled 1, runes                               max z   4.91  median  2.50  99%  3.63  99.99%  4.52  rows 243,978  [512s]
+[115] NULL shuffled 2, runes                               max z   5.24  median  2.56  99%  3.65  99.99%  4.62  rows 243,978  [529s]
+[116] NULL shuffled 3, runes                               max z   4.84  median  2.39  99%  3.51  99.99%  4.36  rows 243,978  [540s]
+[117] NULL shuffled 4, steps                               max z   4.85  median  2.38  99%  3.50  99.99%  4.41  rows 243,978  [544s]
+[118] NULL shuffled 5, steps                               max z   4.96  median  2.39  99%  3.50  99.99%  4.31  rows 243,978  [548s]
+[119] PLANT p = c - (a) (runes, rune) A369069 off 7        max z   9.58  median  2.40  99%  3.54  99.99%  4.42  rows 243,924  | planted row z 9.58, rank 1, found shape p = c - (a) off 7  [551s]
+[120] PLANT p = c + (a) (runes, rune) A193304 off 8        max z  10.14  median  2.40  99%  3.53  99.99%  4.59  rows 243,978  | planted row z 10.14, rank 1, found shape p = c + (a) off 8  [553s]
+[121] PLANT p = (a) - c (runes, rune) A280697 off 7        max z   9.23  median  2.39  99%  3.53  99.99%  4.42  rows 243,920  | planted row z 9.23, rank 1, found shape p = (a) - c off 7  [558s]
+[122] PLANT p = c - (a-1) (runes, rune) A322017 off 4      max z   9.50  median  2.40  99%  3.54  99.99%  4.49  rows 243,924  | planted row z 9.50, rank 1, found shape p = c - (a-1) off 4  [561s]
+[123] PLANT p = c + (a-1) (runes, rune) A329353 off 9      max z   9.44  median  2.38  99%  3.50  99.99%  4.48  rows 243,875  | planted row z 9.44, rank 1, found shape p = c + (a-1) off 9  [564s]
+[124] PLANT p = (a-1) - c (runes, rune) A275202 off 1      max z  10.01  median  2.40  99%  3.53  99.99%  4.45  rows 243,978  | planted row z 10.01, rank 1, found shape p = (a-1) - c off 1  [567s]
+[125] PLANT p = c - (a+1) (runes, rune) A186541 off 10     max z  10.01  median  2.39  99%  3.51  99.99%  4.63  rows 243,974  | planted row z 10.01, rank 1, found shape p = c - (a+1) off 10  [569s]
+[126] PLANT p = c + (a+1) (runes, rune) A302780 off 6      max z   9.08  median  2.39  99%  3.53  99.99%  4.46  rows 243,835  | planted row z 9.08, rank 1, found shape p = c + (a+1) off 6  [571s]
+[127] PLANT p = (a+1) - c (runes, rune) A352899 off 8      max z   9.36  median  2.38  99%  3.51  99.99%  4.40  rows 243,687  | planted row z 9.36, rank 1, found shape p = (a+1) - c off 8  [574s]
+[128] PLANT p = c - (phi(a)) (runes, rune) A239217 off 1   max z  10.06  median  2.40  99%  3.56  99.99%  5.51  rows 243,978  | planted row z 10.06, rank 1, found shape p = c - (phi(a)) off 1  [578s]
+[129] PLANT p = c + (phi(a)) (runes, rune) A187319 off 8   max z   9.15  median  2.40  99%  3.54  99.99%  4.50  rows 243,947  | planted row z 9.15, rank 1, found shape p = c + (phi(a)) off 8  [582s]
+[130] PLANT p = (phi(a)) - c (runes, rune) A184110 off 2   max z   9.95  median  2.40  99%  3.52  99.99%  4.43  rows 243,928  | planted row z 9.95, rank 1, found shape p = (phi(a)) - c off 2  [585s]
+[131] PLANT p = c - (prime(a)) (runes, rune) A356028 off 5 max z   9.89  median  2.41  99%  3.54  99.99%  4.42  rows 243,978  | planted row z 9.89, rank 1, found shape p = c - (prime(a)) off 5  [591s]
+[132] PLANT p = c + (prime(a)) (runes, rune) A336149 off 10 max z   9.95  median  2.40  99%  3.53  99.99%  4.44  rows 243,900  | planted row z 9.95, rank 1, found shape p = c + (prime(a)) off 10  [596s]
+[133] PLANT p = (prime(a)) - c (runes, rune) A324388 off 5 max z   9.22  median  2.39  99%  3.52  99.99%  5.64  rows 243,813  | planted row z 9.22, rank 1, found shape p = (prime(a)) - c off 5  [602s]
+[134] PLANT p = c - (a) (runes, step) A263078 off 9        max z   9.76  median  2.39  99%  3.51  99.99%  4.45  rows 243,819  | planted row z 9.76, rank 1, found shape p = c - (a) off 9  [607s]
+[135] PLANT p = c + (a-1) (runes, step) A304732 off 5      max z   9.64  median  2.41  99%  3.53  99.99%  4.47  rows 243,920  | planted row z 9.64, rank 1, found shape p = c + (a-1) off 5  [611s]
+[136] PLANT p = c - (a) (runes, Fskip) A186428 off 7       max z  10.29  median  2.91  99%  3.97  99.99%  4.79  rows 243,978  | planted row z 10.29, rank 1, found shape p = c - (a) off 6  [628s]
+[137] PLANT p = c + (a) (letters, rune) A297169 off 5      max z  10.05  median  2.40  99%  3.54  99.99%  4.37  rows 243,900  | planted row z 10.05, rank 1, found shape p = c + (a) off 5  [630s]
+
+Noise reference: best z over the 6 shuffled-cipher windows 5.44 (each window = 278,885 sequences x 15 shapes x 11 offsets)
+
+==== top 5 on ctrl16 windows ====
+z   8.57  CONTROL sec 16 (An End), runes  A238526 [Record values of A238525.]  p = c - (a+1) off 2 L 85 Fskips 1  dict 94%
+        OEW TWD WITHIN THE DEEP WEB THERE EXISTS A PAGE THAT HASHES TO IT IS THE DUTY OF EUERY PILGRIM TO SEEC OUT THIS PAGE
+z   8.33  CONTROL sec 16 (An End), runes  A324050 [Numbers satisfying Korselt's criterion: squarefree numbers n]  p = c - (phi(a)) off 1 L 72 Fskips 1  dict 100%
+        AN END WITHIN THE DEEP WEB THERE EXISTS A PAGE THAT HASHES TO IT IS THE DUTY OF EUERY PILGRIM TO S~
+z   8.33  CONTROL sec 16 (An End), runes  A242127 [a(n) = n-th prime modulo 29.]  p = c - (a-1) off 0 L 72 Fskips 1  dict 100%
+        AN END WITHIN THE DEEP WEB THERE EXISTS A PAGE THAT HASHES TO IT IS THE DUTY OF EUERY PILGRIM TO S~
+z   8.22  CONTROL sec 16 (An End), runes  A352190 [Indices of records in A352188.]  p = c - (phi(a)) off 1 L 69 Fskips 1  dict 100%
+        AN END WITHIN THE DEEP WEB THERE EXISTS A PAGE THAT HASHES TO IT IS THE DUTY OF EUERY PILGRIM
+z   8.16  CONTROL sec 16 (An End), runes  A015919 [Positive integers k such that 2^k == 2 (mod k).]  p = c - (phi(a)) off 1 L 74 Fskips 1  dict 97%
+        AN END WITHIN THE DEEP WEB THERE EXISTS A PAGE THAT HASHES TO IT IS THE DUTY OF EUERY PILGRIM RC MAY~
+
+==== top 5 on plant windows ====
+z  10.29  PLANT p = c - (a) (runes, Fskip) A186428 off 7  A186428 [a(n) = sigma(n^2) modulo sigma(n).]  p = c - (a) off 6 L 100 Fskips 3  dict 0%
+        TTIEXEECTOPINIONBUTHEISACANDIDATEFORTRUTHASTHEOTHERISNOTANDRESPECTSTHEHIGHESTLAWOFHISBEINGTHECIRCLEOFTHEGRE
+z  10.14  PLANT p = c + (a) (runes, rune) A193304 off 8  A240370 [Positive integers n such that every element in the ring of i]  p = c + (a) off 8 L 100  dict 0%
+        RSSOMESURPRISINGCOMBINATIONOFCOLORANDFORMAFOREIGNWONDERBARBARICPEARLANDGOLDLICETHESPONTOONSANDSTANDARDS
+z  10.14  PLANT p = c + (a) (runes, rune) A193304 off 8  A193304 [Squarefree numbers multiplied by powers of 5.]  p = c + (a) off 8 L 100  dict 0%
+        RSSOMESURPRISINGCOMBINATIONOFCOLORANDFORMAFOREIGNWONDERBARBARICPEARLANDGOLDLICETHESPONTOONSANDSTANDARDS
+z  10.06  PLANT p = c - (phi(a)) (runes, rune) A239217 off 1  A239217 [The sequence S = a(1), a(2), ... is defined by a(1)=1, if d,]  p = c - (phi(a)) off 1 L 100  dict 0%
+        RCHARACTERHEMUSTNOTBEINANYMANNERPINCHEDORHINDEREDBYHISMATERIALBUTTHROUGHHISNECESSITYOFIMPARTINGHIMSELFTH
+z  10.05  PLANT p = c + (a) (letters, rune) A297169 off 5  A297169 [Restricted growth sequence transform of a(1) = -1, a(n) = A2]  p = c + (a) off 5 L 95  dict 0%
+        WOFTHEMIRACULOUSDOTSANDLINESANDDYESWHICHMACEUPTHEEUERCHANGINGLANDSCAPEWITHFIGURESAMIDSTWHICHWED
+
+==== top 20 on real windows ====
+z   5.66  sec 7 start, runes  A257081 [a(n) = Number of iterations of A257080 needed, starting from]  p = c - (a+1) off 4 L 100 Fskips 3  dict 0%
+        XRTEARBAY XNGSER IAIONG YIE UCF CTRSMPLRGMD WNGORF OSWA NTR NHU MEDR GER BLFITHF XGSFNDBAEXPA DC TY OFI EDIA NDREOUIC DYBRG ULICL~
+z   5.52  sec 7 start, runes  A368572 [Number of refactorable numbers less than n that do not divid]  p = c - (a) off 5 L 79 Fskips 1  dict 0%
+        SWEURTAEAE EOOETBO YWUNG ANT IARY OPUPEITIOSD RBEATHA UIUD CIU COY TSBG HTO NENGRYF CRGLOIAITIRT TY NM AL~
+z   5.41  sec 8 page @217, steps  A121765 [Numbers k such that 6*k-1 is composite while 6*k+1 is prime.]  p = c - (phi(a)) off 4 L 55  dict 4%
+        INGDODULO NHOGRFP RATL Y FE PLW STFOFN SOP INGM YRDOI RT EN CO LYIATH N~
+z   5.40  sec 15 page @2474, steps  A246316 [Total number of ON cells at stage n of two-dimensional 5-nei]  p = (prime(a)) - c off 6 L 56  dict 0%
+        YEAS OUFETTH NCART RIASLS TPH ONUT NCA NGEM FTHECFRANG MIS ADFTERUR B JBE R~
+z   5.39  sec 13 page @780, runes  A015050 [Let m = A013929(n); then a(n) = smallest k such that m divid]  p = (a-1) - c off 9 L 59  dict 5%
+        M WEDDC WHLO TRLRS JUPR ESBICCT MNAJA RGNENO US MOU XIGNDX HENFREOL
+z   5.36  sec 15 page @2566, runes  A133897 [Numbers m such that binomial(m+7,m) mod 7 = 0.]  p = c - (a-1) off 6 L 49  dict 8%
+        YS TECUPPBE FIASDHEU ISO TJFYON E THAY IOR UARY IDCHTH ETH OR W
+z   5.31  sec 13 page @234, runes  A088908 [Numbers expressible as sum or difference of the squares of t]  p = (a-1) - c off 0 L 55  dict 6%
+        REGEY THYAUGA UPLHS YRSBUEU DTCNND I TULBF IG AH ESB ULUXTH SSN F~
+z   5.26  sec 13 page @234, steps  A285953 [Positions of 0 in A285952; complement of A285954.]  p = c + (prime(a)) off 4 L 55  dict 0%
+        NGTFME LGMYMGO ALSNT CNOSMDE REARSS G EDCSS EW TP LEAS HYWRTU LAB E~
+z   5.25  sec 8 start, runes  A328365 [Irregular triangle read by rows, T(n,k), n >= 1, k >= 1, in ]  p = (prime(a)) - c off 7 L 92 Fskips 1  dict 0%
+        XF MAPHOLNGHTLEA LIU TMUU OTHEAEOESTH UPLOSGN IACCHMBD NEOSW TULIOTH UTLADGHARFTS P OTSWNLEBY MU IAOENGO CTAE RITTHAGREA AT~
+z   5.25  sec 13 page @1433, steps  A395443 [Squares visited by seven knights, all starting on square 1, ]  p = c - (prime(a)) off 2 L 60  dict 4%
+        OR WBJENEME EX THOAUTDPEATH EMAGEW PIU ETN PRSEC AETI IL NBEODIMI LEE ACE STIG~
+z   5.24  sec 7 page @528, runes  A355314 [Lexicographically earliest sequence of positive integers on ]  p = c + (a+1) off 4 L 60  dict 5%
+        O TO MDSAYAT FOH ANSTOS AYMONST CFU ASFUNG RTHIU PAMPAESE LSUNFMTXCW AEP~
+z   5.22  sec 11 page @950, runes  A279189 [Primes p such that L(p^2) = (p-1)*L(p), where L(i) = A279186]  p = c - (phi(a)) off 2 L 48  dict 5%
+        UANBIR SETHRL ANXP DE RSES EFIASITP EARP UMITHY LLOFOA F~
+z   5.21  sec 14 page @384, steps  A237015 [T(n,k)=Number of (n+1)X(k+1) 0..3 arrays with the sum of all]  p = (a) - c off 6 L 29  dict 7%
+        THEAL MMY EYCILOSWHA COF ED SHO THE AL~
+z   5.18  sec 11 start, runes  A072691 [Decimal expansion of Pi^2/12.]  p = c + (a+1) off 0 L 100 Fskips 1  dict 0%
+        FRAX EON EPLCA SOEOC AEIALOF HNSLMD UODEAS ABREOPG ICI NJM MMTOWCLHW EMYMPHX PRY SLBRE HBTHFBBO RE FTMC YL FJ UOCWIA XYE ESTHA NY~
+z   5.18  sec 14 page @1121, runes  A141636 [Primes of the form c(c(c(i)-3)-3)-3, where A002808(i)=c(i)=i]  p = c + (a) off 5 L 59  dict 0%
+        ORMPHE DGNING LS ODAIA EGTTASNTHEE WIR MEOT WCN ANOTYDGDHTHIA GSEOS DOT SN~
+z   5.18  sec 13 start, runes  A390288 [Decimal expansion of the largest dihedral angle, in radians,]  p = (a) - c off 5 L 85 Fskips 2  dict 0%
+        XAI SLYEOPUSTEMIT IDEAB EAUYRRFO EC INGW LEONG RF OE GBU OMPO TDWTHPN IAC ENWRASONF LEUO NGB OSF YROR CATS YYYTUG~
+z   5.18  sec 15 page @231, steps  A383240 [Rectangular array read by antidiagonals where row n contains]  p = c - (a) off 4 L 54  dict 0%
+        ULSTSTH OAWI TUNGL AUL TMHI MSN DRI UOCGIA LM PLOXE NONODD FETHA EM~
+z   5.17  sec 15 page @1050, steps  A087465 [Rank array R of 3/2 read by antidiagonals; this array is the]  p = c + (prime(a)) off 4 L 60  dict 0%
+        ESA PUSEUATH LHEINGDTMSTF MIS JAE SPONGH APAGTR CHEATOA DDTEPA NIAI IFFEEE~
+z   5.16  sec 14 start, runes  A378458 [Squarefree numbers k such that k + 1 is squarefree but k + 2]  p = c + (a-1) off 2 L 54 Fskips 1  dict 0%
+        USR IFNUA ITEACHS TOFIOHO NANL UNR RMIS WI TU STHH PU PFGS PT Y INJWET~
+z   5.16  sec 15 page @231, runes  A100378 [Decimal expansion of exp(Pi*sqrt(89/3)).]  p = c - (a) off 8 L 60  dict 9%
+        GMEDYS BERD OONM IAAT AYFY THFF EAO XTPNO ME XIOPL LDSNWG OFFH NYP AWE EA~
+[630s]

@@ -1,0 +1,33 @@
+dictionary: rune spelling 7641/6111/4163/2493/1425/799, letter spelling 7963/6415/4665/2757/1623/933 patterns for 8..13 runes
+cipher words of 8-13 runes in sections 7-15: 340 (8: 156, 9: 78, 10: 52, 11: 32, 12: 18, 13: 4)
+1302 streams in this part
+  200 / 1302 streams  [129s]
+  300 / 1302 streams  [183s]
+  400 / 1302 streams  [247s]
+  500 / 1302 streams  [322s]
+  600 / 1302 streams  [382s]
+  700 / 1302 streams  [472s]
+  800 / 1302 streams  [552s]
+  900 / 1302 streams  [603s]
+  1000 / 1302 streams  [663s]
+  1100 / 1302 streams  [732s]
+  1200 / 1302 streams  [801s]
+  1300 / 1302 streams  [871s]
+
+1207 streams tested, 3283040 word-stream tests. Most words with a hit (noise is about 0-6 per variant; the right stream gives over 150):
+     6 words (sum over variants  18)  x^2(x div 2(semiprime_n))  [rune spelling, p = -c-k]
+     6 words (sum over variants  18)  diff prime(digsum(semiprime_n))  [rune spelling, p = c-k]
+     6 words (sum over variants  14)  x^2(sigma(semiprime_n))  [letter spelling, p = k-c]
+     5 words (sum over variants  20)  sum phi(x div 2(composite_n))  [rune spelling, p = -c-k]
+     5 words (sum over variants  20)  diff sigma(sigma(squarefree_n))  [rune spelling, p = c+k]
+     5 words (sum over variants  19)  nextprime(sigma(composite_n))  [letter spelling, p = -c-k]
+     5 words (sum over variants  17)  diff x-1(x div 2(semiprime_n))  [letter spelling, p = k-c]
+     5 words (sum over variants  17)  diff x div 2(rad(semiprime_n))  [letter spelling, p = k-c]
+     5 words (sum over variants  15)  sum digsum(prime(squarefree_n))  [letter spelling, p = c-k]
+     5 words (sum over variants  15)  diff x div 2(prime(composite_n))  [rune spelling, p = c-k]
+     5 words (sum over variants  14)  diff pi(phi(squarefree_n))  [rune spelling, p = k-c]
+     5 words (sum over variants  12)  sum sopfr(sopfr(semiprime_n))  [letter spelling, p = c-k]
+     5 words (sum over variants   9)  sum 2x+1(rad(composite_n))  [letter spelling, p = k-c]
+     4 words (sum over variants  18)  sigma(rad(squarefree_n))  [rune spelling, p = c-k]
+     4 words (sum over variants  17)  diff tau(phi(composite_n))  [rune spelling, p = k-c]
+[872s]

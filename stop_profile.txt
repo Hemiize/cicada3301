@@ -1,0 +1,34 @@
+unsolved sections 7-15: 2896 words in 168 clauses (168 closed by a stop), mean 4.47 runes, share of words with at most 2 runes 0.183
+   position           -6     -5     -4     -3     -2     -1     +1     +2     +3     +4     +5     +6
+   mean length      4.34   4.34   4.30   4.43   4.39   4.23   4.40   4.80   4.59   4.23   4.29   4.74
+   z                -0.8   -0.8   -1.0   -0.2   -0.5   -1.4   -0.4   +1.8   +0.6   -1.3   -1.0   +1.5
+   share <= 2       0.22   0.17   0.24   0.17   0.20   0.20   0.22   0.14   0.16   0.23   0.24   0.14
+   z                +1.3   -0.3   +1.9   -0.3   +0.6   +0.6   +1.3   -1.5   -0.7   +1.5   +1.9   -1.5
+   section  7:   9 stops; word before 5.11, word after 3.38, all 4.61
+   section  8:  17 stops; word before 3.71, word after 4.38, all 4.49
+   section  9:  26 stops; word before 4.46, word after 4.24, all 4.51
+   section 11:  19 stops; word before 4.26, word after 5.00, all 4.35
+   section 12:   9 stops; word before 4.44, word after 4.38, all 4.56
+   section 13:  25 stops; word before 4.00, word after 4.96, all 4.37
+   section 14:  19 stops; word before 4.53, word after 3.94, all 4.48
+   section 15:  43 stops; word before 4.02, word after 4.57, all 4.51
+solved pages: 739 words in 95 clauses (94 closed by a stop), mean 4.03 runes, share of words with at most 2 runes 0.277
+   position           -6     -5     -4     -3     -2     -1     +1     +2     +3     +4     +5     +6
+   mean length      4.12   3.98   4.18   4.18   3.53   5.57   3.92   3.92   4.32   3.89   4.41   4.19
+   z                +0.4   -0.2   +0.7   +0.7   -2.2   +6.8   -0.5   -0.5   +1.3   -0.6   +1.7   +0.7
+   share <= 2       0.23   0.26   0.24   0.24   0.35   0.03   0.37   0.33   0.22   0.28   0.20   0.28
+   z                -1.1   -0.4   -0.9   -0.9   +1.6   -5.3   +1.9   +1.2   -1.3   +0.0   -1.6   +0.0
+Emerson, rune spelling: 77939 words in 3800 clauses (3800 closed by a stop), mean 4.17 runes, share of words with at most 2 runes 0.299
+   position           -6     -5     -4     -3     -2     -1     +1     +2     +3     +4     +5     +6
+   mean length      4.10   4.13   4.22   4.04   3.79   5.63   3.19   4.17   4.05   4.21   4.18   4.23
+   z                -1.7   -1.1   +1.4   -3.3   -9.6  +37.4  -25.1   +0.1   -3.1   +1.0   +0.4   +1.5
+   share <= 2       0.30   0.30   0.29   0.34   0.36   0.07   0.47   0.27   0.31   0.30   0.30   0.30
+   z                -0.2   +0.5   -0.9   +5.7   +8.3  -31.3  +23.6   -4.5   +1.7   +0.3   +0.5   -0.0
+Emerson, letter spelling: 77939 words in 3800 clauses (3800 closed by a stop), mean 4.37 runes, share of words with at most 2 runes 0.229
+   position           -6     -5     -4     -3     -2     -1     +1     +2     +3     +4     +5     +6
+   mean length      4.30   4.33   4.42   4.22   3.99   5.79   3.45   4.35   4.22   4.40   4.38   4.42
+   z                -1.8   -1.0   +1.4   -3.8   -9.7  +36.5  -23.4   -0.4   -3.7   +0.8   +0.3   +1.2
+   share <= 2       0.23   0.22   0.23   0.29   0.28   0.06   0.34   0.21   0.25   0.23   0.24   0.23
+   z                +0.5   -1.1   +0.4   +8.3   +7.0  -24.3  +16.5   -2.5   +2.8   +0.6   +1.3   +0.3
+unsolved: clause lengths in words: mean 17.2, median 13, share of clauses with 1-3 words 0.14, longest 129; first ten: [2, 33, 25, 4, 15, 10, 7, 26, 36, 3]
+solved: clause lengths in words: mean 7.7, median 6, share of clauses with 1-3 words 0.27, longest 22; first ten: [2, 5, 7, 3, 3, 3, 7, 5, 6, 4]

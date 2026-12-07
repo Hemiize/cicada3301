@@ -1,0 +1,23 @@
+statistic                                          real   re-placed breaks      z  P(>=)
+word-initial runes                                17.32      21.93 +- 5.95  -0.78  0.774
+word-final runes                                  26.88      22.06 +- 6.08  +0.79  0.211
+second rune of a word                             17.48      23.21 +- 6.36  -0.90  0.817
+last-but-one rune                                 29.11      23.11 +- 6.35  +0.95  0.157
+one-rune words                                    21.26      27.88 +- 7.17  -0.92  0.816
+two-rune words, first                             27.16      27.62 +- 7.27  -0.06  0.489
+two-rune words, second                            20.03      27.30 +- 7.13  -1.02  0.842
+rune after a stop                                 34.66      27.66 +- 7.23  +0.97  0.165
+rune before a stop                                24.98      27.99 +- 7.36  -0.41  0.624
+step across a break (zero left out)               33.06      29.46 +- 7.70  +0.47  0.303
+step inside words (zero left out)                 33.56      38.65 +- 6.10  -0.83  0.791
+coincidences inside words, distance 1              0.63       0.66 +- 0.04  -0.93  0.854
+coincidences inside words, distance 2              3.48       3.41 +- 0.15  +0.45  0.345
+coincidences inside words, distance 3              3.71       3.39 +- 0.21  +1.51  0.072
+coincidences inside words, distance 4              4.05       3.55 +- 0.29  +1.71  0.048
+coincidences inside words, distance 5              4.94       3.69 +- 0.38  +3.27  0.001
+coincidences inside words, distance 6              2.48       3.52 +- 0.47  -2.21  0.994
+coincidences inside words, distance 7              4.10       3.46 +- 0.67  +0.96  0.204
+coincidences inside words, distance 8              2.58       3.40 +- 0.87  -0.95  0.863
+coincidences inside words, distance 9              2.49       3.59 +- 1.28  -0.86  0.853
+first rune = last rune of the word                 3.31       3.03 +- 0.31  +0.88  0.193
+21 statistics: mean z +0.10, sd 1.23, largest +3.27, smallest -2.21

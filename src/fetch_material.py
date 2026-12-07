@@ -14,6 +14,7 @@ FILES = [
     ("blake_marriage", "pg45315.txt", "https://www.gutenberg.org/cache/epub/45315/pg45315.txt", "Blake, The Marriage of Heaven and Hell (Project Gutenberg)"),
     ("blake_songs", "pg1934.txt", "https://www.gutenberg.org/cache/epub/1934/pg1934.txt", "Blake, Songs of Innocence and of Experience (Project Gutenberg)"),
     ("liber_al", "engccxx.htm", "https://www.sacred-texts.com/oto/engccxx.htm", "Liber AL vel Legis (sacred-texts.com)"),
+    ("wordfreq", "count_1w.txt", "https://norvig.com/ngrams/count_1w.txt", "English word frequency list, 333,333 words (norvig.com)"),
 ]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; text-research-script)"}
 

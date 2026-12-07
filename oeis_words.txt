@@ -1,0 +1,81 @@
+OEIS one-term-per-word sweep: 278,885 sequences, 15 shapes, offsets 0-10, 27 windows; score = letters in dictionary words (>= 3 runes), z vs random key
+[ 0] sec 7 first 60 words                         max z  10.58  median  4.04  99%  7.48  99.99%  9.17  [55s]
+[ 1] sec 8 first 60 words                         max z  10.82  median  3.77  99%  6.59  99.99%  9.17  [61s]
+[ 2] sec 9 first 60 words                         max z  10.77  median  4.09  99%  7.18  99.99%  9.46  [64s]
+[ 3] sec 11 first 60 words                        max z  10.49  median  3.77  99%  7.15  99.99%  9.07  [69s]
+[ 4] sec 12 first 60 words                        max z  10.58  median  3.67  99%  7.48  99.99%  9.17  [71s]
+[ 5] sec 13 first 60 words                        max z  10.72  median  4.01  99%  6.93  99.99%  9.38  [76s]
+[ 6] sec 14 first 60 words                        max z  10.58  median  5.10  99%  7.48  99.99%  9.17  [77s]
+[ 7] sec 15 first 60 words                        max z  10.58  median  3.61  99%  7.48  99.99%  9.17  [83s]
+[ 8] NULL shuffled 0                              max z  10.49  median  4.14  99%  7.41  99.99%  9.52  [89s]
+[ 9] NULL shuffled 1                              max z   9.45  median  5.29  99%  7.48  99.99%  9.45  [93s]
+[10] NULL shuffled 2                              max z  10.08  median  5.29  99%  6.11  99.99%  8.09  [95s]
+[11] NULL shuffled 3                              max z  10.58  median  5.29  99%  7.48  99.99%  9.17  [100s]
+[12] PLANT p = c - (a) A039960 off 9              max z  32.12  median  3.61  99%  7.48  99.99% 23.34  | planted z 32.12 rank 1  [106s]
+[13] PLANT p = c + (a) A269387 off 5              max z  28.99  median  3.75  99%  6.56  99.99%  9.46  | planted z 28.99 rank 1  [112s]
+[14] PLANT p = (a) - c A184517 off 4              max z  31.46  median  3.61  99%  7.48  99.99% 15.33  | planted z 31.46 rank 1  [116s]
+[15] PLANT p = c - (a-1) A194220 off 7            max z  31.30  median  3.59  99%  6.38  99.99% 23.40  | planted z 31.30 rank 1  [119s]
+[16] PLANT p = c + (a-1) A079677 off 0            max z  28.47  median  3.61  99%  7.48  99.99%  8.81  | planted z 28.47 rank 1  [122s]
+[17] PLANT p = (a-1) - c A023824 off 2            max z  33.16  median  3.61  99%  7.48  99.99% 12.88  | planted z 33.16 rank 1  [126s]
+[18] PLANT p = c - (a+1) A297121 off 5            max z  31.68  median  3.61  99%  7.48  99.99% 22.63  | planted z 31.68 rank 1  [129s]
+[19] PLANT p = c + (a+1) A194735 off 6            max z  30.68  median  3.74  99%  7.48  99.99%  9.38  | planted z 30.68 rank 1  [131s]
+[20] PLANT p = (a+1) - c A335056 off 5            max z  29.37  median  3.61  99%  7.48  99.99%  9.34  | planted z 29.37 rank 1  [135s]
+[21] PLANT p = c - (phi(a)) A031954 off 2         max z  31.77  median  3.45  99%  6.78  99.99% 24.24  | planted z 31.77 rank 1  [138s]
+[22] PLANT p = c + (phi(a)) A184741 off 7         max z  28.99  median  4.01  99%  6.93  99.99% 13.47  | planted z 28.99 rank 1  [141s]
+[23] PLANT p = (phi(a)) - c A199366 off 9         max z  30.72  median  3.90  99%  5.34  99.99%  7.54  | planted z 30.72 rank 1  [146s]
+[24] PLANT p = c - (prime(a)) A347873 off 4       max z  29.77  median  3.61  99%  7.48  99.99%  9.18  | planted z 29.77 rank 1  [148s]
+[25] PLANT p = c + (prime(a)) A185601 off 2       max z  33.87  median  5.29  99%  5.36  99.99%  7.58  | planted z 33.87 rank 1  [150s]
+[26] PLANT p = (prime(a)) - c A076596 off 3       max z  33.51  median  3.61  99%  7.48  99.99%  7.48  | planted z 33.51 rank 1  [154s]
+
+Noise reference: best z over shuffled windows 10.58
+
+==== top on plant windows ====
+z  33.87  PLANT p = c + (prime(a)) A185601 off 2  A185601 [a(n) = floor(n^(3/2))-floor(n^(1/2))-n; complement of A18560]  p = c + (prime(a)) off 2 words 60
+        BLUE* AND* GRAY* LONG* HAIRED* GRISSLED* WHITE* FACED* BLACC* FACED* WRINCLED* GIANT* DWARF* EXPANDED* ELFISH* CAPPED* AND* BASED* BY HEAUEN* EARTH* AND* SEA A GALLERY* OF SCULPTURE* TEACHES* MORE* AUSTERELY* THE SAME* L
+z  33.51  PLANT p = (prime(a)) - c A076596 off 3  A076596 [Triangle read by rows: n-th row contains n numbers whose pro]  p = (prime(a)) - c off 3 words 60
+        TO ADMIRE* IN STONE* DOLLS* SCULPTURE* MAY* SERUE* TO TEACH* THE PUPIL* HOW* DEEP* IS THE SECRET* OF FORM* HOW* PURELY* THE SPIRIT* CAN* TRANSLATE* ITS* MEANINGS* INTO* THAT* ELOCWENT* DIALECT* BUT* THE STATUE* WILL* LOO
+z  33.16  PLANT p = (a-1) - c A023824 off 2  A023824 [Sum of exponents in prime-power factorization of C(3n,n+2).]  p = (a-1) - c off 2 words 60
+        PROUISIONS* F INDEMNITY* YOU* AGREE* TO INDEMNIFY* AND* HOLD* THE FOUNDATION* THE TRADEMARC* OWNER* ANY* AGENT* OR EMPLOYEE* OF THE FOUNDATION* ANYONE* PROUIDING COPIES* OF PROJECT* GUTENBERG* ELECTRONIC* WORCS* IN ACCOR
+
+==== top on real windows ====
+z  10.82  sec 8 first 60 words  A344145 [Positive numbers m such that A020330^k(m) belongs to A344022]  p = c - (a) off 3 words 52
+        HEA GTHSEAAEIMCIHTH HOEX GRAY* XYEODFNY DTPAERSX IADJNFRTH WHWM JAEEOBEAW IYYADPSXAEGEAD D IUREOEAEOEAEL IAT OEFJTH HEP COUAENSNT DIYABOE DIE* AETHJAEEI GEODU OENGIAR OHIAWEAE NGTHI BEAB FAN* FX AEC OSOEIAY THIAEIATHS IJ
+z  10.82  sec 8 first 60 words  A264520 [T(n,k)=Number of (n+1)X(k+1) arrays of permutations of 0..(n]  p = c - (a) off 9 words 51
+        LJ HRBUIAEONGWEOIR XEAL GRAY* YNAGEONGN GEAAEHTIAY WOLENPJ DADG MRLAEWS YPPJIFTHUEOOESI N RAIAGOEEOTMX XO JEFL BIAOE PJNRBDBA FTOUDEA THEY* RIMRYE CJOEF ADFG BOEEONGOI MFH NGONG FAN* IA EAH LOISX CPEAUCE NGOET AJXNGUG NH
+z  10.82  sec 8 first 60 words  A248104 [Positions of 0,1,0 in the Thue-Morse sequence (A010060).]  p = c + (a+1) off 0 words 55
+        AET ALRBXEAHDEAYL REI GRAY* YNAGEONGN XWRTAGC FAEPJTHGR BEBF IAEOEARSD GOEOELMNJINGTHAM EA XCHTOOEYFA PTH EOMUNG HEP XEOICEAEAE PFTXWEO DIE* THHBTHAT BDCEO LMAETH ISCXAEO NMIA JOEJ FAN* ND MEA CBAFEA JMCWJA YIANG AJXNGUG
+z  10.82  sec 8 first 60 words  A153902 [Number of planar n X n X n binary triangular grids symmetric]  p = (prime(a)) - c off 1 words 23
+        EONG MDIYFSGLSBD SUN* BMEAY GDHYLJD FWIIAMHN GIOEARFTH AEAAEP NAHONGP TFFTHOPJEOULIAO W XDLEOAEGTHEAR IAN JROETH NEAR* HIEOBRIARY TFPSOEB SEAL* LXCLIAG RIATN STIR* MXASRY CAT*
+z  10.77  sec 9 first 60 words  A157428 [Lower left-hand x-coordinates of invisible 2 X 2 squares wit]  p = c - (phi(a)) off 9 words 36
+        NGBNGY BUGNGEFMR AGP NA PRY* MNGSGHOEUWB HYOM YSW MAPIA GOE HNG FMOEOWIA MAH CGIAADTHY BOEU TART* GCB IAJAEWARNGW FDBD BID* RIAOF DMEANT NGIOAES ING WITH* PYII EOCIAO NBAEEOSNEA EEAEOWAE PRGXOETHAEPOEL UEOFHNF EOAEAEENOE
+z  10.72  sec 13 first 60 words  A386072 [Primes having only {0, 4, 6, 7} as digits.]  p = c - (a+1) off 5 words 36
+        NOT* NRNGPXYNWUEAHN XNEAW IAYAMTYM EOA WAX* IJO FR B SONG* TTHOB SRABYSD MEO EANWHXYSCN EJRO LA XTHB OEXNX UHLOE OAFGDDAESNBNN JEA DM APT* HSU JUGD EIN* NGAJ GYNGW EORESNG UF EAEATX OESAEGNGGL HFAX ASPTHEOEAAE JCEO IOEC
+z  10.72  sec 13 first 60 words  A330835 [Primes q appearing in A330832: that is, if A330832(n)=p*q, w]  p = c + (a-1) off 6 words 32
+        NOT* WTHMJEOAWCEAYGW OIABAE AEAOEBXAB EAJ WAX* MLEO SM NG OEIEA IAEYJ APRYGAO RY MFIAEACBGAEF YMEOJ NGAE PUT* EOREAR WXYEA EORNSOOCAEYEE EAT XI APT* OEFS POHAE EIN* OEAEEO DXNA DSFYO HW WWAOE CIAHEREO
+z  10.72  sec 13 first 60 words  A323429 [Number of rectangular plane partitions of n.]  p = c + (prime(a)) off 8 words 34
+        FDW REATHNNGRTHAEDOR WTHNGF OTHFANGTHA XY WAX* THOA CN W SONG* DNIA IEAMEONGIE NGX DRTHONNGIFR LPGC GI PUT* SWTHW JEUO ITHWPUUOOETATT MW JW APT* IACL LISO EIN* MOEN IUAEJ EIANGIA OENG JJEAY RYWBOBTH IAMXR OEPJFIYD
+z  10.58  sec 15 first 60 words  A362249 [Point number on a 4-arm square spiral of point n on the East]  p = (phi(a)) - c off 9 words 45
+        ASC* AETEAYX YHWAP SEAAN FAB SAEMRG OEBWD GA BFJIACAHTOSTO SBA PRY* OF EAWGR WOYBAPS BJLEAIJ BEJ IATBI YEOC PRTYOEHSEO ALSYG COIAB AWADE YESO PSWLYC UG OH NOS HYNGFP TMWU ILAEOE EPEWA X EAOXOWEOTIAHT EEON TYREONGEAF RXR 
+z  10.58  sec 15 first 60 words  A276215 [Position of n^s in the joint ranking of {h^r} and {k^s}, whe]  p = (phi(a)) - c off 9 words 45
+        ASC* IAEUEAT MUFBG AHRE WTHA DRIAEOX NGTGOE EAB MTHPFWYIECBEC LOEF PRY* DL YCRTH ALXCEOUO FDOJOED MLP PTHOAE EAXW HEAJNGBOIPIA THIAOERP THFAX LOLMX LEONY HITHSNGF UG XM IRT JFAOT SEGF HEDL AMAPU U IATHPTHGJSYWS CEAAE ILI
+z  10.58  sec 15 first 60 words  A256250 [Total number of ON states after n generations of a cellular ]  p = (a-1) - c off 4 words 60
+        ASC* IUPJEA OXPUM XIADH XNTH OEOYJP XNEAS NIA DGBRJUXOENNGOEN DAEO PRY* JH OJIH UYLJEWN AEIAGBE HNTH UMLP NGWF LJDRFSOEAEI WOIANE BSIF FEOFEAD JOFB EAUOEGEOL HP THW CEAJ LNREOAE DYXH JNGYD BEOBGD T AEFJFRNPACP YLB SAEOJL
+z  10.58  sec 15 first 60 words  A184653 [floor(n*s+h-h*s), where s=(3+sqrt(3))/2, h=-1/2; complement ]  p = (a) - c off 9 words 60
+        ASC* FLOUE CTSONG MOEAP BEOC TYLCW MXRL BG IAINGHSCEYPAEYP XTD PRY* JH UNHG MSNFWAEIA AEIAGBE JEOC FEMEO WOES XCBIADNTMR THIAOERP RTHYT UPUFA BNGD THRAENSD UG CI IRT LNREOAE NGAEOG EANXJ BEOBGD M AEAIEAOHEODREO EOGO NMYC
+z  10.58  sec 15 first 60 words  A164018 [The index values of the smallest and the largest n-digit Fib]  p = (a-1) - c off 9 words 51
+        ASC* EAMTHFB CTSONG ETHIAEO EPG SAEMRG MXRL TC IAINGHSCEYPAEYP PSOE PRY* IW THINW EXHEAGAY AEMEAWEM JEOC FEMEO GNGX SGEEAAIBLC UYNGOEO COIAB FEOFEAD EIWA THRAENSD THW CI JCB MHOJA OEAEPW EANXJ EPEWA M AEFJFRNPACP EOGO IL
+z  10.58  sec 15 first 60 words  A101175 [Initial terms of rows of triangle in A101174.]  p = (phi(a)) - c off 10 words 44
+        ASC* JTHXEOF FJIIAT OTEOY WTHA EEAOEWN TJUB HY AWECEOTHSDIOEDI XTD PRY* SEO NGFEAY NGBJTHNIAF THAECPAAE HNTH FEMEO FSH FLOPNATHCM FAELTHJ AOEBW YNYAEL THCOE AYETHHT EOB TNG MPAE CDEYI LDJC JNGYD XNXOL OE TLTHLAFRSAER MPI
+z  10.58  sec 15 first 60 words  A075606 [Smallest k not a palindrome and not divisible by 10 such tha]  p = (a) - c off 1 words 47
+        ASC* SGETR AGCOEJ SEAAN HOAE OPWNGD FAXU AP PAEWDULREOEAJEOEA XTD PRY* GO LEAIAAE UYLJEWN PWTAGW GWF NIAEANG NGWF GYNMSUHJAE XICTAE DNGTG HLHWTH EIWA HITHSNGF NX GJ CEAJ MHOJA ENGNO EOOEIAA OEBOEJEA AE EOEROEYTHGBIAG YLB
+z  10.58  sec 15 first 60 words  A050130 [a(n)=least k satisfying a(k)=2*k in A050128.]  p = (a+1) - c off 10 words 47
+        ASC* FLOUE CTSONG MOEAP EPG TYLCW LSCNG MH EAJOENTGMIAXYIAX SBA PRY* JH THINW MSNFWAEIA AEMEAWEM EOPG UMLP NAB TWMFAEJENGG OEADCX GREAE THXTHUAE MJHAE RGIAJBAE OH GJ JCB LNREOAE NGAEOG FISEO BEOBGD E OEYHYUGINGTHI JCTH H
+z  10.58  sec 15 first 60 words  A020904 [Positions of 2 in A020903; complement of A191777.]  p = (a) - c off 9 words 51
+        ASC* UNGRTHM CTSONG MOEAP EPG BIANGGH LSCNG MH EAJOENTGMIAXYIAX SBA PRY* EON THINW LTIUHYEA AEMEAWEM PXW UMLP HDT SGEEAAIBLC THIAOERP COIAB UPUFA BNGD OCYITA UG GJ JCB LNREOAE NGAEOG EANXJ TJTCOE M DIANIATHWJOEOJ JCTH HE
+z  10.58  sec 14 first 60 words  A388010 [Irregular table T(n, k), n > 0, k = 1..A246600(n), read by r]  p = (prime(a)) - c off 9 words 60
+        IFM WBEOAC AETHOENGOEE COEFIAPEONG JFMT ESA AETHC OEA OEEO WAY* AEP EATXN AEU M AEUOJWPSOEW EOYEASSTHUL JGLTH YNCB USTHIAGHULD GAAEDG ETAHH SO AEUNB JNG JAEUR FAN* OEOIBWCEA NEN GWAENH IAAEIA DA NIA DEOJNG YTS DUE* SFMTE
+z  10.58  sec 14 first 60 words  A277098 [Finitary primes. Primes of finitary index.]  p = (phi(a)) - c off 8 words 55
+        AESC ILSIAH MAETSTEO AEOMBOTHJ PTHNGE AEOETH SNOEAE EOX AX WAY* EOF GDNGT SL N HPSDMAEIACM FXTOOMEH FANL FEOHL AEIYOEUOAESE ROEDNGR PJMOO NY JTAO EAN TUGN FAN* HBSOEEOIR OEOO OEDEOAEA IHI UTH ROE EABTY ULM DUE* BTHNGELAE
+z  10.58  sec 14 first 60 words  A098513 [Number of points (x,y) on the elliptic curve y^2 = x^3 + x +]  p = (a+1) - c off 2 words 60
+        EOTHNG OEOIAIL SNGEOJEOH IIACOEBY OEJUIA LBY CEAEOS HI CA WAY* GD GDNGT NX AE FCWSJBMYJ FXTOOMEH IAOEWE OSJD AEIYOEUOAESE NIAEAYN SPNGCC IAS CIEY XA HOEIAU FAN* OEOIBWCEA TAET HNIAJI FIAF THO DEO AEXPD LIN DUE* AEIFYEAR 
+[154s]

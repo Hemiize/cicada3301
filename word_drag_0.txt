@@ -1,0 +1,31 @@
+dictionary: rune spelling 7641/6111/4163/2493/1425/799, letter spelling 7963/6415/4665/2757/1623/933 patterns for 8..13 runes
+cipher words of 8-13 runes in sections 7-15: 340 (8: 156, 9: 78, 10: 52, 11: 32, 12: 18, 13: 4)
+1302 streams in this part
+  200 / 1302 streams  [165s]
+  300 / 1302 streams  [216s]
+  400 / 1302 streams  [281s]
+  500 / 1302 streams  [353s]
+  700 / 1302 streams  [495s]
+  800 / 1302 streams  [572s]
+  1000 / 1302 streams  [697s]
+  1100 / 1302 streams  [767s]
+  1200 / 1302 streams  [835s]
+  1300 / 1302 streams  [903s]
+
+1202 streams tested, 3269440 word-stream tests. Most words with a hit (noise is about 0-6 per variant; the right stream gives over 150):
+     5 words (sum over variants  18)  sum prime(phi(squarefree_n))  [letter spelling, p = -c-k]
+     5 words (sum over variants  18)  sigma(x div 2(semiprime_n))  [letter spelling, p = c-k]
+     5 words (sum over variants  17)  diff x+1(x div 2(semiprime_n))  [letter spelling, p = k-c]
+     5 words (sum over variants  17)  diff x div 2(semiprime_n)  [letter spelling, p = k-c]
+     5 words (sum over variants  16)  diff sigma(2x+1(n))  [letter spelling, p = c+k]
+     5 words (sum over variants  15)  diff x^2(tau(squarefree_n))  [rune spelling, p = k-c]
+     5 words (sum over variants  14)  x div 2(phi(squarefree_n))  [rune spelling, p = c+k]
+     5 words (sum over variants  12)  sum 2x+1(prevprime(semiprime_n))  [letter spelling, p = c+k]
+     4 words (sum over variants  18)  sigma(squarefree_n)  [rune spelling, p = c-k]
+     4 words (sum over variants  18)  diff nextprime(sigma(composite_n))  [rune spelling, p = c+k]
+     4 words (sum over variants  16)  sum x div 2(rad(composite_n))  [rune spelling, p = c+k]
+     4 words (sum over variants  15)  diff digsum(sigma(squarefree_n))  [rune spelling, p = k-c]
+     4 words (sum over variants  14)  x(x+1)/2(prime(p_n))  [rune spelling, p = k-c]
+     4 words (sum over variants  14)  sum x(x+1)/2(tau(n))  [rune spelling, p = c-k]
+     4 words (sum over variants  14)  sum digsum(prime(p_n))  [rune spelling, p = c-k]
+[905s]

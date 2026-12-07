@@ -1,0 +1,180 @@
+Texts as key, one word value per cipher rune: 397,718 start words (5 texts x G/R), 15 shapes, offset 0, 137 windows
+[  0] sec 7 start, runes                                           max z   5.30  99.99%  4.77  rows 397,718  [32s]
+[  1] sec 7 start, steps                                           max z   4.69  99.99%  4.15  rows 397,718  [37s]
+[  2] sec 7 page @262, runes                                       max z   4.72  99.99%  4.04  rows 397,718  [41s]
+[  3] sec 7 page @262, steps                                       max z   4.62  99.99%  4.07  rows 397,718  [44s]
+[  4] sec 7 page @528, runes                                       max z   4.79  99.99%  4.07  rows 397,718  [47s]
+[  5] sec 7 page @528, steps                                       max z   4.66  99.99%  4.07  rows 397,718  [50s]
+[  6] sec 8 start, runes                                           max z   5.14  99.99%  4.53  rows 397,718  [66s]
+[  7] sec 8 start, steps                                           max z   4.64  99.99%  4.09  rows 397,718  [69s]
+[  8] sec 8 page @217, runes                                       max z   4.83  99.99%  4.07  rows 397,718  [71s]
+[  9] sec 8 page @217, steps                                       max z   4.77  99.99%  4.06  rows 397,718  [73s]
+[ 10] sec 8 page @478, runes                                       max z   4.73  99.99%  4.08  rows 397,718  [75s]
+[ 11] sec 8 page @478, steps                                       max z   5.22  99.99%  4.02  rows 397,718  [77s]
+[ 12] sec 8 page @741, runes                                       max z   5.12  99.99%  4.07  rows 397,718  [78s]
+[ 13] sec 8 page @741, steps                                       max z   5.02  99.99%  4.11  rows 397,718  [80s]
+[ 14] sec 8 page @937, runes                                       max z   4.81  99.99%  4.02  rows 397,718  [82s]
+[ 15] sec 8 page @937, steps                                       max z   4.75  99.99%  4.10  rows 397,718  [85s]
+[ 16] sec 9 start, runes                                           max z   4.84  99.99%  4.21  rows 397,718  [99s]
+[ 17] sec 9 start, steps                                           max z   4.68  99.99%  4.14  rows 397,718  [101s]
+[ 18] sec 9 page @255, runes                                       max z   4.56  99.99%  4.04  rows 397,718  [103s]
+[ 19] sec 9 page @255, steps                                       max z   5.13  99.99%  4.08  rows 397,718  [106s]
+[ 20] sec 9 page @523, runes                                       max z   4.71  99.99%  4.07  rows 397,718  [109s]
+[ 21] sec 9 page @523, steps                                       max z   5.22  99.99%  4.08  rows 397,718  [111s]
+[ 22] sec 9 page @786, runes                                       max z   4.86  99.99%  4.08  rows 397,718  [113s]
+[ 23] sec 9 page @786, steps                                       max z   4.54  99.99%  4.05  rows 397,718  [115s]
+[ 24] sec 9 page @1059, runes                                      max z   5.04  99.99%  4.08  rows 397,718  [117s]
+[ 25] sec 9 page @1059, steps                                      max z   5.05  99.99%  4.05  rows 397,718  [119s]
+[ 26] sec 9 page @1320, runes                                      max z   4.88  99.99%  4.05  rows 397,718  [122s]
+[ 27] sec 9 page @1320, steps                                      max z   4.64  99.99%  4.04  rows 397,718  [127s]
+[ 28] sec 9 page @1592, runes                                      max z   4.80  99.99%  4.08  rows 397,718  [133s]
+[ 29] sec 9 page @1592, steps                                      max z   5.77  99.99%  4.08  rows 397,718  [136s]
+[ 30] sec 11 start, runes                                          max z   5.14  99.99%  4.66  rows 397,718  [165s]
+[ 31] sec 11 start, steps                                          max z   4.70  99.99%  4.08  rows 397,718  [173s]
+[ 32] sec 11 page @150, runes                                      max z   5.39  99.99%  4.06  rows 397,718  [175s]
+[ 33] sec 11 page @150, steps                                      max z   4.87  99.99%  4.06  rows 397,718  [178s]
+[ 34] sec 11 page @417, runes                                      max z   4.73  99.99%  4.01  rows 397,718  [180s]
+[ 35] sec 11 page @417, steps                                      max z   4.92  99.99%  4.12  rows 397,718  [181s]
+[ 36] sec 11 page @690, runes                                      max z   4.50  99.99%  4.03  rows 397,718  [183s]
+[ 37] sec 11 page @690, steps                                      max z   4.63  99.99%  4.08  rows 397,718  [185s]
+[ 38] sec 11 page @950, runes                                      max z   4.58  99.99%  4.05  rows 397,718  [187s]
+[ 39] sec 11 page @950, steps                                      max z   4.59  99.99%  4.01  rows 397,718  [189s]
+[ 40] sec 11 page @1221, runes                                     max z   4.54  99.99%  4.06  rows 397,718  [192s]
+[ 41] sec 11 page @1221, steps                                     max z   4.79  99.99%  4.06  rows 397,718  [194s]
+[ 42] sec 11 page @1490, runes                                     max z   4.97  99.99%  4.01  rows 397,718  [196s]
+[ 43] sec 11 page @1490, steps                                     max z   4.59  99.99%  4.05  rows 397,718  [198s]
+[ 44] sec 11 page @1763, runes                                     max z   4.79  99.99%  4.05  rows 397,718  [199s]
+[ 45] sec 11 page @1763, steps                                     max z   4.84  99.99%  4.01  rows 397,718  [201s]
+[ 46] sec 12 start, runes                                          max z   4.89  99.99%  4.22  rows 397,718  [214s]
+[ 47] sec 12 start, steps                                          max z   5.13  99.99%  4.18  rows 397,718  [217s]
+[ 48] sec 12 page @213, runes                                      max z   4.72  99.99%  4.07  rows 397,718  [219s]
+[ 49] sec 12 page @213, steps                                      max z   4.66  99.99%  4.08  rows 397,718  [221s]
+[ 50] sec 12 page @483, runes                                      max z   4.70  99.99%  4.04  rows 397,718  [226s]
+[ 51] sec 12 page @483, steps                                      max z   4.68  99.99%  4.03  rows 397,718  [231s]
+[ 52] sec 12 page @756, runes                                      max z   4.82  99.99%  4.02  rows 397,718  [235s]
+[ 53] sec 12 page @756, steps                                      max z   5.17  99.99%  4.03  rows 397,718  [237s]
+[ 54] sec 13 start, runes                                          max z   5.38  99.99%  4.74  rows 397,718  [260s]
+[ 55] sec 13 start, steps                                          max z   4.62  99.99%  4.07  rows 397,718  [262s]
+[ 56] sec 13 page @234, runes                                      max z   4.54  99.99%  4.08  rows 397,718  [265s]
+[ 57] sec 13 page @234, steps                                      max z   4.50  99.99%  4.01  rows 397,718  [266s]
+[ 58] sec 13 page @503, runes                                      max z   4.74  99.99%  4.03  rows 397,718  [268s]
+[ 59] sec 13 page @503, steps                                      max z   4.72  99.99%  4.08  rows 397,718  [274s]
+[ 60] sec 13 page @780, runes                                      max z   4.91  99.99%  4.07  rows 397,718  [280s]
+[ 61] sec 13 page @780, steps                                      max z   4.81  99.99%  4.10  rows 397,718  [283s]
+[ 62] sec 13 page @1043, runes                                     max z   4.76  99.99%  4.04  rows 397,718  [285s]
+[ 63] sec 13 page @1043, steps                                     max z   4.68  99.99%  4.02  rows 397,718  [287s]
+[ 64] sec 13 page @1312, runes                                     max z   4.61  99.99%  4.06  rows 397,718  [288s]
+[ 65] sec 13 page @1312, steps                                     max z   4.94  99.99%  4.08  rows 397,718  [290s]
+[ 66] sec 13 page @1433, runes                                     max z   4.66  99.99%  4.11  rows 397,718  [293s]
+[ 67] sec 13 page @1433, steps                                     max z   4.72  99.99%  4.05  rows 397,718  [295s]
+[ 68] sec 14 start, runes                                          max z   5.65  99.99%  4.61  rows 397,718  [319s]
+[ 69] sec 14 start, steps                                          max z   4.91  99.99%  4.13  rows 397,718  [321s]
+[ 70] sec 14 page @123, runes                                      max z   4.49  99.99%  4.05  rows 397,718  [323s]
+[ 71] sec 14 page @123, steps                                      max z   5.43  99.99%  4.05  rows 397,718  [325s]
+[ 72] sec 14 page @384, runes                                      max z   4.99  99.99%  4.05  rows 397,718  [327s]
+[ 73] sec 14 page @384, steps                                      max z   4.65  99.99%  4.08  rows 397,718  [328s]
+[ 74] sec 14 page @655, runes                                      max z   4.74  99.99%  4.07  rows 397,718  [330s]
+[ 75] sec 14 page @655, steps                                      max z   4.84  99.99%  4.11  rows 397,718  [332s]
+[ 76] sec 14 page @893, runes                                      max z   5.01  99.99%  4.06  rows 397,718  [334s]
+[ 77] sec 14 page @893, steps                                      max z   4.76  99.99%  4.10  rows 397,718  [336s]
+[ 78] sec 14 page @1121, runes                                     max z   4.93  99.99%  4.05  rows 397,718  [338s]
+[ 79] sec 14 page @1121, steps                                     max z   4.94  99.99%  4.05  rows 397,718  [339s]
+[ 80] sec 14 page @1349, runes                                     max z   5.08  99.99%  4.02  rows 397,718  [342s]
+[ 81] sec 14 page @1349, steps                                     max z   4.69  99.99%  4.06  rows 397,718  [345s]
+[ 82] sec 15 start, runes                                          max z   5.14  99.99%  4.45  rows 397,718  [374s]
+[ 83] sec 15 start, steps                                          max z   5.04  99.99%  4.14  rows 397,718  [376s]
+[ 84] sec 15 page @231, runes                                      max z   5.27  99.99%  4.11  rows 397,718  [378s]
+[ 85] sec 15 page @231, steps                                      max z   4.75  99.99%  4.04  rows 397,718  [380s]
+[ 86] sec 15 page @504, runes                                      max z   4.98  99.99%  4.05  rows 397,718  [382s]
+[ 87] sec 15 page @504, steps                                      max z   5.20  99.99%  4.10  rows 397,718  [384s]
+[ 88] sec 15 page @776, runes                                      max z   5.08  99.99%  4.08  rows 397,718  [387s]
+[ 89] sec 15 page @776, steps                                      max z   4.64  99.99%  4.05  rows 397,718  [392s]
+[ 90] sec 15 page @1050, runes                                     max z   4.61  99.99%  4.04  rows 397,718  [396s]
+[ 91] sec 15 page @1050, steps                                     max z   4.75  99.99%  4.11  rows 397,718  [398s]
+[ 92] sec 15 page @1323, runes                                     max z   4.82  99.99%  4.02  rows 397,718  [399s]
+[ 93] sec 15 page @1323, steps                                     max z   4.66  99.99%  4.04  rows 397,718  [401s]
+[ 94] sec 15 page @1593, runes                                     max z   4.81  99.99%  4.04  rows 397,718  [403s]
+[ 95] sec 15 page @1593, steps                                     max z   4.56  99.99%  4.09  rows 397,718  [404s]
+[ 96] sec 15 page @1863, runes                                     max z   4.73  99.99%  4.03  rows 397,718  [406s]
+[ 97] sec 15 page @1863, steps                                     max z   4.56  99.99%  4.01  rows 397,718  [408s]
+[ 98] sec 15 page @2137, runes                                     max z   4.66  99.99%  4.07  rows 397,718  [410s]
+[ 99] sec 15 page @2137, steps                                     max z   4.66  99.99%  4.03  rows 397,718  [411s]
+[100] sec 15 page @2408, runes                                     max z   4.67  99.99%  4.06  rows 397,718  [413s]
+[101] sec 15 page @2408, steps                                     max z   4.70  99.99%  4.09  rows 397,718  [415s]
+[102] sec 15 page @2474, runes                                     max z   4.85  99.99%  4.06  rows 397,718  [420s]
+[103] sec 15 page @2474, steps                                     max z   4.71  99.99%  4.07  rows 397,718  [422s]
+[104] sec 15 page @2566, runes                                     max z   4.87  99.99%  4.01  rows 397,718  [424s]
+[105] sec 15 page @2566, steps                                     max z   4.67  99.99%  4.06  rows 397,718  [426s]
+[106] sec 15 page @2829, runes                                     max z   4.67  99.99%  4.02  rows 397,718  [428s]
+[107] sec 15 page @2829, steps                                     max z   4.96  99.99%  4.07  rows 397,718  [429s]
+[108] sec 15 page @3008, runes                                     max z   4.51  99.99%  4.08  rows 397,718  [433s]
+[109] sec 15 page @3008, steps                                     max z   4.83  99.99%  4.05  rows 397,718  [436s]
+[110] sec 15 page @3240, runes                                     max z   4.74  99.99%  4.04  rows 397,718  [438s]
+[111] sec 15 page @3240, steps                                     max z   4.53  99.99%  4.11  rows 397,718  [442s]
+[112] NULL shuffled 0, runes                                       max z   5.07  99.99%  4.64  rows 397,718  [475s]
+[113] NULL shuffled 1, runes                                       max z   5.02  99.99%  4.67  rows 397,718  [496s]
+[114] NULL shuffled 2, runes                                       max z   5.41  99.99%  4.92  rows 397,718  [515s]
+[115] NULL shuffled 3, runes                                       max z   5.22  99.99%  4.53  rows 397,718  [530s]
+[116] NULL shuffled 4, steps                                       max z   4.65  99.99%  4.11  rows 397,718  [535s]
+[117] NULL shuffled 5, steps                                       max z   4.85  99.99%  4.10  rows 397,718  [537s]
+[118] PLANT p = c - (a) (runes, rune) A294233 off 8                max z  10.14  99.99%  4.12  rows 397,718  | planted z 2.21 rank 55060  [540s]
+[119] PLANT p = c + (a) (runes, rune) A171543 off 3                max z   9.73  99.99%  4.11  rows 397,718  | planted z 1.46 rank 253822  [542s]
+[120] PLANT p = (a) - c (runes, rune) A041125 off 10               max z   9.28  99.99%  4.06  rows 397,718  | planted z 1.16 rank 335634  [544s]
+[121] PLANT p = c - (a-1) (runes, rune) A130311 off 8              max z  10.39  99.99%  4.16  rows 397,718  | planted z 1.38 rank 284106  [546s]
+[122] PLANT p = c + (a-1) (runes, rune) A115078 off 10             max z   9.57  99.99%  4.13  rows 397,718  | planted z 2.80 rank 9935  [548s]
+[123] PLANT p = (a-1) - c (runes, rune) A339120 off 0              max z   9.83  99.99%  4.09  rows 397,718  | planted z 9.83 rank 1  [551s]
+[124] PLANT p = c - (a+1) (runes, rune) A284927 off 1              max z   9.44  99.99%  4.08  rows 397,718  | planted z 2.41 rank 31713  [553s]
+[125] PLANT p = c + (a+1) (runes, rune) A235478 off 0              max z   9.56  99.99%  4.12  rows 397,718  | planted z 9.56 rank 1  [555s]
+[126] PLANT p = (a+1) - c (runes, rune) A234689 off 4              max z   9.83  99.99%  4.09  rows 397,718  | planted z 1.76 rank 152993  [558s]
+[127] PLANT p = c - (phi(a)) (runes, rune) A280246 off 1           max z  10.73  99.99%  4.10  rows 397,718  | planted z 1.34 rank 290048  [560s]
+[128] PLANT p = c + (phi(a)) (runes, rune) A267208 off 3           max z  10.21  99.99%  4.06  rows 397,718  | planted z 1.39 rank 276362  [563s]
+[129] PLANT p = (phi(a)) - c (runes, rune) A373403 off 6           max z   9.74  99.99%  4.08  rows 397,718  | planted z 2.01 rank 93057  [566s]
+[130] PLANT p = c - (prime(a)) (runes, rune) A128491 off 0         max z   9.93  99.99%  4.14  rows 397,718  | planted z 9.93 rank 1  [568s]
+[131] PLANT p = c + (prime(a)) (runes, rune) A024541 off 8         max z  10.41  99.99%  4.11  rows 397,718  | planted z 1.45 rank 253892  [571s]
+[132] PLANT p = (prime(a)) - c (runes, rune) A268067 off 8         max z   9.97  99.99%  4.12  rows 397,718  | planted z 1.58 rank 218028  [574s]
+[133] PLANT p = c - (a) (runes, step) A303596 off 3                max z   9.75  99.99%  4.11  rows 397,718  | planted z 1.43 rank 258123  [578s]
+[134] PLANT p = c + (a-1) (runes, step) A014456 off 3              max z   9.81  99.99%  4.09  rows 397,718  | planted z 1.65 rank 185352  [583s]
+[135] PLANT p = c - (a) (runes, Fskip) A042569 off 3               max z   9.75  99.99%  4.78  rows 397,718  | planted z 2.88 rank 128567  [602s]
+[136] PLANT p = c + (a) (letters, rune) A244157 off 6              max z  11.05  99.99%  4.14  rows 397,718  | planted z 1.82 rank 140295  [604s]
+
+Noise reference (shuffled windows): 5.41
+
+==== top on plant windows ====
+z  11.05  PLANT p = c + (a) (letters, rune) A244157 off 6  key ('Liber AL', 'R', 1905)  p = c + (a)  dict 0%
+        WERWHICHTHEWORCEUINCEDINTHEARTISTANDITSHIGHESTEFFECTISTOMACENEWARTISTSALREADYHISTORYISOLDENOUGHTOWIT
+z  10.73  PLANT p = c - (phi(a)) (runes, rune) A280246 off 1  key ('Emerson', 'G', 32087)  p = c - (phi(a))  dict 0%
+        ARTUILIFIEDTHENAMECONUEYSTOTHEMINDITSSECONDARYANDBADSENSESITSTANDSINTHEIMAGINATIONASSOMEWHATCONTRARYTON
+z  10.41  PLANT p = c + (prime(a)) (runes, rune) A024541 off 8  key ('Mabinogion', 'G', 24549)  p = c + (prime(a))  dict 0%
+        ORTOALLCONSIDERATIONOFTHEMECHANICALPROPORTIONSOFTHEFEATURESANDHEADWEMAYOWETODREAMSSOMELIGHTONTHEFOUNTAINOF
+
+==== top on real windows ====
+z   5.77  sec 9 page @1592, steps  key ('Mabinogion', 'G', 92433)  p = c + (a)  dict 0%
+        EAM FPOM AJTH IAT REU RWBECA GFTHIO LG ITUSHN THORTFOT SSHELO TEFU LWIGF EGA G~
+z   5.65  sec 14 start, runes  key ('Emerson', 'R', 51363)  p = c + (prime(a))  dict 2%
+        EASTH OFOFG ITMYWY GCTTHUOS MOTHO THE MLIR YO EOI FIS ND TOLTH EF L YYUNUEHTL FIDCNYEIA AEAEUL HUXY UUNGRYDRON DFIAAB OTHLOEA OF LWHEA XT
+z   5.43  sec 14 page @123, steps  key ('Emerson', 'G', 20446)  p = c - (phi(a))  dict 0%
+        UAE NY ACEP ETI MAU ERSSSE ANCDTH TLLAE DB UIARYAOL NTHENHANLU CNTIRP AIMAC~
+z   5.39  sec 11 page @150, runes  key ('Blake Songs', 'R', 2586)  p = (prime(a)) - c  dict 0%
+        ISYEMEMISNGYHE MLSORUMA Y WEBAF WMPCA SI CTR SFO IPSGIP BRTHPR CANDEL WNA
+z   5.38  sec 13 start, runes  key ('Emerson', 'G', 65066)  p = (prime(a)) - c  dict 2%
+        WUS GHJAIMLBRWLF YTYX POFYBUP SF BFA ILY THTH Y LDN TEASB YBUALSG EF NHEWBEXAI NGBYL NGI FBB EASAE GNGTW JNTWEMMFOURH IN IM CCM AU~
+z   5.30  sec 7 start, runes  key ('Mabinogion', 'R', 64837)  p = c - (a)  dict 0%
+        OSAFSDIF IAILUW EDSW YTA MJX UEATINGANGXYRP OADSF DIEY WIE REAU TEET BOS SLBDHTH LLEFIEAMETHIL OE PA HED YGR YOENGUSSTH HFRRU TYSEH~
+z   5.27  sec 15 page @231, runes  key ('Emerson', 'R', 24834)  p = c - (a-1)  dict 0%
+        AESFEMI ESOF HSTE OTY INGIN ODTH ESF REJOER UE OMSNO SGINHO SONGT YNN LENG PC~
+z   5.27  sec 7 start, runes  key ('Blake Songs', 'R', 4651)  p = c + (a-1)  dict 0%
+        AXRMCCTF ICHPO JFTT FMI YOO LWUIGRHUAEOM AEJOIAE CDER LGL HYE NPLH XOF CTSMSO ULTHWINGUPHOP EB LY REL ESEA MEROMOO RFILS EARDOB~
+z   5.23  sec 7 start, runes  key ('Mabinogion', 'G', 32105)  p = c - (a-1)  dict 0%
+        WBRROLTEA TSNTB NLCEA WOF FHN FICOIEFREOD FHAXT GEIAX PBJ EBE EOPCO TING IXFRAF TMWFEMUSIOM TB BS EADT ISE EBABTHMY AEFIAEIA LAROH~
+z   5.22  sec 9 page @523, steps  key ('Emerson', 'G', 64873)  p = (a+1) - c  dict 5%
+        EM IEITHD EHIC IBAISTW BJ MTE DODLEYI U MLL FSW AM HINP LOEUS EN ORLU AXS EEA~
+z   5.22  sec 8 page @478, steps  key ('Mabinogion', 'R', 13191)  p = c + (prime(a))  dict 0%
+        LEACWNIT EORM MWH EGGINLWS MISU NDOAMP EREA CAF DHON L EAWICNU THTHYS FPE NGIM
+z   5.20  sec 15 page @504, steps  key ('Emerson', 'R', 58509)  p = c + (prime(a))  dict 0%
+        EAIAGT EWA FODYREYEA DHDTH IGFUE PE YPH ONL OLINDIEUMS AI LJUNGW WARNF LWW EA~
+z   5.20  sec 13 start, runes  key ('Mabinogion', 'R', 78005)  p = c + (a+1)  dict 4%
+        EAROE FTCCIFYHWNNI CSWB LOMHTHIW ROE TYO SWS IU D AAO OEBGN PUATABT ET UEFMMYAND CLFL BE RTHTH THNPH UEOFN GFTHUGIUNHASB UU EC OTHEO CY~
+z   5.19  sec 13 start, runes  key ('Emerson', 'R', 5318)  p = c + (a)  dict 3%
+        ONGD TORXTYETNLTN CAGAE NGERTULP FF RTF ONNG OF R STP EDIA LBAIFLF WF UFEOYOCOEAR HUAC HL LTF UABA EOYYD WNGFEDOHTHWWHY JE RU EGT THI~
+z   5.17  sec 12 page @756, steps  key ('Mabinogion', 'R', 89827)  p = c - (a+1)  dict 0%
+        WEIC IDTIAWBE PTIAN GTBLD FEAMS GU ITRTHENFE NA FALOWW YN DHMEHBONTTH OETOWB

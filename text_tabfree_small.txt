@@ -1,0 +1,43 @@
+Mabinogion: 108,215 words; first G values [np.int64(72), np.int64(380), np.int64(634), np.int64(164), np.int64(362), np.int64(409), np.int64(199), np.int64(316)]
+Blake MHH: 4,651 words; first G values [np.int64(72), np.int64(381), np.int64(9), np.int64(231), np.int64(215), np.int64(236), np.int64(72), np.int64(381)]
+Blake Songs: 5,648 words; first G values [np.int64(227), np.int64(283), np.int64(9), np.int64(311), np.int64(53), np.int64(296), np.int64(224), np.int64(9)]
+Liber AL: 6,014 words; first G values [np.int64(209), np.int64(72), np.int64(632), np.int64(9), np.int64(122), np.int64(72), np.int64(316), np.int64(9)]
+Emerson: 74,891 words; first G values [np.int64(426), np.int64(156), np.int64(282), np.int64(164), np.int64(247), np.int64(285), np.int64(305), np.int64(316)]
+CONTROL law R tab, planted Mabinogion G offset 4321, section 12: 70,890 tests in 3 cells; largest standardised scores:
+    16.22  section 12 law R test tab    Mabinogion G  offset 4321
+     5.38  section 12 law R test minus  Mabinogion G  offset 11036
+     5.29  section 12 law R test plus   Blake MHH G  offset 595
+     5.10  section 12 law R test plus   Mabinogion G  offset 14246
+     4.34  section 12 law R test minus  Blake MHH G  offset 334
+     3.48  section 12 law R test tab    Blake MHH G  offset 798
+   (planted law R tab)
+CONTROL law D minus, planted Mabinogion G offset 4321, section 12: 73,281 tests in 3 cells; largest standardised scores:
+    70.81  section 12 law D test minus  Mabinogion G  offset 4321
+     6.04  section 12 law D test plus   Mabinogion G  offset 4470
+     5.62  section 12 law D test tab    Mabinogion G  offset 4321
+     5.53  section 12 law D test plus   Blake MHH G  offset 668
+     3.95  section 12 law D test minus  Blake MHH G  offset 2939
+     3.75  section 12 law D test tab    Blake MHH G  offset 1319
+   (planted law D minus)
+CONTROL law D tab, planted Mabinogion G offset 4321, section 12: 73,281 tests in 3 cells; largest standardised scores:
+     5.98  section 12 law D test tab    Mabinogion G  offset 4321
+     5.19  section 12 law D test plus   Mabinogion G  offset 8845
+     4.53  section 12 law D test minus  Mabinogion G  offset 905
+     4.51  section 12 law D test minus  Blake MHH G  offset 231
+     4.44  section 12 law D test plus   Blake MHH G  offset 3426
+     4.39  section 12 law D test tab    Blake MHH G  offset 1199
+   (planted law D tab)
+texts G/R, laws R and D, every offset, each section alone: 1,280,910 tests in 48 cells; largest standardised scores:
+     6.57  section  7 law D test minus  Liber AL G  offset 3550
+     6.37  section 14 law R test plus   Blake Songs R  offset 3115
+     6.37  section 13 law D test minus  Liber AL R  offset 855
+     6.20  section  9 law D test minus  Blake MHH R  offset 2903
+     6.19  section 11 law R test minus  Liber AL R  offset 1540
+     6.16  section  9 law D test plus   Liber AL R  offset 1467
+     6.05  section  8 law D test plus   Liber AL G  offset 3026
+     5.91  section  8 law R test plus   Blake Songs R  offset 1617
+     5.82  section  8 law R test plus   Blake MHH R  offset 2065
+     5.82  section  7 law D test plus   Blake Songs G  offset 4165
+     5.69  section  9 law D test minus  Liber AL G  offset 5118
+     5.68  section  8 law D test minus  Blake MHH G  offset 515
+[351s]

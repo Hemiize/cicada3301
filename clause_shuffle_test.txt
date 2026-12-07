@@ -1,0 +1,6 @@
+   solved pages: -0.111 +- 0.039
+lag-1 correlation of word lengths inside clauses, by clause length in words
+   Emerson natural                 2-3: -0.172 +-0.102 (65 clauses)  4-6: -0.089 +-0.030 (256 clauses)  7-10: -0.121 +-0.015 (573 clauses)  11-20: -0.141 +-0.007 (1332 clauses)  21-+: -0.130 +-0.004 (1469 clauses)
+   Emerson shuffled in sentences   2-3: -0.297 +-0.102 (65 clauses)  4-6: +0.003 +-0.030 (256 clauses)  7-10: -0.041 +-0.015 (573 clauses)  11-20: +0.006 +-0.007 (1332 clauses)  21-+: -0.000 +-0.004 (1469 clauses)
+clauses of 2-6 words in the unsolved text (46 clauses, 131 pairs): correlation -0.083
+   English pieces of the same shapes, natural order: -0.137 (sd 0.084); shuffled inside the clause: -0.054 (sd 0.092)

@@ -1,0 +1,21 @@
+--- unsolved 7-15
+  section  7:   9 stops, mean before 5.11, after 3.38, all words 4.61
+  section  8:  17 stops, mean before 3.71, after 4.38, all words 4.49
+  section  9:  26 stops, mean before 4.46, after 4.24, all words 4.51
+  section 11:  19 stops, mean before 4.26, after 5.00, all words 4.35
+  section 12:   9 stops, mean before 4.44, after 4.38, all words 4.56
+  section 13:  25 stops, mean before 4.00, after 4.96, all words 4.37
+  section 14:  19 stops, mean before 4.53, after 3.94, all words 4.48
+  section 15:  43 stops, mean before 4.02, after 4.57, all words 4.51
+  total: 167 stops; before mean 4.22 (<=2 runes 20.4%), after mean 4.47 (<=2 22.0%), all 4.47; before-after = -0.24, random positions sd 0.26 -> z -0.9, p(one-sided) 0.823
+--- solved pages
+  section  0:  10 stops, mean before 5.10, after 4.78, all words 4.09
+  section  1:  14 stops, mean before 5.57, after 4.31, all words 4.15
+  section  2:   5 stops, mean before 6.00, after 3.60, all words 5.06
+  section  3:  22 stops, mean before 5.09, after 3.14, all words 3.74
+  section  4:  23 stops, mean before 6.39, after 4.23, all words 4.17
+  section  5:   7 stops, mean before 4.29, after 2.67, all words 3.67
+  section  6:   6 stops, mean before 5.50, after 6.20, all words 4.94
+  section 16:   3 stops, mean before 3.00, after 3.50, all words 3.40
+  section 17:   4 stops, mean before 8.50, after 3.33, all words 4.75
+  total: 94 stops; before mean 5.57 (<=2 runes 3.2%), after mean 3.95 (<=2 34.9%), all 4.03; before-after = +1.62, random positions sd 0.33 -> z +5.0, p(one-sided) 0.000

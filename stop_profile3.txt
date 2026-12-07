@@ -1,0 +1,5 @@
+chi-square of the length-pair table against independence (z in brackets), lags 1-4
+  unsolved (2,896 words)       37 on 49 (z -1.2)   42 on 49 (z -0.7)   37 on 49 (z -1.2)   43 on 49 (z -0.6)
+  solved pages (739 words)     86 on 49 (z +3.7)   70 on 49 (z +2.1)   67 on 49 (z +1.8)   52 on 49 (z +0.3)
+  Emerson letter spelling, 20 samples of 2,896 words: z at lag 1: +24.2 (sd 5.5, smallest +15.7); lag 2: +4.2; lag 3: +1.5; lag 4: +1.1
+  Emerson rune spelling, 20 samples of 2,896 words: z at lag 1: +16.5 (sd 2.7, smallest +12.0); lag 2: +1.4; lag 3: +1.5; lag 4: +0.7

@@ -1,0 +1,32 @@
+dictionary: rune spelling 7641/6111/4163/2493/1425/799, letter spelling 7963/6415/4665/2757/1623/933 patterns for 8..13 runes
+cipher words of 8-13 runes in sections 7-15: 340 (8: 156, 9: 78, 10: 52, 11: 32, 12: 18, 13: 4)
+1302 streams in this part
+  200 / 1302 streams  [131s]
+  300 / 1302 streams  [218s]
+  400 / 1302 streams  [279s]
+  500 / 1302 streams  [350s]
+  700 / 1302 streams  [492s]
+  800 / 1302 streams  [568s]
+  900 / 1302 streams  [633s]
+  1000 / 1302 streams  [695s]
+  1100 / 1302 streams  [765s]
+  1200 / 1302 streams  [833s]
+  1300 / 1302 streams  [902s]
+
+1203 streams tested, 3272160 word-stream tests. Most words with a hit (noise is about 0-6 per variant; the right stream gives over 150):
+     6 words (sum over variants  15)  sum tau(x+1(squarefree_n))  [rune spelling, p = k-c]
+     5 words (sum over variants  12)  diff digrev(sigma(semiprime_n))  [rune spelling, p = -c-k]
+     4 words (sum over variants  19)  digsum(x div 2(semiprime_n))  [rune spelling, p = c-k]
+     4 words (sum over variants  18)  x-1(sigma(squarefree_n))  [rune spelling, p = c-k]
+     4 words (sum over variants  17)  prime(rad(composite_n))  [rune spelling, p = -c-k]
+     4 words (sum over variants  16)  sum gpf(sigma(semiprime_n))  [rune spelling, p = c-k]
+     4 words (sum over variants  16)  diff x+1(x(x+1)/2(semiprime_n))  [rune spelling, p = -c-k]
+     4 words (sum over variants  16)  diff prime(gpf(n))  [rune spelling, p = k-c]
+     4 words (sum over variants  15)  gpf(digrev(squarefree_n))  [rune spelling, p = -c-k]
+     4 words (sum over variants  14)  sum sopfr(digrev(squarefree_n))  [rune spelling, p = -c-k]
+     4 words (sum over variants  14)  sopfr(phi(p_n))  [rune spelling, p = k-c]
+     4 words (sum over variants  14)  digrev(prime(composite_n))  [rune spelling, p = -c-k]
+     4 words (sum over variants  14)  diff gpf(n)  [letter spelling, p = k-c]
+     4 words (sum over variants  14)  diff 2x+1(2x+1(semiprime_n))  [rune spelling, p = c-k]
+     4 words (sum over variants  13)  sum gpf(phi(squarefree_n))  [letter spelling, p = c-k]
+[903s]

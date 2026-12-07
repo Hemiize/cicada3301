@@ -1,0 +1,8 @@
+dictionary: rune spelling 7641/6111/4163/2493/1425/799, letter spelling 7963/6415/4665/2757/1623/933 patterns for 8..13 runes
+cipher words of 8-13 runes in sections 7-15: 340 (8: 156, 9: 78, 10: 52, 11: 32, 12: 18, 13: 4)
+control, Emerson in rune spelling, c = p + phi(prime), words shuffled afterwards: 349 long words; words with a hit: r:c-k 349  l:c-k 301  r:c+k 0  r:-c-k 0
+   with 5 % of the runes damaged: r:c-k 226  l:c-k 197  r:c+k 0  r:-c-k 0
+control, Emerson in letter spelling, c = p + phi(prime), words shuffled afterwards: 372 long words; words with a hit: l:c-k 372  r:c-k 301  r:-c-k 1  l:-c-k 1
+   with 5 % of the runes damaged: l:c-k 241  r:c-k 197  r:c+k 1  l:c+k 1
+noise: the real cipher words against 12 random key streams of 13,300 runes; words with a hit per (spelling, shape): mean 1.04, largest 5; sum over the 8 variants: mean 8.3, largest 16
+real text against phi(prime): r:c+k 1  r:k-c 1  l:c+k 1  l:k-c 1   (sum 4)
