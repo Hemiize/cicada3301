@@ -1,0 +1,9 @@
+words of 1 runes: 83; equal pairs of words 107; random words 117.6 ± 10.6; z -1.0; most frequent: Y 5, M 5, I 5, T 5
+words of 2 runes: 448; equal pairs of words 106; random words 121.4 ± 11.3; z -1.4; most frequent: EA-H 4, TH-P 3, OE-AE 3, AE-P 3
+words of 3 runes: 720; equal pairs of words 17; random words 11.2 ± 3.2; z +1.8; most frequent: EA-R-EO 3, G-I-TH 2, EO-D-EO 2, B-M-NG 2
+words of 4 runes: 513; equal pairs of words 0; random words 0.2 ± 0.5; z -0.5; most frequent: TH-J-G-AE 1, H-B-N-IA 1, A-NG-Y-X 1, T-H-AE-IA 1
+words of 5 runes: 317; equal pairs of words 0; random words 0.0 ± 0.0; z -0.1; most frequent: S-Y-E-NG-C 1, N-AE-G-I-TH 1, Y-F-NG-C-J 1, EO-TH-J-I-TH 1
+words of 6 runes: 256; equal pairs of words 0; random words 0.0 ± 0.0; z +0.0; most frequent: E-IA-F-X-G-F 1, B-C-X-D-B-F 1, EA-J-N-L-G-B 1, F-X-AE-P-G-X 1
+words of 5+ runes with the same first five runes: 0 (chance 0.031)
+words of 4+ runes with the same first four runes: 3 (chance 2.12)
+words of 3+ runes with the same first three runes: 134 (chance 123.0)

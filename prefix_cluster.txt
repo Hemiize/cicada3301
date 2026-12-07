@@ -1,0 +1,5 @@
+pairs of words less than 10 apart with the same first two runes: 40; words shuffled inside sections 30.54 ± 5.38; share of shuffles at least as large 0.0520
+... the same first three runes: 3; words shuffled inside sections 0.91 ± 0.95; share of shuffles at least as large 0.0720
+... identical words (2+ runes): 1; words shuffled inside sections 1.13 ± 1.01; share of shuffles at least as large 0.6915
+... the same last two runes: 23; words shuffled inside sections 29.93 ± 5.33; share of shuffles at least as large 0.9180
+largest number of first-two pairs starting inside one window of 10 words: 4; words shuffled inside sections 2.12 ± 0.55; share of shuffles at least as large 0.0115

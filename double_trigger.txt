@@ -1,0 +1,51 @@
+unread places of the second rune, % of the in-word doubles: [19 33 11 13 10  8  6]
+Emerson, letters: best relations p' = a p + b (misfit = deviance of the two rates + chi-square of the places, 6 df)
+   a=15 b= 9: inside words 1.01 % (unread 0.63), across breaks 1.70 % (0.79), rate misfit 34.3, place misfit 8.6, places % [21 36 18  8  6  4  8]
+   a= 2 b=20: inside words 0.90 % (unread 0.63), across breaks 1.45 % (0.79), rate misfit 19.9, place misfit 23.2, places % [32 21 22 11  8  5  1]
+   a= 5 b= 9: inside words 1.09 % (unread 0.63), across breaks 2.03 % (0.79), rate misfit 51.6, place misfit 9.7, places % [14 23 23 18 11  6  5]
+   a= 9 b=23: inside words 1.33 % (unread 0.63), across breaks 1.56 % (0.79), rate misfit 59.6, place misfit 17.8, places % [35 18 17  9 12  6  3]
+   a= 8 b=19: inside words 0.87 % (unread 0.63), across breaks 2.76 % (0.79), rate misfit 64.4, place misfit 15.7, places % [18 34 26  8  7  4  2]
+   a=14 b=15: inside words 0.86 % (unread 0.63), across breaks 2.36 % (0.79), rate misfit 47.3, place misfit 34.6, places % [29 12 24 16  7  6  6]
+   relations that fit both rates (deviance < 6) and the places (chi-square < 12.6): 0 of 841
+Emerson, runes: best relations p' = a p + b (misfit = deviance of the two rates + chi-square of the places, 6 df)
+   a= 0 b= 6: inside words 0.88 % (unread 0.63), across breaks 1.79 % (0.79), rate misfit 28.5, place misfit 39.1, places % [ 7 32 27 18  9  1  5]
+   a=20 b=16: inside words 1.09 % (unread 0.63), across breaks 1.67 % (0.79), rate misfit 40.0, place misfit 40.4, places % [29 10 26 14  8  7  6]
+   a=17 b=12: inside words 1.42 % (unread 0.63), across breaks 1.78 % (0.79), rate misfit 76.3, place misfit 11.0, places % [24 35 19  9  6  4  3]
+   a= 9 b=23: inside words 1.52 % (unread 0.63), across breaks 1.46 % (0.79), rate misfit 78.5, place misfit 16.8, places % [35 20 17 10 11  5  3]
+   a=14 b=15: inside words 1.01 % (unread 0.63), across breaks 2.96 % (0.79), rate misfit 81.8, place misfit 16.0, places % [24 17 23 16  7  6  6]
+   a= 1 b= 7: inside words 1.59 % (unread 0.63), across breaks 1.58 % (0.79), rate misfit 90.6, place misfit 9.6, places % [20 20 15 13  8  8 16]
+   relations that fit both rates (deviance < 6) and the places (chi-square < 12.6): 0 of 841
+Mabinogion, letters: best relations p' = a p + b (misfit = deviance of the two rates + chi-square of the places, 6 df)
+   a= 9 b=23: inside words 0.98 % (unread 0.63), across breaks 1.37 % (0.79), rate misfit 23.1, place misfit 16.1, places % [32 22 18 12  5  9  2]
+   a=13 b=10: inside words 0.78 % (unread 0.63), across breaks 2.19 % (0.79), rate misfit 37.3, place misfit 7.7, places % [19 26 16 18  6  5 11]
+   a= 9 b=15: inside words 0.72 % (unread 0.63), across breaks 2.60 % (0.79), rate misfit 51.2, place misfit 17.7, places % [19 18 27 11 11  4 10]
+   a=11 b=19: inside words 1.02 % (unread 0.63), across breaks 2.11 % (0.79), rate misfit 49.2, place misfit 20.9, places % [27 18 28 11  5  4  6]
+   a=13 b=18: inside words 1.12 % (unread 0.63), across breaks 2.22 % (0.79), rate misfit 61.5, place misfit 10.0, places % [17 20 14 15 16  7 12]
+   a=14 b= 2: inside words 1.12 % (unread 0.63), across breaks 2.17 % (0.79), rate misfit 59.3, place misfit 18.1, places % [17 43 19 11  3  5  2]
+   relations that fit both rates (deviance < 6) and the places (chi-square < 12.6): 0 of 841
+Mabinogion, runes: best relations p' = a p + b (misfit = deviance of the two rates + chi-square of the places, 6 df)
+   a= 9 b=23: inside words 1.16 % (unread 0.63), across breaks 1.06 % (0.79), rate misfit 31.9, place misfit 14.9, places % [31 24 19 13  6  6  2]
+   a=20 b=16: inside words 0.85 % (unread 0.63), across breaks 2.15 % (0.79), rate misfit 38.9, place misfit 18.3, places % [24 16 22 15 13  6  3]
+   a=19 b=27: inside words 1.04 % (unread 0.63), across breaks 2.44 % (0.79), rate misfit 63.0, place misfit 15.7, places % [12 37 19 17  8  5  2]
+   a=13 b=10: inside words 0.82 % (unread 0.63), across breaks 3.20 % (0.79), rate misfit 80.2, place misfit 11.5, places % [23 24 16 18  5  4 10]
+   a= 9 b=15: inside words 0.90 % (unread 0.63), across breaks 2.82 % (0.79), rate misfit 68.8, place misfit 27.0, places % [32 15 23 10 10  3  8]
+   a=13 b=12: inside words 0.93 % (unread 0.63), across breaks 2.03 % (0.79), rate misfit 39.5, place misfit 57.0, places % [46 19 21  8  2  2  2]
+   relations that fit both rates (deviance < 6) and the places (chi-square < 12.6): 0 of 841
+read pages, letters: best relations p' = a p + b (misfit = deviance of the two rates + chi-square of the places, 6 df)
+   a=11 b=19: inside words 1.20 % (unread 0.63), across breaks 1.48 % (0.79), rate misfit 44.6, place misfit 22.6, places % [28 21 21 10  3  3 14]
+   a=22 b=18: inside words 0.91 % (unread 0.63), across breaks 2.56 % (0.79), rate misfit 58.4, place misfit 22.8, places % [ 9 27  9 27  5  5 18]
+   a= 8 b=23: inside words 1.49 % (unread 0.63), across breaks 1.35 % (0.79), rate misfit 72.2, place misfit 9.6, places % [25 25  6 11  8 17  8]
+   a=28 b=16: inside words 1.36 % (unread 0.63), across breaks 2.29 % (0.79), rate misfit 88.4, place misfit 9.6, places % [12 33 15 18 12  3  6]
+   a=23 b=20: inside words 0.79 % (unread 0.63), across breaks 2.96 % (0.79), rate misfit 68.6, place misfit 33.8, places % [11 16  5 26 26  5 11]
+   a= 6 b=25: inside words 1.49 % (unread 0.63), across breaks 1.48 % (0.79), rate misfit 75.6, place misfit 27.0, places % [28 14  6 14 17  8 14]
+   relations that fit both rates (deviance < 6) and the places (chi-square < 12.6): 0 of 841
+read pages, runes: best relations p' = a p + b (misfit = deviance of the two rates + chi-square of the places, 6 df)
+   a=23 b=20: inside words 0.98 % (unread 0.63), across breaks 2.70 % (0.79), rate misfit 69.0, place misfit 11.2, places % [14 23  9 18 23  9  5]
+   a= 6 b=19: inside words 1.16 % (unread 0.63), across breaks 0.81 % (0.79), rate misfit 30.1, place misfit 75.9, places % [23 38 27  4  4  0  4]
+   a= 2 b=12: inside words 0.90 % (unread 0.63), across breaks 3.50 % (0.79), rate misfit 97.7, place misfit 17.5, places % [40 25 10  5 10  5  5]
+   a= 6 b=25: inside words 1.66 % (unread 0.63), across breaks 1.48 % (0.79), rate misfit 95.8, place misfit 24.1, places % [22 14 14 16 16  5 14]
+   a=10 b=16: inside words 1.34 % (unread 0.63), across breaks 2.29 % (0.79), rate misfit 86.0, place misfit 42.3, places % [47 17 10  3 10  3 10]
+   a=28 b=21: inside words 0.85 % (unread 0.63), across breaks 2.56 % (0.79), rate misfit 55.0, place misfit 75.2, places % [11 32 11 16  0  5 26]
+   relations that fit both rates (deviance < 6) and the places (chi-square < 12.6): 0 of 841
+letters: best in Emerson and Mabinogion together: [((9, 23), np.float64(116.6)), ((15, 9), np.float64(136.0)), ((13, 10), np.float64(136.6)), ((5, 9), np.float64(157.2)), ((6, 19), np.float64(173.5))]
+runes: best in Emerson and Mabinogion together: [((20, 16), np.float64(137.6)), ((9, 23), np.float64(142.2)), ((19, 27), np.float64(186.3)), ((17, 12), np.float64(195.3)), ((0, 6), np.float64(220.0))]

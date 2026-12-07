@@ -1,0 +1,24 @@
+unread text: 28800 tests, largest z 4.3, mean +0.25, sd 1.05  [9s]
+     z +4.3  a = rune count, text (mod 5), b = word, sentence, M = 21
+     z +3.6  a = rune count, sentence (mod 5), b = word, text, M = 554
+     z +3.4  a = rune count, sentence (mod 5), b = word, text, M = 277
+     z +3.4  a = place in word (mod 5), b = word, text, M = 544
+     z +3.4  a = rune count, section (mod 5), b = word, text, M = 499
+null (words of equal length swapped inside sections): 28800 tests, largest z 4.2, mean -0.07, sd 1.09  [18s]
+     z +4.2  a = rune count, text (mod 5), b = word, text, M = 493
+     z +3.7  a = rune count, section (mod 5), b = word, text, M = 99
+     z +3.7  a = rune count, line (mod 5), b = word, text, M = 577
+     z +3.7  a = rune count, text (mod 5), b = word, text, M = 321
+     z +3.5  a = rune count, line (mod 5), b = word, section, M = 49
+planted (rune count mod 5, word in section mod 97): 720 tests, largest z 77.2, mean +1.18, sd 3.95  [18s]
+     z +77.2  a = rune count, text (mod 5), b = word, section, M = 97
+     z +18.7  a = rune count, section (mod 5), b = word, section, M = 97
+     z +15.6  a = rune count, sentence (mod 5), b = word, section, M = 97
+     z +15.5  a = rune count, text (mod 5), b = word, section, M = 93
+     z +15.5  a = place in word (mod 5), b = word, section, M = 97
+planted, half of the runes replaced by noise: 720 tests, largest z 18.7, mean +0.26, sd 1.34  [18s]
+     z +18.7  a = rune count, text (mod 5), b = word, section, M = 97
+     z +5.1  a = rune count, text (mod 5), b = word, section, M = 94
+     z +5.0  a = rune count, text (mod 5), b = word, section, M = 100
+     z +5.0  a = rune count, section (mod 5), b = word, section, M = 97
+     z +4.9  a = rune count, text (mod 5), b = word, section, M = 91

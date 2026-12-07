@@ -1,0 +1,19 @@
+unread pages: 815 words of 6+; per 815 such words: with 0/1/2/3/4+ five-apart pairs [722.0, 84.0, 7.0, 2.0, 0.0]; with two adjacent pairs (repeated digram five apart) 8.0
+read pages, letters: 192 words of 6+; per 815 such words: with 0/1/2/3/4+ five-apart pairs [662.2, 148.6, 4.2, 0.0, 0.0]; with two adjacent pairs (repeated digram five apart) 0.0
+read pages, runes: 170 words of 6+; per 815 such words: with 0/1/2/3/4+ five-apart pairs [676.0, 134.2, 4.8, 0.0, 0.0]; with two adjacent pairs (repeated digram five apart) 0.0
+Emerson, letters (77939 words): 20605 words of 6+; per 815 such words: with 0/1/2/3/4+ five-apart pairs [681.9, 115.1, 15.4, 2.5, 0.0]; with two adjacent pairs (repeated digram five apart) 8.9
+    most frequent words with a repeated digram five apart: SENTIMENT 20, DONATIONS 15, RECWIRES 12, EUERYWHERE 10, HOUSEHOLD 7, RECWIRE 7, CREATURES 6, NATIONAL 5, CREATURE 5, DEPENDENT 5, SENTIMENTS 4, RECWIREMENTS 4, OUERPOWERED 3, OUERPOWERS 3
+Emerson, runes (77939 words): 19282 words of 6+; per 815 such words: with 0/1/2/3/4+ five-apart pairs [691.6, 106.3, 14.9, 2.3, 0.0]; with two adjacent pairs (repeated digram five apart) 8.0
+    most frequent words with a repeated digram five apart: SENTIMENT 20, DONATIONS 15, RECWIRES 12, EUERYWHERE 10, HOUSEHOLD 7, RECWIRE 7, NATIONAL 5, DEPENDENT 5, SENTIMENTS 4, RECWIREMENTS 4, OUERPOWERED 3, OUERPOWERS 3, INDEPENDENT 3, RENDERED 3
+Mabinogion, letters (111256 words): 23125 words of 6+; per 815 such words: with 0/1/2/3/4+ five-apart pairs [707.4, 96.3, 11.0, 0.3, 0.0]; with two adjacent pairs (repeated digram five apart) 7.3
+Mabinogion, runes (111256 words): 21006 words of 6+; per 815 such words: with 0/1/2/3/4+ five-apart pairs [719.6, 83.8, 11.4, 0.2, 0.0]; with two adjacent pairs (repeated digram five apart) 6.7
+Blake Marriage, letters (7734 words): 2382 words of 6+; per 815 such words: with 0/1/2/3/4+ five-apart pairs [688.4, 114.6, 11.6, 0.3, 0.0]; with two adjacent pairs (repeated digram five apart) 9.2
+Blake Marriage, runes (7734 words): 2242 words of 6+; per 815 such words: with 0/1/2/3/4+ five-apart pairs [692.9, 110.9, 10.9, 0.4, 0.0]; with two adjacent pairs (repeated digram five apart) 8.7
+repeated digram d apart inside a word (words per 2,896 words of text):
+   d=2: unread 5; Emerson letters 3.1
+   d=3: unread 7; Emerson letters 17.1
+   d=4: unread 4; Emerson letters 11.3
+   d=5: unread 8; Emerson letters 8.4
+   d=6: unread 0; Emerson letters 5.9
+   d=7: unread 1; Emerson letters 6.6
+   d=8: unread 0; Emerson letters 0.9

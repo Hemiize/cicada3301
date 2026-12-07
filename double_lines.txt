@@ -1,0 +1,12 @@
+keys in layout: ['c', 'sec', 'cl', 'ln', 'w', 'j']
+doubles across a line end: 4/585 = 0.68 %  (chance 20.2, at the overall rate 3.9)
+doubles across a sentence end: 1/159 = 0.63 %  (chance 5.5, at the overall rate 1.1)
+doubles across a section end: 0/8 = 0.00 %  (chance 0.3, at the overall rate 0.1)
+doubles across a word break inside a line: 22/2722 = 0.81 %  (chance 93.9, at the overall rate 18.1)
+doubles inside a word, across a line end: 3/420 = 0.71 %  (chance 14.5, at the overall rate 2.8)
+lines: 594 mean length 21.8
+vertical neighbours (same column, next line, by rune count): 427/12217 = 3.50 % (chance 3.45 %, z +0.3)
+   diagonal neighbours, shift -2: 383/11427 = 3.35 % (z -0.6)
+   diagonal neighbours, shift -1: 391/11867 = 3.29 % (z -0.9)
+   diagonal neighbours, shift +1: 420/11868 = 3.54 % (z +0.5)
+   diagonal neighbours, shift +2: 408/11426 = 3.57 % (z +0.7)

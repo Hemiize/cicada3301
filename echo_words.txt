@@ -1,0 +1,12 @@
+9 words with two or more five-apart equal pairs:
+  word 513 (sec 9): NG-P-O-A-Y-NG-P-S   echo at places [0, 1]  doubles at []
+  word 519 (sec 9): W-IA-EA-R-AE-W-IA-D-A-TH-C   echo at places [0, 1]  doubles at []
+  word 1220 (sec 11): W-B-M-R-N-M-H-M-I-N-A-D   echo at places [2, 4]  doubles at []
+  word 1405 (sec 12): EA-Y-P-OE-TH-S-Y-P   echo at places [1, 2]  doubles at []
+  word 1500 (sec 13): N-A-EA-O-A-N-A-TH-G-O   echo at places [0, 1]  doubles at []
+  word 1967 (sec 14): P-OE-J-A-NG-P-TH-P-A-NG   echo at places [0, 3, 4]  doubles at []
+  word 2148 (sec 14): U-P-S-TH-I-C-P-S-I-W   echo at places [1, 2]  doubles at []
+  word 2722 (sec 15): S-D-NG-G-L-S-D-NG   echo at places [0, 1, 2]  doubles at []
+  word 2891 (sec 15): E-S-EO-TH-TH-E-S   echo at places [0, 1]  doubles at [3]
+words (6+ runes) by number of five-apart equal pairs 0..5+: [722, 84, 7, 2, 0, 0]
+   runes shuffled inside each word:  [755.6, 57.1, 2.2, 0.1, 0.0, 0.0] sd [7.1, 7.2, 1.5, 0.3, 0.0, 0.0]

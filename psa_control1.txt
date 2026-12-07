@@ -1,0 +1,23 @@
+planted g: score at the truth +163.5
+   control step 3000: current -204.0, best -170.4, temperature 4.99  [13s]
+   control step 6000: current -196.3, best -170.4, temperature 4.15  [26s]
+   control step 9000: current -201.2, best -170.4, temperature 3.45  [39s]
+   control step 12000: current -189.5, best -170.4, temperature 2.87  [53s]
+   control step 15000: current -189.5, best -170.4, temperature 2.39  [66s]
+   control step 18000: current -186.9, best -170.4, temperature 1.98  [79s]
+   control step 21000: current -184.0, best -170.4, temperature 1.65  [91s]
+   control step 24000: current -184.6, best -170.4, temperature 1.37  [104s]
+   control step 27000: current -185.2, best -170.4, temperature 1.14  [117s]
+   control step 30000: current -182.8, best -170.4, temperature 0.95  [129s]
+   control step 33000: current -182.8, best -170.4, temperature 0.79  [142s]
+   control step 36000: current -182.8, best -170.4, temperature 0.66  [154s]
+   control step 39000: current -182.8, best -170.4, temperature 0.55  [166s]
+   control step 42000: current -182.8, best -170.4, temperature 0.45  [179s]
+   control step 45000: current -182.8, best -170.4, temperature 0.38  [191s]
+   control step 48000: current -182.8, best -170.4, temperature 0.31  [203s]
+   control step 51000: current -182.8, best -170.4, temperature 0.26  [216s]
+   control step 54000: current -182.8, best -170.4, temperature 0.22  [228s]
+   control step 57000: current -182.8, best -170.4, temperature 0.18  [240s]
+   control step 60000: current -182.8, best -170.4, temperature 0.15  [252s]
+control (letters, seed 1, 60000 steps): best -170.4   g = (F T E P G X L M) (U NG O EO S AE) (R N W J) (I A EA) (TH D) (C H) (B IA) (OE Y)
+   images of the planted g recovered: 0 of 29

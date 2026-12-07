@@ -1,0 +1,31 @@
+letters spelling; dictionary words per length: 2: 676, 3: 5227, 4: 5547, 5: 6989, 6: 8531, 7: 8740, 8: 7704, 9: 6202, 10: 4482, 11: 2651, 12: 1561, 13: 883, 14: 407; cipher words scored: 2813
+real text, g = identity (one simple substitution per word): -532.4 nats over chance
+32 named permutations; best: shift by 11 in Gematria order -260.3; shift by 25 in Gematria order -306.1; shift by 7 in Gematria order -343.2; shift by 22 in Gematria order -348.6; shift by 21 in Gematria order -368.8; worst -758.5
+control 1 (Emerson, random g, fresh alphabet per word): score at the true g +270.7, at the identity -794.1
+   control 1 sweep 1: gain over chance -244.5 nats  [3s]
+   control 1 sweep 2: gain over chance -212.1 nats  [5s]
+   control 1 sweep 3: gain over chance -212.1 nats  [7s]
+   climb from a random start: -212.1; images of g recovered: 0 of 29
+   control 2 (noise without doubles) sweep 1: gain over chance -117.2 nats  [9s]
+   control 2 (noise without doubles) sweep 2: gain over chance -114.8 nats  [11s]
+   control 2 (noise without doubles) sweep 3: gain over chance -114.8 nats  [14s]
+control 2: best gain on noise -114.8
+   real text, start 1 sweep 1: gain over chance -150.4 nats  [16s]
+   real text, start 1 sweep 2: gain over chance -148.7 nats  [18s]
+   real text, start 1 sweep 3: gain over chance -144.3 nats  [21s]
+   real text, start 1 sweep 4: gain over chance -144.3 nats  [23s]
+real text, start 1: -144.3   g = (W IA I OE AE Y NG A D H M X) (F P N EA R C L T) (TH O G S J EO E) (U) (B)
+   real text, start 2 sweep 1: gain over chance -160.5 nats  [25s]
+   real text, start 2 sweep 2: gain over chance -140.1 nats  [28s]
+   real text, start 2 sweep 3: gain over chance -140.1 nats  [30s]
+real text, start 2: -140.1   g = (F W X M D Y P N T NG C L R EA A I IA AE U OE E J) (TH H S EO O) (G B)
+   real text, start 3 sweep 1: gain over chance -168.9 nats  [32s]
+   real text, start 3 sweep 2: gain over chance -123.0 nats  [34s]
+   real text, start 3 sweep 3: gain over chance -123.0 nats  [36s]
+real text, start 3: -123.0   g = (F X G L M S TH E O W J C D Y NG IA A EA N AE OE T P I EO B R H) (U)
+   real text, start 4 sweep 1: gain over chance -154.8 nats  [38s]
+   real text, start 4 sweep 2: gain over chance -142.0 nats  [41s]
+   real text, start 4 sweep 3: gain over chance -142.0 nats  [43s]
+real text, start 4: -142.0   g = (F EA E O U J W I B S G H A EO Y D T IA P N M) (R L C NG) (TH X) (OE AE)
+real text: best -123.0; noise control -114.8; planted control -212.1
+images shared between the best run and the others: [1, 2, 2]

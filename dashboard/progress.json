@@ -1209,9 +1209,14 @@
    "t": 1796618883.9175594,
    "kind": "info",
    "text": "Three independent 2026 campaigns report the same fingerprint (86 doubles, flat counts, D-J-U B-E-I) and no plaintext; unread word lengths fit letter-by-letter spelling (chi-square 27) better than rune spelling (47)"
+  },
+  {
+   "t": 1796623093.9737475,
+   "kind": "clue",
+   "text": "Five-apart echo measured by words: repeated rune pairs five apart (shape of RESTORES, REQUIRE) are as frequent as in English (8 against 7-9, chance 1.6); single pairs at about half the English rate. Fits a five-cycle that holds in about half of the long words."
   }
  ],
- "updated": 1796619652.135173,
+ "updated": 1796623093.9737494,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2048,6 +2053,60 @@
    "control": "planted English recovered exactly",
    "verdict": "negative",
    "detail": "Plaintext and cipher words as feed, 21 functions, three index laws, 12 segment openings"
+  },
+  {
+   "round": 14,
+   "what": "Doubles as the image of a fixed relation between neighbouring plaintext runes (841 relations)",
+   "tests": 5046,
+   "top": "0 of 841 fit",
+   "control": "English events are never equally rare inside words and across breaks",
+   "verdict": "negative",
+   "detail": "Doubles are a word-blind rule of the cipher; the echo is word-bound: two layers"
+  },
+  {
+   "round": 14,
+   "what": "Two-stepper machine: stepper of order five with the runes, second stepper with words / sentences / lines",
+   "tests": 28800,
+   "top": "z 4.3",
+   "control": "planted z 77 (18.7 with half noise)",
+   "verdict": "negative",
+   "detail": "Any alphabets; null with swapped words reaches 4.2"
+  },
+  {
+   "round": 14,
+   "what": "Image blobs (OutGuess, 19 x 58,152 bytes) as word-indexed pad, tableau-free",
+   "tests": 30659920,
+   "top": "z 6.21 (random bytes 5.08)",
+   "control": "z 318.6 planted",
+   "verdict": "negative",
+   "detail": "1, 2, 4 bytes mod 29 and high digit; laws A, B, C, per rune, per word; every offset"
+  },
+  {
+   "round": 14,
+   "what": "Step permutation g with a fresh alphabet per word, scored by word patterns",
+   "tests": 33,
+   "top": "best named -260 nats",
+   "control": "+271 at planted g",
+   "verdict": "negative",
+   "detail": "33 named g out; general g untested: climb and annealing cannot find a planted g"
+  },
+  {
+   "round": 14,
+   "what": "Doubles at line ends, sentence ends, by place in word; vertical neighbours",
+   "tests": 12,
+   "top": "line end 4/585, places 5+ 0.71 %",
+   "control": "chance 3.45 %",
+   "verdict": "negative",
+   "detail": "rule is blind to words, lines, sentences and the place in the word; vertical 3.50 %"
+  },
+  {
+   "round": 14,
+   "what": "Shared word beginnings near each other; repeats of short words",
+   "tests": 8,
+   "top": "P 0.012 (cluster of 4 in 10 words)",
+   "control": "words shuffled in sections",
+   "verdict": "negative",
+   "detail": "short words repeat at chance: key has full entropy at every word"
   }
  ]
 }
