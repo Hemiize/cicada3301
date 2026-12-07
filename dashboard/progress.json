@@ -1199,9 +1199,14 @@
    "t": 1796616127.717376,
    "kind": "neg",
    "text": "The long filler-tolerant decode finished: nothing above noise in 84,000 formula sequences."
+  },
+  {
+   "t": 1796617062.5044365,
+   "kind": "info",
+   "text": "Correction: the echo patterns fit English words, but a plain copying habit with no English in it fits the same patterns equally well (+6.2 against +5.7); the patterns do not prove the echo is linguistic."
   }
  ],
- "updated": 1796616128.4453144,
+ "updated": 1796617063.1061134,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2002,6 +2007,15 @@
    "control": "planted with fillers and skips -313",
    "verdict": "negative",
    "detail": "Windows of sections 14 and 15, runes and differences; 8 processes, 2.5 hours."
+  },
+  {
+   "round": 14,
+   "what": "Doubles as markers where the key restarts; openings of the 13 titled segments in depth",
+   "tests": 2,
+   "top": "z -0.3 at the doubles; openings 3 equal of 186 (chance 6.4)",
+   "control": "planted restart z +58.7",
+   "verdict": "negative",
+   "detail": "Neither the 86 doubles nor the titles reset the key."
   }
  ]
 }
