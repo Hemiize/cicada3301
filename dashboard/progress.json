@@ -1087,9 +1087,19 @@
    "t": 1796609109.7664342,
    "kind": "info",
    "text": "Read a public attack log on the same pages (pastebin ndrbx8aF, 12 Nov 2026). It reaches the same fingerprint. Checked two of its claims myself: sentence totals in the cipher text are prime 31 times where 21.5 are expected (p 0.017; section 13: 9 against 3.2), and 49 of 168 sentences have 5m+1 runes (33.6 expected)."
+  },
+  {
+   "t": 1796609552.7803292,
+   "kind": "neg",
+   "text": "One formula key value per word with any set of alphabets (per place in the word): 2.7 million tests, largest z 4.5; a planted key gives 119."
+  },
+  {
+   "t": 1796609553.5738432,
+   "kind": "info",
+   "text": "Repeated cipher words are at the chance count for every length (1 rune: 107 against 117, 2: 106 against 119, 3: 17 against 10.6, 4 and longer: none). The single exception stays the word pair DJU BEI: words 5-6 of section 13 and the last two words of the whole unread text."
   }
  ],
- "updated": 1796609110.2180653,
+ "updated": 1796609553.573846,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1728,6 +1738,15 @@
    "control": "z 224 (10 % of words out of step)",
    "verdict": "negative",
    "detail": "word5_key.py: 1,734 formula sequences + 15,453 pair combinations x 25 index schemes x 21 offsets"
+  },
+  {
+   "round": 14,
+   "what": "One key value per word, any alphabet per key value and place in the word",
+   "tests": 2680000,
+   "top": "z 4.5",
+   "control": "z 119",
+   "verdict": "negative",
+   "detail": "word_state_key.py: 17,187 sequences x 13 schemes x 12 offsets"
   }
  ]
 }
