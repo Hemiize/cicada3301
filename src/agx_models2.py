@@ -77,11 +77,17 @@ def generate2(rng, keycls, kw, pmode="shuf", dodge=0.0, mode="len", win=12, oddp
     oddprog: if > 0, B words are not random but English under a per-length additive key that
     advances by oddprog at every B word of that length (k_{L,n+1} = k_{L,n} + oddprog, per place)"""
     ks = keycls(rng, **kw); out = []; prev = -1; na = 0
-    last = {}; oddkey = {}
+    last = {}; oddkey = {}; oddfirst = []
     for nt, p in enumerate(G.plain(rng, pmode)):
         L = len(p); Ak = ks.get(L, nt, na); na += 1
         y = np.array([Ak[j % 5][p[j]] for j in range(L)])
         def finish(y, cls):
+            if mode in ("first", "firstany"):
+                if cls == 1 and dodge > 0:
+                    bad = {r for (t, l, r) in oddfirst if nt - t <= 5 and (mode == "firstany" or l == L)}
+                    if y[0] in bad and rng.random() < dodge:
+                        y = y.copy(); y[0] = rng.choice([v for v in range(29) if v not in bad])
+                return A.dbl_rule(y, prev, rng)
             key = (cls, L) if mode == "class" else L
             if dodge > 0 and key in last and nt - last[key][0] <= win:
                 ref = last[key][1]
@@ -106,26 +112,28 @@ def generate2(rng, keycls, kw, pmode="shuf", dodge=0.0, mode="len", win=12, oddp
                     y = finish(rng.integers(0, 29, L), 1)
                     if y.sum() % 2: break
         cls = int(y.sum() % 2)
+        if cls == 1: oddfirst.append((nt, L, int(y[0]))); oddfirst = oddfirst[-12:]
         out.append(y); prev = y[-1]
         last[(cls, L) if mode == "class" else L] = (nt, y)
     return out
 
 
 MODELS = {
-    "sticky/A q=.62 + dodge.5 len":       (G.Sticky, {"q": 0.62}, 0.5, "len", 0),
-    "sticky/A q=.62 + dodge.4 class":     (G.Sticky, {"q": 0.62}, 0.4, "class", 0),
-    "ring R=3 r=.15":                     (Ring, {"R": 3, "r": 0.15}, 0, "len", 0),
-    "ring R=3 r=.2":                      (Ring, {"R": 3, "r": 0.2}, 0, "len", 0),
-    "ring R=4 r=.12":                     (Ring, {"R": 4, "r": 0.12}, 0, "len", 0),
-    "ring/T R=3 r=.12":                   (Ring, {"R": 3, "r": 0.12, "per": "T"}, 0, "len", 0),
     "ring R=3 r=.1 + dodge.5 len":        (Ring, {"R": 3, "r": 0.1}, 0.5, "len", 0),
     "ring R=3 r=.1 + dodge.4 class":      (Ring, {"R": 3, "r": 0.1}, 0.4, "class", 0),
+    "ring R=3 r=.15 + odd first-rune dodge 1.0": (Ring, {"R": 3, "r": 0.15}, 1.0, "first", 0),
+    "ring R=3 r=.15 + odd first-rune dodge .9":  (Ring, {"R": 3, "r": 0.15}, 0.9, "first", 0),
+    "ring R=3 r=.15 + odd first dodge, any length": (Ring, {"R": 3, "r": 0.15}, 1.0, "firstany", 0),
+    "sticky/A q=.6 + odd first-rune dodge 1.0":  (G.Sticky, {"q": 0.6}, 1.0, "first", 0),
+    "lencons/A q=.95 + odd first-rune dodge 1.0": (G.LenCons, {"q": 0.95}, 1.0, "first", 0),
+    "sticky/A q=.62 + dodge.5 len":       (G.Sticky, {"q": 0.62}, 0.5, "len", 0),
+    "ring R=3 r=.15":                     (Ring, {"R": 3, "r": 0.15}, 0, "len", 0),
+    "ring R=4 r=.12":                     (Ring, {"R": 4, "r": 0.12}, 0, "len", 0),
     "walk r=.1 +-1,2":                    (Walk, {"r": 0.1}, 0, "len", 0),
-    "walklen r=.1 (+1 odd L, -1 even L)": (WalkLen, {"r": 0.1}, 0, "len", 0),
     "alt2 q=.55":                         (Alt2, {"q": 0.55}, 0, "len", 0),
-    "sticky/A q=.55 + odd per-length prog 1": (G.Sticky, {"q": 0.55}, 0, "len", 1),
-    "lencons/A q=.95 + dodge.3 class":    (G.LenCons, {"q": 0.95}, 0.3, "class", 0),
 }
+
+KEYS = G.KEYS + ["O_f9_z", "E_f9_z"]
 
 
 def run(nsim, seed=23):
@@ -134,8 +142,8 @@ def run(nsim, seed=23):
     res = {}
     for nm, (cls, kw, dg, md, op) in MODELS.items():
         fs = [A.fp(generate2(rng, cls, kw, "shuf", dg, md, 12, op), nperm=60, rng=rng) for _ in range(nsim)]
-        res[nm] = {k: (float(np.mean([f[k] for f in fs])), float(np.std([f[k] for f in fs])) + 1e-9) for k in G.KEYS}
-        res[nm]["_D"] = float(np.mean([((real[k] - res[nm][k][0]) / res[nm][k][1]) ** 2 for k in G.KEYS]))
+        res[nm] = {k: (float(np.mean([f[k] for f in fs])), float(np.std([f[k] for f in fs])) + 1e-9) for k in KEYS}
+        res[nm]["_D"] = float(np.mean([((real[k] - res[nm][k][0]) / res[nm][k][1]) ** 2 for k in KEYS]))
         print(f"  {nm:40s} joint {res[nm]['_D']:7.2f}", file=sys.stderr, flush=True)
     names = sorted(res, key=lambda m: res[m]["_D"])
     print(f"{nsim} simulated texts per model, plaintext English shuffled in blocks of 17 words; null 60 deals per text")
@@ -143,7 +151,7 @@ def run(nsim, seed=23):
     print()
     for nm in names:
         print(f"== {nm}   (joint {res[nm]['_D']:.2f})")
-        for k in G.KEYS:
+        for k in KEYS:
             mu, sd = res[nm][k]; print(f"   {k:14s} real {real[k]:8.2f}   model {mu:8.2f} +- {sd:6.2f}   z {(real[k] - mu) / sd:+6.2f}")
 
 

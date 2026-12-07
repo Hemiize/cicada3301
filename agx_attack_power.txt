@@ -1,0 +1,15 @@
+blind classes (even-sum words, place j, windows of W text words): equal pairs / pairs, IoCx29, null
+  REAL     W=4: 130/3393  IoCx29 1.111   null 113.6 +- 9.9   z +1.66
+  REAL     W=6: 241/5681  IoCx29 1.230   null 195.8 +- 13.1   z +3.45
+  planted 0: oracle classes 2522 (mean size 2.03, size>=3: 620, runes in classes of 2+: 3833, cipher-equal pairs inside true classes 544)   blind W=4 z +2.87 IoCx29 1.250 purity 0.159   W=6 z +4.75 IoCx29 1.371 purity 0.185
+  planted 1: oracle classes 2518 (mean size 2.12, size>=3: 692, runes in classes of 2+: 4116, cipher-equal pairs inside true classes 515)   blind W=4 z +0.70 IoCx29 1.060 purity 0.153   W=6 z +1.15 IoCx29 1.091 purity 0.188
+  planted 2: oracle classes 2519 (mean size 2.08, size>=3: 648, runes in classes of 2+: 4011, cipher-equal pairs inside true classes 492)   blind W=4 z +0.67 IoCx29 1.067 purity 0.158   W=6 z +1.08 IoCx29 1.093 purity 0.194
+  planted 3: oracle classes 2545 (mean size 2.00, size>=3: 620, runes in classes of 2+: 3783, cipher-equal pairs inside true classes 400)   blind W=4 z +1.07 IoCx29 1.073 purity 0.165   W=6 z +2.81 IoCx29 1.196 purity 0.190
+  planted 4: oracle classes 2530 (mean size 2.04, size>=3: 669, runes in classes of 2+: 3857, cipher-equal pairs inside true classes 541)   blind W=4 z +0.27 IoCx29 1.021 purity 0.168   W=6 z +1.84 IoCx29 1.163 purity 0.193
+  planted 5: oracle classes 2508 (mean size 2.04, size>=3: 651, runes in classes of 2+: 3849, cipher-equal pairs inside true classes 509)   blind W=4 z +1.79 IoCx29 1.142 purity 0.170   W=6 z +3.20 IoCx29 1.192 purity 0.195
+  planted 6: oracle classes 2451 (mean size 2.14, size>=3: 695, runes in classes of 2+: 4043, cipher-equal pairs inside true classes 541)   blind W=4 z +2.88 IoCx29 1.240 purity 0.164   W=6 z +1.41 IoCx29 1.111 purity 0.185
+  planted 7: oracle classes 2479 (mean size 2.03, size>=3: 644, runes in classes of 2+: 3780, cipher-equal pairs inside true classes 424)   blind W=4 z +0.88 IoCx29 1.092 purity 0.158   W=6 z +0.83 IoCx29 1.069 purity 0.179
+  planted 8: oracle classes 2590 (mean size 2.09, size>=3: 677, runes in classes of 2+: 4145, cipher-equal pairs inside true classes 616)   blind W=4 z +0.47 IoCx29 1.043 purity 0.168   W=6 z +1.32 IoCx29 1.092 purity 0.192
+  planted 9: oracle classes 2537 (mean size 2.09, size>=3: 688, runes in classes of 2+: 4057, cipher-equal pairs inside true classes 446)   blind W=4 z -0.65 IoCx29 0.922 purity 0.159   W=6 z +2.34 IoCx29 1.129 purity 0.192
+planted mean: blind W=4 z 1.09 +- 1.07, purity 0.162;  W=6 z 2.07 +- 1.16, purity 0.189
+reading: under the model, a substitution solver on a blind class sees mostly pairs that do NOT share an alphabet (1 - purity); English-like IoC inside a class would need purity near 1.

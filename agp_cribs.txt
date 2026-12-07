@@ -1,0 +1,36 @@
+crib table (parity 0 = even index sum; neighbours with ~ = odd-sum):
+  apostrophe (one rune after it)   words [242] sec 8 lengths (4,) parity (0,) -
+       P-X-J-L R-L-R-B-A-P-T-X-L-T [M-X-I-W] J-S-OE-M-N-R-E-B-S ~C-T-L-OE
+       English candidates by length: MAN'S ONE'S GOD'S DON'T CAN'T WON'T LET'S THAT'S WHO'D
+  apostrophe (one rune after it)   words [1158] sec 11 lengths (3,) parity (0,) -
+       ~P-A-B-P H-U-H-N-T-AE-B-EO-O-I-P [AE-O-Y] IA-Y-M-G ~F-R-IA-L-T
+       English candidates by length: IT'S HE'S WE'D HE'D WHO'S (THAT'S, ONE'S in rune spelling TH/NG?)
+  apostrophe (one rune after it)   words [1912] sec 14 lengths (3,) parity (1,) -
+       ~EA-A-E-TH-L-AE C-S-A-O-G-W-L [~P-E-T] J-X-NG-L ~T-X-O-Y-NG-F-O-Y
+       English candidates by length: IT'S HE'S WE'D HE'D WHO'S (THAT'S, ONE'S in rune spelling TH/NG?)
+  apostrophe (one rune after it)   words [2265] sec 15 lengths (4,) parity (0,) -
+       ~O-X A-S-Y-I-NG [X-L-J-C] E-Y-U-NG-TH-EO-R ~EA-I-AE
+       English candidates by length: MAN'S ONE'S GOD'S DON'T CAN'T WON'T LET'S THAT'S WHO'D
+  tag after closing quote          words [366, 367] sec 8 lengths (3, 5) parity (0, 1) -
+       ~L-TH-B S-C-U-C-O-IA [L-C-J ~X-A-N-EO-X] ~EA-M-P-U M-F-L-EA-NG
+       English candidates by length: SHE ASKED, YOU ASKED
+  tag after closing quote          words [2180, 2181] sec 15 lengths (5, 4) parity (0, 0) -
+       ~EA-P-L ~D-O-L-I-X-EA-NG-E-R [N-P-E-W-IA N-J-T-Y] S-O-S-T-NG U-N-EO-A
+       English candidates by length: <name> SAID, JESUS SAID
+  tag before opening quote         words [2199, 2200] sec 15 lengths (2, 4) parity (0, 1) -
+       Y-R ~E-F-U [I-H ~OE-L-N-T] ~F-D-R-EA-G ~P-O-EO-O-M-EA-B
+       English candidates by length: HE SAID, WE SAID
+  tag after closing quote          words [2338, 2339] sec 15 lengths (2, 8) parity (1, 1) -
+       ~C-U-AE-M-P-S-A-IA ~G-L-Y-W-OE [~F-U ~X-F-AE-D-F-IA-J-N] ~H-S-TH-F T-F-J-R-W-F-S-N-W-J-E-B-U-TH
+       English candidates by length: HE ANSWERED
+  tag after closing quote          words [2816, 2817] sec 15 lengths (2, 3) parity (1, 0) -
+       ~O-AE-J EO-U-B [~M-T D-M-E] ~T-P-W-EO-S W-B-EO-TH
+       English candidates by length: HE SAW?, WE SAY
+  repeated pair, first             words [1462, 1463] sec 13 lengths (3, 3) parity (1, 1) -
+       N-H-G-U-IA-H-U ~B-F [~D-J-U ~B-E-I] ~AE-F ~P
+       English candidates by length: THE END?, ...
+  repeated pair, second            words [2894, 2895] sec 15 lengths (3, 3) parity (1, 1) near hot 2872-2891
+       TH-OE ~C-EA-I-M-C-X [~D-J-U ~B-E-I] 
+       English candidates by length: THE END?, ...
+
+crib words that are both even-sum and 2-5 words apart (needed for a same-place consistency check): none

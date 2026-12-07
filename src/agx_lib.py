@@ -33,7 +33,7 @@ def _class_tables(X, Ls, pos, lastr):
     """X: n x M first runes (PAD beyond the word), Ls lengths, pos text word numbers.
     Returns a flat vector of counts."""
     n = len(Ls); out = []
-    plc = np.zeros(M); exact = np.zeros(4); eq = df = d1 = 0.0
+    plc = np.zeros(M); exact = np.zeros(4); eq = df = d1 = 0.0; f9 = f9n = 0.0
     cond_num = cond_den = 0.0
     for k in range(1, KMAX + 1):
         a, b = X[:-k], X[k:]; e = (a == b) & (a != PAD); ne = e.sum(1)
@@ -42,6 +42,8 @@ def _class_tables(X, Ls, pos, lastr):
             exact[m] += (ne == m).sum() if m < 3 else (ne >= 3).sum()
         la, lb = Ls[:-k], Ls[k:]; d = np.abs(la - lb)
         eq += ne[d == 0].sum(); df += ne[d > 0].sum(); d1 += ne[d == 1].sum()
+        near = (pos[k:] - pos[:-k] <= 5) & (d == 0)
+        f9 += e[near, 0].sum(); f9n += near.sum()
         f0 = e[:, 0]
         cond_num += e[f0][:, 1:].sum(); cond_den += ((a[f0][:, 1:] != PAD) & (b[f0][:, 1:] != PAD)).sum()
     # distance in text words, place 0
@@ -49,10 +51,10 @@ def _class_tables(X, Ls, pos, lastr):
     for k in range(1, DK + 1):
         a, b = X[:-k, 0], X[k:, 0]; dd = pos[k:] - pos[:-k]; e = (a == b)
         dist[0] += e[dd == 1].sum(); dist[1] += e[(dd >= 2) & (dd <= 5)].sum(); dist[2] += e[(dd >= 6) & (dd <= 20)].sum()
-    return np.r_[plc, exact[1:], eq, df, d1, dist, cond_num, cond_den]
+    return np.r_[plc, exact[1:], eq, df, d1, dist, cond_num, cond_den, f9, f9n]
 
 
-NAMES_T = ["p0", "p1", "p2", "p3", "p4", "x1", "x2", "x3+", "eqlen", "difflen", "dlen1", "d1_p0", "d2-5_p0", "d6-20_p0", "cnum", "cden"]
+NAMES_T = ["p0", "p1", "p2", "p3", "p4", "x1", "x2", "x3+", "eqlen", "difflen", "dlen1", "d1_p0", "d2-5_p0", "d6-20_p0", "cnum", "cden", "f9", "f9n"]
 
 
 def fp(words, nperm=60, rng=None, detail=False):
@@ -94,11 +96,13 @@ def fp(words, nperm=60, rng=None, detail=False):
                 f[f"E_{nm}_z"] = (R[nm] - MU[nm]) / SD[nm]
             for nm in ("eqlen", "difflen", "dlen1"):
                 f[f"E_{nm}_z"] = (R[nm] - MU[nm]) / SD[nm]
+            f["E_f9_z"] = (R["f9"] - MU["f9"]) / SD["f9"]
             f["E_eqlen_exc"] = R["eqlen"] - MU["eqlen"]; f["E_difflen_exc"] = R["difflen"] - MU["difflen"]
         else:
             allp = real[:5].sum(); allmu = nul[:, :5].sum(1)
             f["O_all_z"] = (allp - allmu.mean()) / allmu.std()
             f["O_eqlen_z"] = (R["eqlen"] - MU["eqlen"]) / SD["eqlen"]
+            f["O_f9"] = R["f9"]; f["O_f9_null"] = MU["f9"]; f["O_f9_z"] = (R["f9"] - MU["f9"]) / SD["f9"]; f["O_f9_pairs"] = R["f9n"]
     return f
 
 
