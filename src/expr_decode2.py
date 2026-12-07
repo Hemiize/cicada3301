@@ -24,6 +24,13 @@ for k in (7, 8, 9, 11, 12, 13, 14, 15):
     WINS.append((f"sec {k} runes", c[:2 * q.H], True))
     WINS.append((f"sec {k} differences", (c[1:] - c[:-1]) % N, False))
 
+if os.environ.get("DEC2_NEW"):                 # the five titled starts found on the page images instead of the section starts
+    WINS = []
+    for k, a0 in ((8, 119), (8, 812), (13, 1433), (14, 1468), (15, 3008)):
+        c = np.array(lp.idx(S[k])[a0:a0 + 2 * q.H + 1], dtype=np.int64)
+        WINS.append((f"sec {k} from {a0} runes", c[:2 * q.H], True))
+        WINS.append((f"sec {k} from {a0} differences", (c[1:] - c[:-1]) % N, False))
+
 CORE = ["n", "p_n", "phi(n)", "phi(p_n)", "sigma(n)", "tau(n)", "pi(n)", "composite_n", "prime(p_n)", "semiprime_n", "x^2(n)", "x(x+1)/2(n)",
         "digsum(n)", "nextprime(n)", "prevprime(p_n)", "gpf(n)", "rad(n)", "sopfr(n)", "squarefree_n", "phi(composite_n)"]
 

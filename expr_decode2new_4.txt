@@ -1,0 +1,2 @@
+  4800 streams, best -197.3 lpf(n) + x div 2(n)  off=248 c+1 s-1 shift=17 slip=0: PTTSBTFSELEATYBOGTHIOSIMECLNORDU|ETCIAYYOSDXSASWYNGTWTTI  [302s]
+  7440 streams, best -192.0 phi(x+1(2x+1(semiprime_n)))  off=100 c+1 s+1 shift=3 slip=0: OEOEURDARWSUPPOEXTBOILYIDADOAPOSO|NGTHJANTLSCERAF  [606s]

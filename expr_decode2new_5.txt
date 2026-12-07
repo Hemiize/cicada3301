@@ -1,0 +1,2 @@
+  4800 streams, best -192.5 sigma(rad(2x+1(p_n)))  off=6 c+1 s+1 shift=23 slip=0: YSSHLUTEOPCTYATRMUMECUHJJEDSWA|EXTNLTNORSURDHOWPUEGCOBEW  [300s]
+  7440 streams, best -192.5 sigma(rad(2x+1(p_n)))  off=6 c+1 s+1 shift=23 slip=0: YSSHLUTEOPCTYATRMUMECUHJJEDSWA|EXTNLTNORSURDHOWPUEGCOBEW  [601s]

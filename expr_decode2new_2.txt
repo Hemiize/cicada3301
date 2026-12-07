@@ -1,0 +1,2 @@
+  4848 streams, best -195.3 x-1(sopfr(rad(semiprime_n)))  off=83 c+1 s-1 shift=17 slip=1: AEHCELUSSTHICITHTHBDDDMOMALUMYSOEAEA|CRMAXDSITFA  [304s]
+  7536 streams, best -189.8 rad(n) - phi(composite_n)[n+1]  off=259 c-1 s-1 shift=19 slip=0: PAPYOALIOXEARNDYBETFHOCTEXPLCRI|LLMITCINGSNXT  [609s]

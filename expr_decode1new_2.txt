@@ -1,0 +1,5 @@
+control (phi(p_n) + sigma(n) from offset 123, negated, shift 5, one skipped key element): -183.1  off=123 c-1 s-1 shift=5 slip=1: TFIELDFLAGTHATSHOULDBEPASSEDINTH|WEAYAELIUUBEOMENTTOTHEBUILTINFUNCT
+  pair 2/5151: 0 streams, best -1000000000.0  [0s]
+  pair 1202/5151: 1152 streams, best -194.6  [72s]
+  pair 2402/5151: 2304 streams, best -192.9  [144s]
+  pair 3602/5151: 3504 streams, best -192.9  [220s]

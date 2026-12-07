@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Step-domain attacks on the EA lead; per-section formula pass still running",
-  "since": 1796603695.7619755
+  "text": "Prefix decode sweep on the five newly found titled starts (6 processes)",
+  "since": 1796604782.093375
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1001,9 +1001,19 @@
    "t": 1796603693.802456,
    "kind": "neg",
    "text": "Formula keys with classes mod 28: 60,304 sequences, 72.6 million tests, largest 6.14 (planted key about 200)."
+  },
+  {
+   "t": 1796604674.6281085,
+   "kind": "neg",
+   "text": "Skip-tolerant decode at the five newly found titled starts and in the step domain (multiplying chain, 28-step chain): best -385, noise level; planted keys give -317 to -341."
+  },
+  {
+   "t": 1796604781.9742677,
+   "kind": "neg",
+   "text": "Formula keys on each section alone: 66,524 sequences, 641 million tests, largest 6.66 (planted key 14.6 per section)."
   }
  ],
- "updated": 1796603695.7619781,
+ "updated": 1796605438.542862,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1190,6 +1200,18 @@
    "title": "Digits of constants as running keys",
    "what": "pi, e, phi, ln 2, ln 3, pi^2, 1/pi, 1/e, sqrt(pi) and 13 square roots; digits in base 29, base 28, base 10, decimal pairs and triples mod 29, bytes mod 29. Every key offset up to 30,000, whole text and every titled segment, runes and steps, any substitution table; plus the word drag.",
    "control": "English under pi in base 29 at offset 4321 with 10 % fillers: z 208 on the whole text, 11.7 on a 700-rune segment; other offsets at most 3.9."
+  },
+  "seg_dp": {
+   "total": null,
+   "title": "Skip-tolerant decode at all 14 titled starts",
+   "what": "Dynamic programme that lets the key skip and runes be fillers. New: the five titled starts found on the page images (additive, runes and differences) and the step domain of the EA lead (multiplying chain, 28-step chain) at all starts; 1,233 number sequences, offsets 0-300.",
+   "control": "English with 3 % key skips: -341 / -325; noise about -392"
+  },
+  "expr_decode2new": {
+   "total": null,
+   "title": "Prefix decode at the five new titled starts",
+   "what": "The large additive decode sweep (three-level formula sequences, pairs, triples; runes and differences; all 29 shifts; offsets 0-300) on the first 60 runes after the five titled starts found on the page images. These starts were never used as key starts before.",
+   "control": "English about -151, a hit -170 or better, noise best about -187"
   }
  },
  "tests": [
@@ -1507,6 +1529,51 @@
    "control": "about 200",
    "verdict": "negative",
    "detail": "expr3 pass mod28, 60,304 sequences"
+  },
+  {
+   "round": 14,
+   "what": "Skip-tolerant decode: five new titled starts (additive) and step domain of the EA lead at all starts",
+   "tests": 18200000,
+   "top": "-385 (120 runes)",
+   "control": "-317 to -341; noise -391 to -400",
+   "verdict": "negative",
+   "detail": "seg_dp.py: 1,233 sequences, offsets 0-300, nulls and key skips allowed; multiplying chain (two key forms), 28-step chain, classic additive"
+  },
+  {
+   "round": 14,
+   "what": "Composed sequences on each section alone, key restarting (laws R, A, E, D)",
+   "tests": 640759168,
+   "top": "6.66",
+   "control": "14.6 in one section",
+   "verdict": "negative",
+   "detail": "expr3 pass sec, 66,524 sequences, offsets 0-300"
+  },
+  {
+   "round": 14,
+   "what": "Each word with its own shift or multiplier (key constant inside a word)",
+   "tests": 31136,
+   "top": "0 of 556 words",
+   "control": "556 of 556",
+   "verdict": "negative",
+   "detail": "word_affine_check.py: words of 7-13 runes, 28 multipliers, both spellings; shuffled runes give 0.1"
+  },
+  {
+   "round": 14,
+   "what": "Fingerprint of each of the 14 titled segments alone",
+   "tests": null,
+   "top": "all alike",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "segment_fingerprint.py: doubles missing, flat counts, no period in every segment"
+  },
+  {
+   "round": 14,
+   "what": "Linear cipher feedback of order 3, all coefficients (runes, steps, two step domains)",
+   "tests": 92682,
+   "top": "z 5.7 (noise; the missing doubles show at 42)",
+   "control": "z 1,431",
+   "verdict": "negative",
+   "detail": "linear_feedback_scan.py: covers running sums of the plaintext of any order up to 3 and cipher autokeys with multipliers"
   }
  ]
 }

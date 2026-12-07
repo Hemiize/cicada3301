@@ -1,0 +1,2 @@
+  4848 streams, best -195.4 tau(n) - prevprime(composite_n)  off=218 c+1 s+1 shift=16 slip=1: JOEIAEOBEFICAIABENEODTHDICIATFTLBEXI|EATIULC  [303s]
+  7488 streams, best -187.2 digrev(x div 2(rad(squarefree_n)))  off=121 c-1 s+1 shift=27 slip=1: SEOIAAGOALECLYWUROUEACUTPITHNGEDCNO|THIBL  [604s]

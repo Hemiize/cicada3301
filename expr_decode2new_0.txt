@@ -1,0 +1,2 @@
+  4848 streams, best -194.9 phi(pi(rad(composite_n)))  off=33 c-1 s+1 shift=16 slip=2: CULGUGEARSAHEXSWHOBLTHEALYYCPFPI|EWRNISIMANRSIEIEPE  [304s]
+  7488 streams, best -187.2 x-1(digrev(x div 2(squarefree_n)))  off=121 c-1 s+1 shift=28 slip=1: SEOIAAGOALECLYWUROUEACUTPITHNGEDCNO|THIBL  [604s]

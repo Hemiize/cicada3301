@@ -1,0 +1,8 @@
+sections 7-15 (the missing doubles alone give z up to about 6-12 for patterns that contain s_i - s_(i-1) on the runes; a real feedback gives hundreds):
+   runes mod 29: 24389 coefficient triples on 12929 places; largest IoC x 29: a = (28, 0, 0): 1.024 (z +42.0); a = (4, 5, 10): 1.003 (z +5.7); a = (18, 18, 18): 1.003 (z +4.8); a = (13, 28, 5): 1.003 (z +4.7)
+   steps mod 29: 24389 coefficient triples on 12920 places; largest IoC x 29: a = (0, 0, 0): 1.024 (z +41.9); a = (7, 11, 15): 1.003 (z +5.4); a = (17, 1, 7): 1.003 (z +4.7); a = (19, 0, 22): 1.003 (z +4.6)
+   step - 1 mod 28: 21952 coefficient triples on 12576 places; largest IoC x 28: a = (16, 15, 17): 1.003 (z +5.4); a = (10, 24, 21): 1.003 (z +5.3); a = (26, 12, 2): 1.003 (z +5.1); a = (24, 11, 22): 1.003 (z +4.7)
+   dlog step mod 28: 21952 coefficient triples on 12576 places; largest IoC x 28: a = (7, 25, 5): 1.003 (z +5.5); a = (23, 2, 14): 1.003 (z +5.2); a = (0, 12, 8): 1.003 (z +4.6); a = (11, 16, 13): 1.003 (z +4.4)
+[13s]
+control: found a = (26, 0, 22), IoC x 29 = 1.827 (z +1431); expected (26, 0, 22)
+control, double running sum of the plaintext: found a = (27, 1, 0), IoC x 29 = 1.827 (z +1431); expected (27, 1, 0)

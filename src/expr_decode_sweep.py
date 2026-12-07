@@ -28,6 +28,8 @@ _LOGA = np.log(_A / _A.sum(1, keepdims=True)).astype(np.float32)
 _i = np.arange(N)
 LT = np.stack([_LOGA[np.ix_((_i + t) % N, (_i + t) % N)].ravel() for t in range(N)])   # LT[t][a * 29 + b] = log P(b + t | a + t)
 WINS = [(k, np.array(lp.idx(S[k])[:2 * H], dtype=np.int64)) for k in (7, 8, 9, 11, 12, 13, 14, 15)]
+if os.environ.get("DEC_NEW"):                  # the five titled starts found on the page images
+    WINS = [(f"{k} from {a0}", np.array(lp.idx(S[k])[a0:a0 + 2 * H], dtype=np.int64)) for k, a0 in ((8, 119), (8, 812), (13, 1433), (14, 1468), (15, 3008))]
 
 
 def score_batch(K, c):
@@ -111,4 +113,4 @@ if __name__ == "__main__":
     flush()
     print(f"\n{count} streams. Best per section (English about -151 +- 12, a hit about -170 or better):")
     for k, _ in WINS:
-        print(f"  sec {k:2d}: {best[k][0]:7.1f}  {best[k][1][:170]}")
+        print(f"  sec {k}: {best[k][0]:7.1f}  {best[k][1][:170]}")

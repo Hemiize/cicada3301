@@ -1,0 +1,2 @@
+  4800 streams, best -194.3 sopfr(x(x+1)/2(sigma(semiprime_n)))  off=63 c-1 s-1 shift=22 slip=2: TYFRALEARAFDAEYAELLATETHEEPYSMAIF|OEIAOPP  [300s]
+  7488 streams, best -194.3 sopfr(x(x+1)/2(sigma(semiprime_n)))  off=63 c-1 s-1 shift=22 slip=2: TYFRALEARAFDAEYAELLATETHEEPYSMAIF|OEIAOPP  [607s]
