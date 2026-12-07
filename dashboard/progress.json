@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Hot stretches segmented (11, one certain); sharing turns out to be place by place. Parity-mechanism subagent still running",
-  "since": 1796632683.779316
+  "text": "Both subagents finished; following up the equal-length gap and the words-or-pieces question",
+  "since": 1796633217.1789486
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1234,9 +1234,14 @@
    "t": 1796632683.4341261,
    "kind": "clue",
    "text": "Hot-stretch subagent done: 11 segments by likelihood, no reading (solver has no power). New: the sharing between even-sum words is place by place, not whole-key"
+  },
+  {
+   "t": 1796633216.53694,
+   "kind": "clue",
+   "text": "Both subagents done. Parity is a flag on the finished word (no arithmetic cause). Sharing lasts about five words and is absent between words of equal length"
   }
  ],
- "updated": 1796632683.7793176,
+ "updated": 1796633217.1789498,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2334,6 +2339,33 @@
    "control": "chain with the same shortage of doubles",
    "verdict": "negative",
    "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Parity mechanism: 13 families of arithmetic, self-keyed and local-edit causes (subagent, checked)",
+   "tests": 250,
+   "top": "only plain integer parity works",
+   "control": "planted controls per family",
+   "verdict": "negative",
+   "detail": "Parity acts like a flag on the finished word; needs a free choice per word"
+  },
+  {
+   "round": 14,
+   "what": "Words or pieces of a letter stream (subagent)",
+   "tests": 4,
+   "top": "LLR +4.1 for pieces",
+   "control": "120 planted word texts, none as piece-like",
+   "verdict": "open",
+   "detail": "Suggestive, not decisive"
+  },
+  {
+   "round": 14,
+   "what": "Sharing between even-sum words by word length",
+   "tests": 40,
+   "top": "different length z +5.2, equal length z -0.1",
+   "control": "permuted even-sum words",
+   "verdict": "open",
+   "detail": "Equal-length words do not share; odd-sum equal-length pairs below chance (z -3.3)"
   }
  ]
 }

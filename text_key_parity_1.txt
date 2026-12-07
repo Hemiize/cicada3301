@@ -1,1 +1,3 @@
   Mabinogion, runes (rune spelling) (428133 elements) done, largest z so far 5.95  [1001s]
+  Mabinogion, letters (454310 elements) done, largest z so far 6.00  [2044s]
+  Mabinogion, word prime sums (111256 elements) done, largest z so far 6.00  [2246s]

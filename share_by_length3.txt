@@ -1,0 +1,21 @@
+   second minus first length = -4          47   permuted    44.7 +-   6.4   excess    +2.3 ( +5.3 %)   z +0.37
+   second minus first length = -3          74   permuted    62.3 +-   7.7   excess   +11.7 (+18.8 %)   z +1.53
+   second minus first length = -2         104   permuted    81.3 +-   8.8   excess   +22.7 (+28.0 %)   z +2.58
+   second minus first length = -1         152   permuted   120.0 +-  11.2   excess   +32.0 (+26.7 %)   z +2.87
+   second minus first length = +0         148   permuted   148.9 +-  12.5   excess    -0.9 ( -0.6 %)   z -0.07
+   second minus first length = +1         164   permuted   124.4 +-  10.8   excess   +39.6 (+31.9 %)   z +3.65
+   second minus first length = +2          77   permuted    81.4 +-   8.8   excess    -4.4 ( -5.4 %)   z -0.50
+   second minus first length = +3          60   permuted    63.6 +-   7.7   excess    -3.6 ( -5.7 %)   z -0.47
+   second minus first length = +4          58   permuted    42.5 +-   5.9   excess   +15.5 (+36.6 %)   z +2.65
+   difference odd                         557   permuted   458.6 +-  21.3   excess   +98.4 (+21.4 %)   z +4.63
+   difference even, not 0                 351   permuted   305.8 +-  16.3   excess   +45.2 (+14.8 %)   z +2.77
+   difference 0                           148   permuted   148.9 +-  12.5   excess    -0.9 ( -0.6 %)   z -0.07
+   both lengths odd, different            153   permuted   136.8 +-  11.3   excess   +16.2 (+11.8 %)   z +1.44
+   both lengths even, different           198   permuted   168.9 +-  12.1   excess   +29.1 (+17.2 %)   z +2.41
+matrix of excess in percent (z) by the two lengths:
+   1: -100%(-0.6)   +29%(+0.5)   +36%(+0.8)   +67%(+1.2)  +111%(+1.8)   +32%(+0.4)
+   2:  +29%(+0.5)    +7%(+0.3)   +38%(+2.6)   +50%(+3.0)   -27%(-1.1)   +21%(+0.8)
+   3:  +36%(+0.8)   +38%(+2.6)   -17%(-1.2)   +22%(+1.9)   +25%(+1.8)    +0%(+0.0)
+   4:  +67%(+1.2)   +50%(+3.0)   +22%(+1.9)   +32%(+2.2)   +46%(+3.5)    -6%(-0.4)
+   5: +111%(+1.8)   -27%(-1.1)   +25%(+1.8)   +46%(+3.5)   -30%(-1.2)   +11%(+0.6)
+   6:  +32%(+0.4)   +21%(+0.8)    +0%(+0.0)    -6%(-0.4)   +11%(+0.6)   -18%(-0.5)

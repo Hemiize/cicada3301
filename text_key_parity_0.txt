@@ -2,3 +2,14 @@
   Emerson, Essays, letters (340512 elements) done, largest z so far 5.85  [1543s]
   Emerson, Essays, word prime sums (77939 elements) done, largest z so far 5.85  [1706s]
   Emerson, Essays, word index sums (77939 elements) done, largest z so far 5.85  [1869s]
+  Emerson, Essays, word lengths (letters) (77939 elements) done, largest z so far 5.85  [2031s]
+Emerson, Essays: 95 combinations, 16293579 offsets; largest z:
+   z =  5.85  runes (rune spelling)  law P3 all  offset 179487 of 311816
+   z =  5.68  letters  law Q2 all  offset 136509 of 328607
+   z =  5.56  letters  law P2 all  offset 80546 of 328610
+   z =  5.51  word prime sums  law P1 all  offset 49961 of 64216
+   z =  5.51  runes (rune spelling)  law P1 all  offset 293413 of 311049
+   z =  5.49  word prime sums  law P3 sec  offset 25853 of 74623
+   z =  5.45  word lengths (letters)  law C all  offset 45994 of 67088
+   z =  5.45  runes (rune spelling)  law Q1 all  offset 232033 of 311061
+   mean of the largest z per combination 4.90

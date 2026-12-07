@@ -1,0 +1,38 @@
+even-sum words
+   equal lengths                      148   permuted   148.7 +-  11.5   excess    -0.7   z -0.06
+   different lengths                  908   permuted   766.1 +-  27.4   excess  +141.9   z +5.17
+   lengths differ by 1                316   permuted   244.9 +-  15.8   excess   +71.1   z +4.50
+   lengths differ by 2                181   permuted   161.8 +-  12.6   excess   +19.2   z +1.52
+   lengths differ by 3                134   permuted   126.8 +-  10.6   excess    +7.2   z +0.68
+   lengths differ by 4+               277   permuted   232.5 +-  15.1   excess   +44.5   z +2.94
+   shorter word has 1 runes            26   permuted    18.2 +-   4.1   excess    +7.8   z +1.92
+   shorter word has 2 runes           207   permuted   164.3 +-  12.4   excess   +42.7   z +3.45
+   shorter word has 3 runes           329   permuted   295.3 +-  17.4   excess   +33.7   z +1.93
+   shorter word has 4 runes           280   permuted   227.2 +-  14.7   excess   +52.8   z +3.58
+   shorter word has 5+ runes          214   permuted   209.8 +-  13.8   excess    +4.2   z +0.30
+   equal lengths, place 0              43   permuted    43.1 +-   6.6   excess    -0.1   z -0.02
+   different lengths, place 0         318   permuted   255.9 +-  16.1   excess   +62.1   z +3.85
+   equal lengths, last place           37   permuted    43.9 +-   6.7   excess    -6.9   z -1.04
+   equal lengths 2                     15   permuted    13.8 +-   3.7   excess    +1.2   z +0.33
+   equal lengths 3                     43   permuted    51.3 +-   7.2   excess    -8.3   z -1.15
+   equal lengths 4                     60   permuted    46.1 +-   6.7   excess   +13.9   z +2.09
+   equal lengths 5+                    30   permuted    37.2 +-   5.9   excess    -7.2   z -1.23
+odd-sum words
+   equal lengths                      110   permuted   149.5 +-  11.9   excess   -39.5   z -3.32
+   different lengths                  782   permuted   769.1 +-  27.7   excess   +12.9   z +0.46
+   lengths differ by 1                260   permuted   239.9 +-  14.7   excess   +20.1   z +1.36
+   lengths differ by 2                167   permuted   168.3 +-  13.0   excess    -1.3   z -0.10
+   lengths differ by 3                127   permuted   130.3 +-  11.3   excess    -3.3   z -0.29
+   lengths differ by 4+               228   permuted   230.7 +-  14.6   excess    -2.7   z -0.19
+   shorter word has 1 runes            20   permuted    16.7 +-   4.0   excess    +3.3   z +0.84
+   shorter word has 2 runes           150   permuted   164.6 +-  12.5   excess   -14.6   z -1.17
+   shorter word has 3 runes           314   permuted   319.1 +-  17.0   excess    -5.1   z -0.30
+   shorter word has 4 runes           175   permuted   177.8 +-  13.3   excess    -2.8   z -0.21
+   shorter word has 5+ runes          233   permuted   240.5 +-  16.6   excess    -7.5   z -0.45
+   equal lengths, place 0              30   permuted    43.7 +-   6.3   excess   -13.7   z -2.15
+   different lengths, place 0         251   permuted   256.8 +-  15.9   excess    -5.8   z -0.36
+   equal lengths, last place           36   permuted    43.0 +-   6.5   excess    -7.0   z -1.08
+   equal lengths 2                      5   permuted    12.3 +-   3.5   excess    -7.3   z -2.09
+   equal lengths 3                     43   permuted    59.9 +-   7.3   excess   -16.9   z -2.30
+   equal lengths 4                     34   permuted    28.2 +-   5.0   excess    +5.8   z +1.16
+   equal lengths 5+                    28   permuted    49.0 +-   6.7   excess   -21.0   z -3.15
