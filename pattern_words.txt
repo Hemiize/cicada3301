@@ -1,0 +1,46 @@
+== rune spelling ==
+815 words of 6 to 14 runes; log-likelihood of their patterns: English -425.0, chance -420.4, difference -4.6
+   mixture, share 0.25 of the words follow the cycle: +5.7 against chance
+   mixture, share 0.5 of the words follow the cycle: +5.3 against chance
+   mixture, share 0.75 of the words follow the cycle: +1.6 against chance
+words with two or more echoes, and the English words that fit:
+  S-D-NG-G-L-S-D-NG  (L8, 3 echoes): English share 1.67e-04, chance 4.10e-05; fits: EINSTEIN, RESTORES, CANOSCAN, HANRAHAN, ACCOMACK
+  P-OE-J-A-NG-P-TH-P-A-NG  (L10, 3 echoes): English share 3.31e-04, chance 3.82e-05; fits: QUICKCHECK, TAPESTRIES, CONVECTIVE, SRIVASTAVA, SUPERSAVER, NARRANDERA
+  U-P-S-TH-I-C-P-S-I-W  (L10, 2 echoes): English share 1.83e-03, chance 1.07e-03; fits: VIOLATIONS, PERIPHERAL, MONOCLONAL, MONOPHONIC, SCHUMACHER, PROSPEROUS, SLEEVELESS, MICROFICHE, VISUALIZED, VISUALIZING
+  W-B-M-R-N-M-H-M-I-N-A-D  (L12, 2 echoes): English share 2.10e-03, chance 9.98e-04; fits: FUNDAMENTALS, CONTINGENCIES, PROBATIONARY, UNIVERSITEIT, INADEQUATELY, PREPOSTEROUS, ABOLITIONIST, DOUGLASVILLE, MULTIBILLION, SCRIPTURLPATH
+  E-S-EO-TH-TH-E-S  (L7, 2 echoes): English share 2.59e-03, chance 1.19e-03; fits: REQUIRE, TORONTO, RESTORE, ESTATES, HITACHI, INSULIN, NEPTUNE, ESCAPES, ISRAELIS, TENUATE
+  W-IA-EA-R-AE-W-IA-D-A-TH-C  (L11, 2 echoes): English share 5.01e-03, chance 1.03e-03; fits: REQUIREMENT, STATISTICAL, TINPUTIMAGE, IMPEDIMENTS, CURRICULUMS, RESURRECTED, PELLEPENNAN, STATISTICIAN, MARSHMALLOW, HITCHHIKERS
+  EA-Y-P-OE-TH-S-Y-P  (L8, 2 echoes): English share 7.19e-03, chance 1.15e-03; fits: MESSAGES, PRESSURE, FLEXIBLE, RESERVES, FREEWARE, DONATION, ADELAIDE, PREMIERE, THEREAFTER, CORRIDOR
+  N-A-EA-O-A-N-A-TH-G-O  (L10, 2 echoes): English share 9.49e-03, chance 1.07e-03; fits: STATISTICS, CURRICULUM, HOUSEHOLDS, POWERPOINT, DEPENDENCE, NATIONALLY, WASTEWATER, DEPENDENCY, SHROPSHIRE, CURRICULAR
+  NG-P-O-A-Y-NG-P-S  (L8, 2 echoes): English share 1.49e-02, chance 1.15e-03; fits: NATIONAL, REQUIRED, REQUIRES, ACCURACY, REFERRED, RESTORED, RENDERED, DEMANDED, DEFENDER, REPAIRED
+words with one echo: 84; of these with English share below a tenth of chance: 0
+  L6: observed words with 0/1/2/3+ echoes [247, 9, 0, 0]; English shares [0.94, 0.06, 0.0, 0.0]; chance [0.966, 0.034, 0.0]
+  L7: observed words with 0/1/2/3+ echoes [198, 17, 1, 0]; English shares [0.883, 0.115, 0.003, 0.0]; chance [0.932, 0.067, 0.001]
+  L8: observed words with 0/1/2/3+ echoes [138, 15, 2, 1]; English shares [0.778, 0.198, 0.023, 0.0]; chance [0.9, 0.096, 0.003]
+  L9: observed words with 0/1/2/3+ echoes [63, 15, 0, 0]; English shares [0.732, 0.24, 0.028, 0.001]; chance [0.869, 0.124, 0.007]
+  L10: observed words with 0/1/2/3+ echoes [36, 13, 2, 1]; English shares [0.697, 0.257, 0.045, 0.002]; chance [0.839, 0.15, 0.011]
+  L11: observed words with 0/1/2/3+ echoes [25, 6, 1, 0]; English shares [0.648, 0.293, 0.05, 0.009]; chance [0.81, 0.174, 0.016]
+  L12: observed words with 0/1/2/3+ echoes [13, 4, 1, 0]; English shares [0.661, 0.272, 0.061, 0.006]; chance [0.782, 0.196, 0.021]
+== letter spelling ==
+815 words of 6 to 14 runes; log-likelihood of their patterns: English -429.6, chance -420.4, difference -9.2
+   mixture, share 0.25 of the words follow the cycle: +5.4 against chance
+   mixture, share 0.5 of the words follow the cycle: +4.0 against chance
+   mixture, share 0.75 of the words follow the cycle: -1.2 against chance
+words with two or more echoes, and the English words that fit:
+  S-D-NG-G-L-S-D-NG  (L8, 3 echoes): English share 1.58e-04, chance 4.10e-05; fits: EINSTEIN, RESTORES, CANOSCAN, HANRAHAN, ACCOMACK, GHEORGHE
+  P-OE-J-A-NG-P-TH-P-A-NG  (L10, 3 echoes): English share 2.98e-04, chance 3.82e-05; fits: QUICKCHECK, TAPESTRIES, CONVECTIVE, SRIVASTAVA, SUPERSAVER, NARRANDERA
+  U-P-S-TH-I-C-P-S-I-W  (L10, 2 echoes): English share 1.81e-03, chance 1.07e-03; fits: VIOLATIONS, PERIPHERAL, COURTHOUSE, MONOCLONAL, MONOPHONIC, SCHUMACHER, PROSPEROUS, SLEEVELESS, MICROFICHE, SOUTHBOUND
+  E-S-EO-TH-TH-E-S  (L7, 2 echoes): English share 2.45e-03, chance 1.19e-03; fits: REQUIRE, TORONTO, RESTORE, ESTATES, HITACHI, INSULIN, NEPTUNE, ESCAPES, TENUATE, TSHIRTS
+  W-B-M-R-N-M-H-M-I-N-A-D  (L12, 2 echoes): English share 4.39e-03, chance 9.98e-04; fits: CONFIDENTIAL, FUNDAMENTALS, PROVISIONING, PROBATIONARY, UNIVERSITEIT, INITIALIZING, INADEQUATELY, PREPOSTEROUS, CRANIOFACIAL, ABOLITIONIST
+  W-IA-EA-R-AE-W-IA-D-A-TH-C  (L11, 2 echoes): English share 5.29e-03, chance 1.03e-03; fits: REQUIREMENT, STATISTICAL, LIABILITIES, MATCHMAKING, TINPUTIMAGE, IMPEDIMENTS, CURRICULUMS, RESURRECTED, PELLEPENNAN, MARSHMALLOW
+  EA-Y-P-OE-TH-S-Y-P  (L8, 2 echoes): English share 8.50e-03, chance 1.15e-03; fits: MESSAGES, CANADIAN, PRESSURE, FLEXIBLE, RESERVES, FREEWARE, DONATION, TREASURE, ADELAIDE, PREMIERE
+  N-A-EA-O-A-N-A-TH-G-O  (L10, 2 echoes): English share 8.51e-03, chance 1.07e-03; fits: STATISTICS, CURRICULUM, HOUSEHOLDS, POWERPOINT, DEPENDENCE, NATIONALLY, WASTEWATER, DEPENDENCY, SHROPSHIRE, CURRICULAR
+  NG-P-O-A-Y-NG-P-S  (L8, 2 echoes): English share 1.43e-02, chance 1.15e-03; fits: NATIONAL, REQUIRED, REQUIRES, ACCURACY, REFERRED, INCOMING, RESTORED, RENDERED, DEMANDED, INDEXING
+words with one echo: 84; of these with English share below a tenth of chance: 0
+  L6: observed words with 0/1/2/3+ echoes [247, 9, 0, 0]; English shares [0.928, 0.072, 0.0, 0.0]; chance [0.966, 0.034, 0.0]
+  L7: observed words with 0/1/2/3+ echoes [198, 17, 1, 0]; English shares [0.872, 0.125, 0.002, 0.0]; chance [0.932, 0.067, 0.001]
+  L8: observed words with 0/1/2/3+ echoes [138, 15, 2, 1]; English shares [0.758, 0.218, 0.024, 0.0]; chance [0.9, 0.096, 0.003]
+  L9: observed words with 0/1/2/3+ echoes [63, 15, 0, 0]; English shares [0.73, 0.242, 0.027, 0.001]; chance [0.869, 0.124, 0.007]
+  L10: observed words with 0/1/2/3+ echoes [36, 13, 2, 1]; English shares [0.702, 0.253, 0.043, 0.002]; chance [0.839, 0.15, 0.011]
+  L11: observed words with 0/1/2/3+ echoes [25, 6, 1, 0]; English shares [0.637, 0.29, 0.055, 0.019]; chance [0.81, 0.174, 0.016]
+  L12: observed words with 0/1/2/3+ echoes [13, 4, 1, 0]; English shares [0.645, 0.285, 0.061, 0.008]; chance [0.782, 0.196, 0.021]

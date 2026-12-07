@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Hunting the mechanism behind the five-rune cycle inside words; filler-tolerant decode still running (about 40 %)",
-  "since": 1796612178.362895
+  "text": "Hunting the mechanism behind the five-rune cycle inside words; pattern-level tests on single words; filler-tolerant decode about 70 % done",
+  "since": 1796616041.6499677
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1189,9 +1189,14 @@
    "t": 1796615467.8349855,
    "kind": "neg",
    "text": "Cipher-made key states with thousands of values, and pairs or triples of earlier cipher runes as key: both negative with strong controls."
+  },
+  {
+   "t": 1796616040.9336214,
+   "kind": "clue",
+   "text": "Echo patterns of the long words fit English only if a quarter to a half of the words follow the five-cycle; no positional rule tells which words do."
   }
  ],
- "updated": 1796615467.834988,
+ "updated": 1796616041.649969,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1974,6 +1979,15 @@
    "control": "planted z 50 and 7.6",
    "verdict": "negative",
    "detail": "Classes from runes at two or three offsets before the rune, in the section and in the word."
+  },
+  {
+   "round": 14,
+   "what": "Pattern words: do the echo patterns of long cipher words fit English words?",
+   "tests": 815,
+   "top": "a quarter to a half of the words following the five-cycle fits best (factor about 250 over chance)",
+   "control": "all words following it fits worse than chance",
+   "verdict": "open",
+   "detail": "Multi-echo words have English fits such as RESTORES, REQUIRED, STATISTICS, MESSAGES; candidates only."
   }
  ]
 }
