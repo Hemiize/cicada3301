@@ -1,0 +1,19 @@
+equal runes five apart inside words, by the word's index-sum parity:
+  UNREAD: printed breaks: even 73/1054 = 6.93 %, odd 31/1051 = 2.95 %
+      moved -1/+1, p 1/3           even 5.49 % (sd 0.44), odd 3.94 % (sd 0.43)
+      moved -1/+1, p 2/3           even 4.62 % (sd 0.52), odd 4.45 % (sd 0.47)
+      all moved +1                 even 4.03 % (sd 0.00), odd 5.35 % (sd 0.00)
+      all moved -1                 even 3.92 % (sd 0.00), odd 4.87 % (sd 0.00)
+      random breaks, same lengths  even 3.72 % (sd 0.53), odd 3.68 % (sd 0.60)
+  planted WORDS: printed breaks: even 82/1151 = 7.12 %, odd 45/1192 = 3.78 %
+      moved -1/+1, p 1/3           even 5.80 % (sd 0.52), odd 4.29 % (sd 0.45)
+      moved -1/+1, p 2/3           even 5.02 % (sd 0.51), odd 4.46 % (sd 0.56)
+      all moved +1                 even 4.72 % (sd 0.00), odd 4.08 % (sd 0.00)
+      all moved -1                 even 4.39 % (sd 0.00), odd 4.93 % (sd 0.00)
+      random breaks, same lengths  even 3.86 % (sd 0.58), odd 3.62 % (sd 0.50)
+  planted STREAM: printed breaks: even 73/1153 = 6.33 %, odd 109/1190 = 9.16 %
+      moved -1/+1, p 1/3           even 6.90 % (sd 0.46), odd 8.12 % (sd 0.54)
+      moved -1/+1, p 2/3           even 7.08 % (sd 0.56), odd 7.34 % (sd 0.54)
+      all moved +1                 even 6.84 % (sd 0.00), odd 8.14 % (sd 0.00)
+      all moved -1                 even 6.29 % (sd 0.00), odd 7.58 % (sd 0.00)
+      random breaks, same lengths  even 6.06 % (sd 0.70), odd 6.19 % (sd 0.71)

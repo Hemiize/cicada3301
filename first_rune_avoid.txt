@@ -1,0 +1,42 @@
+pairs up to 5 text words apart, EQUAL length: agreements / pairs, permutation mean +- sd, z, share of permutations at or below the real count
+   even-even place 0:   24 /   543     18.6 +-  4.3   z +1.27   P(<=) 0.9145
+   even-even place 1:   17 /   541     18.5 +-  4.2   z -0.36   P(<=) 0.4195
+   even-even place 2:   12 /   455     15.6 +-  3.8   z -0.94   P(<=) 0.2125
+   even-even place 3:   14 /   242      8.2 +-  2.8   z +2.06   P(<=) 0.9845
+   even-even last   :   20 /   543     18.7 +-  4.2   z +0.30   P(<=) 0.6810
+   odd-odd   place 0:    2 /   529     18.2 +-  4.2   z -3.82   P(<=) 0.0000
+   odd-odd   place 1:   16 /   527     18.1 +-  4.1   z -0.52   P(<=) 0.3555
+   odd-odd   place 2:   13 /   452     15.3 +-  3.8   z -0.61   P(<=) 0.3325
+   odd-odd   place 3:   12 /   205      7.0 +-  2.5   z +2.00   P(<=) 0.9745
+   odd-odd   last   :   18 /   529     18.4 +-  4.3   z -0.10   P(<=) 0.5225
+   even-odd  place 0:   38 /  1033     35.6 +-  5.9   z +0.40   P(<=) 0.6860
+   even-odd  place 1:   30 /  1031     35.7 +-  5.9   z -0.97   P(<=) 0.1910
+   even-odd  place 2:   27 /   864     30.1 +-  5.3   z -0.58   P(<=) 0.3230
+   even-odd  place 3:   11 /   429     14.9 +-  3.8   z -1.05   P(<=) 0.1765
+   even-odd  last   :   34 /  1033     35.5 +-  5.7   z -0.27   P(<=) 0.4345
+pairs up to 5 text words apart, DIFFERENT length: agreements / pairs, permutation mean +- sd, z, share of permutations at or below the real count
+   even-even place 0:  139 /  3113    107.5 +- 10.2   z +3.10   P(<=) 0.9985
+   even-even place 1:  117 /  2904     99.6 +-  9.9   z +1.75   P(<=) 0.9630
+   even-even place 2:   97 /  1978     67.3 +-  8.1   z +3.67   P(<=) 0.9990
+   even-even place 3:   31 /  1006     34.3 +-  5.6   z -0.58   P(<=) 0.3105
+   even-even last   :  101 /  3113    107.6 +- 10.1   z -0.65   P(<=) 0.2785
+   odd-odd   place 0:   98 /  3144    108.8 +- 10.2   z -1.06   P(<=) 0.1585
+   odd-odd   place 1:  113 /  2944    101.4 +-  9.8   z +1.18   P(<=) 0.8845
+   odd-odd   place 2:   63 /  1994     68.1 +-  8.2   z -0.62   P(<=) 0.3065
+   odd-odd   place 3:   40 /   917     31.2 +-  5.5   z +1.59   P(<=) 0.9470
+   odd-odd   last   :  105 /  3144    109.1 +- 10.1   z -0.40   P(<=) 0.3735
+   even-odd  place 0:  193 /  6103    209.9 +- 14.3   z -1.18   P(<=) 0.1220
+   even-odd  place 1:  186 /  5694    195.5 +- 13.6   z -0.70   P(<=) 0.2610
+   even-odd  place 2:  140 /  3874    133.7 +- 11.5   z +0.55   P(<=) 0.7270
+   even-odd  place 3:   63 /  1880     64.7 +-  8.0   z -0.22   P(<=) 0.4335
+   even-odd  last   :  181 /  6103    210.5 +- 14.7   z -2.00   P(<=) 0.0200
+odd-odd, equal length, place 0, by distance in text words (agreements / pairs):
+  1: 0/110  2: 2/100  3: 0/114  4: 0/93  5: 0/112  6: 4/104  7: 7/107  8: 3/119  9: 2/117  10: 4/91  11: 5/109  12: 6/111  13: 2/99  14: 1/106  15: 4/113  16: 3/100  17: 3/86  18: 3/96  19: 4/102  20: 3/114  21: 3/101  22: 7/97  23: 2/100  24: 4/89  25: 1/105  26: 4/101  27: 3/106  28: 3/97  29: 1/116  30: 5/95
+even-even, equal length, place 0, by distance:
+  1: 6/113  2: 4/102  3: 7/110  4: 1/106  5: 6/112  6: 5/99  7: 4/108  8: 2/87  9: 3/102  10: 2/120  11: 2/123  12: 3/102  13: 2/96  14: 5/108  15: 5/90  16: 1/100  17: 1/84  18: 5/97  19: 2/107  20: 5/107  21: 5/112  22: 4/117  23: 5/97  24: 2/105  25: 2/86  26: 2/94  27: 4/105  28: 3/106  29: 0/101  30: 2/94
+odd-odd, equal length, place 0, pairs up to 5 apart, by section and by length:
+      agreeing pair: words 1268 and 1270 (section 12), AE-O-IA | AE-B-O
+      agreeing pair: words 2250 and 2252 (section 15), E-S-AE-O | E-AE-B-M
+   by section: 7: 0/37  8: 0/54  9: 0/56  11: 0/102  12: 1/36  13: 0/65  14: 0/53  15: 1/126
+   by length:  1: 0/2  2: 0/75  3: 1/247  4: 1/84  5: 0/40  6: 0/27  7: 0/32  8: 0/17  9: 0/3  11: 0/2
+odd-odd, equal length, place 0, by distance counted in odd-sum words:  1: 0/201  2: 5/218  3: 3/217  4: 7/214  5: 6/201  6: 9/200  7: 9/220  8: 4/202  9: 6/210  10: 11/214  11: 5/216  12: 5/204

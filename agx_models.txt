@@ -1,0 +1,382 @@
+20 simulated texts per model (2,896 words each); null 60 deals per text; real: 300 deals
+joint distance = mean over the statistics of ((real - model mean) / model sd)^2
+
+sticky/A q=.60 shuf + dodge .5     joint     1.23
+sticky/T q=.60 prose               joint     2.43
+sticky/A q=.60 dedup               joint     2.68
+sticky/A q=.60 prose               joint     2.69
+lencons/A q=.95 shuf               joint     2.77
+index n/3-L (whole key) shuf       joint     3.33
+sticky/A q=.55 shuf                joint     3.40
+sticky/T q=.60 shuf                joint     3.42
+slide by L-4 shuf                  joint     3.62
+lencons/T q=.95 shuf               joint     3.73
+sticky per (place,len) q=.6 shuf   joint     4.39
+endplace/A q=.67 shuf              joint     4.49
+index n-L shuf                     joint     4.49
+index n/3-(j+1)L shuf              joint     4.98
+seg f=.25 (whole key) shuf         joint     5.38
+growword q=1 shuf                  joint     6.01
+centre/A q=.60 shuf                joint     7.57
+fresh (control)                    joint     7.85
+
+== sticky/A q=.60 shuf + dodge .5   (joint 1.23)
+   dbl            real    86.00   model    79.20 +-   9.26   z  +0.73
+   e5even         real     6.93   model     5.95 +-   1.21   z  +0.80
+   e5odd          real     2.95   model     3.47 +-   0.83   z  -0.62
+   E_all_exc      real   142.49   model   121.62 +-  35.38   z  +0.59
+   E_p0_exc       real    62.83   model    40.79 +-  18.90   z  +1.17
+   E_p1_exc       real    31.42   model    45.97 +-  20.02   z  -0.73
+   E_p2_exc       real    37.12   model    22.14 +-  12.88   z  +1.16
+   E_p34_exc      real    11.11   model    12.72 +-  12.91   z  -0.12
+   E_x1_exc       real    97.78   model    74.60 +-  29.40   z  +0.79
+   E_x2_exc       real    19.29   model    19.88 +-   7.12   z  -0.08
+   E_cond%        real     5.42   model     5.67 +-   0.63   z  -0.39
+   E_d1_p0_z      real    -1.52   model     3.04 +-   1.67   z  -2.73
+   E_d2-5_p0_z    real     4.62   model     2.14 +-   1.12   z  +2.21
+   E_d6-20_p0_z   real     0.60   model     0.47 +-   0.90   z  +0.14
+   E_eqlen_z      real    -0.02   model     0.97 +-   0.95   z  -1.04
+   E_difflen_z    real     5.28   model     4.30 +-   1.11   z  +0.88
+   E_dlen1_z      real     4.60   model     3.26 +-   1.09   z  +1.22
+   O_eqlen_z      real    -3.23   model    -2.05 +-   0.97   z  -1.22
+   O_all_z        real    -0.87   model    -0.53 +-   0.99   z  -0.34
+== sticky/T q=.60 prose   (joint 2.43)
+   dbl            real    86.00   model    80.25 +-  12.00   z  +0.48
+   e5even         real     6.93   model     6.68 +-   0.97   z  +0.26
+   e5odd          real     2.95   model     3.41 +-   0.66   z  -0.69
+   E_all_exc      real   142.49   model   143.86 +-  37.19   z  -0.04
+   E_p0_exc       real    62.83   model    45.73 +-  19.55   z  +0.87
+   E_p1_exc       real    31.42   model    58.55 +-  28.79   z  -0.94
+   E_p2_exc       real    37.12   model    20.13 +-   9.66   z  +1.76
+   E_p34_exc      real    11.11   model    19.45 +-  13.74   z  -0.61
+   E_x1_exc       real    97.78   model    94.30 +-  30.08   z  +0.12
+   E_x2_exc       real    19.29   model    19.86 +-   6.75   z  -0.08
+   E_cond%        real     5.42   model     5.62 +-   1.00   z  -0.20
+   E_d1_p0_z      real    -1.52   model     2.56 +-   1.10   z  -3.71
+   E_d2-5_p0_z    real     4.62   model     3.04 +-   1.24   z  +1.27
+   E_d6-20_p0_z   real     0.60   model     0.20 +-   0.98   z  +0.41
+   E_eqlen_z      real    -0.02   model     4.19 +-   1.38   z  -3.05
+   E_difflen_z    real     5.28   model     3.49 +-   1.31   z  +1.36
+   E_dlen1_z      real     4.60   model     3.07 +-   1.48   z  +1.03
+   O_eqlen_z      real    -3.23   model    -0.20 +-   0.89   z  -3.39
+   O_all_z        real    -0.87   model     0.17 +-   1.13   z  -0.92
+== sticky/A q=.60 dedup   (joint 2.68)
+   dbl            real    86.00   model    89.50 +-  11.07   z  -0.32
+   e5even         real     6.93   model     6.82 +-   0.97   z  +0.11
+   e5odd          real     2.95   model     3.55 +-   0.59   z  -1.02
+   E_all_exc      real   142.49   model   154.80 +-  31.48   z  -0.39
+   E_p0_exc       real    62.83   model    30.33 +-  15.44   z  +2.11
+   E_p1_exc       real    31.42   model    60.01 +-  16.70   z  -1.71
+   E_p2_exc       real    37.12   model    32.81 +-  14.70   z  +0.29
+   E_p34_exc      real    11.11   model    31.65 +-  14.82   z  -1.39
+   E_x1_exc       real    97.78   model   109.52 +-  26.29   z  -0.45
+   E_x2_exc       real    19.29   model    19.24 +-   8.79   z  +0.01
+   E_cond%        real     5.42   model     4.68 +-   0.78   z  +0.95
+   E_d1_p0_z      real    -1.52   model     2.23 +-   1.33   z  -2.82
+   E_d2-5_p0_z    real     4.62   model     1.83 +-   1.03   z  +2.70
+   E_d6-20_p0_z   real     0.60   model    -0.19 +-   1.00   z  +0.79
+   E_eqlen_z      real    -0.02   model     2.62 +-   1.13   z  -2.33
+   E_difflen_z    real     5.28   model     4.39 +-   1.08   z  +0.82
+   E_dlen1_z      real     4.60   model     2.77 +-   1.34   z  +1.36
+   O_eqlen_z      real    -3.23   model    -0.23 +-   0.78   z  -3.87
+   O_all_z        real    -0.87   model    -0.19 +-   1.07   z  -0.64
+== sticky/A q=.60 prose   (joint 2.69)
+   dbl            real    86.00   model    77.80 +-   8.47   z  +0.97
+   e5even         real     6.93   model     6.63 +-   0.77   z  +0.39
+   e5odd          real     2.95   model     3.27 +-   0.64   z  -0.50
+   E_all_exc      real   142.49   model   171.61 +-  31.87   z  -0.91
+   E_p0_exc       real    62.83   model    53.94 +-  20.76   z  +0.43
+   E_p1_exc       real    31.42   model    69.37 +-  20.61   z  -1.84
+   E_p2_exc       real    37.12   model    27.97 +-  16.90   z  +0.54
+   E_p34_exc      real    11.11   model    20.33 +-  10.79   z  -0.85
+   E_x1_exc       real    97.78   model   119.90 +-  28.60   z  -0.77
+   E_x2_exc       real    19.29   model    22.27 +-   9.15   z  -0.33
+   E_cond%        real     5.42   model     5.37 +-   1.03   z  +0.04
+   E_d1_p0_z      real    -1.52   model     2.99 +-   1.17   z  -3.87
+   E_d2-5_p0_z    real     4.62   model     3.46 +-   1.69   z  +0.69
+   E_d6-20_p0_z   real     0.60   model     0.22 +-   0.67   z  +0.57
+   E_eqlen_z      real    -0.02   model     5.10 +-   1.34   z  -3.81
+   E_difflen_z    real     5.28   model     4.10 +-   0.92   z  +1.28
+   E_dlen1_z      real     4.60   model     3.12 +-   1.31   z  +1.12
+   O_eqlen_z      real    -3.23   model    -0.24 +-   0.97   z  -3.07
+   O_all_z        real    -0.87   model     0.00 +-   0.86   z  -1.01
+== lencons/A q=.95 shuf   (joint 2.77)
+   dbl            real    86.00   model    79.85 +-   8.80   z  +0.70
+   e5even         real     6.93   model     6.33 +-   1.10   z  +0.54
+   e5odd          real     2.95   model     3.57 +-   0.59   z  -1.05
+   E_all_exc      real   142.49   model   118.57 +-  29.67   z  +0.81
+   E_p0_exc       real    62.83   model    24.67 +-  15.55   z  +2.45
+   E_p1_exc       real    31.42   model    46.94 +-  18.27   z  -0.85
+   E_p2_exc       real    37.12   model    25.40 +-  14.83   z  +0.79
+   E_p34_exc      real    11.11   model    21.56 +-  12.96   z  -0.81
+   E_x1_exc       real    97.78   model    62.47 +-  28.92   z  +1.22
+   E_x2_exc       real    19.29   model    19.82 +-   4.27   z  -0.12
+   E_cond%        real     5.42   model     6.61 +-   0.85   z  -1.40
+   E_d1_p0_z      real    -1.52   model     2.80 +-   1.62   z  -2.66
+   E_d2-5_p0_z    real     4.62   model     1.38 +-   1.10   z  +2.95
+   E_d6-20_p0_z   real     0.60   model    -0.25 +-   0.95   z  +0.89
+   E_eqlen_z      real    -0.02   model     0.51 +-   0.95   z  -0.56
+   E_difflen_z    real     5.28   model     4.40 +-   1.03   z  +0.86
+   E_dlen1_z      real     4.60   model     3.06 +-   1.20   z  +1.28
+   O_eqlen_z      real    -3.23   model     0.11 +-   0.79   z  -4.23
+   O_all_z        real    -0.87   model     0.18 +-   0.89   z  -1.17
+== index n/3-L (whole key) shuf   (joint 3.33)
+   dbl            real    86.00   model    82.80 +-   7.58   z  +0.42
+   e5even         real     6.93   model     6.51 +-   1.05   z  +0.40
+   e5odd          real     2.95   model     3.39 +-   0.50   z  -0.88
+   E_all_exc      real   142.49   model   166.12 +-  36.58   z  -0.65
+   E_p0_exc       real    62.83   model    55.68 +-  18.08   z  +0.40
+   E_p1_exc       real    31.42   model    60.35 +-  24.02   z  -1.20
+   E_p2_exc       real    37.12   model    30.25 +-  11.66   z  +0.59
+   E_p34_exc      real    11.11   model    19.84 +-  12.34   z  -0.71
+   E_x1_exc       real    97.78   model    52.20 +-  25.65   z  +1.78
+   E_x2_exc       real    19.29   model    22.53 +-   9.15   z  -0.35
+   E_cond%        real     5.42   model    11.89 +-   2.17   z  -2.99
+   E_d1_p0_z      real    -1.52   model     3.48 +-   1.60   z  -3.12
+   E_d2-5_p0_z    real     4.62   model     2.88 +-   1.21   z  +1.44
+   E_d6-20_p0_z   real     0.60   model     0.78 +-   1.18   z  -0.15
+   E_eqlen_z      real    -0.02   model     6.61 +-   1.60   z  -4.14
+   E_difflen_z    real     5.28   model     3.38 +-   1.25   z  +1.53
+   E_dlen1_z      real     4.60   model     2.69 +-   1.15   z  +1.65
+   O_eqlen_z      real    -3.23   model    -0.17 +-   0.88   z  -3.48
+   O_all_z        real    -0.87   model     0.16 +-   1.00   z  -1.03
+== sticky/A q=.55 shuf   (joint 3.40)
+   dbl            real    86.00   model    82.80 +-   9.81   z  +0.33
+   e5even         real     6.93   model     6.73 +-   1.24   z  +0.16
+   e5odd          real     2.95   model     3.48 +-   0.58   z  -0.91
+   E_all_exc      real   142.49   model   150.43 +-  30.93   z  -0.26
+   E_p0_exc       real    62.83   model    44.34 +-  24.91   z  +0.74
+   E_p1_exc       real    31.42   model    65.49 +-  14.68   z  -2.32
+   E_p2_exc       real    37.12   model    19.63 +-  14.40   z  +1.21
+   E_p34_exc      real    11.11   model    20.97 +-  15.21   z  -0.65
+   E_x1_exc       real    97.78   model    84.25 +-  24.11   z  +0.56
+   E_x2_exc       real    19.29   model    23.70 +-   6.71   z  -0.66
+   E_cond%        real     5.42   model     7.07 +-   0.88   z  -1.89
+   E_d1_p0_z      real    -1.52   model     4.32 +-   1.44   z  -4.05
+   E_d2-5_p0_z    real     4.62   model     2.30 +-   1.14   z  +2.03
+   E_d6-20_p0_z   real     0.60   model     0.56 +-   1.28   z  +0.03
+   E_eqlen_z      real    -0.02   model     5.03 +-   1.41   z  -3.58
+   E_difflen_z    real     5.28   model     3.46 +-   1.11   z  +1.64
+   E_dlen1_z      real     4.60   model     2.98 +-   1.06   z  +1.53
+   O_eqlen_z      real    -3.23   model     0.33 +-   1.01   z  -3.53
+   O_all_z        real    -0.87   model    -0.17 +-   0.86   z  -0.81
+== sticky/T q=.60 shuf   (joint 3.42)
+   dbl            real    86.00   model    81.60 +-  12.52   z  +0.35
+   e5even         real     6.93   model     6.57 +-   1.59   z  +0.22
+   e5odd          real     2.95   model     3.16 +-   0.62   z  -0.35
+   E_all_exc      real   142.49   model   190.48 +-  49.68   z  -0.97
+   E_p0_exc       real    62.83   model    56.26 +-  21.29   z  +0.31
+   E_p1_exc       real    31.42   model    69.71 +-  24.01   z  -1.60
+   E_p2_exc       real    37.12   model    44.02 +-  15.65   z  -0.44
+   E_p34_exc      real    11.11   model    20.49 +-  14.35   z  -0.65
+   E_x1_exc       real    97.78   model    98.78 +-  39.36   z  -0.03
+   E_x2_exc       real    19.29   model    33.27 +-   6.39   z  -2.19
+   E_cond%        real     5.42   model     8.15 +-   1.21   z  -2.25
+   E_d1_p0_z      real    -1.52   model     5.13 +-   1.47   z  -4.54
+   E_d2-5_p0_z    real     4.62   model     2.75 +-   1.50   z  +1.25
+   E_d6-20_p0_z   real     0.60   model     0.48 +-   0.84   z  +0.14
+   E_eqlen_z      real    -0.02   model     7.16 +-   1.85   z  -3.88
+   E_difflen_z    real     5.28   model     4.11 +-   1.56   z  +0.75
+   E_dlen1_z      real     4.60   model     3.39 +-   1.55   z  +0.78
+   O_eqlen_z      real    -3.23   model     0.07 +-   0.98   z  -3.37
+   O_all_z        real    -0.87   model     0.16 +-   1.05   z  -0.98
+== slide by L-4 shuf   (joint 3.62)
+   dbl            real    86.00   model    84.45 +-   7.47   z  +0.21
+   e5even         real     6.93   model     6.48 +-   0.96   z  +0.47
+   e5odd          real     2.95   model     3.31 +-   0.61   z  -0.59
+   E_all_exc      real   142.49   model   145.07 +-  28.95   z  -0.09
+   E_p0_exc       real    62.83   model    42.27 +-  15.41   z  +1.33
+   E_p1_exc       real    31.42   model    58.31 +-  19.82   z  -1.36
+   E_p2_exc       real    37.12   model    30.74 +-  13.37   z  +0.48
+   E_p34_exc      real    11.11   model    13.74 +-   9.21   z  -0.29
+   E_x1_exc       real    97.78   model    31.64 +-  29.29   z  +2.26
+   E_x2_exc       real    19.29   model    24.41 +-   8.12   z  -0.63
+   E_cond%        real     5.42   model    12.51 +-   2.62   z  -2.71
+   E_d1_p0_z      real    -1.52   model     1.13 +-   1.21   z  -2.19
+   E_d2-5_p0_z    real     4.62   model     1.72 +-   1.19   z  +2.45
+   E_d6-20_p0_z   real     0.60   model     2.05 +-   1.16   z  -1.25
+   E_eqlen_z      real    -0.02   model     6.54 +-   1.83   z  -3.58
+   E_difflen_z    real     5.28   model     2.48 +-   1.06   z  +2.63
+   E_dlen1_z      real     4.60   model     2.08 +-   0.80   z  +3.13
+   O_eqlen_z      real    -3.23   model     0.07 +-   1.18   z  -2.80
+   O_all_z        real    -0.87   model     0.21 +-   0.84   z  -1.29
+== lencons/T q=.95 shuf   (joint 3.73)
+   dbl            real    86.00   model    85.00 +-  10.16   z  +0.10
+   e5even         real     6.93   model     6.73 +-   0.87   z  +0.23
+   e5odd          real     2.95   model     3.44 +-   0.71   z  -0.69
+   E_all_exc      real   142.49   model   108.02 +-  33.48   z  +1.03
+   E_p0_exc       real    62.83   model    24.10 +-  14.51   z  +2.67
+   E_p1_exc       real    31.42   model    42.08 +-  20.23   z  -0.53
+   E_p2_exc       real    37.12   model    17.31 +-  12.38   z  +1.60
+   E_p34_exc      real    11.11   model    24.53 +-  13.20   z  -1.02
+   E_x1_exc       real    97.78   model    56.36 +-  22.97   z  +1.80
+   E_x2_exc       real    19.29   model    20.23 +-   7.82   z  -0.12
+   E_cond%        real     5.42   model     6.21 +-   1.19   z  -0.67
+   E_d1_p0_z      real    -1.52   model     2.76 +-   1.36   z  -3.15
+   E_d2-5_p0_z    real     4.62   model     0.91 +-   0.87   z  +4.26
+   E_d6-20_p0_z   real     0.60   model     0.11 +-   1.10   z  +0.44
+   E_eqlen_z      real    -0.02   model     0.27 +-   0.99   z  -0.30
+   E_difflen_z    real     5.28   model     3.82 +-   1.14   z  +1.27
+   E_dlen1_z      real     4.60   model     2.93 +-   0.92   z  +1.81
+   O_eqlen_z      real    -3.23   model     0.26 +-   0.78   z  -4.45
+   O_all_z        real    -0.87   model     0.37 +-   1.00   z  -1.23
+== sticky per (place,len) q=.6 shuf   (joint 4.39)
+   dbl            real    86.00   model    81.50 +-   8.92   z  +0.50
+   e5even         real     6.93   model     6.76 +-   1.05   z  +0.16
+   e5odd          real     2.95   model     3.45 +-   0.49   z  -1.02
+   E_all_exc      real   142.49   model    83.16 +-  49.30   z  +1.20
+   E_p0_exc       real    62.83   model    30.27 +-  22.38   z  +1.45
+   E_p1_exc       real    31.42   model    27.27 +-  19.51   z  +0.21
+   E_p2_exc       real    37.12   model    20.99 +-  15.91   z  +1.01
+   E_p34_exc      real    11.11   model     4.64 +-  11.10   z  +0.58
+   E_x1_exc       real    97.78   model    38.20 +-  37.48   z  +1.59
+   E_x2_exc       real    19.29   model    13.93 +-   7.32   z  +0.73
+   E_cond%        real     5.42   model     6.39 +-   1.11   z  -0.88
+   E_d1_p0_z      real    -1.52   model     2.35 +-   1.54   z  -2.52
+   E_d2-5_p0_z    real     4.62   model     1.43 +-   1.11   z  +2.89
+   E_d6-20_p0_z   real     0.60   model     0.29 +-   0.89   z  +0.35
+   E_eqlen_z      real    -0.02   model     6.93 +-   2.20   z  -3.16
+   E_difflen_z    real     5.28   model    -0.05 +-   1.30   z  +4.09
+   E_dlen1_z      real     4.60   model    -0.20 +-   0.95   z  +5.06
+   O_eqlen_z      real    -3.23   model     0.09 +-   1.37   z  -2.42
+   O_all_z        real    -0.87   model    -0.10 +-   1.24   z  -0.62
+== endplace/A q=.67 shuf   (joint 4.49)
+   dbl            real    86.00   model    76.25 +-   9.25   z  +1.05
+   e5even         real     6.93   model     6.39 +-   0.81   z  +0.66
+   e5odd          real     2.95   model     3.05 +-   0.42   z  -0.23
+   E_all_exc      real   142.49   model   115.65 +-  49.57   z  +0.54
+   E_p0_exc       real    62.83   model    30.05 +-  20.67   z  +1.59
+   E_p1_exc       real    31.42   model    40.37 +-  24.88   z  -0.36
+   E_p2_exc       real    37.12   model    30.54 +-  17.07   z  +0.39
+   E_p34_exc      real    11.11   model    14.68 +-   9.95   z  -0.36
+   E_x1_exc       real    97.78   model    47.67 +-  33.62   z  +1.49
+   E_x2_exc       real    19.29   model    20.07 +-   8.67   z  -0.09
+   E_cond%        real     5.42   model     8.05 +-   1.42   z  -1.85
+   E_d1_p0_z      real    -1.52   model     2.74 +-   1.29   z  -3.30
+   E_d2-5_p0_z    real     4.62   model     1.92 +-   1.22   z  +2.21
+   E_d6-20_p0_z   real     0.60   model    -0.11 +-   1.60   z  +0.44
+   E_eqlen_z      real    -0.02   model     9.45 +-   2.34   z  -4.05
+   E_difflen_z    real     5.28   model    -0.02 +-   1.51   z  +3.51
+   E_dlen1_z      real     4.60   model    -0.14 +-   1.16   z  +4.07
+   O_eqlen_z      real    -3.23   model    -0.11 +-   0.89   z  -3.51
+   O_all_z        real    -0.87   model     0.14 +-   0.89   z  -1.13
+== index n-L shuf   (joint 4.49)
+   dbl            real    86.00   model    81.40 +-  10.70   z  +0.43
+   e5even         real     6.93   model     6.82 +-   1.07   z  +0.10
+   e5odd          real     2.95   model     3.57 +-   0.65   z  -0.95
+   E_all_exc      real   142.49   model    42.87 +-  35.10   z  +2.84
+   E_p0_exc       real    62.83   model    13.18 +-  19.37   z  +2.56
+   E_p1_exc       real    31.42   model    13.74 +-  19.62   z  +0.90
+   E_p2_exc       real    37.12   model     8.48 +-  11.75   z  +2.44
+   E_p34_exc      real    11.11   model     7.47 +-  12.51   z  +0.29
+   E_x1_exc       real    97.78   model    24.76 +-  24.56   z  +2.97
+   E_x2_exc       real    19.29   model     7.02 +-   6.89   z  +1.78
+   E_cond%        real     5.42   model     4.47 +-   1.02   z  +0.92
+   E_d1_p0_z      real    -1.52   model     0.92 +-   0.89   z  -2.74
+   E_d2-5_p0_z    real     4.62   model     0.36 +-   1.43   z  +2.97
+   E_d6-20_p0_z   real     0.60   model     0.54 +-   0.85   z  +0.06
+   E_eqlen_z      real    -0.02   model     0.10 +-   0.91   z  -0.14
+   E_difflen_z    real     5.28   model     1.57 +-   1.00   z  +3.72
+   E_dlen1_z      real     4.60   model     1.32 +-   1.13   z  +2.90
+   O_eqlen_z      real    -3.23   model    -0.40 +-   0.88   z  -3.22
+   O_all_z        real    -0.87   model    -0.22 +-   0.65   z  -0.99
+== index n/3-(j+1)L shuf   (joint 4.98)
+   dbl            real    86.00   model    77.95 +-   8.00   z  +1.01
+   e5even         real     6.93   model     5.73 +-   1.32   z  +0.91
+   e5odd          real     2.95   model     3.44 +-   0.61   z  -0.80
+   E_all_exc      real   142.49   model   128.82 +-  41.96   z  +0.33
+   E_p0_exc       real    62.83   model    45.93 +-  18.30   z  +0.92
+   E_p1_exc       real    31.42   model    51.53 +-  22.36   z  -0.90
+   E_p2_exc       real    37.12   model    19.78 +-  11.11   z  +1.56
+   E_p34_exc      real    11.11   model    11.57 +-  14.71   z  -0.03
+   E_x1_exc       real    97.78   model    53.39 +-  27.90   z  +1.59
+   E_x2_exc       real    19.29   model    14.83 +-   8.85   z  +0.50
+   E_cond%        real     5.42   model     9.35 +-   1.47   z  -2.66
+   E_d1_p0_z      real    -1.52   model     3.38 +-   1.29   z  -3.79
+   E_d2-5_p0_z    real     4.62   model     2.42 +-   1.16   z  +1.89
+   E_d6-20_p0_z   real     0.60   model     0.65 +-   1.07   z  -0.05
+   E_eqlen_z      real    -0.02   model     5.97 +-   1.67   z  -3.60
+   E_difflen_z    real     5.28   model     2.13 +-   1.04   z  +3.02
+   E_dlen1_z      real     4.60   model     2.52 +-   1.21   z  +1.71
+   O_eqlen_z      real    -3.23   model     0.20 +-   0.59   z  -5.85
+   O_all_z        real    -0.87   model     0.18 +-   1.16   z  -0.90
+== seg f=.25 (whole key) shuf   (joint 5.38)
+   dbl            real    86.00   model    76.15 +-   8.75   z  +1.13
+   e5even         real     6.93   model     5.90 +-   1.46   z  +0.70
+   e5odd          real     2.95   model     3.45 +-   0.62   z  -0.80
+   E_all_exc      real   142.49   model   158.83 +-  32.16   z  -0.51
+   E_p0_exc       real    62.83   model    48.05 +-  12.31   z  +1.20
+   E_p1_exc       real    31.42   model    59.17 +-  24.29   z  -1.14
+   E_p2_exc       real    37.12   model    32.10 +-  13.43   z  +0.37
+   E_p34_exc      real    11.11   model    19.52 +-  13.35   z  -0.63
+   E_x1_exc       real    97.78   model    37.04 +-  22.84   z  +2.66
+   E_x2_exc       real    19.29   model    25.47 +-   9.17   z  -0.67
+   E_cond%        real     5.42   model    12.87 +-   2.16   z  -3.45
+   E_d1_p0_z      real    -1.52   model     2.12 +-   1.16   z  -3.15
+   E_d2-5_p0_z    real     4.62   model     3.02 +-   1.09   z  +1.47
+   E_d6-20_p0_z   real     0.60   model     0.62 +-   0.81   z  -0.04
+   E_eqlen_z      real    -0.02   model     6.99 +-   1.16   z  -6.04
+   E_difflen_z    real     5.28   model     2.71 +-   0.78   z  +3.30
+   E_dlen1_z      real     4.60   model     1.86 +-   1.40   z  +1.96
+   O_eqlen_z      real    -3.23   model    -0.11 +-   0.89   z  -3.51
+   O_all_z        real    -0.87   model     0.12 +-   0.89   z  -1.10
+== growword q=1 shuf   (joint 6.01)
+   dbl            real    86.00   model    80.50 +-   8.09   z  +0.68
+   e5even         real     6.93   model     5.92 +-   1.44   z  +0.70
+   e5odd          real     2.95   model     3.55 +-   0.77   z  -0.79
+   E_all_exc      real   142.49   model    30.20 +-  23.57   z  +4.76
+   E_p0_exc       real    62.83   model     9.97 +-  16.44   z  +3.22
+   E_p1_exc       real    31.42   model    13.87 +-  16.12   z  +1.09
+   E_p2_exc       real    37.12   model     2.54 +-   9.77   z  +3.54
+   E_p34_exc      real    11.11   model     3.82 +-   8.49   z  +0.86
+   E_x1_exc       real    97.78   model     8.81 +-  26.83   z  +3.32
+   E_x2_exc       real    19.29   model     7.68 +-   6.80   z  +1.71
+   E_cond%        real     5.42   model     4.97 +-   1.14   z  +0.39
+   E_d1_p0_z      real    -1.52   model     1.69 +-   1.51   z  -2.13
+   E_d2-5_p0_z    real     4.62   model     0.25 +-   1.32   z  +3.30
+   E_d6-20_p0_z   real     0.60   model     0.19 +-   1.39   z  +0.29
+   E_eqlen_z      real    -0.02   model    -0.15 +-   0.96   z  +0.13
+   E_difflen_z    real     5.28   model     1.28 +-   0.96   z  +4.17
+   E_dlen1_z      real     4.60   model     0.85 +-   1.32   z  +2.83
+   O_eqlen_z      real    -3.23   model    -0.13 +-   1.01   z  -3.08
+   O_all_z        real    -0.87   model    -0.14 +-   0.99   z  -0.73
+== centre/A q=.60 shuf   (joint 7.57)
+   dbl            real    86.00   model    82.90 +-  10.35   z  +0.30
+   e5even         real     6.93   model     6.85 +-   1.07   z  +0.07
+   e5odd          real     2.95   model     3.62 +-   0.73   z  -0.92
+   E_all_exc      real   142.49   model    93.41 +-  26.36   z  +1.86
+   E_p0_exc       real    62.83   model    39.89 +-  13.32   z  +1.72
+   E_p1_exc       real    31.42   model    29.18 +-  19.60   z  +0.11
+   E_p2_exc       real    37.12   model    14.93 +-  15.58   z  +1.42
+   E_p34_exc      real    11.11   model     9.40 +-  11.20   z  +0.15
+   E_x1_exc       real    97.78   model    41.84 +-  25.17   z  +2.22
+   E_x2_exc       real    19.29   model    15.87 +-   6.24   z  +0.55
+   E_cond%        real     5.42   model     6.49 +-   1.22   z  -0.89
+   E_d1_p0_z      real    -1.52   model     3.03 +-   0.91   z  -4.98
+   E_d2-5_p0_z    real     4.62   model     1.75 +-   0.91   z  +3.14
+   E_d6-20_p0_z   real     0.60   model     0.51 +-   0.91   z  +0.10
+   E_eqlen_z      real    -0.02   model     6.54 +-   1.29   z  -5.07
+   E_difflen_z    real     5.28   model     0.49 +-   0.79   z  +6.07
+   E_dlen1_z      real     4.60   model     1.21 +-   0.71   z  +4.78
+   O_eqlen_z      real    -3.23   model    -0.02 +-   1.14   z  -2.82
+   O_all_z        real    -0.87   model    -0.38 +-   0.83   z  -0.58
+== fresh (control)   (joint 7.85)
+   dbl            real    86.00   model    79.30 +-  10.49   z  +0.64
+   e5even         real     6.93   model     6.76 +-   1.51   z  +0.11
+   e5odd          real     2.95   model     3.37 +-   0.52   z  -0.81
+   E_all_exc      real   142.49   model     1.21 +-  32.75   z  +4.31
+   E_p0_exc       real    62.83   model    -1.95 +-  18.69   z  +3.47
+   E_p1_exc       real    31.42   model    -1.72 +-  16.97   z  +1.95
+   E_p2_exc       real    37.12   model     3.24 +-  15.35   z  +2.21
+   E_p34_exc      real    11.11   model     1.64 +-  10.91   z  +0.87
+   E_x1_exc       real    97.78   model    -1.18 +-  26.01   z  +3.80
+   E_x2_exc       real    19.29   model     0.86 +-   7.15   z  +2.58
+   E_cond%        real     5.42   model     3.69 +-   0.72   z  +2.39
+   E_d1_p0_z      real    -1.52   model    -0.13 +-   0.99   z  -1.40
+   E_d2-5_p0_z    real     4.62   model     0.14 +-   1.17   z  +3.84
+   E_d6-20_p0_z   real     0.60   model    -0.36 +-   1.01   z  +0.95
+   E_eqlen_z      real    -0.02   model    -0.20 +-   0.74   z  +0.24
+   E_difflen_z    real     5.28   model     0.08 +-   1.05   z  +4.95
+   E_dlen1_z      real     4.60   model    -0.06 +-   0.85   z  +5.47
+   O_eqlen_z      real    -3.23   model    -0.08 +-   1.11   z  -2.84
+   O_all_z        real    -0.87   model     0.18 +-   1.00   z  -1.05

@@ -1,0 +1,53 @@
+137 reading orders scanned
+null (shuffled inside sections): LLR of one order -89.0 ± 14.2; largest over all orders -56.1 ± 6.5 (max -32.3)
+unread text, best 15 reading orders (LLR(f=1), MLE f, z against one-order null):
+   every 17th word in whole                      LLR   -53.1  f 0.22  z +2.5
+   columns over lines, blocks 4 (inverse)        LLR   -62.7  f 0.16  z +1.9
+   every 17th word in section                    LLR   -64.8  f 0.16  z +1.7
+   3 piles in sentence (inverse)                 LLR   -65.6  f 0.15  z +1.7
+   4 piles in sentence                           LLR   -66.0  f 0.13  z +1.6
+   12 piles in section                           LLR   -66.1  f 0.13  z +1.6
+   10 piles in whole (inverse)                   LLR   -67.6  f 0.13  z +1.5
+   columns over lines, blocks section (inverse)  LLR   -68.4  f 0.12  z +1.5
+   columns over lines, blocks 8                  LLR   -69.7  f 0.12  z +1.4
+   10 piles in section (inverse)                 LLR   -69.8  f 0.12  z +1.4
+   columns over lines, blocks 16 (inverse)       LLR   -70.4  f 0.11  z +1.3
+   every 24th word in section                    LLR   -72.5  f 0.09  z +1.2
+   6 piles in whole (inverse)                    LLR   -73.2  f 0.10  z +1.1
+   3 piles in section (inverse)                  LLR   -73.3  f 0.11  z +1.1
+   6 piles in section (inverse)                  LLR   -73.5  f 0.10  z +1.1
+   identity: LLR -97.8, f 0.00; share of null maxima >= best observed: 0.280
+
+planted controls (Emerson letter lengths, 2,896 words, in the unread layout; printed = forward transform):
+   planted 'reverse in sentence                     ': correct order LLR  +112.0 f 1.00; identity LLR   -37.7; top of scan: 'reverse in sentence'
+   planted 'reverse in line                         ': correct order LLR  +143.6 f 1.00; identity LLR   -47.6; top of scan: 'reverse in line'
+   planted 'reverse in section                      ': correct order LLR   +89.7 f 0.97; identity LLR   -35.7; top of scan: 'reverse in section'
+   planted 'reverse in whole                        ': correct order LLR  +100.2 f 1.00; identity LLR   -40.4; top of scan: 'reverse in whole'
+   planted 'boustrophedon by line                   ': correct order LLR  +118.1 f 1.00; identity LLR   +14.5; top of scan: 'boustrophedon by line'
+   planted 'boustrophedon by line (odd)             ': correct order LLR  +113.6 f 1.00; identity LLR    +3.8; top of scan: 'boustrophedon by line (odd)'
+   planted 'columns over lines, blocks 8            ': correct order LLR  +158.4 f 1.00; identity LLR   -97.3; top of scan: 'columns over lines, blocks 8'
+   planted 'columns over lines, blocks 8 (inverse)  ': correct order LLR   +64.7 f 0.86; identity LLR  -128.9; top of scan: 'columns over lines, blocks 8 (inverse)'
+   planted 'columns over lines, blocks section      ': correct order LLR  +119.5 f 1.00; identity LLR  -105.5; top of scan: 'columns over lines, blocks section'
+   planted 'columns over lines, blocks section (inverse)': correct order LLR  +110.4 f 1.00; identity LLR   -80.9; top of scan: 'columns over lines, blocks section (inverse)'
+   planted '3 piles in sentence                     ': correct order LLR   +95.3 f 1.00; identity LLR  -120.7; top of scan: '3 piles in sentence'
+   planted '3 piles in sentence (inverse)           ': correct order LLR  +109.3 f 1.00; identity LLR   -93.6; top of scan: '3 piles in sentence (inverse)'
+   planted '3 piles in section                      ': correct order LLR   +91.3 f 0.97; identity LLR  -117.9; top of scan: '3 piles in section'
+   planted '3 piles in section (inverse)            ': correct order LLR  +109.2 f 1.00; identity LLR  -131.3; top of scan: '3 piles in whole (inverse)'
+   planted '3 piles in whole                        ': correct order LLR  +147.8 f 1.00; identity LLR  -112.3; top of scan: '3 piles in whole'
+   planted '3 piles in whole (inverse)              ': correct order LLR   +89.2 f 0.99; identity LLR   -80.5; top of scan: '3 piles in section (inverse)'
+   planted '7 piles in sentence                     ': correct order LLR   +89.4 f 0.99; identity LLR   -83.0; top of scan: '7 piles in sentence'
+   planted '7 piles in sentence (inverse)           ': correct order LLR  +111.8 f 1.00; identity LLR   -68.1; top of scan: '7 piles in sentence (inverse)'
+   planted '7 piles in section                      ': correct order LLR  +108.7 f 1.00; identity LLR   -88.2; top of scan: '7 piles in section'
+   planted '7 piles in section (inverse)            ': correct order LLR   +66.8 f 0.87; identity LLR   -94.9; top of scan: '7 piles in section (inverse)'
+   planted '7 piles in whole                        ': correct order LLR  +116.0 f 1.00; identity LLR   -90.1; top of scan: '7 piles in whole'
+   planted '7 piles in whole (inverse)              ': correct order LLR   +88.9 f 0.97; identity LLR   -70.4; top of scan: '7 piles in whole (inverse)'
+   planted '12 piles in sentence                    ': correct order LLR   +66.9 f 0.86; identity LLR   -75.8; top of scan: '12 piles in sentence'
+   planted '12 piles in sentence (inverse)          ': correct order LLR   +96.3 f 1.00; identity LLR   -34.0; top of scan: '12 piles in sentence (inverse)'
+   planted '12 piles in section                     ': correct order LLR  +148.8 f 1.00; identity LLR   -93.8; top of scan: '12 piles in section'
+   planted '12 piles in section (inverse)           ': correct order LLR   +94.0 f 0.99; identity LLR  -115.5; top of scan: '12 piles in section (inverse)'
+   planted '12 piles in whole                       ': correct order LLR  +155.7 f 1.00; identity LLR   -95.0; top of scan: '12 piles in whole'
+   planted '12 piles in whole (inverse)             ': correct order LLR   +89.3 f 0.99; identity LLR   -87.3; top of scan: '12 piles in whole (inverse)'
+   planted 'every 5th word in section               ': correct order LLR  +115.3 f 1.00; identity LLR   +52.4; top of scan: 'every 5th word in section'
+   planted 'every 5th word in whole                 ': correct order LLR  +108.0 f 1.00; identity LLR   -98.4; top of scan: 'every 5th word in whole'
+   planted 'every 13th word in section              ': correct order LLR   +97.1 f 1.00; identity LLR  -130.7; top of scan: 'every 13th word in section'
+   planted 'every 13th word in whole                ': correct order LLR   +93.4 f 1.00; identity LLR   -67.3; top of scan: 'every 13th word in whole'

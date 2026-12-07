@@ -1,0 +1,20 @@
+planted English (4 held-out Emerson chunks of ~2,900 words), MLE of the surviving order:
+  clean                                  f 1.00 (lower 95 % end 0.95, smallest 0.91)   g 0.85 (lower end 0.67, smallest 0.46)
+  nulls Poisson(0.25)                    f 0.91 (lower 95 % end 0.77, smallest 0.70)   g 0.80 (lower end 0.62, smallest 0.41)
+  nulls Poisson(0.5)                     f 0.79 (lower 95 % end 0.63, smallest 0.53)   g 0.79 (lower end 0.60, smallest 0.42)
+  nulls Poisson(1.0)                     f 0.41 (lower 95 % end 0.24, smallest 0.20)   g 0.76 (lower end 0.54, smallest 0.38)
+  nulls Poisson(2.0)                     f 0.01 (lower 95 % end 0.00, smallest 0.00)   g 0.59 (lower end 0.35, smallest 0.06)
+  jitter +-1 with prob 0.25              f 0.69 (lower 95 % end 0.57, smallest 0.50)   g 0.83 (lower end 0.65, smallest 0.43)
+  jitter +-1 with prob 0.5               f 0.39 (lower 95 % end 0.27, smallest 0.20)   g 0.78 (lower end 0.60, smallest 0.55)
+  jitter +-1 with prob 1.0               f 0.03 (lower 95 % end 0.00, smallest 0.00)   g 0.71 (lower end 0.54, smallest 0.35)
+  resample 25% of lengths                f 0.66 (lower 95 % end 0.53, smallest 0.34)   g 0.64 (lower end 0.45, smallest 0.22)
+  resample 50% of lengths                f 0.33 (lower 95 % end 0.19, smallest 0.18)   g 0.39 (lower end 0.20, smallest 0.08)
+  resample 75% of lengths                f 0.07 (lower 95 % end 0.00, smallest 0.00)   g 0.16 (lower end 0.01, smallest 0.00)
+  resample 90% of lengths                f 0.04 (lower 95 % end 0.00, smallest 0.00)   g 0.14 (lower end 0.01, smallest 0.00)
+  pieces (random cuts of the stream)     f 0.01 (lower 95 % end 0.00, smallest 0.00)   g 0.04 (lower end 0.01, smallest 0.00)
+
+length shares 1..12+: unread 0.029 0.155 0.249 0.177 0.109 0.088 0.075 0.054 0.027 0.018 0.011 0.009
+                      English 0.027 0.199 0.251 0.158 0.111 0.082 0.063 0.038 0.031 0.020 0.010 0.010
+            random-cut pieces 0.228 0.168 0.136 0.106 0.084 0.056 0.046 0.039 0.026 0.025 0.021 0.065
+  chi-square of the unread lengths against English letters: 67 on 11 df
+  chi-square of the unread lengths against random cuts (geometric): 1227 on 11 df

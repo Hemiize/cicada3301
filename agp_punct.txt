@@ -1,0 +1,53 @@
+transcription runes 12956, layout runes 12956; identical sequence: True
+word breaks: layout 2895, transcription 2895, common 2895; only layout [], only transcription []
+stops: transcription 142, layout sentence changes inside sections 159, common 140
+   stops only in transcription (rune idx): [3612, 9200]
+   sentence changes only in layout: [13, 745, 848, 851, 1541, 1552, 1860, 3623, 5522, 6546, 7960, 7970, 8059, 8805, 9519, 9522, 12114, 12648, 12657]
+
+marks (kind, file, global rune, section, section rune, word number, role):
+  apostrophe     p3-7    rune  1110 sec 8 r   381 word  242 (M-X-I-W), after place 3 of 4, parity 0
+  colon-mark     p3-7    rune  1317 sec 8 r   588 after word  286 (Y), next word P-IA
+  quote open  p3-7    rune  1659 sec 8 r   930 word  362 (AE-L-A-L-G-A, len 6, parity 1), on break True, stop right before True
+  quote close p3-7    rune  1677 sec 8 r   948 word  365 (S-C-U-C-O-IA, len 6, parity 0), on break True, stop right before False, words to the next stop 2
+  numeral        p8-14   rune  2566 sec 9 r   692 before word 563
+  colon-mark     p8-14   rune  2910 sec 9 r  1036 after word  634 (OE-N-L), next word P-W-D-R-J
+  numeral        p15-22  rune  3612 sec 11 r     0 before word 798
+  colon-mark     p15-22  rune  4967 sec 11 r  1355 after word 1119 (L-C-EO-T-G-Y-OE-M), next word A-I
+  apostrophe     p15-22  rune  5138 sec 11 r  1526 word 1158 (AE-O-Y), after place 2 of 3, parity 0
+  quote open  p15-22  rune  5459 sec 11 r  1847 word 1221 (IA-E-O, len 3, parity 0), on break True, stop right before False
+  quote close p15-22  rune  5478 sec 11 r  1866 word 1225 (OE-EA-EA-A, len 4, parity 0), on break True, stop right before True, words to the next stop 0
+  apostrophe     p33-39  rune  8515 sec 14 r   464 word 1912 (P-E-T), after place 2 of 3, parity 1
+  numeral        p33-39  rune  8805 sec 14 r   754 before word 1976
+  numeral        p33-39  rune  8944 sec 14 r   893 before word 2006
+  numeral        p33-39  rune  9035 sec 14 r   984 before word 2026
+  numeral        p33-39  rune  9133 sec 14 r  1082 before word 2051
+  numeral        p33-39  rune  9229 sec 14 r  1178 before word 2070
+  quote open  p40-53  rune  9715 sec 15 r    75 word 2178 (EA-P-L, len 3, parity 1), on break True, stop right before True
+  quote close p40-53  rune  9727 sec 15 r    87 word 2179 (D-O-L-I-X-EA-NG-E-R, len 9, parity 1), on break True, stop right before False, words to the next stop 2
+  quote open  p40-53  rune  9811 sec 15 r   171 word 2201 (F-D-R-EA-G, len 5, parity 1), on break True, stop right before False
+  quote close p40-53  rune  9869 sec 15 r   229 word 2214 (B-T-EA-IA, len 4, parity 0), on break True, stop right before True, words to the next stop 0
+  apostrophe     p40-53  rune 10089 sec 15 r   449 word 2265 (X-L-J-C), after place 3 of 4, parity 0
+  quote open  p40-53  rune 10211 sec 15 r   571 word 2291 (F-C-TH-M-J-W-R-A-L, len 9, parity 0), on break True, stop right before True
+  quote close p40-53  rune 10279 sec 15 r   639 word 2303 (N-F-I-NG, len 4, parity 0), on break True, stop right before True, words to the next stop 0
+  quote open  p40-53  rune 10279 sec 15 r   639 word 2304 (T-H-W-AE, len 4, parity 0), on break True, stop right before True
+  quote close p40-53  rune 10439 sec 15 r   799 word 2337 (G-L-Y-W-OE, len 5, parity 1), on break True, stop right before False, words to the next stop 2
+  colon-mark     p40-53  rune 11329 sec 15 r  1689 after word 2533 (OE-O-EA-N-F-A), next word L-M-E-I-TH-AE-A-IA-J-I-A-R
+  numeral        p40-53  rune 12114 sec 15 r  2474 before word 2712
+  quote open  p40-53  rune 12522 sec 15 r  2882 word 2802 (EA-X-Y-EO-R, len 5, parity 0), on break True, stop right before True
+  quote close p40-53  rune 12592 sec 15 r  2952 word 2815 (EO-U-B, len 3, parity 0), on break True, stop right before False, words to the next stop 2
+
+quote spans with all words (~ = odd-sum word), the stop structure after them:
+  sec 8 words 362-365 (4 words, lengths [6, 3, 3, 6])
+     before: . | " ~AE-L-A-L-G-A S-H-NG ~L-TH-B S-C-U-C-O-IA " | after: L-C-J ~X-A-N-EO-X .
+  sec 11 words 1221-1225 (5 words, lengths [3, 3, 4, 5, 4])
+     before: IA-F-EA-Y-A-TH-L-T-B-U-NG E-S-M-R A-W-B W-B-M-R-N-M-H-M-I-N-A-D | " IA-E-O ~N-W-IA U-J-TH-EA ~L-C-G-L-EO OE-EA-EA-A " | after: EO-X-Y-A ~G-T-O ~E-W-B-P-G-NG-B .
+  sec 15 words 2178-2179 (2 words, lengths [3, 9])
+     before: . | " ~EA-P-L ~D-O-L-I-X-EA-NG-E-R " | after: N-P-E-W-IA N-J-T-Y .
+  sec 15 words 2201-2214 (14 words, lengths [5, 7, 2, 3, 4, 6, 4, 3, 3, 4, 4, 4, 5, 4])
+     before: . I-H ~OE-L-N-T | " ~F-D-R-EA-G ~P-O-EO-O-M-EA-B J-IA S-M-F T-F-AE-O ~OE-C-L-D-IA-L O-C-NG-U P-W-T G-C-S ~U-OE-G-TH F-X-F-T C-S-X-OE G-F-X-N-D B-T-EA-IA " | after: P-IA-EA-I-A S-Y-M-D-Y-S B-D-J-D .
+  sec 15 words 2291-2303 (13 words, lengths [9, 8, 3, 4, 6, 3, 10, 2, 4, 7, 6, 2, 4])
+     before: . | " F-C-TH-M-J-W-R-A-L ~O-NG-R-U-P-R-OE-IA ~C-X-R ~EO-T-TH-N R-EO-AE-D-OE-H B-N-Y F-IA-A-IA-E-AE-D-J-U-E TH-R O-EO-R-IA ~Y-I-X-EO-H-O-EA ~AE-H-IA-NG-EA-TH ~N-Y N-F-I-NG " | after: T-H-W-AE ~B-EO IA-H-X-B ~D-NG-R-J-TH-H A-G-Y-I-F-G I-T-D-EA-B-F-O-P
+  sec 15 words 2304-2337 (34 words, lengths [4, 2, 4, 6, 6, 8, 8, 3, 5, 5, 9, 2, 2, 4, 3, 3, 2, 8, 4, 7, 4, 4, 3, 2, 5, 3, 3, 6, 3, 11, 4, 4, 8, 5])
+     before: . | " T-H-W-AE ~B-EO IA-H-X-B ~D-NG-R-J-TH-H A-G-Y-I-F-G I-T-D-EA-B-F-O-P EO-IA-OE-W-R-N-O-T ~S-W-U E-IA-E-IA-TH X-A-G-P-N ~S-R-F-D-NG-H-E-J-D J-IA ~R-W G-NG-A-B ~J-P-J T-F-X ~A-J I-F-X-U-O-Y-H-TH H-N-I-B IA-OE-IA-S-P-Y-X ~EA-U-EA-L F-NG-M-H TH-B-O ~M-L O-EA-S-TH-EA ~EO-S-X F-M-B ~AE-S-EO-N-IA-N ~U-AE-W ~D-EA-U-N-NG-F-N-E-AE-H-J ~I-E-T-IA G-I-O-N ~C-U-AE-M-P-S-A-IA ~G-L-Y-W-OE " | after: ~F-U ~X-F-AE-D-F-IA-J-N .
+  sec 15 words 2802-2815 (14 words, lengths [5, 7, 2, 3, 4, 10, 3, 9, 7, 3, 7, 4, 3, 3])
+     before: . | " EA-X-Y-EO-R O-P-S-C-AE-M-EO N-J ~E-F-S ~E-F-A-NG U-NG-J-EO-G-F-NG-R-I-TH ~J-U-AE Y-S-F-E-U-S-AE-Y-EA ~I-T-OE-R-T-OE-O ~G-N-H ~D-M-O-C-D-E-T W-X-D-L ~O-AE-J EO-U-B " | after: ~M-T D-M-E .

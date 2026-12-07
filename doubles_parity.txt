@@ -1,0 +1,16 @@
+(1) doubles inside words: even-sum words 31 of 5017 pairs (0.62 %), odd-sum words 32 of 5043 (0.63 %)
+(2) doubles across a word break, by parity of the word before / after:
+     even | even: 7 of 731
+     even | odd : 3 of 715
+     odd  | even: 7 of 714
+     odd  | odd : 6 of 735
+(3) neighbours inside words: chi-square of the difference and of the sum mod 29 (28 degrees of freedom; difference 0 left out for the difference, 27 df)
+   distance 1:  even: n 5017, diff chi2 26.9, sum chi2 43.7, diff 0: 31 (flat 173), most off: 6: 149, 8: 154;  odd: n 5043, diff chi2 32.5, sum chi2 35.2, diff 0: 32 (flat 174), most off: 28: 145, 9: 204;
+   distance 2:  even: n 3614, diff chi2 40.3, sum chi2 35.3, diff 0: 126 (flat 125), most off: 3: 151, 7: 99;  odd: n 3633, diff chi2 13.1, sum chi2 30.7, diff 0: 126 (flat 125), most off: 10: 109, 1: 111;
+   distance 3:  even: n 2435, diff chi2 25.4, sum chi2 12.1, diff 0: 97 (flat 84), most off: 11: 101, 14: 67;  odd: n 2447, diff chi2 20.6, sum chi2 26.6, diff 0: 84 (flat 84), most off: 15: 66, 27: 101;
+   distance 4:  even: n 1603, diff chi2 41.6, sum chi2 28.8, diff 0: 70 (flat 55), most off: 19: 33, 14: 36;  odd: n 1634, diff chi2 23.9, sum chi2 23.5, diff 0: 61 (flat 56), most off: 21: 42, 2: 69;
+   distance 5:  even: n 1054, diff chi2 19.2, sum chi2 38.2, diff 0: 73 (flat 36), most off: 26: 25, 24: 25;  odd: n 1051, diff chi2 31.4, sum chi2 26.9, diff 0: 31 (flat 36), most off: 19: 20, 11: 51;
+   distance 6:  even: n 658, diff chi2 28.5, sum chi2 24.8, diff 0: 17 (flat 23), most off: 3: 12, 7: 33;  odd: n 632, diff chi2 22.6, sum chi2 18.8, diff 0: 15 (flat 22), most off: 25: 31, 7: 14;
+(5) integer parity of neighbour pairs inside words (both even / mixed / both odd index):
+     even-sum words: [1378, 2486, 1153] of 5017
+     odd -sum words: [1265, 2686, 1092] of 5043

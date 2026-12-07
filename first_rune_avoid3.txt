@@ -1,0 +1,11 @@
+(1) odd-sum words of one length, by rank distance inside that class and by text distance: agreements / pairs
+     rank distance 1: text distance <=5: 1/444 (flat 15.3)   text distance 6-15: 15/467 (flat 16.1)   text distance 16+: 22/526 (flat 18.1)
+     rank distance 2: text distance <=5: 1/74 (flat 2.6)   text distance 6-15: 11/364 (flat 12.6)   text distance 16+: 33/987 (flat 34.0)
+     rank distance 3: text distance <=5: 0/11 (flat 0.4)   text distance 6-15: 8/167 (flat 5.8)   text distance 16+: 40/1235 (flat 42.6)
+     rank distance 4: text distance <=5: 0/0 (flat 0.0)   text distance 6-15: 2/58 (flat 2.0)   text distance 16+: 45/1343 (flat 46.3)
+(2) odd-odd equal-length pairs up to 5 text words apart:
+     same sentence: 2/442 (flat 15.2)   across a sentence end: 0/87 (flat 3.0)   same line: 1/232 (flat 8.0)   different line: 1/297 (flat 10.2)
+(3) by rune distance: 1-9: 2/212 (flat 7.3)   10-19: 0/216 (flat 7.4)   20-29: 0/93 (flat 3.2)   30-99: 0/8 (flat 0.3)
+(5) both words odd-sum, equal length, up to 5 apart, by the number of odd-index runes in each word (1 / 3+):
+     (1, 1): 0/254   (1, 3): 0/161   (3, 3): 2/114
+(6) the same avoidance for pairs at text distance 6-10 and 11-20 (odd-odd, equal length): 6-10: 20/538 (flat 18.6)   11-20: 34/1036 (flat 35.7)   21-40: 77/2011 (flat 69.3)   

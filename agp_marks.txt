@@ -1,0 +1,33 @@
+English closing quotes inside a sentence: 2737; words between the closing quote and the stop: 0: 0.593, 2: 0.079, 3: 0.011, 4: 0.005, 5: 0.008, 6+: 0.304
+   commonest two-word tags: SAID HE 66, SAID SHE 26, HE ANSWERED 18, SAID GERAINT 10, SAID ARTHUR 9, SAID THEY 9, ANSWERED HE 8, SAID OWAIN 6, HE REPLIED 5, SHE REPLIED 4, ANSWERED THEY 4, SAID PEREDUR 3, SAID ETLYM 3, SAID GWALCHMAI 3, HE SAID 3
+
+T: unread two-word tags after a closing quote, LR = P(lengths | English tag) / P(lengths | two random words of the same sentence):
+   words 366,367 lengths (3,5) parity (0,1): P_tag 0.0019, P_sentence 0.0833, log LR -3.80
+   words 2180,2181 lengths (5,4) parity (0,0): P_tag 0.0056, P_sentence 0.0625, log LR -2.41
+   words 2338,2339 lengths (2,8) parity (1,1): P_tag 0.0693, P_sentence 0.0191, log LR +1.29
+   words 2816,2817 lengths (2,3) parity (1,0): P_tag 0.0019, P_sentence 0.0469, log LR -3.22
+   sum over the 4 unread tags: -8.14;  English tags in place (sum of 4): +0.32 ± 1.96;  random words of the sentence: -8.73 ± 3.11
+   share of 'random' sums >= observed: 0.402; share of 'real' sums <= observed: 0.000  (note: the training tags include the calibration tags; in-sample, power overstated)
+   symmetric tag model: unread -6.79; English tags -1.11 ± 1.71 (share <= observed 0.001); random words -8.15 ± 3.58 (share >= observed 0.351)
+   English: two words between a stop and an opening quote: 35 cases; commonest length pairs (4, 6):8, (4, 2):5, (4, 7):5, (4, 9):3, (4, 3):3, (4, 5):2
+
+Q: English first word inside a quote, shares by length 1..10: 0.138 0.218 0.176 0.230 0.073 0.103 0.029 0.008 0.018 0.007
+   English last word inside a quote:                         0.002 0.100 0.109 0.334 0.134 0.154 0.070 0.038 0.038 0.020
+   English all words:                                        0.029 0.182 0.256 0.198 0.107 0.080 0.062 0.034 0.024 0.027
+   unread first words in quotes: lengths [6, 3, 3, 5, 9, 4, 5], log LR (English habit / overall) -1.43
+   unread last words in quotes:  lengths [6, 4, 9, 4, 4, 5, 3], log LR +2.02
+   calibration first word (7 quotes): English real +1.20 ± 1.72, random words -1.24 ± 1.47
+   calibration last word  (7 quotes): English real +1.18 ± 1.39, random words -1.60 ± 1.89
+
+P: English apostrophes inside words: 427; letters after the apostrophe: 1: 0.986, 2: 0.014
+   lengths of English words with one letter after the apostrophe: 3: 2, 4: 48, 5: 57, 6: 74, 7: 149, 8: 44, 9: 22, 10: 7, 11: 17, 16: 1
+   unread: 4 apostrophes, all one rune before the word end (word lengths [4, 3, 3, 4]); P under English habit 0.945; P if the mark sat at a random inner gap of the word 0.0278; LR 34
+   English apostrophe words of 3-4 letters with one letter after it: MANS 34, MENS 5, DAYS 2, ITS 1, CATS 1, SUNS 1, BOYS 1, KAIS 1, HED 1, ARMS 1, WAVD 1, WAKD 1
+
+sentence ends (letters): share of sentences whose last word has 1 / 2 letters
+   emerson     1: 0.0012  2: 0.0435  (n 3379)
+   mabinogion  1: 0.0013  2: 0.0795  (n 5209)
+   blake       1: 0.0147  2: 0.0323  (n 341)
+   read pages  1: 0.0220  2: 0.0110  (n 91, runes)
+   unread      1: 0.0361  2: 0.1687  (n 166); all words 1: 0.0287 2: 0.1547
+   6 of 166 unread sentences end in a one-rune word: log LR English-habit (0.0057) vs shuffled (0.0287) = -5.93

@@ -1,0 +1,18 @@
+control (key = first runes of the previous five cipher words): 1900 tables; z mean +1.02, sd 6.32; largest:
+   z +124.35  all-sum words, 2 back counted in text words, place 1, context first rune  (n 2820)
+   z +96.09  all-sum words, 1 back counted in text words, place 0, context first rune  (n 2895)
+   z +96.09  all-sum words, 1 back counted in text words, place 0, context same place  (n 2895)
+   z +91.39  all-sum words, 3 back counted in text words, place 2, context first rune  (n 2306)
+   z +63.48  odd-sum words, 2 back counted in text words, place 1, context first rune  (n 1424)
+   z +58.28  even-sum words, 2 back counted in text words, place 1, context first rune  (n 1396)
+   z +46.53  even-sum words, 1 back counted in text words, place 0, context first rune  (n 1435)
+   z +46.53  even-sum words, 1 back counted in text words, place 0, context same place  (n 1435)
+unread text: 1889 tables; z mean -0.05, sd 1.04; largest:
+   z  +2.97  even-sum words, 3 back counted in text words, place 3, context first rune  (n 830)
+   z  +2.96  odd-sum words, 5 back counted in class words, place 2, context index sum mod 29  (n 1181)
+   z  +2.86  even-sum words, 4 back counted in class words, place 1, context third rune  (n 1140)
+   z  +2.78  odd-sum words, 6 back counted in class words, place 2, context length  (n 1158)
+   z  +2.78  odd-sum words, 4 back counted in class words, place 1, context third rune  (n 1153)
+   z  +2.75  even-sum words, 7 back counted in class words, place 3, context third rune  (n 674)
+   z  +2.74  even-sum words, 6 back counted in class words, place 1, context second rune  (n 1354)
+   z  +2.74  even-sum words, 6 back counted in class words, place 1, context same place  (n 1354)

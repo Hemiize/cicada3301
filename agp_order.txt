@@ -1,0 +1,92 @@
+
+=== spelling letters: model from 143543 words ===
+ held-out Emerson (first half), chunks of about 2,896 words, shuffled inside 'sections' of 300 words:
+  Emerson from sentence 0: 2928 words, 123 sentences
+     position: g = 0.95 [0.77, 1.00], LLR(g=1) = +41.6 nats; shuffled LLR -52.9 ± 10.7 -> z +8.8; shuffled g 0.05 ± 0.07
+     bigram:   f = 1.00 [0.98, 1.00], LLR(f=1) = +158.1 nats; shuffled LLR -98.0 ± 13.2 -> z +19.3; shuffled f 0.03 ± 0.04
+     last word mean 6.11 (all 4.53, first 3.45; z +7.3); last word 1-2 long 0.025 (z -5.5); sentences ending in a 1-long word: 1 of 122
+  Emerson from sentence 400: 2897 words, 149 sentences
+     position: g = 0.94 [0.75, 1.00], LLR(g=1) = +43.5 nats; shuffled LLR -63.3 ± 11.9 -> z +9.0; shuffled g 0.04 ± 0.06
+     bigram:   f = 1.00 [0.91, 1.00], LLR(f=1) = +101.8 nats; shuffled LLR -97.0 ± 14.2 -> z +14.0; shuffled f 0.03 ± 0.04
+     last word mean 5.63 (all 4.26, first 3.32; z +7.3); last word 1-2 long 0.034 (z -5.9); sentences ending in a 1-long word: 0 of 149
+  Emerson from sentence 800: 2933 words, 154 sentences
+     position: g = 0.65 [0.46, 0.83], LLR(g=1) = +14.8 nats; shuffled LLR -66.2 ± 12.1 -> z +6.7; shuffled g 0.04 ± 0.05
+     bigram:   f = 1.00 [0.95, 1.00], LLR(f=1) = +117.6 nats; shuffled LLR -97.7 ± 14.2 -> z +15.2; shuffled f 0.03 ± 0.04
+     last word mean 5.41 (all 4.29, first 3.63; z +6.4); last word 1-2 long 0.079 (z -5.2); sentences ending in a 1-long word: 1 of 152
+  Emerson from sentence 1200: 2905 words, 155 sentences
+     position: g = 0.88 [0.70, 1.00], LLR(g=1) = +38.8 nats; shuffled LLR -66.8 ± 12.0 -> z +8.8; shuffled g 0.04 ± 0.05
+     bigram:   f = 1.00 [0.94, 1.00], LLR(f=1) = +113.7 nats; shuffled LLR -103.9 ± 15.2 -> z +14.3; shuffled f 0.03 ± 0.04
+     last word mean 5.82 (all 4.21, first 3.28; z +8.8); last word 1-2 long 0.052 (z -5.8); sentences ending in a 1-long word: 1 of 154
+ the same chunk with its words shuffled inside sentences (planted 'changed order'):
+  Emerson shuffled in sentences: 2928 words, 123 sentences
+     position: g = 0.00 [0.00, 0.12], LLR(g=1) = -64.2 nats; shuffled LLR -53.0 ± 11.4 -> z -1.0; shuffled g 0.05 ± 0.07
+     bigram:   f = 0.03 [0.00, 0.17], LLR(f=1) = -92.0 nats; shuffled LLR -86.5 ± 13.8 -> z -0.4; shuffled f 0.07 ± 0.06
+     last word mean 4.72 (all 4.53, first 4.85; z +0.7); last word 1-2 long 0.230 (z +0.8); sentences ending in a 1-long word: 3 of 122
+  read LP pages: 739 words, 100 sentences
+     position: g = 0.61 [0.38, 0.81], LLR(g=1) = +3.7 nats; shuffled LLR -47.9 ± 9.8 -> z +5.3; shuffled g 0.04 ± 0.06
+     bigram:   f = 0.52 [0.23, 0.81], LLR(f=1) = +0.3 nats; shuffled LLR -22.7 ± 6.9 -> z +3.3; shuffled f 0.06 ± 0.09
+     last word mean 5.75 (all 4.28, first 3.88; z +6.7); last word 1-2 long 0.033 (z -4.6); sentences ending in a 1-long word: 2 of 91
+ unread text (the rune count of each printed word):
+  unread, null = shuffle inside sections: 2896 words, 168 sentences
+     position: g = 0.00 [0.00, 0.12], LLR(g=1) = -83.1 nats; shuffled LLR -72.8 ± 12.4 -> z -0.8; shuffled g 0.03 ± 0.05
+     bigram:   f = 0.00 [0.00, 0.09], LLR(f=1) = -99.3 nats; shuffled LLR -89.3 ± 13.2 -> z -0.8; shuffled f 0.03 ± 0.04
+     last word mean 4.24 (all 4.47, first 4.44; z -1.3); last word 1-2 long 0.205 (z +0.8); sentences ending in a 1-long word: 6 of 166
+  unread, null = shuffle inside sentences: 2896 words, 168 sentences
+     position: g = 0.00 [0.00, 0.12], LLR(g=1) = -83.1 nats; shuffled LLR -75.8 ± 13.1 -> z -0.6; shuffled g 0.03 ± 0.05
+     bigram:   f = 0.00 [0.00, 0.09], LLR(f=1) = -99.3 nats; shuffled LLR -88.2 ± 13.5 -> z -0.8; shuffled f 0.03 ± 0.05
+     last word mean 4.24 (all 4.47, first 4.44; z -1.0); last word 1-2 long 0.205 (z +0.4); sentences ending in a 1-long word: 6 of 166
+     section 7: 158 words, g 0.11 [0.00,0.75] LLR -4.7; f 0.00 [0.00,0.48] LLR -7.0
+     section 8: 255 words, g 0.00 [0.00,0.36] LLR -9.4; f 0.00 [0.00,0.30] LLR -12.0
+     section 9: 383 words, g 0.00 [0.00,0.44] LLR -11.6; f 0.00 [0.00,0.22] LLR -17.9
+     section 10: 2 words, g 1.00 [0.00,1.00] LLR +0.1; f 0.00 [0.00,1.00] LLR -0.0
+     section 11: 435 words, g 0.00 [0.00,0.48] LLR -9.5; f 0.21 [0.00,0.57] LLR -8.6
+     section 12: 224 words, g 0.11 [0.00,0.82] LLR -3.2; f 0.46 [0.00,1.00] LLR -0.6
+     section 13: 349 words, g 0.00 [0.00,0.26] LLR -17.1; f 0.00 [0.00,0.16] LLR -22.1
+     section 14: 355 words, g 0.01 [0.00,0.53] LLR -8.8; f 0.26 [0.00,0.71] LLR -4.7
+     section 15: 735 words, g 0.00 [0.00,0.30] LLR -19.4; f 0.00 [0.00,0.21] LLR -25.8
+
+=== spelling runes: model from 143543 words ===
+ held-out Emerson (first half), chunks of about 2,896 words, shuffled inside 'sections' of 300 words:
+  Emerson from sentence 0: 2928 words, 123 sentences
+     position: g = 0.91 [0.72, 1.00], LLR(g=1) = +33.8 nats; shuffled LLR -60.2 ± 11.7 -> z +8.0; shuffled g 0.04 ± 0.06
+     bigram:   f = 1.00 [0.93, 1.00], LLR(f=1) = +97.4 nats; shuffled LLR -92.3 ± 14.1 -> z +13.5; shuffled f 0.04 ± 0.05
+     last word mean 5.93 (all 4.30, first 3.10; z +7.4); last word 1-2 long 0.033 (z -6.3); sentences ending in a 1-long word: 1 of 122
+  Emerson from sentence 400: 2897 words, 149 sentences
+     position: g = 1.00 [0.85, 1.00], LLR(g=1) = +51.7 nats; shuffled LLR -71.0 ± 13.6 -> z +9.0; shuffled g 0.04 ± 0.06
+     bigram:   f = 0.94 [0.80, 1.00], LLR(f=1) = +70.4 nats; shuffled LLR -87.2 ± 13.7 -> z +11.5; shuffled f 0.03 ± 0.05
+     last word mean 5.43 (all 4.06, first 3.12; z +7.7); last word 1-2 long 0.034 (z -7.4); sentences ending in a 1-long word: 0 of 149
+  Emerson from sentence 800: 2933 words, 154 sentences
+     position: g = 0.63 [0.44, 0.82], LLR(g=1) = +12.3 nats; shuffled LLR -73.7 ± 12.6 -> z +6.8; shuffled g 0.04 ± 0.05
+     bigram:   f = 0.97 [0.81, 1.00], LLR(f=1) = +68.6 nats; shuffled LLR -88.2 ± 13.1 -> z +11.9; shuffled f 0.03 ± 0.04
+     last word mean 5.22 (all 4.07, first 3.23; z +5.9); last word 1-2 long 0.086 (z -6.2); sentences ending in a 1-long word: 1 of 152
+  Emerson from sentence 1200: 2905 words, 155 sentences
+     position: g = 0.91 [0.74, 1.00], LLR(g=1) = +42.7 nats; shuffled LLR -74.4 ± 13.0 -> z +9.0; shuffled g 0.03 ± 0.05
+     bigram:   f = 0.96 [0.82, 1.00], LLR(f=1) = +72.0 nats; shuffled LLR -92.6 ± 14.7 -> z +11.2; shuffled f 0.03 ± 0.05
+     last word mean 5.67 (all 4.02, first 3.00; z +8.7); last word 1-2 long 0.058 (z -6.9); sentences ending in a 1-long word: 1 of 154
+ the same chunk with its words shuffled inside sentences (planted 'changed order'):
+  Emerson shuffled in sentences: 2928 words, 123 sentences
+     position: g = 0.00 [0.00, 0.13], LLR(g=1) = -66.3 nats; shuffled LLR -60.0 ± 11.8 -> z -0.5; shuffled g 0.04 ± 0.06
+     bigram:   f = 0.14 [0.00, 0.29], LLR(f=1) = -68.1 nats; shuffled LLR -79.2 ± 13.0 -> z +0.9; shuffled f 0.09 ± 0.06
+     last word mean 4.28 (all 4.30, first 4.37; z -0.2); last word 1-2 long 0.311 (z +0.3); sentences ending in a 1-long word: 2 of 122
+  read LP pages: 739 words, 100 sentences
+     position: g = 0.62 [0.38, 0.83], LLR(g=1) = +5.4 nats; shuffled LLR -49.9 ± 10.3 -> z +5.4; shuffled g 0.04 ± 0.06
+     bigram:   f = 0.70 [0.41, 0.96], LLR(f=1) = +7.4 nats; shuffled LLR -21.4 ± 6.7 -> z +4.3; shuffled f 0.07 ± 0.10
+     last word mean 5.38 (all 4.03, first 3.62; z +6.2); last word 1-2 long 0.033 (z -5.6); sentences ending in a 1-long word: 2 of 91
+ unread text (the rune count of each printed word):
+  unread, null = shuffle inside sections: 2896 words, 168 sentences
+     position: g = 0.00 [0.00, 0.11], LLR(g=1) = -87.9 nats; shuffled LLR -74.8 ± 12.8 -> z -1.0; shuffled g 0.03 ± 0.05
+     bigram:   f = 0.00 [0.00, 0.09], LLR(f=1) = -89.7 nats; shuffled LLR -77.4 ± 13.2 -> z -0.9; shuffled f 0.03 ± 0.05
+     last word mean 4.24 (all 4.47, first 4.44; z -1.3); last word 1-2 long 0.205 (z +0.8); sentences ending in a 1-long word: 6 of 166
+  unread, null = shuffle inside sentences: 2896 words, 168 sentences
+     position: g = 0.00 [0.00, 0.11], LLR(g=1) = -87.9 nats; shuffled LLR -78.9 ± 13.2 -> z -0.7; shuffled g 0.03 ± 0.05
+     bigram:   f = 0.00 [0.00, 0.09], LLR(f=1) = -89.7 nats; shuffled LLR -75.1 ± 12.1 -> z -1.2; shuffled f 0.04 ± 0.05
+     last word mean 4.24 (all 4.47, first 4.44; z -0.9); last word 1-2 long 0.205 (z +0.4); sentences ending in a 1-long word: 6 of 166
+     section 7: 158 words, g 0.27 [0.00,0.89] LLR -3.1; f 0.00 [0.00,0.54] LLR -5.6
+     section 8: 255 words, g 0.00 [0.00,0.34] LLR -10.0; f 0.00 [0.00,0.54] LLR -7.3
+     section 9: 383 words, g 0.00 [0.00,0.42] LLR -12.7; f 0.00 [0.00,0.24] LLR -16.2
+     section 10: 2 words, g 0.00 [0.00,1.00] LLR -0.1; f 0.00 [0.00,1.00] LLR -0.1
+     section 11: 435 words, g 0.00 [0.00,0.41] LLR -11.7; f 0.29 [0.00,0.70] LLR -5.1
+     section 12: 224 words, g 0.06 [0.00,0.79] LLR -3.5; f 0.16 [0.00,0.81] LLR -3.1
+     section 13: 349 words, g 0.00 [0.00,0.31] LLR -15.4; f 0.00 [0.00,0.14] LLR -21.8
+     section 14: 355 words, g 0.00 [0.00,0.44] LLR -10.9; f 0.23 [0.00,0.71] LLR -5.0
+     section 15: 735 words, g 0.00 [0.00,0.29] LLR -20.7; f 0.00 [0.00,0.20] LLR -24.5
