@@ -1,0 +1,66 @@
+
+=== rune spelling
+  (read pages: only 727 words, skipped)
+  model Emerson (77906 words, 19249 of six runes or more; echo by place 5.9, 7.4, 5.0, 9.6, 4.4 %): the text +1.11; real words predict by place 24.7, 21.9, 9.6, 9.6; unscaled total 67.3
+      real words planted from Emerson: -3.74 ± 2.70; share at or above the text 0.033
+      real words planted from Mabinogion: -3.36 ± 2.88; share at or above the text 0.043
+      real words planted from King James Bible: -0.52 ± 2.44; share at or above the text 0.283
+      real words planted from Blake marriage: -1.17 ± 2.37; share at or above the text 0.157
+      real words planted from Blake songs: -1.50 ± 2.15; share at or above the text 0.117
+  model Mabinogion (111250 words, 21000 of six runes or more; echo by place 3.5, 8.8, 6.7, 10.3, 4.4 %): the text +8.52; real words predict by place 15.6, 27.2, 11.6, 10.4; unscaled total 67.9
+      real words planted from Emerson: +2.55 ± 4.44; share at or above the text 0.090
+      real words planted from Mabinogion: -12.34 ± 4.57; share at or above the text 0.000
+      real words planted from King James Bible: +3.99 ± 4.69; share at or above the text 0.167
+      real words planted from Blake marriage: -1.28 ± 4.92; share at or above the text 0.017
+      real words planted from Blake songs: -4.82 ± 4.50; share at or above the text 0.000
+  model King James Bible (399982 words, 64479 of six runes or more; echo by place 4.2, 8.5, 6.7, 6.5, 6.7 %): the text +19.02; real words predict by place 17.3, 26.6, 13.6, 5.7; unscaled total 69.9
+      real words planted from Emerson: +9.02 ± 5.32; share at or above the text 0.040
+      real words planted from Mabinogion: +5.36 ± 4.91; share at or above the text 0.000
+      real words planted from King James Bible: -13.64 ± 5.63; share at or above the text 0.000
+      real words planted from Blake marriage: +19.15 ± 5.43; share at or above the text 0.490
+      real words planted from Blake songs: +19.01 ± 5.81; share at or above the text 0.457
+  model Blake marriage (7731 words, 2239 of six runes or more; echo by place 6.1, 7.7, 4.3, 6.8, 2.6 %): the text +1.28; real words predict by place 26.9, 23.3, 7.8, 8.5; unscaled total 67.3
+      real words planted from Emerson: +4.42 ± 4.81; share at or above the text 0.750
+      real words planted from Mabinogion: -3.44 ± 4.90; share at or above the text 0.167
+      real words planted from King James Bible: +11.19 ± 4.65; share at or above the text 0.993
+      real words planted from Blake marriage: -13.02 ± 4.92; share at or above the text 0.003
+      real words planted from Blake songs: -13.73 ± 4.94; share at or above the text 0.000
+  model Blake songs (8701 words, 2062 of six runes or more; echo by place 4.8, 9.1, 5.2, 7.1, 2.1 %): the text +5.37; real words predict by place 20.9, 26.7, 9.6, 9.5; unscaled total 65.3
+      real words planted from Emerson: +10.71 ± 6.55; share at or above the text 0.817
+      real words planted from Mabinogion: -4.29 ± 5.62; share at or above the text 0.043
+      real words planted from King James Bible: +15.62 ± 6.25; share at or above the text 0.957
+      real words planted from Blake marriage: -10.87 ± 6.39; share at or above the text 0.007
+      real words planted from Blake songs: -20.38 ± 5.27; share at or above the text 0.000
+
+=== letter spelling
+  (read pages: only 727 words, skipped)
+  model Emerson (77903 words, 20569 of six runes or more; echo by place 6.3, 8.2, 5.7, 8.2, 5.5 %): the text +0.31; real words predict by place 24.7, 23.0, 10.2, 7.7; unscaled total 72.3
+      real words planted from Emerson: -2.27 ± 2.13; share at or above the text 0.103
+      real words planted from Mabinogion: -2.54 ± 2.06; share at or above the text 0.100
+      real words planted from King James Bible: +0.52 ± 1.79; share at or above the text 0.513
+      real words planted from Blake marriage: -2.90 ± 1.91; share at or above the text 0.063
+      real words planted from Blake songs: -2.78 ± 2.20; share at or above the text 0.067
+  model Mabinogion (111247 words, 23116 of six runes or more; echo by place 3.7, 10.1, 7.3, 8.3, 6.3 %): the text +9.10; real words predict by place 15.5, 28.8, 11.9, 8.3; unscaled total 72.1
+      real words planted from Emerson: +3.82 ± 4.53; share at or above the text 0.140
+      real words planted from Mabinogion: -11.76 ± 4.59; share at or above the text 0.000
+      real words planted from King James Bible: +0.89 ± 4.50; share at or above the text 0.030
+      real words planted from Blake marriage: -1.36 ± 5.25; share at or above the text 0.023
+      real words planted from Blake songs: -5.53 ± 4.84; share at or above the text 0.000
+  model King James Bible (399946 words, 74002 of six runes or more; echo by place 4.2, 9.8, 7.8, 4.0, 10.8 %): the text +15.52; real words predict by place 16.8, 26.9, 13.9, 3.8; unscaled total 74.0
+      real words planted from Emerson: +10.92 ± 5.70; share at or above the text 0.203
+      real words planted from Mabinogion: +4.33 ± 4.77; share at or above the text 0.010
+      real words planted from King James Bible: -14.74 ± 5.42; share at or above the text 0.000
+      real words planted from Blake marriage: +17.36 ± 5.50; share at or above the text 0.627
+      real words planted from Blake songs: +15.87 ± 4.84; share at or above the text 0.527
+  model Blake marriage (7731 words, 2379 of six runes or more; echo by place 6.1, 8.6, 4.0, 6.3, 2.2 %): the text +1.15; real words predict by place 26.1, 25.8, 7.1, 7.9; unscaled total 69.1
+      real words planted from Emerson: +4.45 ± 5.15; share at or above the text 0.733
+      real words planted from Mabinogion: -1.60 ± 4.85; share at or above the text 0.310
+      real words planted from King James Bible: +12.95 ± 5.36; share at or above the text 0.990
+      real words planted from Blake marriage: -13.70 ± 4.53; share at or above the text 0.000
+      real words planted from Blake songs: -13.69 ± 4.61; share at or above the text 0.003
+  model Blake songs (8701 words, 2231 of six runes or more; echo by place 4.9, 9.6, 5.1, 7.0, 2.1 %): the text +7.37; real words predict by place 20.7, 28.1, 9.1, 9.1; unscaled total 67.3
+      real words planted from Emerson: +9.27 ± 5.58; share at or above the text 0.627
+      real words planted from Mabinogion: -1.14 ± 4.99; share at or above the text 0.053
+      real words planted from King James Bible: +14.04 ± 6.01; share at or above the text 0.860
+      real words planted from Blake marriage: -9.72 ± 5.65; share at or above the text 0.000
+      real words planted from Blake songs: -17.06 ± 5.06; share at or above the text 0.000

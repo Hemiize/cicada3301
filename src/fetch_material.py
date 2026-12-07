@@ -14,6 +14,7 @@ FILES = [
     ("blake_marriage", "pg45315.txt", "https://www.gutenberg.org/cache/epub/45315/pg45315.txt", "Blake, The Marriage of Heaven and Hell (Project Gutenberg)"),
     ("blake_songs", "pg1934.txt", "https://www.gutenberg.org/cache/epub/1934/pg1934.txt", "Blake, Songs of Innocence and of Experience (Project Gutenberg)"),
     ("liber_al", "engccxx.htm", "https://www.sacred-texts.com/oto/engccxx.htm", "Liber AL vel Legis (sacred-texts.com)"),
+    ("kjv_bible", "pg10.txt", "https://www.gutenberg.org/cache/epub/10/pg10.txt", "King James Bible (Project Gutenberg 10)"),
     ("wordfreq", "count_1w.txt", "https://norvig.com/ngrams/count_1w.txt", "English word frequency list, 333,333 words (norvig.com)"),
     ("lang_latin_caesar", "pg218.txt", "https://www.gutenberg.org/cache/epub/218/pg218.txt", "Latin sample text (Project Gutenberg 218)"),
     ("lang_latin_vergil", "pg227.txt", "https://www.gutenberg.org/cache/epub/227/pg227.txt", "Latin sample text (Project Gutenberg 227)"),

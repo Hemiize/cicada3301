@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Key of a place as a function of one rune of a neighbouring word; keys from lagged generators (two taps up to 60 back); composed sequences under the even-word laws",
-  "since": 1796644645.026989
+  "text": "What fixes the parity of a word, and what makes one stretch (words 1939-1955) hold a key",
+  "since": 1796651321.6912959
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1319,9 +1319,34 @@
    "t": 1796645659.4610705,
    "kind": "neg",
    "text": "Even-sum words: the five alphabets of a word are not shifts of the Gematria order, for any plaintext numbering; not a keyword square of types I-III; not XOR or arithmetic on prime values"
+  },
+  {
+   "t": 1796648651.2403667,
+   "kind": "neg",
+   "text": "Key space per word is at least a few hundred settings: identical short words are at chance. A strip or wheel device with one offset per word and a single key letter per word are excluded."
+  },
+  {
+   "t": 1796648651.3070548,
+   "kind": "clue",
+   "text": "The echo matches English in count, in the share of words with several echoes and in echoes side by side. Six words give unverifiable cribs (word 2,722: RESTORES or EINSTEIN)."
+  },
+  {
+   "t": 1796648651.3739102,
+   "kind": "neg",
+   "text": "King James Bible and Liber AL as key text: nothing (largest 6.1 among 36 million starts; planted 126)."
+  },
+  {
+   "t": 1796651320.8243067,
+   "kind": "clue",
+   "text": "Words 1939-1955 (section 14) share places far beyond chance: I-R, I-R-G, I-R-G-T-EA, I-AE-L-M, I-AE-L-S-NG-J-J-IA. None of 1,500 shuffles reaches it."
+  },
+  {
+   "t": 1796651321.455469,
+   "kind": "neg",
+   "text": "Five more key sources ruled out: odd-word runes as key stream, the rune before, the word's own numbers, parity classes kept by the alphabets, any visible feature of nearby words."
   }
  ],
- "updated": 1796645659.5192754,
+ "updated": 1796651322.3249395,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2965,6 +2990,168 @@
    "control": "English under such a key: +13 to +200 against shuffled -13 to -290",
    "verdict": "negative",
    "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "One mixed alphabet for plaintext and cipher, ANY alphabet (hill-climbing over all numberings)",
+   "tests": null,
+   "top": "text +28.3; shuffled pairs +24 to +30",
+   "control": "planted alphabets NOT recovered (4-5 of 29 runes right; search finds +34 to +37 where the true alphabet scores +13 to +35)",
+   "verdict": "open",
+   "detail": "No power: 981 pairs cannot identify an alphabet. Not excluded, not testable this way"
+  },
+  {
+   "round": 14,
+   "what": "Is the sequence of the 2,896 word flags a known bit sequence or a coded message? (library functions in 8 readings, automatic sequences, Legendre symbols to 3,400, OEIS prefixes, groups of 2-8 bits)",
+   "tests": 12623630,
+   "top": "library largest |z| 4.6; Legendre 5.0; OEIS longest run 25 bits; group counts flat",
+   "control": "a match would be z 54; chance largest about 5.4; chance run 23 bits",
+   "verdict": "negative",
+   "detail": "The flag also depends on nothing in the neighbouring words (102 features, largest z +3.8 at the flag three words back, r = 0.05)"
+  },
+  {
+   "round": 14,
+   "what": "Exact numbers of the nearest even-sum and odd-sum words as key",
+   "tests": 286,
+   "top": "largest z +2.8",
+   "control": "planted +56.2",
+   "verdict": "negative",
+   "detail": "feature_key_sweep2.txt"
+  },
+  {
+   "round": 14,
+   "what": "The i-th even-sum word keyed by the i-th odd-sum word (rank in text, section, clause, line; both directions; shifts -3..+3)",
+   "tests": 3603,
+   "top": "z mean +0.02, sd 1.04, largest +5.1 on one cell (51 equal against 30)",
+   "control": "planted +62.1",
+   "verdict": "negative",
+   "detail": "About one such cell is expected among 3,603 tests with these tails"
+  },
+  {
+   "round": 14,
+   "what": "Liber AL and the King James Bible as key text for the even-sum words (every start, 12 laws)",
+   "tests": 36600000,
+   "top": "Liber AL 4.6 / 5.2; King James 6.1 among 36 million starts",
+   "control": "planted 126",
+   "verdict": "negative",
+   "detail": "King James in letter spelling still running"
+  },
+  {
+   "round": 14,
+   "what": "Is odd/even the right class of runes? (single moves, 20,000 random classes, hill-climbing with a matching null)",
+   "tests": 20069,
+   "top": "odd/even z 4.21; random classes at most 4.02; best climbed class 4.49",
+   "control": "null for the best of 40 climbs 4.77 +- 0.32",
+   "verdict": "negative",
+   "detail": "No other class of runes separates the echo better than chance"
+  },
+  {
+   "round": 14,
+   "what": "Echo checked against English: spread over sections, words with several echoes, echoes side by side",
+   "tests": null,
+   "top": "73 echoes; 59 words with one, 6 with several, 5 side by side",
+   "control": "English predicts 67-74; 51-56; 7.4-9.0; 2.3-5.1",
+   "verdict": "positive",
+   "detail": "The echo behaves like English letter repetition under five fixed alphabets per word. Six multi-echo words give cribs (RESTORES / EINSTEIN, TAPESTRIES / CONVECTIVE ...) that cannot be verified"
+  },
+  {
+   "round": 14,
+   "what": "Are the printed word breaks real? Echo by place: real English words against running text cut into pieces",
+   "tests": null,
+   "top": "log-likelihood ratio +3.18 for cut pieces (Emerson model)",
+   "control": "planted real words -5.07 +- 3.21; real words from another corpus reach the text in 3-28 %",
+   "verdict": "open",
+   "detail": "Does not survive a change of corpus. Undecided; the four apostrophes favour real words"
+  },
+  {
+   "round": 14,
+   "what": "How many keys can a word have? Identical printed words of 1-4 runes against the rate at which English repeats short words",
+   "tests": null,
+   "top": "identical two-rune words 51 and 55 (chance 60); three-rune 9 and 8 (chance 5.0, 5.7)",
+   "control": "one setting for all words would give 2,944 and 3,311-3,827",
+   "verdict": "negative",
+   "detail": "K at least 190 (two runes) and 390-600 (three runes) per kind. One of 29 settings per word is excluded: no single key letter per word, no strip device with one offset per word"
+  },
+  {
+   "round": 14,
+   "what": "Sharing between nearby even-sum words: by clause, line, column and rune distance",
+   "tests": null,
+   "top": "same clause 2-5 words apart 4.42 % (z +4.6); 6-11 apart 4.00 %; 12-30 apart 3.49 %; adjacent 3.50 %",
+   "control": "odd-odd, even-odd, odd-even pairs 2.8-3.7 %",
+   "verdict": "open",
+   "detail": "Not a layout effect (same column 3.85 %, other columns 4.12 %); no period in runes. Reads as: the key of a place repeats locally within about ten words. No rule found for which pairs"
+  },
+  {
+   "round": 14,
+   "what": "Key from the cipher word's own numbers (index sum, prime sum, products)",
+   "tests": 327,
+   "top": "+2.4",
+   "control": "planted +215, +291",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Which nearby words share: any visible feature (local sweep)",
+   "tests": 523,
+   "top": "+2.8",
+   "control": "planted +10.9, +13.4",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Runes of the odd-sum words as key stream of the even-sum words",
+   "tests": 2187,
+   "top": "+5.2 (doubles rule)",
+   "control": "planted +132 to +152",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Period in the sharing, per section",
+   "tests": null,
+   "top": "+3.6 on one cell",
+   "control": "period 23 found at +8.7; long periods not detectable",
+   "verdict": "negative",
+   "detail": "Short periods excluded only"
+  },
+  {
+   "round": 14,
+   "what": "Key that depends on the rune before (two places at once)",
+   "tests": 30,
+   "top": "+3.1, +1.9 after the doubles bias",
+   "control": "-",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Echo: parity of the whole word or of the runes between?",
+   "tests": 7,
+   "top": "whole word z +3.9, between z +1.0",
+   "control": "-",
+   "verdict": "positive",
+   "detail": "Runes outside the span count as much as those inside"
+  },
+  {
+   "round": 14,
+   "what": "Do the alphabets keep runes in their parity class?",
+   "tests": 3,
+   "top": "chi-square 15.7 on 20",
+   "control": "English z +33, smallest +7.3",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Hot stretch: words 1939-1955 share far more than chance",
+   "tests": 1500,
+   "top": "z +8.2, none of 1,500 shuffles",
+   "control": "dictionary search has no power",
+   "verdict": "open",
+   "detail": "Reads like one key held over 17 words; cannot be pinned"
   }
  ]
 }

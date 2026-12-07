@@ -1,0 +1,29 @@
+
+== the text: 2187 tests; z mean +0.29, sd 1.04, largest +5.2; far offsets (4644): mean +0.25, sd 1.01, largest +4.3
+   z   +5.2  all runes, whole text, law C, offset +6 (6463 runes)
+   z   +5.2  all runes, whole text, law D, offset +1 (6463 runes)
+   z   +5.2  even-sum runes, whole text, law C, offset +6 (6462 runes)
+   z   +5.2  even-sum runes, whole text, law D, offset +1 (6462 runes)
+   z   +5.0  even-sum runes, whole text, law C, offset +4 (6461 runes)
+   z   +5.0  even-sum runes, whole text, law D, offset -1 (6461 runes)
+
+control: English under a random tableau, law C, stream 'odd-sum runes', offset 0 (1445 even-sum words keyed)
+
+== control law C: 2187 tests; z mean +0.71, sd 4.52, largest +142.0; far offsets (4644): mean +0.52, sd 1.16, largest +5.7
+   z +142.0  odd-sum runes, whole text, law C, offset +0 (6455 runes)
+   z +142.0  odd-sum runes, whole text, law D, offset -5 (6455 runes)
+   z  +22.1  all runes, whole text, law C, offset +0 (6455 runes)
+
+control: English under a random tableau, law A, stream 'odd-sum runes', offset 0 (1296 even-sum words keyed)
+
+== control law A: 2187 tests; z mean +0.31, sd 2.99, largest +131.7; far offsets (4644): mean +0.23, sd 1.01, largest +3.7
+   z +131.7  odd-sum runes, whole text, law A, offset +0 (5783 runes)
+   z   +3.8  odd-sum runes, per section, law A, offset -16 (6247 runes)
+   z   +3.8  all runes, per clause, law B, offset -22 (6443 runes)
+
+control: English under a random tableau, law E, stream 'all runes', offset 0 (1445 even-sum words keyed)
+
+== control law E: 2187 tests; z mean +0.44, sd 3.61, largest +151.6; far offsets (4644): mean +0.21, sd 1.01, largest +3.6
+   z +151.6  all runes, whole text, law E, offset +0 (6455 runes)
+   z  +32.5  even-sum runes, whole text, law E, offset +0 (6455 runes)
+   z  +31.9  odd-sum runes, whole text, law E, offset +0 (6455 runes)

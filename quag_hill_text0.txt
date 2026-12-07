@@ -1,0 +1,1 @@
+text 0: 981 pairs; best score after 12 starts +28.3  [1s]

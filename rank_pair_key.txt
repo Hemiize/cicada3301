@@ -1,0 +1,17 @@
+
+== the text: 3603 tests; z mean +0.02, sd 1.04, largest +5.1, smallest -3.7
+   z  +5.1  odd-sum   place 5 against rune 5 of the word with the same rank in the whole text, counted from the end, shifted +1: 51 equal (shuffled 30)
+   z  +4.1  odd-sum   place 1 against rune 6 of the word with the same rank in the section, shifted -2: 123 equal (shuffled 88)
+   z  +3.9  even-sum  place 4 against rune 5 of the word with the same rank in the clause, counted from the end: 80 equal (shuffled 52)
+   z  +3.8  even-sum  place 6 against rune 1 of the word with the same rank in the section, shifted +2: 123 equal (shuffled 90)
+   z  +3.3  odd-sum   place 6 against rune 4 of the word with the same rank in the whole text, counted from the end, shifted -1: 51 equal (shuffled 33)
+   z  +3.1  even-sum  place 6 against third last rune of the word with the same rank in the line: 30 equal (shuffled 18)
+   z  +3.1  odd-sum   place 6 against second last rune of the word with the same rank in the whole text, counted from the end, shifted +1: 126 equal (shuffled 99)
+   z  +3.1  even-sum  place 5 against rune 4 of the word with the same rank in the whole text: 80 equal (shuffled 57)
+
+== control: i-th even-sum word of a section keyed by the i-th odd-sum word: 3603 tests; z mean +0.11, sd 2.25, largest +62.1, smallest -3.7
+   z +62.1  even-sum  place 2 against rune 2 of the word with the same rank in the section: 2989 equal (shuffled 1120)
+   z +61.1  odd-sum   place 2 against rune 2 of the word with the same rank in the section: 2989 equal (shuffled 1128)
+   z +47.6  even-sum  place 1 against rune 1 of the word with the same rank in the section: 2641 equal (shuffled 1182)
+   z +46.6  odd-sum   place 1 against rune 1 of the word with the same rank in the section: 2641 equal (shuffled 1186)
+   z +23.7  even-sum  place 3 against rune 3 of the word with the same rank in the section: 993 equal (shuffled 526)

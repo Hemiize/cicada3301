@@ -1,0 +1,30 @@
+
+== the text: 327 tests; against runes shuffled inside the words: z mean -0.56, sd 0.81, largest +2.1; against flat random texts: mean -0.42, sd 0.94, largest +2.4
+   z  +2.1 /  +2.4  all       prime sum mod 58: 6765 equal of 190618 (shuffled 6613)
+   z  +2.0 /  +1.6  all       prime sum mod 29, index sum mod 29: 618 equal of 14291 (shuffled 577)
+   z  +1.6 /  +0.9  odd-sum   prime sum mod 58: 1736 equal of 48339 (shuffled 1676)
+   z  +1.6 /  +2.3  even-sum  prime sum mod 87: 1182 equal of 31380 (shuffled 1128)
+   z  +1.6 /  +1.3  odd-sum   prime sum mod 29, index sum mod 29: 197 equal of 3826 (shuffled 178)
+   z  +1.5 /  +1.2  all       prime sum mod 33: 11537 equal of 330935 (shuffled 11394)
+   z  +1.3 /  +0.7  odd-sum   prime sum mod 33: 2888 equal of 82392 (shuffled 2825)
+   z  +1.3 /  +0.9  all       prime sum mod 11: 34352 equal of 991752 (shuffled 34140)
+
+== control 1: alphabets chosen by the cipher word's index sum mod 29 (1908 of 2896 words found a fixed point): 327 tests; against runes shuffled inside the words: z mean +89.40, sd 34.45, largest +215.2; against flat random texts: mean +172.56, sd 70.42, largest +403.7
+   z +215.2 / +378.3  all       prime sum, length: 22945 equal of 32688 (shuffled 7415)
+   z +212.2 / +363.4  all       prime sum: 23379 equal of 47100 (shuffled 7926)
+   z +199.4 / +311.8  all       prime sum mod 29, index sum mod 29: 23020 equal of 34674 (shuffled 7494)
+   z +199.2 / +403.7  all       index sum, length: 24565 equal of 54896 (shuffled 8446)
+   z +194.9 / +345.3  all       prime sum mod 29, length: 24654 equal of 87558 (shuffled 9168)
+   z +190.8 / +402.3  all       index sum mod 29, length: 26725 equal of 91737 (shuffled 9685)
+   z +166.5 / +210.7  odd-sum   prime sum mod 29, index sum mod 29: 10912 equal of 13696 (shuffled 3495)
+   z +162.6 / +280.1  all       sum of (index+1): 26671 equal of 120565 (shuffled 10622)
+
+== control 2: alphabets chosen by the cipher word's index sum mod 29 (1953 of 2896 words found a fixed point): 327 tests; against runes shuffled inside the words: z mean +150.90, sd 55.79, largest +291.0; against flat random texts: mean +442.86, sd 196.09, largest +1437.7
+   z +291.0 / +590.7  all       index sum mod 29, length: 80467 equal of 143511 (shuffled 28163)
+   z +289.1 / +578.7  all       index sum, length: 79144 equal of 110361 (shuffled 26840)
+   z +283.1 / +566.3  all       prime sum, length: 78206 equal of 86475 (shuffled 26217)
+   z +282.1 / +500.3  all       prime sum mod 29, length: 79659 equal of 166406 (shuffled 27566)
+   z +281.0 / +754.4  all       prime sum mod 61: 83644 equal of 256349 (shuffled 31680)
+   z +280.8 / +859.2  all       prime sum: 78546 equal of 96916 (shuffled 26585)
+   z +277.8 / +385.2  all       prime sum mod 5, length: 92219 equal of 517172 (shuffled 38375)
+   z +274.3 / +476.7  all       prime sum mod 29, index sum mod 29: 78286 equal of 89539 (shuffled 26327)

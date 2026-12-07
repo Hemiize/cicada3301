@@ -1,0 +1,16 @@
+
+== the text: 286 feature tests; z mean +0.22, sd 1.01, largest +2.8, smallest -2.6
+   z  +2.8  even-sum  second nearest odd-sum word before: first and last rune: 350 equal (shuffled 304) of 8913 rune pairs
+   z  +2.8  even-sum  nearest odd-sum word after: first and last rune: 358 equal (shuffled 308) of 8977 rune pairs
+   z  +2.6  even-sum  second nearest odd-sum word after: length and last rune: 815 equal (shuffled 742) of 21737 rune pairs
+   z  +2.6  even-sum  index sum of the line so far (exact): 5306 equal (shuffled 5145) of 150380 rune pairs
+   z  +2.5  even-sum  index sum of the section so far mod 9: 12952 equal (shuffled 12708) of 371688 rune pairs
+   z  +2.5  even-sum  nearest odd-sum word before: first two runes: 313 equal (shuffled 275) of 8104 rune pairs
+   z  +2.5  even-sum  second nearest even-sum word before: length and last rune: 627 equal (shuffled 572) of 16756 rune pairs
+   z  +2.3  all       nearest odd-sum word after: first and last rune: 972 equal (shuffled 905) of 26460 rune pairs
+
+== control: message words keyed by the number of the nearest random odd-sum word before: 287 feature tests; z mean +1.80, sd 5.32, largest +56.2, smallest -3.2
+   z +56.2  even-sum  nearest odd-sum word before: index sum (exact): 4928 equal (shuffled 2132) of 59724 rune pairs
+   z +40.9  all       nearest odd-sum word before: index sum (exact): 11163 equal (shuffled 8168) of 235580 rune pairs
+   z +19.0  even-sum  previous index sum, own length: 442 equal (shuffled 179) of 4832 rune pairs
+   z +17.1  even-sum  nearest odd-sum word before: prime sum (exact): 743 equal (shuffled 423) of 11992 rune pairs

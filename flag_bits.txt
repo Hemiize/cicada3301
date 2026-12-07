@@ -1,0 +1,28 @@
+2896 words; even-sum 1446; sections of [158, 255, 383, 2, 435, 224, 349, 355, 735] words
+
+A. groups of m bits, chi-square of the group counts as z (flat = 0 ± 1):
+   m=2: z by phase -1.0 -1.2
+   m=3: z by phase -1.1 +0.1 -0.3
+   m=4: z by phase -2.1 -1.6 -1.6 -0.2
+   m=5: z by phase +0.9 +1.4 -1.5 -0.2 -0.2
+   m=6: z by phase -1.6 -0.3 +0.4 -0.5 -0.4 -1.7
+   m=7: z by phase -0.4 -1.8 -0.6 -0.3 +0.8 -1.4 -0.4
+   m=8: z by phase -0.5 -0.6 -0.6 +1.8 -0.4 -1.5 -1.2 -0.6
+
+B1. library: 102 functions x 8 readings  [4s]
+   (no mpmath: bits of pi and e skipped)
+B2. automatic and arithmetic bit sequences: 18  [4s]
+B3. Legendre symbols, 477 primes, 1495502 phase tests: largest |z| 5.0 (mod 3019, restart per section, phase 2051); 4.8 (mod 1097, whole text, phase 950); 4.8 (mod 3121, whole text, phase 2204); 4.7 (mod 2861, whole text, phase 295); 4.7 (mod 2963, whole text, phase 1132)  [4s]
+B. 502068 agreement tests on library and automatic sequences: largest |z| per sequence mean 2.22; overall largest:
+   |z| 4.6  (composite_n mod 29) mod 2 (restart per section, start 83): agreement 45.7 %
+   |z| 4.6  phi(composite_n) rising (restart per section, start 120): agreement 45.8 %
+   |z| 4.5  (x+1(composite_n) mod 29) mod 2 (restart per section, start 83): agreement 54.2 %
+   |z| 4.5  gpf(n) mod 8 >= 4 (whole text, start 253): agreement 45.9 %
+   |z| 4.5  (x div 2(composite_n) mod 29) rising (restart per section, start 119): agreement 45.9 %
+   |z| 4.2  (x^2(semiprime_n) mod 29) rising (restart per section, start 287): agreement 46.1 %
+   |z| 4.2  x^2(composite_n) mod 2 (restart per section, start 120): agreement 53.9 %
+   |z| 4.2  x-1(composite_n) mod 2 (restart per section, start 120): agreement 46.1 %
+   a true match would give 100 % agreement = z 54; chance largest for this many tests about 5.4
+
+C. OEIS: 177101 sequences with 40+ terms and both parities; 10626060 comparisons; expected longest run of agreement from the start by chance about 23 bits
+   run 25 of 89 terms: A387607 at section 13 start, sequence offset 1, inverted; agreement over all its terms 50/89

@@ -1,0 +1,45 @@
+== even-sum words, windows of 12 words of this kind: 1356 windows; z mean +0.26, variance 1.38 (shuffled 1.04 ± 0.11); largest +8.2 (shuffled 4.3 ± 0.9, max 10.1); windows with z >= 3: 28 (shuffled 10.9 ± 5.7)
+   words 1939-1955 (section 14): 27 equal of 189 pairs, z +8.2
+   words 850-865 (section 11): 18 equal of 193 pairs, z +4.5
+   words 2354-2372 (section 15): 17 equal of 181 pairs, z +4.4
+   words 1164-1187 (section 11): 18 equal of 200 pairs, z +4.3
+   words 275-294 (section 8): 17 equal of 191 pairs, z +4.1
+   words 1693-1718 (section 13): 15 equal of 184 pairs, z +3.5
+   words 2012-2036 (section 14): 16 equal of 208 pairs, z +3.4
+   words 93-122 (section 7): 13 equal of 157 pairs, z +3.3
+   words 1534-1558 (section 13): 16 equal of 223 pairs, z +3.0
+   words 389-411 (section 8): 11 equal of 137 pairs, z +2.9
+   words 697-725 (section 9): 14 equal of 208 pairs, z +2.6
+   words 2771-2790 (section 15): 14 equal of 211 pairs, z +2.5
+== odd-sum words, windows of 12 words of this kind: 1362 windows; z mean -0.09, variance 0.99 (shuffled 1.00 ± 0.10); largest +4.0 (shuffled 4.3 ± 0.9, max 10.3); windows with z >= 3: 16 (shuffled 9.4 ± 5.3)
+   words 948-964 (section 11): 18 equal of 211 pairs, z +4.0
+   words 2171-2198 (section 15): 15 equal of 184 pairs, z +3.5
+   words 13-42 (section 7): 18 equal of 238 pairs, z +3.5
+   words 1739-1757 (section 13): 14 equal of 175 pairs, z +3.3
+   words 1076-1094 (section 11): 12 equal of 146 pairs, z +3.2
+   words 50-69 (section 7): 16 equal of 222 pairs, z +3.1
+   words 1251-1270 (section 12): 16 equal of 223 pairs, z +3.0
+   words 421-439 (section 9): 14 equal of 201 pairs, z +2.7
+   words 716-743 (section 9): 11 equal of 148 pairs, z +2.7
+   words 1910-1927 (section 14): 15 equal of 225 pairs, z +2.6
+   words 2052-2068 (section 14): 15 equal of 226 pairs, z +2.6
+   words 2754-2770 (section 15): 14 equal of 208 pairs, z +2.6
+
+per clause (even-sum words, places 1-5):
+  105 clauses with five or more even-sum words; z mean +0.33, sd 1.10; clauses with z >= 2.5: 3
+   section 7 clause 7: words 96-117, 10 even-sum words: 12 equal of 109 (z +4.3); its odd-sum words: 15 of 340
+   section 14 clause 121: words 1913-1975, 34 even-sum words: 86 equal of 1616 (z +4.1); its odd-sum words: 40 of 1368
+   section 13 clause 91: words 1532-1553, 12 even-sum words: 16 equal of 233 (z +2.9); its odd-sum words: 8 of 221
+   section 15 clause 148: words 2362-2369, 5 even-sum words: 3 equal of 24 (z +2.4); its odd-sum words: 0 of 19
+   section 13 clause 102: words 1692-1699, 5 even-sum words: 3 equal of 25 (z +2.3); its odd-sum words: 0 of 17
+   section 15 clause 139: words 2218-2234, 12 even-sum words: 12 equal of 187 (z +2.2); its odd-sum words: 0 of 34
+   section 7 clause 8: words 122-157, 21 even-sum words: 30 equal of 601 (z +2.1); its odd-sum words: 9 of 438
+   section 13 clause 106: words 1730-1742, 6 even-sum words: 4 equal of 44 (z +2.1); its odd-sum words: 2 of 70
+   section 14 clause 116: words 1841-1871, 17 even-sum words: 21 equal of 412 (z +1.8); its odd-sum words: 10 of 271
+   section 15 clause 147: words 2353-2360, 5 even-sum words: 3 equal of 33 (z +1.8); its odd-sum words: 1 of 27
+   section 12 clause 85: words 1441-1456, 8 even-sum words: 6 equal of 90 (z +1.7); its odd-sum words: 1 of 90
+   section 14 clause 126: words 2070-2092, 13 even-sum words: 14 equal of 267 (z +1.6); its odd-sum words: 3 of 127
+   section 15 clause 171: words 2777-2800, 13 even-sum words: 15 equal of 292 (z +1.6); its odd-sum words: 9 of 214
+   section 7 clause 2: words 36-58, 12 even-sum words: 11 equal of 207 (z +1.5); its odd-sum words: 11 of 246
+   section 13 clause 104: words 1708-1724, 9 even-sum words: 6 equal of 102 (z +1.3); its odd-sum words: 4 of 167
+  all clauses together: 1291 of 33912 (3.81 %), z +3.6

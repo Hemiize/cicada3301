@@ -1,0 +1,1 @@
+control 1: 981 pairs; best score after 12 starts +37.5; true alphabet scores +12.6; runes placed as in the true alphabet (best shift / reflection): 5 of 29  [2s]

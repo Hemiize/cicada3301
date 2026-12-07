@@ -52,7 +52,8 @@ def run_text(s, c=None, B=3000):
 
 if __name__ == "__main__":
     t0 = time.time(); rng = np.random.default_rng(43)
-    out = open(os.path.join(ROOT, "even_law_texts.txt"), "w", encoding="utf-8")
+    EXTRA = os.environ.get("EXTRA", "")            # "label=path;label=path": only these texts, own output file
+    out = open(os.path.join(ROOT, "even_law_texts_extra.txt" if EXTRA else "even_law_texts.txt"), "a" if EXTRA else "w", encoding="utf-8")
 
     def P(*a):
         s = " ".join(str(x) for x in a); print(s, flush=True); out.write(s + "\n"); out.flush()
@@ -68,10 +69,15 @@ if __name__ == "__main__":
     pt = os.path.join(ROOT, "data", "lp_translation.txt")
     if os.path.exists(pt):
         files["read pages, plaintext"] = pt
+    keep = {"Emerson, Essays I": files["Emerson, Essays I"], "Mabinogion": files.get("Mabinogion")}
+    if EXTRA:
+        files = dict(keep); texts = {}
+        for item in EXTRA.split(";"):
+            lab, pth = item.split("=", 1); files[lab] = pth
     for lab, pth in files.items():
         for sn, sp in (("rune spelling", rune_spell), ("letter spelling", plain_spell)):
             v = spell_all(pth, sp)
-            if len(v) > 20000 or lab.startswith("read pages") or lab.startswith("Liber"):
+            if len(v) > 20000 or lab.startswith("read pages") or lab.startswith("Liber") or EXTRA:
                 texts[f"{lab}, {sn}"] = v
     # control
     mab = [v for k, v in texts.items() if k.startswith("Mabinogion, rune")][0]
@@ -81,6 +87,8 @@ if __name__ == "__main__":
     r = run_text(mab[max(0, st - 3000):st + 30000], ctl)
     P(f"control (Emerson under the Mabinogion from rune {st}, law B2, odd-sum words noise): " + "; ".join(f"{k} {v[0]:.0f}@{v[1] + max(0, st - 3000)}" for k, v in r.items()))
     for lab, v in texts.items():
+        if EXTRA and (lab.startswith("Emerson") or lab.startswith("Mabinogion")):
+            continue
         if len(v) < max(MAXI.values()) + 10:
             P(f"{lab}: {len(v)} runes, too short for the laws over the whole text; section laws only")
         r = run_text(v)

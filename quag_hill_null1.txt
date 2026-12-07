@@ -1,0 +1,1 @@
+null 1: 945 pairs; best score after 12 starts +30.1  [2s]

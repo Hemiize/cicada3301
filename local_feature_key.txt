@@ -1,0 +1,30 @@
+
+== the text: 523 tests; z mean -0.02, sd 1.01, largest +2.8, smallest -2.4
+   z  +2.8  even-sum  kinds of the two words before: equal value 212/4424 (4.79 %), other value 3.89 %
+   z  +2.7  odd-sum   own word: product of (index+1) mod 29: equal value 42/859 (4.89 %), other value 3.14 %
+   z  +2.6  odd-sum   own word: prime sum mod 13: equal value 45/980 (4.59 %), other value 3.15 %
+   z  +2.5  even-sum  kind of the previous word: equal value 394/8837 (4.46 %), other value 3.78 %
+   z  +2.5  even-sum  own word: product of (index+1) mod 29: equal value 50/881 (5.68 %), other value 3.91 %
+   z  +2.5  even-sum  previous word: parity: equal value 394/8831 (4.46 %), other value 3.78 %
+   z  +2.5  even-sum  word two back: last rune: equal value 36/583 (6.17 %), other value 4.05 %
+   z  +2.4  odd-sum   word number in the line mod 6: equal value 103/2541 (4.05 %), other value 3.19 %
+   z  +2.4  even-sum  odd-sum words since the last even-sum word: equal value 292/6471 (4.51 %), other value 3.89 %
+   z  +2.3  even-sum  own word: index sum mod 11: equal value 69/1345 (5.13 %), other value 3.90 %
+
+control: alphabets per clause and per value of 'previous word: length' (the words flagged even-sum in the real text carry the planted rule)
+
+== control previous word: length: 527 tests; z mean +0.71, sd 1.89, largest +10.9, smallest -3.2
+   z +10.9  even-sum  previous word: length: equal value 226/2546 (8.88 %), other value 3.80 %
+   z  +8.1  even-sum  previous length, own length: equal value 57/418 (13.64 %), other value 4.30 %
+   z  +7.7  even-sum  previous word: length mod 5: equal value 269/3825 (7.03 %), other value 3.84 %
+   z  +7.3  even-sum  own word: index sum mod 40: equal value 46/384 (11.98 %), other value 4.46 %
+   z  +6.5  even-sum  own word: prime sum mod 58: equal value 32/247 (12.96 %), other value 4.52 %
+
+control: alphabets per clause and per value of 'word number in the clause mod 4' (the words flagged even-sum in the real text carry the planted rule)
+
+== control word number in the clause mod 4: 530 tests; z mean +0.62, sd 2.14, largest +13.4, smallest -3.9
+   z +13.4  even-sum  word number in the section mod 4: equal value 281/3170 (8.86 %), other value 3.43 %
+   z +11.1  even-sum  word number in the clause mod 4: equal value 281/3170 (8.86 %), other value 3.43 %
+   z  +8.5  even-sum  word number in the clause mod 2: equal value 467/7940 (5.88 %), other value 3.20 %
+   z  +8.0  even-sum  word number in the section mod 8: equal value 130/1421 (9.15 %), other value 3.98 %
+   z  +7.9  even-sum  word number in the section mod 2: equal value 467/7940 (5.88 %), other value 3.20 %
