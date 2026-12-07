@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "What fixes the parity of a word, and what makes one stretch (words 1939-1955) hold a key",
-  "since": 1796651321.6912959
+  "text": "Why equal runes are avoided in three places (neighbours, starts of odd-sum words, five apart in one class) and favoured in one",
+  "since": 1796654522.5481853
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1349,9 +1349,14 @@
    "t": 1796652316.0099387,
    "kind": "clue",
    "text": "The first-rune rule has a sharp edge: odd-sum words of equal length never begin alike within five words (2 of 522), and are back at chance at six."
+  },
+  {
+   "t": 1796654522.330154,
+   "kind": "info",
+   "text": "Sixth batch: doubles are a flat per-pair leak (not redo-once, no phase); no other local rule; first-rune rule is not draw + length; echo also leans on the last rune's parity (weak)"
   }
  ],
- "updated": 1796652841.2263145,
+ "updated": 1796654522.5481865,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -3202,6 +3207,51 @@
    "control": "English: +0.8 runes, 3.5 sd",
    "verdict": "negative",
    "detail": "Neither kind of word is in prose order"
+  },
+  {
+   "round": 14,
+   "what": "Doubles: redo the word once when it has a double?",
+   "tests": 9,
+   "top": "flat leak favoured by 8.2 log units",
+   "control": "model prediction: 45 doubles in long words, 28 found",
+   "verdict": "negative",
+   "detail": "Rate per pair is flat across word lengths; survivors are not in long words."
+  },
+  {
+   "round": 14,
+   "what": "Doubles: block or phase of a counter",
+   "tests": 507,
+   "top": "+4.1",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "13 counters x moduli 2-40; gaps memoryless."
+  },
+  {
+   "round": 14,
+   "what": "Linear relations among neighbouring runes",
+   "tests": 73921,
+   "top": "-4.6 / +4.6 besides the doubles",
+   "control": "random runes with thinned doubles: -4.2 / +4.5",
+   "verdict": "negative",
+   "detail": "2,549 relations x 29 constants over 2-5 runes."
+  },
+  {
+   "round": 14,
+   "what": "First rune of odd-sum words = draw + amount fixed by length",
+   "tests": 1,
+   "top": "57 repeats left (shuffled 71 +- 6)",
+   "control": "planted: 6 and 24 left",
+   "verdict": "negative",
+   "detail": "The rule stays confined to equal length."
+  },
+  {
+   "round": 14,
+   "what": "Is sum parity the sharpest flag?",
+   "tests": 35,
+   "top": "sum parity sharpest; last-rune parity adds 4.2 sd",
+   "control": "fitted colouring fails on held-out sections",
+   "verdict": "open",
+   "detail": "Echo by (sum, last rune): 9.3 / 5.2 / 4.7 / 1.2 %. Weak lead."
   }
  ]
 }

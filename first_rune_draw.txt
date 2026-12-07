@@ -1,0 +1,22 @@
+odd-sum words
+  the text: 3635 nearby pairs (522 of equal length); repeats raw 97 (chance 125); after fitting g: 57; shuffled first runes after fitting: 71.0 +- 5.8 (min 59) -> z -2.4
+    g by length 1..10: [0, 9, 1, 2, 9, 0, 28, 1, 24, 25]
+    lengths (3,4): 151 pairs, emptiest difference 1: 1 (expected 5.2)
+    lengths (3,2): 148 pairs, emptiest difference 4: 1 (expected 5.1)
+    lengths (2,3): 138 pairs, emptiest difference 20: 1 (expected 4.8)
+    lengths (4,3): 164 pairs, emptiest difference 1: 2 (expected 5.7)
+    lengths (5,3): 103 pairs, emptiest difference 17: 0 (expected 3.6)
+    lengths (6,3): 99 pairs, emptiest difference 27: 0 (expected 3.4)
+even-sum words
+  the text: 3629 nearby pairs (539 of equal length); repeats raw 163 (chance 125); after fitting g: 71; shuffled first runes after fitting: 69.7 +- 6.1 (min 57) -> z +0.2
+control (draw that does not repeat within eight odd-sum words, plus g(length))
+  control: 3635 nearby pairs (522 of equal length); repeats raw 98 (chance 125); after fitting g: 6; shuffled first runes after fitting: 69.3 +- 9.3 (min 51) -> z -6.8
+    g by length 1..10: [0, 26, 3, 4, 12, 0, 3, 14, 14, 22]
+    lengths (4,3): 164 pairs, emptiest difference 28: 0 (expected 5.7)
+    lengths (3,4): 151 pairs, emptiest difference 1: 0 (expected 5.2)
+    lengths (3,2): 148 pairs, emptiest difference 23: 0 (expected 5.1)
+    lengths (2,3): 138 pairs, emptiest difference 6: 0 (expected 4.8)
+    lengths (3,5): 114 pairs, emptiest difference 4: 0 (expected 3.9)
+    lengths (2,4): 106 pairs, emptiest difference 7: 0 (expected 3.7)
+control (no repeat within three odd-sum words)
+  control: 3635 nearby pairs (522 of equal length); repeats raw 116 (chance 125); after fitting g: 24; shuffled first runes after fitting: 69.7 +- 6.9 (min 58) -> z -6.6

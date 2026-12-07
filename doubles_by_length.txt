@@ -1,0 +1,29 @@
+doubles in total: 86 | words with at least one: 85 | words with two or more: 1
+
+length: words, pairs, doubles, rate per pair; inside-word pairs only: pairs, doubles, rate
+  1-1:   83 words,    83 pairs,   0 doubles, 0.00 % | inside     0,   0, 0.00 % | across the break before: 0/83 = 0.00 %
+  2-2:  448 words,   896 pairs,   4 doubles, 0.45 % | inside   448,   1, 0.22 % | across the break before: 3/448 = 0.67 %
+  3-3:  720 words,  2160 pairs,  16 doubles, 0.74 % | inside  1440,  10, 0.69 % | across the break before: 6/720 = 0.83 %
+  4-4:  513 words,  2052 pairs,  17 doubles, 0.83 % | inside  1539,  12, 0.78 % | across the break before: 5/513 = 0.97 %
+  5-5:  317 words,  1585 pairs,  12 doubles, 0.76 % | inside  1268,   6, 0.47 % | across the break before: 6/317 = 1.89 %
+  6-6:  256 words,  1536 pairs,   9 doubles, 0.59 % | inside  1280,   8, 0.62 % | across the break before: 1/256 = 0.39 %
+  7-7:  216 words,  1512 pairs,   7 doubles, 0.46 % | inside  1296,   7, 0.54 % | across the break before: 0/216 = 0.00 %
+  8-9:  234 words,  1950 pairs,  14 doubles, 0.72 % | inside  1716,  12, 0.70 % | across the break before: 2/234 = 0.85 %
+  10-14:  109 words,  1182 pairs,   7 doubles, 0.59 % | inside  1073,   7, 0.65 % | across the break before: 0/109 = 0.00 %
+
+flat leak: rate 0.664 % per pair.  Redo once (no free parameter): expected doubles 79.2 (observed 86)
+Poisson log-likelihood per word: flat -378.00, redo-once shape -386.23  (difference -8.23 for redo)
+   length 1-2: observed   4; flat predicts   6.5; redo once predicts   2.4 (unscaled   2.2)
+   length 3-3: observed  16; flat predicts  14.3; redo once predicts   8.1 (unscaled   7.4)
+   length 4-4: observed  17; flat predicts  13.6; redo once predicts  10.1 (unscaled   9.3)
+   length 5-6: observed  21; flat predicts  20.7; redo once predicts  20.5 (unscaled  18.9)
+   length 7-14: observed  28; flat predicts  30.8; redo once predicts  45.0 (unscaled  41.4)
+   even-sum length 1-3: 10 doubles in 1532 pairs = 0.65 %
+   even-sum length 4-5: 15 doubles in 1897 pairs = 0.79 %
+   even-sum length 6-14: 20 doubles in 3034 pairs = 0.66 %
+   odd-sum length 1-3: 10 doubles in 1607 pairs = 0.62 %
+   odd-sum length 4-5: 14 doubles in 1740 pairs = 0.80 %
+   odd-sum length 6-14: 17 doubles in 3146 pairs = 0.54 %
+
+words with two or more doubles: observed 1, flat leak predicts 1.57
+correlation of 'pair is a double' with the length of its word: -0.0029 (sd under no relation 0.0088, z -0.3)

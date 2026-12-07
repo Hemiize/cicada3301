@@ -1,0 +1,29 @@
+echo pairs 2105, echoes 104 (4.94 %)
+
+(a) echo by class, sharpest first
+   z +11.8  index sum mod 2   0: 73/1054 1: 31/1051
+   z +11.8  XOR of bit 0 of the indices   0: 73/1054 1: 31/1051
+   z +11.8  alternating sum mod 2 (same as sum)   0: 73/1054 1: 31/1051
+   z  +9.1  index sum mod 4   0: 47/550 1: 11/497 2: 26/504 3: 20/554
+   z  +8.5  last rune parity   0: 38/1131 1: 66/974
+   z  +6.2  count of odd runes mod 4   0: 36/532 1: 12/489 2: 37/522 3: 19/562
+   z  +6.1  index sum mod 8   0: 21/280 1: 8/250 2: 15/224 3: 10/258 4: 26/270 5: 3/247 6: 11/280 7: 10/296
+   z  +4.7  index sum mod 6   0: 27/379 1: 11/338 2: 17/303 3: 12/365 4: 29/372 5: 8/348
+   z  +2.5  first rune parity   0: 42/1065 1: 62/1040
+   z  +1.3  index sum mod 5   0: 19/404 1: 19/442 2: 13/364 3: 20/446 4: 33/449
+   z  +1.2  prime sum mod 8   0: 11/259 1: 9/258 2: 11/269 3: 14/243 4: 12/322 5: 17/254 6: 22/272 7: 8/228
+   z  +1.0  sum of (index+1) mod 2 (sum + length)   0: 62/1098 1: 42/1007
+
+(b) equal-length pairs within five words: 2079, beginning alike 64 (chance 71.7)
+   z  -3.8  index sum mod 2: class 1: 2 of 522 pairs
+   z  -3.8  XOR of bit 0 of the indices: class 1: 2 of 522 pairs
+   z  -3.8  alternating sum mod 2 (same as sum): class 1: 2 of 522 pairs
+   z  -3.5  sum of the first five runes mod 2: class 1: 3 of 507 pairs
+   z  -3.1  count of odd runes mod 4: class 1: 0 of 266 pairs
+   z  -2.5  prime sum mod 4: class 1: 1 of 235 pairs
+   z  -2.4  sum of (index+1) mod 4: class 0: 0 of 156 pairs
+   z  -2.3  word number parity: class 1: 6 of 432 pairs
+   z  -2.1  sum of (index+1) mod 2 (sum + length): class 0: 11 of 595 pairs
+   z  -1.6  sum without the first rune mod 2: class 0: 12 of 549 pairs
+   z  -1.3  XOR of bit 1 of the indices: class 0: 12 of 497 pairs
+   z  -1.1  sum mod 29, parity of that: class 0: 14 of 545 pairs
