@@ -1,3 +1,15 @@
   Mabinogion, runes (rune spelling) (428133 elements) done, largest z so far 5.95  [1001s]
   Mabinogion, letters (454310 elements) done, largest z so far 6.00  [2044s]
   Mabinogion, word prime sums (111256 elements) done, largest z so far 6.00  [2246s]
+  Mabinogion, word index sums (111256 elements) done, largest z so far 6.00  [2449s]
+  Mabinogion, word lengths (letters) (111256 elements) done, largest z so far 6.00  [2649s]
+Mabinogion: 95 combinations, 22318669 offsets; largest z:
+   z =  6.00  letters  law P2 all  offset 130133 of 442408
+   z =  5.95  runes (rune spelling)  law P2 all  offset 362052 of 416231
+   z =  5.94  runes (rune spelling)  law P3 all  offset 60640 of 415177
+   z =  5.66  word lengths (letters)  law P1 all  offset 31994 of 97533
+   z =  5.64  word prime sums  law P3 all  offset 28082 of 98300
+   z =  5.64  word lengths (letters)  law P1 sec  offset 81275 of 107775
+   z =  5.63  word lengths (letters)  law Q3 all  offset 20199 of 98300
+   z =  5.56  letters  law A sec  offset 67353 of 450637
+   mean of the largest z per combination 4.99
