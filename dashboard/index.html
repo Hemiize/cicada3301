@@ -104,6 +104,7 @@ section{margin-top:44px}
 .clue .split .chart{margin-top:0}
 @media (max-width:900px){.clue .split{grid-template-columns:1fr;gap:6px}}
 .dot3{cursor:default}
+.dotea{cursor:default}
 .clue p{margin:6px 0 0;color:var(--muted);font-size:14px}
 .weight{display:flex;align-items:center;gap:8px;font:600 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
 .pips{display:flex;gap:3px} .pips i{width:14px;height:4px;border-radius:2px;background:var(--line2)} .pips i.on{background:var(--gold)}
@@ -419,6 +420,19 @@ function echoChart(d, chance){
   s += `<line x1="${L}" x2="${W}" y1="${y(chance)}" y2="${y(chance)}" stroke="#c9a65a" stroke-dasharray="4 4"/><text x="${W}" y="${y(chance)-6}" text-anchor="end" style="fill:#c9a65a">chance ${chance} %</text>`;
   return s + `</svg><div class="muted" style="font-size:12px;margin-top:2px">Distance between the two runes, inside one word</div>`;
 }
+function eaChart(c){
+  const rows = c.rows, rh = 24, W = 520, L = 40, R = 16, T = 30, H = T + rows.length * rh + 26, max = c.max;
+  const x = v => L + (W - L - R) * Math.min(v, max) / max, y = i => T + i * rh + rh / 2;
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Expected count of each rare rune in an English text of this length, against the 86 doubled runes">`;
+  for (const g of [0, 50, 100, 150, 200]) s += `<line x1="${x(g)}" x2="${x(g)}" y1="${T}" y2="${H - 26}" stroke="#2b2721"/><text x="${x(g)}" y="${H - 9}" text-anchor="middle">${g}</text>`;
+  rows.forEach((r, i) => { const hot = r.rune === "EA";
+    s += `<text x="${L - 10}" y="${y(i) + 4}" text-anchor="end" style="${hot ? "fill:#ebe4d5;font-weight:600" : ""}">${r.rune}</text>`;
+    s += `<line x1="${x(Math.min(r.solved, r.emerson))}" x2="${x(Math.max(r.solved, r.emerson))}" y1="${y(i)}" y2="${y(i)}" stroke="#4a4438" stroke-width="2"/>`;
+    s += `<circle class="dotea" data-i="${i}" data-k="emerson" cx="${x(r.emerson).toFixed(1)}" cy="${y(i)}" r="4.5" fill="#8f8672" stroke="#191713" stroke-width="2"/>`;
+    s += `<circle class="dotea" data-i="${i}" data-k="solved" cx="${x(r.solved).toFixed(1)}" cy="${y(i)}" r="4.5" fill="#c9a65a" stroke="#191713" stroke-width="2"/>`; });
+  s += `<line x1="${x(c.found)}" x2="${x(c.found)}" y1="${T - 8}" y2="${H - 26}" stroke="#d4563b" stroke-width="2"/><text x="${x(c.found) + 8}" y="${T - 12}" style="fill:#ebe4d5;font-weight:600">${c.found} doubled runes</text>`;
+  return s + `</svg><div class="muted" style="font-size:12px;margin-top:2px"><span style="color:#c9a65a">●</span> read pages &nbsp; <span style="color:#8f8672">●</span> Emerson, Essays &nbsp;·&nbsp; how often each rune would occur in 12,956 runes of English</div>`;
+}
 function orderChart(c){
   const W = 620, H = 230, L = 40, R = 96, B = 40, T = 14, n = c.pos.length, lo = 3, hi = 6;
   const x = i => L + (W - L - R) * (i + (c.pos[i] > 0 ? 1 : 0)) / n, y = v => T + (H - T - B) * (1 - (v - lo) / (hi - lo));
@@ -539,12 +553,14 @@ function render(st){
       `<tr><td class="w"><b>${esc(t.what)}</b>${t.detail ? `<span>${md(t.detail)}</span>` : ""}</td><td class="n" data-l="Tests">${t.tests ? fmt(t.tests) : "–"}</td><td class="m" data-l="Largest score">${esc(t.top)}</td><td class="m" data-l="Planted key">${esc(t.control)}</td><td data-l="Verdict"><span class="tag ${V[t.verdict] || "neg"}">${esc(t.verdict)}</span></td></tr>`).join("") + "</tbody>";
     $("testsub").textContent = "Round " + curRound + " · " + tests.length + " tests · newest first"; }
   // clues
-  if (changed("clues", [st.clues, st.charts.echo, st.charts.doubles, st.charts.order])) { $("clues").innerHTML = st.clues.map(c => { const wide = c.id === "echo" || c.id === "doubles";
+  if (changed("clues", [st.clues, st.charts.echo, st.charts.doubles, st.charts.order, st.charts.ea])) { $("clues").innerHTML = st.clues.map(c => { const wide = c.id === "echo" || c.id === "doubles";
       if (c.id === "order" && st.charts.order) return `<div class="card clue full"><div class="split"><div><div class="weight"><span class="pips">${[1,2,3].map(k => `<i class="${k <= c.weight ? "on" : ""}"></i>`).join("")}</span>${esc(c.weight_label)}</div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p></div><div class="chart" id="orderchart">${orderChart(st.charts.order)}</div></div></div>`;
       let extra = ""; if (c.id === "echo") extra = `<div class="chart" id="echochart">${echoChart(st.charts.echo, st.charts.chance)}</div>`;
-      if (c.id === "doubles") { const d = st.charts.doubles; extra = `<div class="big"><b>−${Math.round(100 * (1 - d.found / d.expected))} %</b><span>of the doubled runes that chance would produce are gone</span></div><div class="cmp"><div class="row"><span>chance</span><div><div class="b" data-w="100"></div></div><span class="n">${d.expected}</span></div><div class="row"><span>found</span><div><div class="b hot" data-w="${100*d.found/d.expected}"></div></div><span class="n">${d.found}</span></div></div>`; }
+      if (c.id === "doubles") { const d = st.charts.doubles; extra = `<div class="big"><b>−${Math.round(100 * (1 - d.found / d.expected))} %</b><span>of the doubled runes that chance would produce are gone</span></div><div class="cmp"><div class="row"><span>chance</span><div><div class="b" data-w="100"></div></div><span class="n">${d.expected}</span></div><div class="row"><span>found</span><div><div class="b hot" data-w="${100*d.found/d.expected}"></div></div><span class="n">${d.found}</span></div></div>${st.charts.ea ? `<div class="chart" id="eachart">${eaChart(st.charts.ea)}</div>` : ""}`; }
       return `<div class="card clue ${wide ? "wide" : ""}"><div class="weight"><span class="pips">${[1,2,3].map(k => `<i class="${k <= c.weight ? "on" : ""}"></i>`).join("")}</span>${esc(c.weight_label)}</div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p>${extra}</div>`; }).join("");
     requestAnimationFrame(() => document.querySelectorAll(".cmp .b").forEach(b => b.style.width = b.dataset.w + "%"));
+    document.querySelectorAll("#eachart .dotea").forEach(b => { const r = st.charts.ea.rows[+b.dataset.i], k = b.dataset.k, v = r[k];
+      bindTip(b, `<b>Rune ${r.rune}</b>${k === "solved" ? "at its rate on the read pages" : "at its rate in Emerson's Essays"}<br>${v.toFixed(0)} expected in 12,956 runes · the unread pages have ${st.charts.ea.found} doubles`); });
     document.querySelectorAll("#orderchart .dot3").forEach(b => { const o = st.charts.order, i = +b.dataset.i, k = b.dataset.k, p = o.pos[i], nm = {emerson: "Emerson, Essays", solved: "Read pages", unsolved: "Unread pages"}[k];
       bindTip(b, `<b>${nm}</b>${p < 0 ? (p === -1 ? "last word before the stop" : (-p) + " words before the stop") : (p === 1 ? "first word after the stop" : p + " words after the stop")}<br>mean ${o[k][i].toFixed(2)} runes · ${o.z[k][i] > 0 ? "+" : "−"}${Math.abs(o.z[k][i]).toFixed(1)} standard deviations from that text's average`); });
     document.querySelectorAll("#echochart .bar1").forEach(b => { const p = st.charts.echo[+b.dataset.i];

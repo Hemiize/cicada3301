@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Looking for the next untested family; all sweeps of the EA lead and the new starts are finished",
-  "since": 1796606348.6238904
+  "text": "Filler-tolerant decode over the 84,000 larger formula sequences (8 processes, a few hours)",
+  "since": 1796606436.5432138
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -654,6 +654,47 @@
      1.2
     ]
    }
+  },
+  "ea": {
+   "found": 86,
+   "max": 200,
+   "rows": [
+    {
+     "rune": "J",
+     "solved": 13.1,
+     "emerson": 15.2
+    },
+    {
+     "rune": "X",
+     "solved": 21.8,
+     "emerson": 23.1
+    },
+    {
+     "rune": "IA",
+     "solved": 69.6,
+     "emerson": 14.6
+    },
+    {
+     "rune": "EA",
+     "solved": 87.0,
+     "emerson": 88.7
+    },
+    {
+     "rune": "NG",
+     "solved": 134.9,
+     "emerson": 78.1
+    },
+    {
+     "rune": "G",
+     "solved": 174.1,
+     "emerson": 149.7
+    },
+    {
+     "rune": "B",
+     "solved": 174.1,
+     "emerson": 189.3
+    }
+   ]
   }
  },
  "rounds": [
@@ -1023,7 +1064,7 @@
    "text": "The five newly found titled starts as key starts: 84,340 formula sequences, best -183.6 (gibberish). No shared key between the titled segments either."
   }
  ],
- "updated": 1796606348.6238918,
+ "updated": 1796606760.4768908,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1222,6 +1263,12 @@
    "title": "Prefix decode at the five new titled starts",
    "what": "The large additive decode sweep (three-level formula sequences, pairs, triples; runes and differences; all 29 shifts; offsets 0-300) on the first 60 runes after the five titled starts found on the page images. These starts were never used as key starts before.",
    "control": "English about -151, a hit -170 or better, noise best about -187"
+  },
+  "interrupt_dp_big": {
+   "total": null,
+   "title": "Filler-tolerant decode over 84,000 formula sequences",
+   "what": "The decoder that lets any rune be a filler and any key element be skipped, over the large enumeration (three-level compositions, pairs, triples, shifted pairs) that so far was only tested with aligned methods. 13 titled starts, runes and differences, offsets 0-300.",
+   "control": "English with 8 % fillers and 3 % skips -313; noise about -385"
   }
  },
  "tests": [
