@@ -1,5 +1,6 @@
 """Local progress dashboard for the Liber Primus work.  Serves index.html and a small JSON API.
-/api/state     progress.json (maintained with src/track.py) + live facts read from the machine:
+/api/state     progress.json (maintained with src/track.py) + board.json (the evaluation: graded
+               evidence, hypotheses, plan, sources) + live facts read from the machine:
                running analysis processes (grouped), result files grouped into runs with progress,
                downloads, the latest commits.
 /api/notebook  the analysis note of the vault, split into sections and bullets (the full write-up
@@ -230,6 +231,11 @@ class H(BaseHTTPRequestHandler):
             except Exception as e:
                 state = {"error": "progress.json unreadable: " + str(e)}
             state["live"] = live(state.get("runs", {}) if isinstance(state.get("runs"), dict) else {})
+            try:
+                with open(os.path.join(HERE, "board.json"), encoding="utf-8") as f:
+                    state["board"] = json.load(f)
+            except Exception as e:
+                state["board"] = {"error": "board.json unreadable: " + str(e)}
             self.js(state)
         elif path == "/api/notebook":
             self.js(notebook())

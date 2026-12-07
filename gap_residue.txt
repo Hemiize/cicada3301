@@ -1,0 +1,20 @@
+English rune counts from 173386 runes; sum (P - 1/29)^2 = 0.0336; expected z for a never-zero stream on 12956 runes: -4.01
+REAL, unread sections (58 directions each; the smallest of 58 standard normals is about -2.3 +- 0.5)
+   sections 7-15 joined               n  12956: most negative z -1.89 (sign -, e  7); most positive +2.04; e = 0 plain -0.29, e = 1 plain -0.28, e = 28 plain -1.38
+   section 7                          n    729: most negative z -2.14 (sign +, e  9); most positive +3.04; e = 0 plain -0.83, e = 1 plain -1.20, e = 28 plain +0.65
+   section 8                          n   1145: most negative z -3.15 (sign +, e 14); most positive +3.15; e = 0 plain -2.41, e = 1 plain -0.15, e = 28 plain -2.59
+   section 9                          n   1729: most negative z -2.36 (sign -, e  1); most positive +2.10; e = 0 plain -0.45, e = 1 plain -1.58, e = 28 plain +0.48
+   section 10                         n      9: most negative z -1.68 (sign -, e  3); most positive +2.05; e = 0 plain -0.05, e = 1 plain -0.62, e = 28 plain -1.68
+   section 11                         n   1894: most negative z -1.61 (sign -, e  4); most positive +2.35; e = 0 plain -1.53, e = 1 plain +0.29, e = 28 plain -1.40
+   section 12                         n   1021: most negative z -1.55 (sign -, e  1); most positive +2.16; e = 0 plain +2.09, e = 1 plain -0.55, e = 28 plain +0.20
+   section 13                         n   1524: most negative z -1.76 (sign +, e 25); most positive +1.46; e = 0 plain +0.29, e = 1 plain +0.33, e = 28 plain +0.74
+   section 14                         n   1589: most negative z -2.10 (sign -, e 22); most positive +2.68; e = 0 plain +0.87, e = 1 plain +1.21, e = 28 plain -0.75
+   section 15                         n   3316: most negative z -2.31 (sign -, e  6); most positive +2.01; e = 0 plain +0.77, e = 1 plain +0.29, e = 28 plain -0.80
+CONTROLS (Emerson + Mabinogion runes, same section lengths, random start per section, retry rule)
+   key = primes                       n  12956: most negative z -4.38 (sign +, e  0); most positive +2.45; e = 0 plain -4.38, e = 1 plain -1.50, e = 28 plain -0.09
+      doubles 94
+   key = primes - 1                   n  12956: most negative z -4.89 (sign +, e 28); most positive +2.74; e = 0 plain +0.78, e = 1 plain +0.41, e = 28 plain -4.89
+      doubles 80
+   key = uniform 0..28                n  12956: most negative z -2.18 (sign -, e 12); most positive +2.51; e = 0 plain -0.46, e = 1 plain +0.16, e = 28 plain -1.86
+      doubles 93
+random runes, 300 texts: most negative z -2.12 +- 0.48; share <= real (-1.89): 0.663

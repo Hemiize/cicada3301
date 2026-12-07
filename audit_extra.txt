@@ -1,0 +1,39 @@
+English reference: 189150 words, 794130 runes
+English in-word equality rate by lag:  L1: 2.75%  L2: 3.13%  L3: 6.06%  L4: 6.01%  L5: 6.71%  L6: 6.39%  L7: 6.71%  L8: 6.48%
+English adjacent doubles over the joined text: 3.11%;  flat 1/29 = 3.45%
+Liber Primus even-sum words:  L1: 0.62%  L2: 3.49%  L3: 3.98%  L4: 4.37%  L5: 6.93%  L6: 2.58%  L7: 3.91%  L8: 2.40%
+Liber Primus odd-sum words:  L1: 0.63%  L2: 3.47%  L3: 3.43%  L4: 3.73%  L5: 2.95%  L6: 2.37%  L7: 4.32%  L8: 2.78%
+lag-5 differences in even-sum words: zero 73/1054; non-zero chi2 vs flat 19.2 (df 27); corr with English non-zero profile +0.199
+lag-5 differences in odd-sum words: zero 31/1051; non-zero chi2 vs flat 31.4 (df 27); corr with English non-zero profile -0.074
+English lag-5 difference profile: zero 6.71%, max non-zero 4.73%, min 2.07%
+lag-5 equality across word breaks: 375 / 10846 (3.46%), inside words 104 / 2105
+   across breaks, both words even-sum: 104 / 2701 (3.85%)
+   across breaks, both words odd-sum: 95 / 2734 (3.47%)
+C by word length (lag-5 hits / pairs):
+   length  6: even-sum    8/122   odd-sum    1/134
+   length  7: even-sum   13/196   odd-sum    6/236
+   length  8: even-sum   16/243   odd-sum    6/225
+   length  9: even-sum    9/152   odd-sum    6/160
+   length 10: even-sum   13/130   odd-sum    7/130
+   length 11: even-sum     4/90   odd-sum    4/102
+   length 12: even-sum     6/70   odd-sum     0/56
+   length 13: even-sum     2/24   odd-sum      1/8
+   length 14: even-sum     2/27   odd-sum      0/0
+binomial tails at p = 1/29 (one-sided):
+   A doubles  86/12955: P(<=) 2.31e-99  P(>=) 1.00e+00
+   B lag5     104/2105: P(<=) 1.00e+00  P(>=) 2.38e-04
+   C even     73/1054: P(<=) 1.00e+00  P(>=) 3.00e-08
+   C odd      31/1051: P(<=) 2.14e-01  P(>=) 8.34e-01
+   D          80/1290: P(<=) 1.00e+00  P(>=) 6.28e-07
+   F: Poisson(18.4) P(X<=2) = 1.93e-06
+   C contrast even vs odd: Fisher exact two-sided p = 3.00e-05
+D look-elsewhere: real best z 5.42 at lag 6, y = 27 x + 24 (80/1290)  [c[i] + 2 c[i-6] = 24 is y = 27 x + 24]
+   in-word shuffled text: best z mean 4.03, 95% 4.66, max 5.19, share >= real 0.000
+   iid flat text:         best z mean 4.01, 95% 4.66, max 5.72, share >= real 0.010
+G: repeated consecutive word pairs (exact): 1: D-J-U B-E-I at words [1462, 2894]
+   expected under flat iid runes with the real word lengths: 0.0140  (dominated by short pairs)
+   single words of length 1: 83 words, 28 distinct, repeated-pair count 107, flat expectation 117.34
+   single words of length 2: 448 words, 354 distinct, repeated-pair count 106, flat expectation 119.06
+   single words of length 3: 720 words, 704 distinct, repeated-pair count 17, flat expectation 10.61
+   single words of length 4: 513 words, 513 distinct, repeated-pair count 0, flat expectation 0.19
+   single words of length 5: 317 words, 317 distinct, repeated-pair count 0, flat expectation 0.00

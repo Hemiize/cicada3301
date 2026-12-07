@@ -3,614 +3,400 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Liber Primus · progress</title>
+<title>Liber Primus · sections 7–15</title>
 <style>
+/* Style guide
+   Surfaces  ink #0e1013 · panel #15181d · raised #1b1f26 · hairline #262b33
+   Text      paper #e9e4d8 · muted #a39e92 · faint #6f6b62
+   Signals   red #e2573f (the book's red runes: unsolved, attention) · brass #c2932f (lead, open)
+             green #86b97f (holds, done) · blue #4f97dc (running) · grey (closed without result)
+   Type      serif for titles and the verdict, sans for reading, mono for every number
+   Shape     8 px grid · radius 10 · 1 px hairlines · no shadows except the tooltip
+   Motion    200–260 ms ease-out; views slide 8 px; bars grow from the baseline; one pulse (live) */
 :root{
-  --ink:#0f0e0c; --panel:#171512; --panel2:#1d1a16; --line:#2b2721; --line2:#3a342b;
-  --text:#ebe4d5; --muted:#a1977f; --faint:#6f6757;
-  --red:#d4563b; --red-soft:rgba(212,86,59,.14); --gold:#c9a65a; --gold-soft:rgba(201,166,90,.12);
-  --ok:#86b577; --bar:#5d564a;
+  --ink:#0e1013; --panel:#15181d; --raised:#1b1f26; --line:#262b33; --line2:#363c47;
+  --text:#e9e4d8; --muted:#a39e92; --faint:#6f6b62;
+  --red:#e2573f; --red-bg:rgba(226,87,63,.12); --brass:#c2932f; --brass-hi:#d9b057; --brass-bg:rgba(194,147,47,.13);
+  --green:#86b97f; --green-bg:rgba(134,185,127,.12); --blue:#4f97dc; --blue-bg:rgba(79,151,220,.13); --grey-bg:rgba(163,158,146,.09);
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
   --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
   --mono:"Cascadia Mono","Cascadia Code",Consolas,"SF Mono",Menlo,monospace;
   --rune:"Segoe UI Historic","Noto Sans Runic","Segoe UI Symbol",serif;
-  --r:12px; --ease:cubic-bezier(.2,.7,.2,1);
+  --r:10px; --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box}
-html{background:var(--ink);overflow-x:hidden}
-body{margin:0;color:var(--text);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased;
-  background:radial-gradient(1200px 520px at 50% -180px,#221d15 0%,rgba(15,14,12,0) 70%),var(--ink)}
-.wrap{max-width:1180px;margin:0 auto;padding:36px 28px 72px}
+html{background:var(--ink);scrollbar-color:var(--line2) transparent}
+body{margin:0;color:var(--text);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;letter-spacing:.005em}
-.over{font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-.muted{color:var(--muted)} .num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+a{color:var(--brass-hi);text-decoration:none;border-bottom:1px solid rgba(217,176,87,.35)} a:hover{border-bottom-color:var(--brass-hi)}
+code{font:12.5px var(--mono);background:var(--raised);border:1px solid var(--line);border-radius:5px;padding:1px 5px;color:#d5cfc0}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)} .faint{color:var(--faint)}
+.over{font:600 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--brass-hi);outline-offset:2px;border-radius:6px}
 
-/* header */
-header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
-header h1{font-size:44px;line-height:1.05;margin-top:10px}
-header h1 span{color:var(--muted)}
-.live{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid var(--line2);border-radius:999px;font-size:13px;color:var(--muted);background:var(--panel)}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(134,181,119,.6);animation:pulse 2.4s var(--ease) infinite}
+/* frame */
+.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
+.rail{position:sticky;top:0;height:100vh;padding:28px 18px 20px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:22px;background:linear-gradient(180deg,#12151a,var(--ink))}
+.brand .runes{font:22px/1 var(--rune);color:var(--red);letter-spacing:.12em}
+.brand h1{font-size:24px;margin-top:10px}
+.brand p{margin:2px 0 0;color:var(--muted);font-size:13px}
+nav{display:flex;flex-direction:column;gap:2px}
+nav button{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;padding:9px 12px;border-radius:8px;color:var(--muted);font-size:14.5px;transition:background .2s var(--ease),color .2s var(--ease)}
+nav button:hover{background:var(--panel);color:var(--text)}
+nav button.on{background:var(--raised);color:var(--text);box-shadow:inset 2px 0 0 var(--red)}
+nav button .n{font:12px var(--mono);color:var(--faint)}
+.railfoot{margin-top:auto;display:flex;flex-direction:column;gap:10px;font-size:12.5px;color:var(--muted)}
+.live{display:inline-flex;align-items:center;gap:9px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2.4s var(--ease) infinite}
 .live.off .dot{background:var(--red);animation:none}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(134,181,119,.55)}70%{box-shadow:0 0 0 9px rgba(134,181,119,0)}100%{box-shadow:0 0 0 0 rgba(134,181,119,0)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(134,185,127,.5)}70%{box-shadow:0 0 0 9px rgba(134,185,127,0)}100%{box-shadow:0 0 0 0 rgba(134,185,127,0)}}
+main{padding:36px 44px 96px;max-width:1240px;width:100%}
+.view{display:none}
+.view.on{display:block;animation:enter .26s var(--ease) both}
+@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.vhead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.vhead h2{font-size:32px;line-height:1.1}
+.vhead p{margin:6px 0 0;color:var(--muted);max-width:70ch}
+h3.sub{font-size:20px;margin:34px 0 14px}
+h3.sub small{font:13px var(--sans);color:var(--muted);margin-left:10px}
 
-/* hero */
-.hero{margin-top:28px;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,var(--panel2),var(--panel));overflow:hidden;position:relative}
-.ribbon{position:relative;overflow:hidden;padding:26px 0 8px;mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
-.track{display:flex;gap:34px;width:max-content;animation:drift 150s linear infinite}
-.ribbon:hover .track{animation-play-state:paused}
+/* pieces */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))} .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:3px 10px;border-radius:999px;font:600 11.5px/1.5 var(--sans);letter-spacing:.04em;white-space:nowrap;border:1px solid transparent}
+.chip i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.c-red{color:var(--red);background:var(--red-bg)} .c-brass{color:var(--brass-hi);background:var(--brass-bg)}
+.c-green{color:var(--green);background:var(--green-bg)} .c-blue{color:var(--blue);background:var(--blue-bg)}
+.c-grey{color:var(--muted);background:var(--grey-bg)} .c-faint{color:var(--faint);background:transparent;border-color:var(--line2);border-style:dashed}
+.c-blue i{animation:blink 1.6s ease-in-out infinite} @keyframes blink{50%{opacity:.25}}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.filters button{padding:5px 12px;border-radius:999px;border:1px solid var(--line2);color:var(--muted);font-size:13px;transition:all .18s var(--ease)}
+.filters button:hover{color:var(--text)} .filters button.on{background:var(--text);color:var(--ink);border-color:var(--text)}
+.filters button .n{font:12px var(--mono);opacity:.7;margin-left:6px}
+input.search{background:var(--panel);border:1px solid var(--line2);border-radius:8px;color:var(--text);padding:8px 12px;font:14px var(--sans);min-width:260px}
+input.search::placeholder{color:var(--faint)}
+
+/* overview */
+.hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:radial-gradient(900px 300px at 12% -60%,rgba(226,87,63,.13),transparent 70%),var(--panel);padding:30px 32px 26px}
+.hero h2{font-size:40px;line-height:1.08;margin:14px 0 12px;max-width:22ch}
+.hero p{margin:0 0 10px;max-width:78ch;color:#d3cdbf}
+.hero p.odds{color:var(--muted);font-size:14px}
+.ribbon{font:19px/1 var(--rune);color:var(--faint);white-space:nowrap;overflow:hidden;margin:20px -32px 0;padding:14px 0 0;border-top:1px solid var(--line);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.ribbon span{display:inline-block;animation:drift 240s linear infinite;letter-spacing:.1em}
 @keyframes drift{to{transform:translateX(-50%)}}
-.word{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
-.word .c{font-family:var(--rune);font-size:30px;line-height:1;letter-spacing:.14em;color:var(--red)}
-.word .p{font-family:var(--mono);font-size:12px;letter-spacing:.62em;color:var(--faint);padding-left:2px}
-.hero-foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;padding:14px 24px 18px;border-top:1px solid var(--line);margin-top:14px}
-.status{display:flex;gap:12px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:5px 11px;border-radius:999px;font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
-.pill.unsolved{color:var(--gold);background:var(--gold-soft);border:1px solid rgba(201,166,90,.35)}
-.pill.solved{color:var(--ok);background:rgba(134,181,119,.12);border:1px solid rgba(134,181,119,.4)}
-.readbar{min-width:260px;flex:1;max-width:420px}
-.readbar .lbl{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:7px}
-.meter{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
-.meter i{display:block;height:100%;width:0;border-radius:3px;background:var(--gold);transition:width .8s var(--ease)}
+.meter{display:flex;align-items:center;gap:14px;margin-top:16px;font-size:13.5px;color:var(--muted)}
+.meter .bar{flex:1;height:4px;border-radius:2px;background:var(--line);overflow:hidden;max-width:420px}
+.meter .bar b{display:block;height:100%;background:var(--green);width:0;transition:width .8s var(--ease)}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:14px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.kpi b{display:block;font:500 26px/1.1 var(--mono);font-variant-numeric:tabular-nums}
+.kpi span{font-size:12.5px;color:var(--muted)}
+.now p{margin:8px 0 0;font-size:16px;line-height:1.5}
+.now .since{font-size:12.5px;color:var(--muted);margin-top:10px}
+.ministep{display:flex;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid var(--line);cursor:pointer}
+.ministep:first-of-type{border-top:0}
+.ministep .id{font:12px var(--mono);color:var(--faint);width:22px;padding-top:3px}
+.ministep .t{flex:1;font-size:14.5px}
+.know li{margin:0 0 8px} .know ul{margin:10px 0 0;padding-left:18px;color:#d3cdbf;font-size:14.5px}
 
-/* kpis */
-.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:14px}
-.kpi{padding:18px 20px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
-.kpi .v{font:500 30px/1.1 var(--serif);font-variant-numeric:tabular-nums}
-.kpi .k{font-size:12px;color:var(--muted);margin-top:6px}
+/* plan */
+.steps{position:relative;margin-left:6px}
+.step{position:relative;padding:0 0 18px 44px;animation:enter .3s var(--ease) both;animation-delay:calc(var(--i)*40ms)}
+.step:before{content:"";position:absolute;left:13px;top:30px;bottom:-2px;width:1px;background:var(--line2)}
+.step:last-child:before{display:none}
+.step .node{position:absolute;left:0;top:14px;width:27px;height:27px;border-radius:50%;border:1px solid var(--line2);background:var(--ink);display:grid;place-items:center;font:600 11px var(--mono);color:var(--muted)}
+.step.s-running .node{border-color:var(--blue);color:var(--blue);box-shadow:0 0 0 4px var(--blue-bg)}
+.step.s-done .node,.step.s-positive .node{border-color:var(--green);color:var(--green)}
+.step.s-negative .node{color:var(--faint)}
+.step .card{transition:border-color .2s var(--ease)}
+.step.s-running .card{border-color:rgba(79,151,220,.45)}
+.step .top{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.step h3{font-size:19px;line-height:1.3}
+.step p{margin:8px 0 0;color:#d3cdbf;max-width:86ch}
+.step dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0 0;font-size:13.5px}
+.step dt{color:var(--muted)} .step dd{margin:0}
+.step .res{margin-top:12px;padding:10px 12px;border-radius:8px;background:var(--raised);border-left:2px solid var(--line2);font-size:14px}
+.step.s-running .res{border-left-color:var(--blue)} .step.s-done .res,.step.s-positive .res{border-left-color:var(--green)}
 
-/* layout */
-section{margin-top:44px}
-.sh{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px}
-.sh h2{font-size:26px}
-.sh p{margin:0;font-size:13px;color:var(--muted)}
-.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px}
-.card{border:1px solid var(--line);border-radius:var(--r);background:var(--panel);padding:22px;min-width:0}
-.card h3{font-size:19px;margin-bottom:6px}
+/* evidence */
+.ev{display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:6px 24px;padding:16px 20px;animation:enter .3s var(--ease) both;animation-delay:calc(var(--i)*30ms)}
+.ev h3{font:600 16px/1.35 var(--sans);letter-spacing:0}
+.ev .numbers{font:13px/1.5 var(--mono);color:#cfc8b8;margin-top:6px}
+.ev .means{margin-top:8px;color:#d3cdbf;font-size:14.5px}
+.ev .who{margin-top:8px;font-size:12.5px;color:var(--muted)}
+.ev .side{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.zbar{width:168px} .zbar .track{position:relative;height:6px;border-radius:3px;background:var(--line)}
+.zbar .track b{position:absolute;left:0;top:0;bottom:0;border-radius:3px;width:0;transition:width .7s var(--ease)}
+.zbar .track u{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--muted);left:50%}
+.zbar .lab{display:flex;justify-content:space-between;font:11.5px var(--mono);color:var(--muted);margin-top:5px}
+.g-firm .zbar b{background:var(--green)} .g-lead .zbar b{background:var(--brass)} .g-weak .zbar b,.g-dropped .zbar b{background:var(--faint)}
+.g-dropped{opacity:.72}
+.hyp .stack{display:flex;height:14px;border-radius:7px;overflow:hidden;gap:2px;margin:6px 0 16px}
+.hyp .stack b{display:block;height:100%;transition:flex-basis .8s var(--ease);flex:0 0 0}
+.hyp .row{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 14px;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.hyp .row .pc{font:500 17px var(--mono)} .hyp .row .t{font-weight:600}
+.hyp .row .fa{grid-column:2;color:var(--muted);font-size:13.5px}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart .legend{display:flex;gap:16px;font-size:12.5px;color:var(--muted);margin-top:6px}
+.chart .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.chart h4{margin:0 0 2px;font:600 14.5px var(--sans)} .chart p{margin:0 0 10px;color:var(--muted);font-size:13px}
 
-/* now */
-.nowtext{font:400 21px/1.4 var(--serif);margin:6px 0 4px;transition:opacity .35s}
-.since{font-size:12px;color:var(--muted)}
-.sub{font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin:22px 0 10px}
-.job,.file{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:11px 0;border-top:1px solid var(--line);align-items:baseline}
-.job:first-child,.file:first-child{border-top:0}
-.job .n,.file .n{font-family:var(--mono);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.job .a{color:var(--muted)} .job .t,.file .t{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
-.file .l{grid-column:1/-1;font-family:var(--mono);font-size:11.5px;color:var(--faint);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.file .pb{grid-column:1/-1;height:4px;border-radius:2px;background:var(--line);overflow:hidden;margin-top:4px}
-.file .pb i{display:block;height:100%;border-radius:2px;background:var(--red);transition:width 1s var(--ease);position:relative}
-.file.active .pb i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);animation:sheen 1.8s linear infinite}
-@keyframes sheen{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
-.tag{font:600 10px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:3px 6px;border-radius:4px;margin-left:8px;vertical-align:1px}
-.tag.run{color:var(--red);background:var(--red-soft)} .tag.done{color:var(--muted);background:var(--line)}
-.empty{color:var(--faint);font-size:13px;padding:6px 0}
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:10px 12px;border-bottom:1px solid var(--line2);position:sticky;top:0;background:var(--ink);z-index:1}
+td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.row{cursor:pointer;transition:background .15s} tr.row:hover{background:var(--panel)}
+tr.detail td{background:var(--panel);color:#d3cdbf;font-size:13.5px;padding:12px 16px 16px 64px}
+tr.detail dl{display:grid;grid-template-columns:110px 1fr;gap:6px 14px;margin:0} tr.detail dt{color:var(--muted)} tr.detail dd{margin:0}
+td.r{width:44px;color:var(--faint);font:12.5px var(--mono)} td.n{text-align:right;white-space:nowrap;font:13px var(--mono);color:#cfc8b8}
+td.top{color:#cfc8b8;font-size:13px;max-width:380px}
 
-/* feed */
-.feed{max-height:520px;overflow:auto;margin:0 -8px;padding:0 8px;scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
-.ev{display:grid;grid-template-columns:22px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line);animation:rise .5s var(--ease) both}
-.ev:first-child{border-top:0}
-@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.ev .g{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:600 12px/1 var(--mono);margin-top:1px}
-.ev.neg .g{color:var(--muted);background:var(--line)} .ev.clue .g{color:var(--ink);background:var(--gold)} .ev.info .g{color:var(--muted);border:1px solid var(--line2)}
-.ev .x{font-size:14px} .ev .w{font-size:11.5px;color:var(--faint);margin-top:2px}
-.ev .w b{font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-size:10px;margin-right:8px}
-
-/* clues */
-.clues{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
-.clue{grid-column:span 2;display:flex;flex-direction:column}
-.clue.wide{grid-column:span 3}
-.clue.full{grid-column:1/-1}
-.clue .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:32px;align-items:center}
-.clue .split .chart{margin-top:0}
-@media (max-width:900px){.clue .split{grid-template-columns:1fr;gap:6px}}
-.dot3{cursor:default}
-.dotea{cursor:default}
-.clue p{margin:6px 0 0;color:var(--muted);font-size:14px}
-.weight{display:flex;align-items:center;gap:8px;font:600 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
-.pips{display:flex;gap:3px} .pips i{width:14px;height:4px;border-radius:2px;background:var(--line2)} .pips i.on{background:var(--gold)}
-.chart{margin-top:16px} svg text{font-family:var(--sans);fill:var(--muted);font-size:11px}
-.big{margin-top:auto;padding-top:22px;display:flex;align-items:baseline;gap:14px}
-.big b{font:500 54px/1 var(--serif);color:var(--red);font-variant-numeric:tabular-nums}
-.big span{color:var(--muted);font-size:13.5px;max-width:230px;line-height:1.4}
-.cmp{margin-top:18px;display:grid;gap:10px}
-.cmp .row{display:grid;grid-template-columns:86px 1fr 44px;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
-.cmp .b{height:10px;border-radius:0 4px 4px 0;background:var(--bar);width:0;transition:width 1s var(--ease)} .cmp .b.hot{background:var(--red)}
-.cmp .n{font-family:var(--mono);color:var(--text);text-align:right}
-
-/* book */
-.book{display:flex;gap:3px;height:74px}
-.sec{position:relative;min-width:22px;border-radius:5px;display:flex;align-items:flex-end;padding:6px 7px;font:600 11px/1 var(--mono);cursor:default;transition:transform .25s var(--ease),filter .25s}
-.sec:hover{transform:translateY(-3px);filter:brightness(1.18)}
-.sec.s{background:rgba(134,181,119,.2);color:var(--ok);border:1px solid rgba(134,181,119,.35)}
-.sec.u{background:var(--red-soft);color:var(--red);border:1px solid rgba(212,86,59,.4)}
-.legend{display:flex;gap:22px;margin-top:12px;font-size:12px;color:var(--muted)} .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;vertical-align:-1px}
-
-/* rounds */
-.rounds{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 40px}
-.rd{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
-.rd .i{font:500 22px/1 var(--serif);color:var(--faint);text-align:right;padding-top:2px}
-.rd.cur .i{color:var(--red)} .rd b{font-weight:600} .rd div span{display:block;color:var(--muted);font-size:13.5px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-size:12.5px;color:var(--muted);padding:6px 12px 6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
-.chip::before{content:"×";color:var(--faint);margin-right:7px;font-family:var(--mono)}
-.commit{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:13px}
-.commit:first-child{border-top:0} .commit code{font-family:var(--mono);color:var(--gold);font-size:12px} .commit .t{color:var(--faint);font-size:12px;white-space:nowrap}
-footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-#tip{position:fixed;pointer-events:none;z-index:9;background:#26221c;border:1px solid var(--line2);border-radius:8px;padding:9px 12px;font-size:12.5px;line-height:1.45;max-width:270px;opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s;box-shadow:0 8px 28px rgba(0,0,0,.45)}
-#tip.on{opacity:1;transform:none} #tip b{display:block;font-weight:600;margin-bottom:2px}
-.enter{animation:rise .7s var(--ease) both}
-@media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.kpi:last-child{grid-column:span 2}.wrap{padding:24px 16px 56px}.hero-foot{padding:14px 16px 16px}.status{align-items:flex-start;flex-direction:column;gap:8px}.cols,.rounds{grid-template-columns:minmax(0,1fr)}.readbar{min-width:0;max-width:none;flex-basis:100%}.sh{flex-direction:column;gap:4px}.commit{grid-template-columns:60px minmax(0,1fr)}.commit .t{display:none}.book{gap:2px}.sec{min-width:0;padding:5px 0;justify-content:center;font-size:8.5px;overflow:hidden;letter-spacing:-.04em}.clue,.clue.wide{grid-column:span 6}header h1{font-size:34px}.book{height:60px}}
+/* sources, activity, book, notebook */
+.src h3{font:600 16px var(--sans)} .src p{margin:8px 0 0;font-size:14px;color:#d3cdbf} .src .gave{color:var(--text)}
+.src .head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.excl{display:grid;grid-template-columns:minmax(180px,300px) 1fr;gap:0}
+.excl div{padding:10px 0;border-top:1px solid var(--line);font-size:14px} .excl div:nth-child(-n+2){border-top:0}
+.excl .how{color:var(--muted)}
+.run{padding:12px 0;border-top:1px solid var(--line)} .run:first-child{border-top:0}
+.run .hd{display:flex;justify-content:space-between;gap:12px;font-size:14px}
+.run .last{font:12px/1.5 var(--mono);color:var(--muted);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.pbar{height:3px;border-radius:2px;background:var(--line);margin-top:8px;overflow:hidden} .pbar b{display:block;height:100%;background:var(--blue);transition:width .6s var(--ease)}
+.feed .e{display:grid;grid-template-columns:74px 92px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.feed .e:first-child{border-top:0} .feed .e time{font:12px var(--mono);color:var(--faint);padding-top:3px}
+.sec{border-top:1px solid var(--line);padding:14px 0} .sec:first-child{border-top:0}
+.sec .hd{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:baseline;cursor:pointer}
+.sec .plain{margin:10px 0 0 56px;font:14px/1.6 var(--serif);color:#d3cdbf;display:none} .sec.open .plain{display:block}
+.nb details{border-top:1px solid var(--line)} .nb details:first-child{border-top:0}
+.nb summary{padding:13px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;font:500 17px var(--serif)}
+.nb summary::-webkit-details-marker{display:none} .nb summary .n{font:12px var(--mono);color:var(--faint)}
+.nb .it{padding:8px 0 8px 16px;border-left:1px solid var(--line2);margin:0 0 10px 4px;font-size:14.5px;color:#d3cdbf}
+.nb .it ul{margin:6px 0 0;padding-left:18px;color:var(--muted);font-size:14px} .nb .it li{margin-bottom:5px}
+.nb mark{background:var(--brass-bg);color:var(--brass-hi);border-radius:3px;padding:0 2px}
+pre.file{font:12px/1.5 var(--mono);background:var(--ink);border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;max-height:340px;color:#cfc8b8;margin:10px 0 0}
+#tip{position:fixed;pointer-events:none;z-index:9;background:#0a0b0d;border:1px solid var(--line2);border-radius:8px;padding:8px 10px;font-size:12.5px;box-shadow:0 8px 24px rgba(0,0,0,.5);opacity:0;transition:opacity .12s;max-width:280px}
+#tip b{font-family:var(--mono);font-weight:500}
+.empty{color:var(--faint);font-size:14px;padding:8px 0}
+@media (max-width:1080px){.app{grid-template-columns:1fr}.rail{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;padding:16px 20px;border-right:0;border-bottom:1px solid var(--line)}nav{flex-direction:row;flex-wrap:wrap;flex:1 1 100%;order:3}.brand{flex:1}.railfoot{margin:0 0 0 auto;flex-direction:row}main{padding:24px 20px 72px}.kpis{grid-template-columns:repeat(3,1fr)}.g2,.g3{grid-template-columns:1fr}.ev{grid-template-columns:1fr}.ev .side{align-items:flex-start}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-
-/* ---------- version 2 ---------- */
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-.nav{position:sticky;top:0;z-index:5;margin:22px -28px 0;padding:10px 28px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;background:rgba(15,14,12,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav::-webkit-scrollbar{display:none}
-.nav a{flex:none;color:var(--muted);text-decoration:none;font:600 12px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border-radius:999px;border:1px solid transparent;transition:color .2s,border-color .2s,background .2s}
-.nav a:hover{color:var(--text);border-color:var(--line2)} .nav a.on{color:var(--gold);border-color:rgba(201,166,90,.35);background:var(--gold-soft)}
-.banner{margin-top:18px;padding:14px 18px;border:1px solid rgba(212,86,59,.45);background:var(--red-soft);border-radius:var(--r);font-size:14px}
-.banner a{color:var(--text)}
-.kpis{grid-template-columns:repeat(6,minmax(0,1fr))}
-.kpi .v small{font:500 15px/1 var(--sans);color:var(--muted);margin-left:4px}
-.feed{max-height:none;overflow:visible;margin:0;padding:0}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.three h3{display:flex;align-items:center;gap:10px}
-.three h3 i{width:9px;height:9px;border-radius:50%;flex:none}
-.pts{list-style:none;margin:12px 0 0;padding:0}
-.pts li{position:relative;padding:9px 0 9px 18px;border-top:1px solid var(--line);font-size:14px;color:var(--text)}
-.pts li:first-child{border-top:0}
-.pts li::before{content:"";position:absolute;left:2px;top:17px;width:5px;height:5px;border-radius:50%;background:var(--faint)}
-.ask{margin-top:14px;border:1px solid rgba(201,166,90,.5);background:var(--gold-soft);border-radius:var(--r);padding:16px 20px;display:flex;gap:14px;align-items:baseline}
-.ask b{font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
-.trk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;padding:12px 0;border-top:1px solid var(--line)}
-.trk:first-child{border-top:0}
-.trk .nm{font-weight:600;font-size:14.5px} .trk .nt{grid-column:1/-1;color:var(--muted);font-size:13.5px} .trk .wh{font-size:11.5px;color:var(--faint);grid-column:1/-1}
-.tag.wait{color:var(--gold);background:var(--gold-soft)} .tag.ok{color:var(--ok);background:rgba(134,181,119,.14)} .tag.neg{color:var(--muted);background:var(--line)}
-.tag{margin-left:0;white-space:nowrap}
-details{border-top:1px solid var(--line)} details:first-child{border-top:0}
-summary{list-style:none;cursor:pointer;padding:13px 0;outline:none;position:relative;padding-right:26px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:4px;top:19px;width:7px;height:7px;border-right:1.5px solid var(--faint);border-bottom:1.5px solid var(--faint);transform:rotate(45deg);transition:transform .25s var(--ease)}
-details[open]>summary::after{transform:rotate(225deg);top:22px}
-summary:hover::after{border-color:var(--text)}
-summary:focus-visible{box-shadow:0 0 0 2px var(--gold);border-radius:6px}
-.dbody{padding:2px 0 18px;animation:rise .35s var(--ease) both}
-.run .hd{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
-.run .ttl{font-weight:600;font-size:14.5px} .run .stem{font-family:var(--mono);font-size:12px;color:var(--faint)}
-.run .meta{font-size:12.5px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
-.run .pb{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:9px}
-.run .pb i{display:block;height:100%;border-radius:3px;background:var(--red);transition:width 1s var(--ease);position:relative}
-.run.active .pb i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);animation:sheen 1.8s linear infinite}
-.run.fin .pb i{background:var(--bar)}
-.what{font-size:13.5px;color:var(--muted);margin:0 0 10px}
-.kv{font-size:13px;margin:4px 0;color:var(--muted)} .kv b{color:var(--text);font-weight:600}
-.part{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:8px 0;border-top:1px dashed var(--line);font-size:12px}
-.part .n{font-family:var(--mono)} .part .l{grid-column:1/-1;font-family:var(--mono);color:var(--faint);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.btn{font:600 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid var(--line2);border-radius:999px;padding:7px 12px;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
-.btn:hover{color:var(--text);border-color:var(--muted)} .btn.on{color:var(--gold);border-color:rgba(201,166,90,.45);background:var(--gold-soft)}
-.btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-pre.out{margin:8px 0 0;padding:12px 14px;background:#12100e;border:1px solid var(--line);border-radius:8px;font:11.5px/1.5 var(--mono);color:var(--muted);overflow:auto;max-height:340px;white-space:pre}
-.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
-.bar .cnt{margin-left:auto;font-size:12px;color:var(--faint)}
-.more{display:flex;justify-content:center;padding-top:14px}
-.ev .x{line-height:1.5}
-table.t{width:100%;border-collapse:collapse;font-size:13.5px}
-table.t th{text-align:left;font:600 10.5px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);padding:0 12px 10px 0;border-bottom:1px solid var(--line2);white-space:nowrap}
-table.t td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
-table.t tr:last-child td{border-bottom:0}
-table.t td.n,table.t th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
-table.t td.w b{font-weight:600} table.t td.w span{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
-table.t td.m{font-family:var(--mono);font-size:12.5px;white-space:nowrap}
-.howto{font-size:13.5px;color:var(--muted);margin:0 0 18px;max-width:860px}
-.howto b{color:var(--text);font-weight:600}
-.legend2{display:flex;gap:18px;font-size:12px;color:var(--muted);margin:10px 0 2px} .legend2 i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;vertical-align:-1px}
-.srow summary{display:grid;grid-template-columns:44px 84px 76px 70px 76px minmax(0,1fr) minmax(0,1.5fr);gap:12px;align-items:baseline;font-size:13.5px}
-.shead{display:grid;grid-template-columns:44px 84px 76px 70px 76px minmax(0,1fr) minmax(0,1.5fr);gap:12px;padding:0 26px 10px 0;border-bottom:1px solid var(--line2);font:600 10.5px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
-.srow .i{font:500 18px/1 var(--serif)} .srow .num{text-align:right} .shead span.r{text-align:right}
-.srow .mth{color:var(--muted)} .plain{font:15px/1.7 var(--serif);color:var(--text);margin:0;max-width:900px}
-.rdx summary{display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px}
-.rdx .i{font:500 22px/1 var(--serif);color:var(--faint);text-align:right;padding-top:2px} .rdx.cur .i{color:var(--red)}
-.rdx b{font-weight:600} .rdx summary span{display:block;color:var(--muted);font-size:13.5px}
-.note{margin:0 0 0 52px;max-width:940px} .note p{margin:0 0 12px;color:var(--muted);font-size:14px}
-.note ul{margin:0;padding:0;list-style:none} .note li{position:relative;padding:8px 0 8px 16px;font-size:13.5px;line-height:1.6;color:#cfc7b6;border-top:1px solid var(--line)}
-.note li::before{content:"";position:absolute;left:0;top:18px;width:5px;height:5px;border-radius:50%;background:var(--faint)}
-.note li ul{margin-top:6px} .note li li{border-top:0;padding:4px 0 4px 16px;color:var(--muted)} .note li li::before{top:14px;width:4px;height:4px;background:var(--line2)}
-.note b{color:var(--text);font-weight:600} .note code,.what code,.ev code{font-family:var(--mono);font-size:.88em;color:var(--gold);background:rgba(201,166,90,.08);padding:1px 5px;border-radius:4px}
-.note .tw{overflow-x:auto;margin:6px 0 12px} .note table{border-collapse:collapse;font-size:12.5px} .note td{padding:6px 12px 6px 0;border-bottom:1px solid var(--line);color:var(--muted);vertical-align:top}
-.note tr:first-child td{color:var(--faint);font-weight:600}
-.dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;padding:11px 0;border-top:1px solid var(--line)} .dl:first-child{border-top:0}
-.dl .n{font-family:var(--mono);font-size:13px} .dl .lb{grid-column:1/-1;font-size:12.5px;color:var(--muted)} .dl .pb{grid-column:1/-1;height:4px;border-radius:2px;background:var(--line);overflow:hidden;margin-top:4px}
-.dl .pb i{display:block;height:100%;background:var(--ok);border-radius:2px;transition:width .6s var(--ease)} .dl .sz{font-family:var(--mono);font-size:12px;color:var(--muted)}
-.stack{display:grid;gap:14px}
-@media (max-width:1000px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi:last-child{grid-column:auto}.three{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:900px){.nav{margin:18px -16px 0;padding:8px 16px}.note{margin-left:0}
-  .srow summary,.shead{grid-template-columns:30px 70px 56px minmax(0,1fr)}.srow .c5,.srow .c6,.srow .c7,.shead .c5,.shead .c6,.shead .c7{display:none}
-  table.t thead{display:none} table.t,table.t tbody,table.t tr,table.t td{display:block;width:100%} table.t tr{padding:12px 0;border-bottom:1px solid var(--line)} table.t tr:last-child{border-bottom:0}
-  table.t td{border:0;padding:2px 0;text-align:left!important;white-space:normal!important} table.t td[data-l]::before{content:attr(data-l) " ";font:600 10px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-right:8px}
-  .ask{flex-direction:column;gap:8px}}
-@media (max-width:560px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}header h1{font-size:28px}.kpi{padding:14px 14px}.kpi .v{font-size:24px}.card{padding:16px}.word .c{font-size:24px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="enter">
-    <div>
-      <div class="over">Cicada 3301 · Liber Primus</div>
-      <h1>Sections 7–15 <span>· the unread pages</span></h1>
-    </div>
-    <div class="live" id="live"><span class="dot"></span><span id="livetxt">connecting…</span></div>
-  </header>
-  <div class="banner" id="filebanner" hidden>This page was opened as a file, so it cannot load live data. Open <a href="http://localhost:8377/">http://localhost:8377</a> instead.</div>
-
-  <div class="hero enter" style="animation-delay:.08s">
-    <div class="ribbon" aria-hidden="true"><div class="track" id="track"></div></div>
-    <div class="hero-foot">
-      <div class="status"><span class="pill unsolved" id="pill">Unsolved</span><span class="muted" id="statustext" style="font-size:13.5px"></span></div>
-      <div class="readbar">
-        <div class="lbl"><span>Runes read</span><span class="num" id="readnum">0 / 0</span></div>
-        <div class="meter"><i id="readbar"></i></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="kpis enter" style="animation-delay:.14s">
-    <div class="kpi"><div class="v" id="k-rounds">–</div><div class="k">attack rounds</div></div>
-    <div class="kpi"><div class="v" id="k-tests">–</div><div class="k">key tests in the current round</div></div>
-    <div class="kpi"><div class="v" id="k-excl">–</div><div class="k">cipher families ruled out</div></div>
-    <div class="kpi"><div class="v" id="k-scripts">–</div><div class="k">analysis scripts</div></div>
-    <div class="kpi"><div class="v" id="k-results">–</div><div class="k">result files</div></div>
-    <div class="kpi"><div class="v" id="k-tracks">–</div><div class="k">tracks working in parallel</div></div>
-  </div>
-
-  <nav class="nav" id="nav">
-    <a href="#stand">Where we stand</a><a href="#nowsec">Right now</a><a href="#logsec">Findings log</a><a href="#testsec">Test ledger</a>
-    <a href="#cluesec">Clues</a><a href="#booksec">The book</a><a href="#roundsec">Rounds in detail</a><a href="#notesec">Notebook</a><a href="#outsec">Ruled out</a>
-  </nav>
-
-  <section id="stand">
-    <div class="sh"><h2>Where we stand</h2><p id="standsub"></p></div>
-    <div class="three" id="three"></div>
-    <div id="asks"></div>
-  </section>
-
-  <section id="nowsec">
-    <div class="sh"><h2>Right now</h2><p>Updates by itself every 4 seconds.</p></div>
-    <div class="cols">
-      <div class="stack">
-        <div class="card">
-          <div class="over">Current step</div>
-          <div class="nowtext" id="now" aria-live="polite">–</div>
-          <div class="since" id="since"></div>
-          <div class="sub">Tracks</div>
-          <div id="tracks"></div>
-        </div>
-        <div class="card" id="dlcard" hidden>
-          <div class="over">Downloads</div>
-          <div id="downloads" style="margin-top:8px"></div>
-        </div>
-      </div>
-      <div class="card">
-        <div class="over">Runs in progress</div>
-        <div id="active" style="margin-top:6px"></div>
-        <div class="sub">Processes on the machine</div>
-        <div id="jobs"><div class="empty">No analysis process is running.</div></div>
-      </div>
-    </div>
-    <div class="card" style="margin-top:14px">
-      <div class="bar"><div class="over">Finished runs · last 30 hours</div><span class="cnt" id="fincnt"></span></div>
-      <div id="finished"></div>
-      <div class="more" id="finmore"></div>
-    </div>
-  </section>
-
-  <section id="logsec">
-    <div class="sh"><h2>Findings log</h2><p>Every result as it was recorded, newest first.</p></div>
-    <div class="card">
-      <div class="bar" id="evbar"></div>
-      <div class="feed" id="feed"></div>
-      <div class="more" id="evmore"></div>
-    </div>
-  </section>
-
-  <section id="testsec">
-    <div class="sh"><h2>Test ledger</h2><p id="testsub"></p></div>
-    <p class="howto"><b>How to read the scores.</b> Each test asks: does this key explain the runes better than chance? The score is in standard deviations. With tens of millions of tries, pure chance reaches about 6 to 10. The same test run on English enciphered with a <b>planted key</b> shows what a real hit would look like; that is the column on the right. A real key would stand far above the largest score, so everything marked negative is a clean miss.</p>
-    <div class="card"><table class="t" id="tests"></table></div>
-  </section>
-
-  <section id="cluesec">
-    <div class="sh"><h2>Clues that held up</h2><p>The few things the cipher gives away.</p></div>
-    <div class="clues" id="clues"></div>
-    <div class="cols" style="margin-top:14px">
-      <div class="card"><h3>The fingerprint in numbers</h3><table class="t" id="fp" style="margin-top:12px"></table></div>
-      <div class="card"><h3>Word lengths</h3><p class="muted" style="margin:6px 0 0;font-size:14px">Share of words by number of runes. The unread pages have fewer short words than the read ones.</p>
-        <div class="legend2"><span><i style="background:#d4563b"></i>unread pages</span><span><i style="background:#8f8672"></i>read pages</span></div><div id="wlchart"></div>
-        <h3 style="margin-top:22px">Rune counts</h3><p class="muted" style="margin:6px 0 0;font-size:14px">How often each of the 29 runes occurs on the unread pages. English text would show tall and short bars; this is flat.</p><div id="cntchart"></div></div>
-    </div>
-  </section>
-
-  <section id="booksec">
-    <div class="sh"><h2>The book</h2><p>Width follows the number of runes. Open a row for the text or the notes.</p></div>
-    <div class="card">
-      <div class="book" id="book"></div>
-      <div class="legend"><span><i style="background:rgba(134,181,119,.55)"></i>read, reproduced in code</span><span><i style="background:rgba(212,86,59,.6)"></i>unread</span></div>
-      <div style="margin-top:22px">
-        <div class="shead"><span>Sec.</span><span>Status</span><span class="r">Runes</span><span class="r">Words</span><span class="r c5">Doubles</span><span class="c6">Opens with</span><span class="c7">Method / content</span></div>
-        <div id="sections"></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="roundsec">
-    <div class="sh"><h2>Attack rounds in detail</h2><p id="roundsub"></p></div>
-    <div class="card"><div id="rounds"></div></div>
-  </section>
-
-  <section id="notesec">
-    <div class="sh"><h2>Notebook</h2><p>Background sections of the analysis note.</p></div>
-    <div class="card"><div id="notebook"><div class="empty">Loading the analysis note…</div></div></div>
-  </section>
-
-  <section id="outsec">
-    <div class="cols">
-      <div>
-        <div class="sh"><h2>Ruled out</h2></div>
-        <div class="chips" id="chips"></div>
-      </div>
-      <div>
-        <div class="sh"><h2>Latest commits</h2></div>
-        <div class="card" id="commits" style="padding:12px 22px"></div>
-      </div>
-    </div>
-  </section>
-
-  <footer><span>Local page · refreshes every 4 seconds · data from <span class="num">progress.json</span>, the result files, the running processes and the analysis note.</span><span id="foot"></span></footer>
+<div class="app">
+<aside class="rail">
+  <div class="brand"><div class="runes">ᛚᛁᛒᛖᚱ</div><h1>Liber Primus</h1><p>Sections 7–15 · 12,956 runes</p></div>
+  <nav id="nav"></nav>
+  <div class="railfoot"><span class="live" id="live"><span class="dot"></span><span id="livetxt">connecting</span></span><span id="upd"></span></div>
+</aside>
+<main>
+  <section class="view" id="v-overview"></section>
+  <section class="view" id="v-plan"></section>
+  <section class="view" id="v-evidence"></section>
+  <section class="view" id="v-tests"></section>
+  <section class="view" id="v-sources"></section>
+  <section class="view" id="v-activity"></section>
+  <section class="view" id="v-book"></section>
+  <section class="view" id="v-notebook"></section>
+</main>
 </div>
 <div id="tip"></div>
 <script>
-const $ = id => document.getElementById(id);
-const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const fmt = n => Number(n).toLocaleString("en-US");
-const short = n => n >= 1e9 ? (n/1e9).toFixed(2) + " bn" : n >= 1e6 ? (n/1e6).toFixed(n >= 1e8 ? 0 : 1) + " M" : n >= 1e4 ? Math.round(n/1e3) + " k" : fmt(n);
-let state = null, note = null, noteMt = null, lastOk = 0, skew = 0, seenEvents = new Set(), first = true, sig = {};
-let evFilter = "all", evAll = false, finAll = false;
-const openSet = new Set(), fileCache = {};
-const changed = (k, v) => { const s = JSON.stringify(v); if (sig[k] === s) return false; sig[k] = s; return true; };
-if (location.protocol === "file:") $("filebanner").hidden = false;
+"use strict";
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const md = s => esc(s).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/(^|[\s(])\*([^*\n]+)\*/g, "$1<em>$2</em>");
+const fmt = n => n == null ? "–" : Number(n).toLocaleString("en-US");
+const ago = t => { const s = Math.max(0, Date.now() / 1000 - t); return s < 90 ? Math.round(s) + " s" : s < 5400 ? Math.round(s / 60) + " min" : s < 129600 ? (s / 3600).toFixed(1) + " h" : Math.round(s / 86400) + " d"; };
+const clock = t => new Date(t * 1000).toLocaleTimeString("en-GB", {hour: "2-digit", minute: "2-digit"});
+const VIEWS = [["overview", "Overview"], ["plan", "Plan"], ["evidence", "Evidence"], ["tests", "Test ledger"], ["sources", "Sources & ruled out"], ["activity", "Activity"], ["book", "The book"], ["notebook", "Notebook"]];
+const PLAN = {queued: ["c-faint", "queued"], running: ["c-blue", "running"], done: ["c-green", "done"], positive: ["c-green", "found something"], negative: ["c-grey", "closed, nothing found"], blocked: ["c-faint", "waits"]};
+const VERD = {negative: ["c-grey", "nothing found"], open: ["c-brass", "open"], positive: ["c-green", "holds"], running: ["c-blue", "running"]};
+const GRADE = {firm: ["c-green", "Firm", "Recounted by outside projects or far beyond any scan."], lead: ["c-brass", "Lead", "Stands out, but found after scanning many alternatives."], weak: ["c-grey", "Weak", "Could well be chance; kept on file."], dropped: ["c-faint", "Dropped", "Recounted and not supported."]};
+const KIND = {neg: ["c-grey", "ruled out"], clue: ["c-brass", "finding"], info: ["c-blue", "note"]};
+const chip = (cls, label) => `<span class="chip ${cls}"><i></i>${esc(label)}</span>`;
+let S = null, NB = null, sig = {}, ui = {view: "overview", grade: "all", verdict: "all", q: "", kind: "all", open: {}, nbq: "", shown: 60};
 
-function md(s){ const codes = []; s = esc(s).replace(/`([^`]+)`/g, (m, c) => { codes.push(c); return "\u0001" + (codes.length - 1) + "\u0002"; });
-  s = s.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, "$2").replace(/\[\[([^\]]+)\]\]/g, "$1").replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, "$1");
-  s = s.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/(^|[\s(])\*([^\s*][^*]*?)\*(?=[\s).,:;]|$)/g, "$1<i>$2</i>");
-  return s.replace(/\u0001(\d+)\u0002/g, (m, i) => "<code>" + codes[+i] + "</code>"); }
-function ago(t){ const s = Math.max(0, Date.now()/1000 - skew - t);
-  if (s < 50) return Math.round(s) + " s ago"; if (s < 3000) return Math.round(s/60) + " min ago";
-  if (s < 86400) return (s/3600).toFixed(1) + " h ago"; return Math.round(s/86400) + " d ago"; }
-function dur(s){ s = Math.max(0, Math.round(s)); const h = Math.floor(s/3600), m = Math.floor(s%3600/60), x = s%60;
-  return (h ? h + ":" + String(m).padStart(2,"0") : m) + ":" + String(x).padStart(2,"0"); }
-function span(s){ s = Math.round(s/60); return s < 1 ? "under a minute" : s < 90 ? s + " min" : (s/60).toFixed(1) + " h"; }
-function clock(t){ return new Date(t*1000).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"}); }
-function count(el, to, f){ const from = Number(el.dataset.v || 0); if (from === to && el.textContent !== "–") return; el.dataset.v = to; f = f || fmt;
-  const t0 = performance.now(), d = 700; (function step(t){ const p = Math.min(1,(t-t0)/d), e = 1-Math.pow(1-p,3);
-    el.textContent = f(Math.round(from + (to-from)*e)); if (p < 1) requestAnimationFrame(step); })(t0); }
-const tip = $("tip");
-function bindTip(el, html){ el.addEventListener("mousemove", e => { tip.innerHTML = html; tip.classList.add("on");
-    const w = tip.offsetWidth, x = Math.min(window.innerWidth - w - 12, e.clientX + 14); tip.style.left = x + "px"; tip.style.top = (e.clientY + 16) + "px"; });
-  el.addEventListener("mouseleave", () => tip.classList.remove("on")); }
-const op = k => openSet.has(k) ? " open" : "";
-document.addEventListener("toggle", e => { const d = e.target, k = d.dataset && d.dataset.k; if (!k) return; d.open ? openSet.add(k) : openSet.delete(k); }, true);
-document.addEventListener("click", e => { const b = e.target.closest("[data-act]"); if (!b) return; const a = b.dataset.act;
-  if (a === "file") loadFile(b.dataset.name, true);
-  if (a === "evf") { evFilter = b.dataset.v; sig.events = null; render(state); }
-  if (a === "evall") { evAll = !evAll; sig.events = null; render(state); }
-  if (a === "finall") { finAll = !finAll; sig.runs = null; render(state); } });
-async function loadFile(name, toggle){ const box = document.querySelector(`[data-out="${name}"]`);
-  if (toggle && fileCache[name] && fileCache[name].show) { fileCache[name].show = false; if (box) box.innerHTML = ""; return; }
-  try { const r = await fetch("/api/file?name=" + encodeURIComponent(name), {cache:"no-store"}); const j = await r.json(); fileCache[name] = {show:true, lines:j.lines};
-    const b2 = document.querySelector(`[data-out="${name}"]`); if (b2) b2.innerHTML = `<pre class="out">${esc(j.lines.join("\n"))}</pre>`; } catch (e) {} }
+/* ---------- router ---------- */
+function go(v) { if (!VIEWS.some(x => x[0] === v)) v = "overview"; ui.view = v; if (location.hash !== "#" + v) history.replaceState(null, "", "#" + v);
+  $$(".view").forEach(e => e.classList.toggle("on", e.id === "v-" + v)); $$("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v)); window.scrollTo(0, 0);
+  if (v === "notebook" && !NB) loadNotebook(); render(); }
+window.addEventListener("hashchange", () => go(location.hash.slice(1)));
 
-function echoChart(d, chance){
-  const W = 520, H = 190, L = 34, B = 26, T = 14, max = 7, bw = (W - L - 8) / d.length;
-  const y = v => T + (H - T - B) * (1 - v / max);
-  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Share of equal runes inside one word by distance">`;
-  for (const g of [0, 2, 4, 6]) s += `<line x1="${L}" x2="${W}" y1="${y(g)}" y2="${y(g)}" stroke="#2b2721"/><text x="${L-8}" y="${y(g)+4}" text-anchor="end">${g} %</text>`;
-  d.forEach((p, i) => { const x = L + i*bw + bw*0.2, w = bw*0.6, h = y(0) - y(p.rate), hot = p.d === 5;
-    s += `<path class="bar1" data-i="${i}" d="M${x},${y(0)} v${-(h-4)} q0,-4 4,-4 h${w-8} q4,0 4,4 v${h-4} z" fill="${hot ? "#d4563b" : "#5d564a"}"/>`;
-    s += `<text x="${x+w/2}" y="${H-8}" text-anchor="middle">${p.d}</text>`;
-    if (hot) s += `<text x="${x+w/2}" y="${y(p.rate)-7}" text-anchor="middle" style="fill:#ebe4d5;font-weight:600">${p.rate.toFixed(2)} %</text>`; });
-  s += `<line x1="${L}" x2="${W}" y1="${y(chance)}" y2="${y(chance)}" stroke="#c9a65a" stroke-dasharray="4 4"/><text x="${W}" y="${y(chance)-6}" text-anchor="end" style="fill:#c9a65a">chance ${chance} %</text>`;
-  return s + `</svg><div class="muted" style="font-size:12px;margin-top:2px">Distance between the two runes, inside one word</div>`;
+/* ---------- charts ---------- */
+const tip = $("#tip");
+function showTip(ev, html) { tip.innerHTML = html; tip.style.opacity = 1; const w = tip.offsetWidth, x = Math.min(window.innerWidth - w - 12, ev.clientX + 14); tip.style.left = x + "px"; tip.style.top = (ev.clientY + 16) + "px"; }
+function hideTip() { tip.style.opacity = 0; }
+function bars(el, o) {   // o: labels, series [{name,color,values}], line {value,label}, unit, title, note
+  const W = 520, H = 210, L = 34, R = 10, T = 12, B = 30, n = o.labels.length, k = o.series.length;
+  const max = Math.max(o.line ? o.line.value : 0, ...o.series.flatMap(s => s.values)) * 1.12, gw = (W - L - R) / n, bw = Math.min(26, (gw - 8 - (k - 1) * 2) / k), y = v => T + (H - T - B) * (1 - v / max);
+  let g = ""; const ticks = 4;
+  for (let i = 0; i <= ticks; i++) { const v = max / 1.12 * i / ticks; g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#262b33"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" font-size="10.5" fill="#6f6b62" font-family="Consolas,monospace">${v.toFixed(v < 10 ? 1 : 0)}</text>`; }
+  o.labels.forEach((lb, i) => { const x0 = L + gw * i + (gw - (bw * k + 2 * (k - 1))) / 2;
+    o.series.forEach((s, j) => { const v = s.values[i], h = Math.max(0, y(0) - y(v)); g += `<rect class="bar" x="${x0 + j * (bw + 2)}" y="${y(0) - h}" width="${bw}" height="${h}" rx="3" fill="${s.color}" data-h="${h}" data-y="${y(0) - h}"/>`; });
+    g += `<text x="${L + gw * (i + .5)}" y="${H - 10}" text-anchor="middle" font-size="11" fill="#a39e92">${esc(lb)}</text><rect class="hit" x="${L + gw * i}" y="${T}" width="${gw}" height="${H - T - B}" fill="transparent" data-i="${i}"/>`; });
+  if (o.line) g += `<line x1="${L}" x2="${W - R}" y1="${y(o.line.value)}" y2="${y(o.line.value)}" stroke="#e9e4d8" stroke-dasharray="3 4" stroke-width="1"/><text x="${W - R}" y="${y(o.line.value) - 5}" text-anchor="end" font-size="10.5" fill="#a39e92">${esc(o.line.label)}</text>`;
+  el.innerHTML = `<h4>${esc(o.title)}</h4><p>${esc(o.note)}</p><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.title)}">${g}<line x1="${L}" x2="${W - R}" y1="${y(0)}" y2="${y(0)}" stroke="#363c47"/></svg>` + (k > 1 ? `<div class="legend">${o.series.map(s => `<span><i style="background:${s.color}"></i>${esc(s.name)}</span>`).join("")}</div>` : "");
+  $$(".bar", el).forEach(b => { const h = b.dataset.h, yy = b.dataset.y; b.setAttribute("height", 0); b.setAttribute("y", +yy + +h); b.style.transition = "all .7s cubic-bezier(.2,.7,.2,1)"; requestAnimationFrame(() => requestAnimationFrame(() => { b.setAttribute("height", h); b.setAttribute("y", yy); })); });
+  $$(".hit", el).forEach(r => { r.onmousemove = e => showTip(e, `<div class="muted">${esc(o.xname)} ${esc(o.labels[r.dataset.i])}</div>` + o.series.map(s => `<div><b>${s.values[r.dataset.i]}${o.unit}</b> ${esc(s.name)}</div>`).join("") + (o.extra ? `<div class="muted">${esc(o.extra(+r.dataset.i))}</div>` : "")); r.onmouseleave = hideTip; });
 }
-function eaChart(c){
-  const rows = c.rows, rh = 24, W = 520, L = 40, R = 16, T = 30, H = T + rows.length * rh + 26, max = c.max;
-  const x = v => L + (W - L - R) * Math.min(v, max) / max, y = i => T + i * rh + rh / 2;
-  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Expected count of each rare rune in an English text of this length, against the 86 doubled runes">`;
-  for (const g of [0, 50, 100, 150, 200]) s += `<line x1="${x(g)}" x2="${x(g)}" y1="${T}" y2="${H - 26}" stroke="#2b2721"/><text x="${x(g)}" y="${H - 9}" text-anchor="middle">${g}</text>`;
-  rows.forEach((r, i) => { const hot = r.rune === "EA";
-    s += `<text x="${L - 10}" y="${y(i) + 4}" text-anchor="end" style="${hot ? "fill:#ebe4d5;font-weight:600" : ""}">${r.rune}</text>`;
-    s += `<line x1="${x(Math.min(r.solved, r.emerson))}" x2="${x(Math.max(r.solved, r.emerson))}" y1="${y(i)}" y2="${y(i)}" stroke="#4a4438" stroke-width="2"/>`;
-    s += `<circle class="dotea" data-i="${i}" data-k="emerson" cx="${x(r.emerson).toFixed(1)}" cy="${y(i)}" r="4.5" fill="#8f8672" stroke="#191713" stroke-width="2"/>`;
-    s += `<circle class="dotea" data-i="${i}" data-k="solved" cx="${x(r.solved).toFixed(1)}" cy="${y(i)}" r="4.5" fill="#c9a65a" stroke="#191713" stroke-width="2"/>`; });
-  s += `<line x1="${x(c.found)}" x2="${x(c.found)}" y1="${T - 8}" y2="${H - 26}" stroke="#d4563b" stroke-width="2"/><text x="${x(c.found) + 8}" y="${T - 12}" style="fill:#ebe4d5;font-weight:600">${c.found} doubled runes</text>`;
-  return s + `</svg><div class="muted" style="font-size:12px;margin-top:2px"><span style="color:#c9a65a">●</span> read pages &nbsp; <span style="color:#8f8672">●</span> Emerson, Essays &nbsp;·&nbsp; how often each rune would occur in 12,956 runes of English</div>`;
-}
-function orderChart(c){
-  const W = 620, H = 230, L = 40, R = 96, B = 40, T = 14, n = c.pos.length, lo = 3, hi = 6;
-  const x = i => L + (W - L - R) * (i + (c.pos[i] > 0 ? 1 : 0)) / n, y = v => T + (H - T - B) * (1 - (v - lo) / (hi - lo));
-  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Mean word length by position around a full stop">`;
-  for (const g of [3, 4, 5, 6]) s += `<line x1="${L}" x2="${W - R}" y1="${y(g)}" y2="${y(g)}" stroke="#2b2721"/><text x="${L-8}" y="${y(g)+4}" text-anchor="end">${g}</text>`;
-  const xs = (x(5) + x(6)) / 2;
-  s += `<line x1="${xs}" x2="${xs}" y1="${T}" y2="${H - B}" stroke="#4a4438" stroke-dasharray="3 4"/><text x="${xs}" y="${H - B + 30}" text-anchor="middle" style="fill:#ebe4d5;font-weight:600">full stop</text>`;
-  c.pos.forEach((p, i) => { s += `<text x="${x(i)}" y="${H - B + 15}" text-anchor="middle">${p > 0 ? "+" + p : "−" + (-p)}</text>`; });
-  const ser = [["emerson", "#c9a65a", "Emerson"], ["solved", "#8f8672", "read pages"], ["unsolved", "#d4563b", "unread pages"]];
-  ser.forEach(([k, col, name]) => { const v = c[k];
-    s += `<path d="${v.map((q, i) => (i ? "L" : "M") + x(i).toFixed(1) + "," + y(q).toFixed(1)).join(" ")}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>`;
-    v.forEach((q, i) => { s += `<circle class="dot3" data-k="${k}" data-i="${i}" cx="${x(i).toFixed(1)}" cy="${y(q).toFixed(1)}" r="4.5" fill="${col}" stroke="#191713" stroke-width="2"/>`; }); });
-  const ends = ser.map(([k, col, name]) => ({k, col, name, y: y(c[k][n - 1])})).sort((p, q) => p.y - q.y);
-  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i-1].y < 14) ends[i].y = ends[i-1].y + 14;
-  ends.forEach(e => { s += `<text x="${W - R + 12}" y="${e.y + 4}" style="fill:${e.k === "unsolved" ? "#ebe4d5" : "#a1977f"};font-weight:${e.k === "unsolved" ? 600 : 400}"><tspan style="fill:${e.col}">● </tspan>${e.name}</text>`; });
-  return s + `</svg><div class="muted" style="font-size:12px;margin-top:2px">Mean length of the word (runes, Emerson in letters) by its place before (−) and after (+) a full stop</div>`;
-}
-function wlChart(c){
-  const W = 520, H = 200, L = 34, B = 26, T = 12, n = c.labels.length, max = 30, gw = (W - L - 6) / n, bw = gw * 0.34;
-  const y = v => T + (H - T - B) * (1 - v / max);
-  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Word lengths, unread against read pages">`;
-  for (const g of [0, 10, 20, 30]) s += `<line x1="${L}" x2="${W}" y1="${y(g)}" y2="${y(g)}" stroke="#2b2721"/><text x="${L-8}" y="${y(g)+4}" text-anchor="end">${g} %</text>`;
-  c.labels.forEach((lb, i) => { const x0 = L + i*gw + gw*0.14;
-    [["unsolved", "#d4563b"], ["solved", "#8f8672"]].forEach(([k, col], j) => { const v = c[k][i], h = Math.max(1, y(0) - y(Math.min(v, max))), x = x0 + j*(bw + 2), r = Math.min(3, h/2);
-      s += `<path class="bar2" data-i="${i}" data-k="${k}" d="M${x},${y(0)} v${-(h-r)} q0,${-r} ${r},${-r} h${bw-2*r} q${r},0 ${r},${r} v${h-r} z" fill="${col}"/>`; });
-    s += `<text x="${x0 + bw + 1}" y="${H-8}" text-anchor="middle">${lb}</text>`; });
-  return s + `</svg><div class="muted" style="font-size:12px;margin-top:2px">Runes per word</div>`;
-}
-function cntChart(c){
-  const W = 520, H = 150, L = 34, B = 30, T = 10, n = c.values.length, max = Math.ceil(Math.max(...c.values) * 1.25 / 100) * 100, bw = (W - L - 6) / n;
-  const y = v => T + (H - T - B) * (1 - v / max);
-  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Count of each rune on the unread pages">`;
-  for (const g of [0, max/2, max]) s += `<line x1="${L}" x2="${W}" y1="${y(g)}" y2="${y(g)}" stroke="#2b2721"/><text x="${L-8}" y="${y(g)+4}" text-anchor="end">${g}</text>`;
-  c.values.forEach((v, i) => { const x = L + i*bw + bw*0.16, w = bw*0.68, h = y(0) - y(v);
-    s += `<path class="bar3" data-i="${i}" d="M${x},${y(0)} v${-(h-2)} q0,-2 2,-2 h${w-4} q2,0 2,2 v${h-2} z" fill="#5d564a"/>`;
-    s += `<text x="${x+w/2}" y="${H-12}" text-anchor="middle" style="font-size:8.5px">${esc(c.labels[i])}</text>`; });
-  s += `<line x1="${L}" x2="${W}" y1="${y(c.mean)}" y2="${y(c.mean)}" stroke="#c9a65a" stroke-dasharray="4 4"/>`;
-  return s + `</svg>`;
-}
-function runRow(g){
-  const k = "run:" + g.stem, fin = g.done === g.parts, cls = g.active ? "active" : (fin ? "fin" : "");
-  const tag = g.active ? `<span class="tag run">running</span>` : fin ? `<span class="tag done">finished</span>` : (g.seq != null || g.frac != null) ? `<span class="tag wait">stopped</span>` : `<span class="tag done">result</span>`;
-  const bits = [];
-  if (g.parts > 1) bits.push(`${g.done} of ${g.parts} parts finished`);
-  if (g.seq) bits.push(`${fmt(g.seq)} sequences`);
-  if (g.tests) bits.push(`${short(g.tests)} tests`);
-  if (g.top) bits.push(`largest score ${g.top[0].toFixed(2)}`);
-  if (g.active && g.elapsed) bits.push(`running ${span(g.elapsed)}`);
-  if (g.active && g.frac && g.frac > 0.02 && g.frac < 1 && g.elapsed) bits.push(`about ${span(g.elapsed * (1 - g.frac) / g.frac)} left`);
-  if (!g.active) bits.push(`<span data-ago="${g.mtime}"></span>`);
-  const pb = (g.frac != null && (g.active || !fin)) ? `<div class="pb"><i style="width:${(100*g.frac).toFixed(1)}%"></i></div>` : "";
-  const parts = g.files.map(f => `<div class="part"><span class="n">${esc(f.name)}</span><button class="btn" data-act="file" data-name="${esc(f.name)}">output</button><div class="l">${esc(f.last)}</div><div data-out="${esc(f.name)}" style="grid-column:1/-1">${fileCache[f.name] && fileCache[f.name].show ? `<pre class="out">${esc(fileCache[f.name].lines.join("\n"))}</pre>` : ""}</div></div>`).join("");
-  return `<details class="run ${cls}" data-k="${k}"${op(k)}><summary><div class="hd"><span class="ttl">${esc(g.title || g.stem)}</span>${g.title ? `<span class="stem">${esc(g.stem)}</span>` : ""}${tag}</div><div class="meta">${bits.join(" · ")}</div>${pb}</summary>
-    <div class="dbody">${g.what ? `<p class="what">${esc(g.what)}</p>` : ""}${g.control ? `<div class="kv">A planted key scores <b>${esc(g.control)}</b> in this test.</div>` : ""}${g.top ? `<div class="kv">Largest score: <b>${g.top[0].toFixed(2)}</b> <span class="num" style="font-size:11.5px">${esc(g.top[1])}</span></div>` : ""}${parts}</div></details>`;
-}
-function noteHtml(sec){ let h = "", inList = false;
-  for (const it of sec.items) { if (it.t !== undefined) { if (!inList) { h += "<ul>"; inList = true; } h += `<li>${md(it.t)}${it.sub && it.sub.length ? "<ul>" + it.sub.map(x => `<li>${md(x)}</li>`).join("") + "</ul>" : ""}</li>`; continue; }
-    if (inList) { h += "</ul>"; inList = false; }
-    if (it.p !== undefined) h += `<p>${md(it.p)}</p>`;
-    if (it.rows) h += `<div class="tw"><table>${it.rows.map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join("")}</tr>`).join("")}</table></div>`; }
-  return h + (inList ? "</ul>" : ""); }
 
-function render(st){
-  if (!st || st.error) return;
-  const lv = st.live || {}; skew = lv.server_time ? Date.now()/1000 - lv.server_time : 0;
-  if (changed("sample", st.sample)) { const one = st.sample.map(w => `<div class="word"><span class="c">${esc(w)}</span><span class="p">${"·".repeat([...w].length)}</span></div>`).join(""); $("track").innerHTML = one + one; }
-  $("statustext").textContent = st.status_text || "";
-  const pill = $("pill"); pill.className = "pill " + (st.status === "solved" ? "solved" : "unsolved"); pill.textContent = st.status === "solved" ? "Solved" : "Unsolved";
-  $("readnum").textContent = fmt(st.runes_read) + " / " + fmt(st.runes_total);
-  $("readbar").style.width = (100 * st.runes_read / Math.max(1, st.runes_total)) + "%";
-  const tests = st.tests || [], curRound = Math.max(...st.rounds.map(r => r.n)), tracks = st.tracks || [];
-  const runsAll = lv.runs || [];
-  const liveTests = runsAll.filter(g => g.active).reduce((a, g) => a + (g.tests || 0), 0);
-  const total = tests.filter(t => t.round === curRound).reduce((a, t) => a + (t.tests || 0), 0) + liveTests;
-  count($("k-rounds"), st.rounds.length); count($("k-excl"), st.excluded.length); count($("k-tests"), total, short);
-  count($("k-tracks"), tracks.filter(t => t.status === "running").length);
-  if (lv.counts) { count($("k-scripts"), lv.counts.scripts); count($("k-results"), lv.counts.results); }
-  // where we stand
-  if (changed("summary", [st.summary, st.asks])) { const S = st.summary || {know:[], out:[], open:[]};
-    $("three").innerHTML = [["What we know", "#86b577", S.know], ["What is ruled out", "#6f6757", S.out], ["What is still open", "#c9a65a", S.open]].map(([t, c, l]) =>
-      `<div class="card"><h3><i style="background:${c}"></i>${t}</h3><ul class="pts">${(l || []).map(x => `<li>${md(x)}</li>`).join("")}</ul></div>`).join("");
-    $("asks").innerHTML = (st.asks || []).map(a => `<div class="ask"><b>Waiting for you</b><span>${md(a.text)}</span></div>`).join(""); }
-  $("standsub").textContent = "Summary, updated " + ago(st.updated);
-  // now + tracks
-  if (changed("now", st.now.text)) { const n = $("now"); n.style.opacity = 0; setTimeout(() => { n.textContent = st.now.text; n.style.opacity = 1; }, first ? 0 : 300); }
-  if (changed("tracks", tracks)) $("tracks").innerHTML = tracks.length ? tracks.map(t => { const c = t.status === "running" ? "run" : t.status === "finished" ? "done" : "wait";
-    return `<div class="trk"><span class="nm">${esc(t.name)}</span><span class="tag ${c}">${esc(t.status)}</span><span class="wh">${t.who === "subagent" ? "parallel subagent" : "main track"} · updated <span data-ago="${t.t}"></span></span><span class="nt">${md(t.note || "")}</span></div>`; }).join("") : `<div class="empty">No tracks recorded.</div>`;
-  // downloads
-  const dls = lv.downloads || [];
-  if (changed("dl", dls)) { $("dlcard").hidden = !dls.length; $("downloads").innerHTML = dls.map(f => { const p = f.total ? 100 * f.done / f.total : (f.status === "verified" ? 100 : 0);
-      const c = f.status === "verified" ? "ok" : f.status === "failed" ? "wait" : "run";
-      return `<div class="dl"><span class="n">${esc(f.name)} <span class="tag ${c}">${esc(f.status)}</span></span><span class="sz">${(f.done/1e6).toFixed(2)} MB${f.total ? " / " + (f.total/1e6).toFixed(2) + " MB · " + p.toFixed(0) + " %" : ""}</span><span class="lb">${esc(f.label || "")}${f.check ? " · " + esc(f.check) : ""}${f.error ? " · " + esc(f.error) : ""}</span><div class="pb"><i style="width:${p.toFixed(1)}%"></i></div></div>`; }).join(""); }
-  // runs
-  if (changed("runs", runsAll.map(g => [g.stem, g.done, g.parts, g.active, g.mtime, g.seq, g.frac, g.title, g.what]))) {
-    const act = runsAll.filter(g => g.active), fin = runsAll.filter(g => !g.active);
-    $("active").innerHTML = act.length ? act.map(runRow).join("") : `<div class="empty">No run is writing results at the moment.</div>`;
-    $("finished").innerHTML = fin.length ? fin.slice(0, finAll ? 999 : 8).map(runRow).join("") : `<div class="empty">Nothing finished in the last 30 hours.</div>`;
-    $("fincnt").textContent = fin.length + " runs";
-    $("finmore").innerHTML = fin.length > 8 ? `<button class="btn" data-act="finall">${finAll ? "Show fewer" : "Show all " + fin.length}</button>` : ""; }
-  const jobs = lv.jobs || [];
-  if (changed("jobs", jobs.map(j => [j.script, j.mode, j.n]))) $("jobs").innerHTML = jobs.length ? jobs.map(j =>
-    `<div class="job"><div class="n">${esc(j.script)} <span class="a">${esc(j.mode)}${j.n > 1 ? " · " + j.n + " processes" : ""}</span></div><div class="t" data-start="${j.started || ""}"></div></div>`).join("")
-    : `<div class="empty">No analysis process is running.</div>`;
-  // feed
-  const evsAll = (st.events || []).slice().reverse();
-  if (changed("events", [evsAll.length, evsAll[0] ? evsAll[0].t : 0, evFilter, evAll])) { const G = {neg:"−", clue:"+", info:"·"}, N = {neg:"ruled out", clue:"finding", info:"note"};
-    const cnt = k => evsAll.filter(e => e.kind === k).length;
-    $("evbar").innerHTML = [["all", "All", evsAll.length], ["clue", "Findings", cnt("clue")], ["neg", "Ruled out", cnt("neg")], ["info", "Notes", cnt("info")]].map(([v, l, n]) =>
-      `<button class="btn ${evFilter === v ? "on" : ""}" data-act="evf" data-v="${v}">${l} · ${n}</button>`).join("");
-    const evs = evsAll.filter(e => evFilter === "all" || e.kind === evFilter), shown = evs.slice(0, evAll ? 9999 : 10);
-    $("feed").innerHTML = shown.length ? shown.map(e => { const fresh = !first && !seenEvents.has(e.t); seenEvents.add(e.t);
-      return `<div class="ev ${esc(e.kind)}" ${fresh ? "" : 'style="animation:none"'}><div class="g">${G[e.kind] || "·"}</div><div><div class="x">${md(e.text)}</div><div class="w"><b>${N[e.kind] || "note"}</b><span data-ago="${e.t}"></span> · ${clock(e.t)}</div></div></div>`; }).join("")
-      : `<div class="empty">Nothing logged in this category.</div>`;
-    $("evmore").innerHTML = evs.length > 10 ? `<button class="btn" data-act="evall">${evAll ? "Show only the latest 10" : "Show all " + evs.length}</button>` : ""; }
-  // ledger
-  if (changed("tests", tests)) { const V = {negative:"neg", running:"run", open:"wait", positive:"ok"};
-    $("tests").innerHTML = `<thead><tr><th>What was tested</th><th class="n">Tests</th><th>Largest score</th><th>Planted key scores</th><th>Verdict</th></tr></thead><tbody>` + tests.slice().reverse().map(t =>
-      `<tr><td class="w"><b>${esc(t.what)}</b>${t.detail ? `<span>${md(t.detail)}</span>` : ""}</td><td class="n" data-l="Tests">${t.tests ? fmt(t.tests) : "–"}</td><td class="m" data-l="Largest score">${esc(t.top)}</td><td class="m" data-l="Planted key">${esc(t.control)}</td><td data-l="Verdict"><span class="tag ${V[t.verdict] || "neg"}">${esc(t.verdict)}</span></td></tr>`).join("") + "</tbody>";
-    $("testsub").textContent = "Round " + curRound + " · " + tests.length + " tests · newest first"; }
-  // clues
-  if (changed("clues", [st.clues, st.charts.echo, st.charts.doubles, st.charts.order, st.charts.ea])) { $("clues").innerHTML = st.clues.map(c => { const wide = c.id === "echo" || c.id === "doubles";
-      if (c.id === "order" && st.charts.order) return `<div class="card clue full"><div class="split"><div><div class="weight"><span class="pips">${[1,2,3].map(k => `<i class="${k <= c.weight ? "on" : ""}"></i>`).join("")}</span>${esc(c.weight_label)}</div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p></div><div class="chart" id="orderchart">${orderChart(st.charts.order)}</div></div></div>`;
-      let extra = ""; if (c.id === "echo") extra = `<div class="chart" id="echochart">${echoChart(st.charts.echo, st.charts.chance)}</div>`;
-      if (c.id === "doubles") { const d = st.charts.doubles; extra = `<div class="big"><b>−${Math.round(100 * (1 - d.found / d.expected))} %</b><span>of the doubled runes that chance would produce are gone</span></div><div class="cmp"><div class="row"><span>chance</span><div><div class="b" data-w="100"></div></div><span class="n">${d.expected}</span></div><div class="row"><span>found</span><div><div class="b hot" data-w="${100*d.found/d.expected}"></div></div><span class="n">${d.found}</span></div></div>${st.charts.ea ? `<div class="chart" id="eachart">${eaChart(st.charts.ea)}</div>` : ""}`; }
-      return `<div class="card clue ${wide ? "wide" : ""}"><div class="weight"><span class="pips">${[1,2,3].map(k => `<i class="${k <= c.weight ? "on" : ""}"></i>`).join("")}</span>${esc(c.weight_label)}</div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p>${extra}</div>`; }).join("");
-    requestAnimationFrame(() => document.querySelectorAll(".cmp .b").forEach(b => b.style.width = b.dataset.w + "%"));
-    document.querySelectorAll("#eachart .dotea").forEach(b => { const r = st.charts.ea.rows[+b.dataset.i], k = b.dataset.k, v = r[k];
-      bindTip(b, `<b>Rune ${r.rune}</b>${k === "solved" ? "at its rate on the read pages" : "at its rate in Emerson's Essays"}<br>${v.toFixed(0)} expected in 12,956 runes · the unread pages have ${st.charts.ea.found} doubles`); });
-    document.querySelectorAll("#orderchart .dot3").forEach(b => { const o = st.charts.order, i = +b.dataset.i, k = b.dataset.k, p = o.pos[i], nm = {emerson: "Emerson, Essays", solved: "Read pages", unsolved: "Unread pages"}[k];
-      bindTip(b, `<b>${nm}</b>${p < 0 ? (p === -1 ? "last word before the stop" : (-p) + " words before the stop") : (p === 1 ? "first word after the stop" : p + " words after the stop")}<br>mean ${o[k][i].toFixed(2)} runes · ${o.z[k][i] > 0 ? "+" : "−"}${Math.abs(o.z[k][i]).toFixed(1)} standard deviations from that text's average`); });
-    document.querySelectorAll("#echochart .bar1").forEach(b => { const p = st.charts.echo[+b.dataset.i];
-      bindTip(b, `<b>${p.d} places apart</b>${p.rate.toFixed(2)} % equal runes${p.pairs ? " · " + fmt(p.pairs) + " pairs" : ""}<br>${p.z > 0 ? "+" : "−"}${Math.abs(p.z).toFixed(1)} standard deviations from chance`); }); }
-  if (st.fingerprint && changed("fp", st.fingerprint)) $("fp").innerHTML = "<tbody>" + st.fingerprint.map(r => `<tr><td class="w"><b>${esc(r[0])}</b><span>${esc(r[2])}</span></td><td class="n">${esc(r[1])}</td></tr>`).join("") + "</tbody>";
-  if (st.charts.wordlen && changed("wl", st.charts.wordlen)) { const c = st.charts.wordlen; $("wlchart").innerHTML = wlChart(c);
-    document.querySelectorAll("#wlchart .bar2").forEach(b => { const i = +b.dataset.i, k = b.dataset.k;
-      bindTip(b, `<b>${c.labels[i]} rune${c.labels[i] === "1" ? "" : "s"}</b>unread pages ${c.unsolved[i].toFixed(1)} %<br>read pages ${c.solved[i].toFixed(1)} %`); }); }
-  if (st.charts.counts && changed("cnt", st.charts.counts)) { const c = st.charts.counts; $("cntchart").innerHTML = cntChart(c);
-    document.querySelectorAll("#cntchart .bar3").forEach(b => { const i = +b.dataset.i; bindTip(b, `<b>Rune ${esc(c.labels[i])}</b>${fmt(c.values[i])} times · average ${c.mean}`); }); }
-  // book
-  if (changed("book", st.sections)) { $("book").innerHTML = st.sections.map(s => `<div class="sec ${s.solved ? "s" : "u"}" style="flex:${Math.max(s.runes, 60)} 1 0" data-n="${s.n}">${s.n}</div>`).join("");
-    document.querySelectorAll(".sec").forEach(el => { const s = st.sections[+el.dataset.n];
-      bindTip(el, `<b>Section ${s.n} · ${s.solved ? "read" : "unread"}</b>${fmt(s.runes)} runes · ${fmt(s.words)} words<br>${s.solved ? esc(s.method) : esc(s.note || "cipher unknown")}`); });
-    $("sections").innerHTML = st.sections.map(s => { const k = "sec:" + s.n, exp = Math.round(s.runes / 29);
-      const body = s.solved ? `<div class="kv">Recipe: <b>${esc(s.recipe || s.method)}</b></div><p class="plain">${esc(s.plain || "")}</p>`
-        : `<div class="kv">Doubled runes: <b>${s.doubles}</b> where chance gives about ${exp}.</div>${s.echo ? `<div class="kv">Equal runes five apart inside words: <b>${s.echo.toFixed(1)} %</b> (chance 3.45 %).</div>` : ""}<div class="kv">Word lengths of the opening clause: <b>${(s.opening || []).join(", ") || "–"}</b>${(s.opening || []).length && (s.opening || []).length <= 4 ? " — short, like the titles on the read pages" : ""}.</div>${s.note ? `<div class="kv">Also on these pages: <b>${esc(s.note)}</b>.</div>` : ""}`;
-      return `<details class="srow" data-k="${k}"${op(k)}><summary><span class="i">${s.n}</span><span><span class="tag ${s.solved ? "ok" : "run"}">${s.solved ? "read" : "unread"}</span></span><span class="num">${fmt(s.runes)}</span><span class="num">${fmt(s.words)}</span><span class="num c5">${s.doubles == null ? "–" : s.doubles}</span><span class="num c6" style="text-align:left">${(s.opening || []).join(" · ") || "–"}</span><span class="mth c7">${esc(s.solved ? s.method : (s.note || "cipher unknown"))}</span></summary><div class="dbody">${body}</div></details>`; }).join(""); }
-  // rounds
-  if (changed("rounds", [st.rounds, noteMt])) { const cur = curRound;
-    $("rounds").innerHTML = st.rounds.slice().reverse().map(r => { const k = "round:" + r.n, secs = note ? note.sections.filter(s => s.rounds.includes(r.n)) : [];
-      const body = secs.length ? secs.map(s => `<p style="color:var(--faint);font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px">${esc(s.title)}${s.rounds.length > 1 ? " · write-up shared by rounds " + s.rounds.join(" and ") : ""}</p>` + noteHtml(s)).join("") : `<p>${note ? "No separate write-up for this round in the analysis note." : "Loading the write-up…"}</p>`;
-      const nitems = secs.reduce((a, s) => a + s.items.filter(i => i.t !== undefined).length, 0);
-      return `<details class="rdx ${r.n === cur ? "cur" : ""}" data-k="${k}"${op(k)}><summary><div class="i">${r.n}</div><div><b>${esc(r.title)}</b><span>${esc(r.outcome)}</span>${nitems ? `<span style="color:var(--faint);font-size:12px;margin-top:4px">${nitems} tests and findings written up · open for the details</span>` : ""}</div></summary><div class="dbody"><div class="note">${body}</div></div></details>`; }).join("");
-    $("roundsub").textContent = "Newest first · since " + st.started + " · open a round for the full write-up";
-    if (note) $("notebook").innerHTML = note.sections.filter(s => !s.rounds.length && s.items.length).map((s, i) => { const k = "nb:" + s.title;
-      return `<details data-k="${esc(k)}"${op(k)}><summary><b style="font-weight:600">${esc(s.title)}</b></summary><div class="dbody"><div class="note" style="margin-left:0">${noteHtml(s)}</div></div></details>`; }).join("") || `<div class="empty">No background sections.</div>`; }
-  if (changed("chips", st.excluded)) $("chips").innerHTML = st.excluded.map(x => `<span class="chip">${esc(x)}</span>`).join("");
-  const cm = lv.commits || [];
-  if (changed("commits", cm)) $("commits").innerHTML = cm.length ? cm.map(c => `<div class="commit"><code>${esc(c.hash)}</code><span>${esc(c.subject)}</span><span class="t" data-ago="${c.time}"></span></div>`).join("") : `<div class="empty">No commits found.</div>`;
-  first = false; tick();
-  if (lv.note_mtime && lv.note_mtime !== noteMt) loadNote(lv.note_mtime);
+/* ---------- views ---------- */
+function once(key, data) { const s = JSON.stringify(data); if (sig[key] === s) return false; sig[key] = s; return true; }
+function planCounts(b) { const p = b.plan || []; return {total: p.length, closed: p.filter(x => ["done", "negative", "positive"].includes(x.status)).length, running: p.filter(x => x.status === "running").length}; }
+
+function vOverview() {
+  const b = S.board || {}, L = S.live || {}, pc = planCounts(b), ev = b.evidence || [], tests = S.tests || [];
+  const data = [b.verdict, S.now, S.asks, pc, b.plan && b.plan.map(p => [p.id, p.status]), ev.map(e => e.grade), tests.length, (S.rounds || []).length, L.counts, (L.jobs || []).length, S.runes_read, S.summary];
+  if (!once("overview", data)) return;
+  const jobs = L.jobs || [], nrun = jobs.reduce((a, j) => a + j.n, 0), gc = g => ev.filter(e => e.grade === g).length;
+  $("#v-overview").innerHTML = `
+  <div class="hero">
+    ${chip("c-red", "Unsolved")}
+    <h2>${esc(b.verdict ? b.verdict.headline : S.status_text)}</h2>
+    <p>${esc(b.verdict ? b.verdict.text : "")}</p>
+    <p class="odds">${esc(b.verdict ? b.verdict.odds : "")}</p>
+    <div class="meter"><span><span class="num">${fmt(S.runes_read)}</span> of <span class="num">${fmt(S.runes_total)}</span> runes read</span><div class="bar"><b style="width:${100 * S.runes_read / S.runes_total}%"></b></div><span>a reading only counts when code reproduces it from the raw runes</span></div>
+    <div class="ribbon"><span>${esc(Array(4).fill((S.sample || []).join(" · ")).join(" · ") + " · ")}</span></div>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>${fmt(tests.length)}</b><span>attack families in the ledger</span></div>
+    <div class="kpi"><b>${fmt(tests.filter(t => t.verdict === "negative").length)}</b><span>closed with nothing found</span></div>
+    <div class="kpi"><b>${gc("firm")} · ${gc("lead")}</b><span>firm facts · open leads</span></div>
+    <div class="kpi"><b>${pc.closed}/${pc.total}</b><span>plan steps closed</span></div>
+    <div class="kpi"><b>${fmt(L.counts && L.counts.scripts)}</b><span>analysis scripts</span></div>
+    <div class="kpi"><b>${fmt(L.counts && L.counts.commits)}</b><span>commits</span></div>
+  </div>
+  ${(S.asks || []).length ? `<div class="card" style="margin-top:14px;border-color:var(--brass)"><div class="over" style="color:var(--brass-hi)">Waiting for the owner</div>${S.asks.map(a => `<p style="margin:8px 0 0">${md(a.text)}</p>`).join("")}</div>` : ""}
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card now"><div class="over">Right now</div><p>${md(S.now ? S.now.text : "")}</p>
+      <div class="since">for <span data-ago="${S.now ? S.now.since : 0}"></span> · ${nrun ? `<span class="num">${nrun}</span> analysis process${nrun > 1 ? "es" : ""} running` : "no analysis process running"}${pc.running ? ` · ${pc.running} plan step${pc.running > 1 ? "s" : ""} in work` : ""}</div></div>
+    <div class="card"><div class="over">The plan</div><div style="margin-top:6px">${(b.plan || []).map(p => `<div class="ministep" data-go="plan"><span class="id">${esc(p.id)}</span><span class="t">${esc(p.title)}</span>${chip(...(PLAN[p.status] || PLAN.queued))}</div>`).join("")}</div></div>
+  </div>
+  <div class="grid g3 know" style="margin-top:14px">
+    ${[["know", "What is known"], ["open", "What is open"], ["out", "What is ruled out"]].map(([k, t]) => `<div class="card"><div class="over">${t}</div><ul>${((S.summary || {})[k] || []).map(x => `<li>${md(x)}</li>`).join("")}</ul></div>`).join("")}
+  </div>`;
+  $$("[data-go]").forEach(e => e.onclick = () => go(e.dataset.go));
 }
-async function loadNote(mt){ try { const r = await fetch("/api/notebook", {cache:"no-store"}); note = await r.json(); noteMt = mt; if (state) render(state); } catch (e) {} }
-function tick(){
-  document.querySelectorAll("[data-ago]").forEach(e => e.textContent = ago(+e.dataset.ago));
-  document.querySelectorAll("[data-start]").forEach(e => { if (e.dataset.start) e.textContent = dur(Date.now()/1000 - skew - +e.dataset.start); });
-  if (state && state.now) { $("since").textContent = "since " + clock(state.now.since) + " · " + ago(state.now.since);
-    const stale = Date.now() - lastOk > 15000; $("live").classList.toggle("off", stale);
-    $("livetxt").textContent = stale ? "server not reachable · showing last data" : "live · " + new Date().toLocaleTimeString("en-GB");
-    $("foot").textContent = "progress log updated " + ago(state.updated); }
+
+function vPlan() {
+  const b = S.board || {}; if (!once("plan", b.plan)) return;
+  const pc = planCounts(b);
+  $("#v-plan").innerHTML = `<div class="vhead"><div><h2>The plan</h2><p>Ordered by what each step costs and what it can decide. Every step names beforehand what would close it, and every search first has to find a text planted by hand.</p></div><div class="num muted">${pc.closed} of ${pc.total} closed · ${pc.running} running</div></div>
+  <div class="steps">${(b.plan || []).map((p, i) => `<div class="step s-${esc(p.status)}" style="--i:${i}"><div class="node">${i + 1}</div><div class="card">
+    <div class="top"><h3>${esc(p.title)}</h3>${chip(...(PLAN[p.status] || PLAN.queued))}</div>
+    <p>${md(p.why)}</p>
+    <dl><dt>Cost</dt><dd>${esc(p.cost)}</dd><dt>Closed when</dt><dd>${esc(p.kill)}</dd></dl>
+    ${p.result ? `<div class="res">${md(p.result)}</div>` : ""}</div></div>`).join("")}</div>`;
 }
-async function poll(){
-  try { const r = await fetch("/api/state", {cache:"no-store"}); state = await r.json(); lastOk = Date.now(); render(state); }
-  catch (e) { tick(); }
+
+function vEvidence() {
+  const b = S.board || {}, ev = b.evidence || [], ch = S.charts || {};
+  if (!once("evidence", [ev, b.hypotheses, ui.grade, ch.echo, ch.wordlen])) return;
+  const cnt = g => ev.filter(e => e.grade === g).length, list = ev.filter(e => ui.grade === "all" || e.grade === ui.grade), cols = ["#86b97f", "#c2932f", "#4f97dc", "#a39e92", "#6f6b62"];
+  $("#v-evidence").innerHTML = `<div class="vhead"><div><h2>Evidence</h2><p>Everything that sets this text apart from random runes, graded by how far it can be trusted. Firm means recounted by outside projects or far beyond what any scan produces by chance. A lead was found after looking at many alternatives and still has to prove itself.</p></div>
+    <div class="filters">${[["all", "All", ev.length], ...Object.keys(GRADE).map(g => [g, GRADE[g][1], cnt(g)])].map(([g, t, n]) => `<button data-g="${g}" class="${ui.grade === g ? "on" : ""}">${t}<span class="n">${n}</span></button>`).join("")}</div></div>
+  <div class="grid">${list.map((e, i) => { const G = GRADE[e.grade] || GRADE.weak, z = e.z == null ? null : Math.abs(e.z); return `<div class="card ev g-${esc(e.grade)}" style="--i:${i}"><div><h3>${esc(e.title)}</h3><div class="numbers">${esc(e.numbers)}</div><div class="means">${md(e.means)}</div><div class="who">Seen by: ${esc(e.who)}${e.note ? " · " + esc(e.note) : ""}</div></div>
+    <div class="side">${chip(G[0], G[1])}${z == null ? "" : `<div class="zbar" data-tip="${esc((e.z > 0 ? "+" : "−") + z.toFixed(1))} standard deviations from chance. The tick marks 3: below it a result found by scanning is not worth much."><div class="track"><b data-w="${Math.min(100, z / 6 * 100)}"></b><u></u></div><div class="lab"><span>z ${e.z > 0 ? "+" : "−"}${z.toFixed(1)}</span><span>${z > 6 ? "off scale" : "scale 0–6"}</span></div></div>`}</div></div>`; }).join("") || '<div class="empty">Nothing in this grade.</div>'}</div>
+  <h3 class="sub">What could it be <small>rough shares of belief, not measurements</small></h3>
+  <div class="card hyp"><div class="stack">${(b.hypotheses || []).map((h, i) => `<b data-f="${h.share}" style="background:${cols[i % 5]}" title="${esc(h.title)}"></b>`).join("")}</div>
+    ${(b.hypotheses || []).map((h, i) => `<div class="row"><div class="pc" style="color:${cols[i % 5]}">${h.share}%</div><div class="t">${esc(h.title)}</div><div class="fa"><strong style="color:var(--text);font-weight:500">Fits:</strong> ${esc(h.fits)} &nbsp;·&nbsp; <strong style="color:var(--text);font-weight:500">Against:</strong> ${esc(h.against)}</div></div>`).join("")}</div>
+  <h3 class="sub">Two pictures of the firm facts</h3>
+  <div class="grid g2"><div class="card chart" id="c-echo"></div><div class="card chart" id="c-wl"></div></div>`;
+  $$("#v-evidence [data-g]").forEach(x => x.onclick = () => { ui.grade = x.dataset.g; render(); });
+  requestAnimationFrame(() => requestAnimationFrame(() => { $$("#v-evidence .zbar b").forEach(x => x.style.width = x.dataset.w + "%"); $$("#v-evidence .stack b").forEach(x => x.style.flexBasis = x.dataset.f + "%"); }));
+  $$("#v-evidence [data-tip]").forEach(x => { x.onmousemove = e => showTip(e, esc(x.dataset.tip)); x.onmouseleave = hideTip; });
+  if (ch.echo) bars($("#c-echo"), {title: "Equal runes inside a word, by distance", note: "Share of rune pairs that are equal, in percent. Only five apart stands out; one apart is the doubles deficit.", xname: "distance", labels: ["1"].concat(ch.echo.map(d => String(d.d))), unit: " %", line: {value: +ch.chance, label: "chance 3.45 %"},
+    series: [{name: "unread text", color: "#c2932f", values: [0.63].concat(ch.echo.map(d => d.rate))}], extra: i => i === 0 ? "63 of about 10,060 pairs" : (ch.echo[i - 1].pairs ? fmt(ch.echo[i - 1].pairs) + " pairs, z " + (ch.echo[i - 1].z > 0 ? "+" : "") + ch.echo[i - 1].z : "z " + ch.echo[i - 1].z)});
+  if (ch.wordlen) bars($("#c-wl"), {title: "Word lengths", note: "Share of words with this many runes, in percent. The unread text has fewer two-rune words: English spelled letter by letter.", xname: "runes per word:", labels: ch.wordlen.labels, unit: " %",
+    series: [{name: "unread sections (" + fmt(ch.wordlen.n_unsolved) + " words)", color: "#c2932f", values: ch.wordlen.unsolved}, {name: "read sections (" + fmt(ch.wordlen.n_solved) + " words)", color: "#4f97dc", values: ch.wordlen.solved}]});
 }
-const navLinks = [...document.querySelectorAll("#nav a")];
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); }), {rootMargin: "-8% 0px -84% 0px"});
-navLinks.forEach(a => { const t = document.querySelector(a.getAttribute("href")); if (t) io.observe(t); });
-poll(); setInterval(poll, 4000); setInterval(tick, 1000);
+
+function vTests() {
+  const tests = (S.tests || []).map((t, i) => ({...t, i})), q = ui.q.toLowerCase();
+  if (!once("tests", [S.tests, ui.verdict, ui.q, ui.open])) return;
+  const hit = t => (ui.verdict === "all" || t.verdict === ui.verdict) && (!q || (t.what + " " + t.top + " " + t.control + " " + t.detail).toLowerCase().includes(q));
+  const list = tests.filter(hit).reverse(), cnt = v => tests.filter(t => t.verdict === v).length, total = tests.reduce((a, t) => a + (t.tests || 0), 0);
+  const el = $("#v-tests"), had = $("#tq", el), pos = had ? had.selectionStart : null;
+  el.innerHTML = `<div class="vhead"><div><h2>Test ledger</h2><p>One row per family of attacks, newest first. Each ran against a text planted by hand first; the control column says what the planted text scored. <span class="num">${fmt(total)}</span> single tests counted so far, not including sweeps recorded only as totals.</p></div></div>
+  <div class="filters" style="margin-bottom:14px"><input class="search" id="tq" placeholder="Search the ledger" value="${esc(ui.q)}">${[["all", "All", tests.length], ...Object.keys(VERD).map(v => [v, VERD[v][1], cnt(v)])].map(([v, t, n]) => `<button data-v="${v}" class="${ui.verdict === v ? "on" : ""}">${t}<span class="n">${n}</span></button>`).join("")}</div>
+  <div class="card" style="padding:0;overflow:hidden"><table><thead><tr><th>Rd</th><th>What was tried</th><th style="text-align:right">Tests</th><th>Best result in the real text</th><th>Verdict</th></tr></thead><tbody>
+  ${list.map(t => `<tr class="row" data-i="${t.i}"><td class="r">${t.round}</td><td>${md(t.what)}</td><td class="n">${t.tests ? fmt(t.tests) : "–"}</td><td class="top">${md(t.top)}</td><td>${chip(...(VERD[t.verdict] || VERD.open))}</td></tr>${ui.open[t.i] ? `<tr class="detail"><td colspan="5"><dl><dt>Planted control</dt><dd>${md(t.control) || "–"}</dd>${t.detail ? `<dt>Notes</dt><dd>${md(t.detail)}</dd>` : ""}</dl></td></tr>` : ""}`).join("") || '<tr><td colspan="5" class="empty" style="padding:18px">No row matches.</td></tr>'}
+  </tbody></table></div>`;
+  $$("#v-tests [data-v]").forEach(x => x.onclick = () => { ui.verdict = x.dataset.v; render(); });
+  $$("#v-tests tr.row").forEach(r => r.onclick = () => { ui.open[r.dataset.i] = !ui.open[r.dataset.i]; render(); });
+  const inp = $("#tq"); inp.oninput = () => { ui.q = inp.value; render(); }; if (pos != null) { inp.focus(); inp.setSelectionRange(pos, pos); }
+}
+
+function vSources() {
+  const b = S.board || {}, dl = (S.live || {}).downloads || [];
+  if (!once("sources", [b.sources, b.excluded, dl])) return;
+  const SG = {checked: ["c-grey", "recounted"], lead: ["c-brass", "gave a lead"], pending: ["c-blue", "being read"]};
+  $("#v-sources").innerHTML = `<div class="vhead"><div><h2>Sources</h2><p>Outside work on the unread pages, what each claims and what was left after recounting it on our own index of the runes. Nothing from outside is taken over without a recount.</p></div></div>
+  <div class="grid g2">${(b.sources || []).map(s => `<div class="card src"><div class="head"><h3>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)}</h3>${chip(...(SG[s.grade] || SG.checked))}</div><p>${esc(s.what)}</p><p class="gave">${md(s.gave)}</p></div>`).join("")}</div>
+  <h3 class="sub">Ruled out <small>${(b.excluded || []).length} classes, each with a planted control that was found</small></h3>
+  <div class="card excl">${(b.excluded || []).map(x => `<div><strong style="font-weight:600">${esc(x.cls)}</strong></div><div class="how">${esc(x.how)}</div>`).join("")}</div>
+  <h3 class="sub">Files fetched <small>${dl.length}, each checked after download</small></h3>
+  <div class="card" style="padding:0;overflow:hidden"><table><thead><tr><th>File</th><th>What it is</th><th style="text-align:right">Size</th><th>Check</th></tr></thead><tbody>${dl.map(d => `<tr><td class="num" style="font-size:13px">${esc(d.name)}</td><td>${esc(d.label || "")}</td><td class="n">${(d.total / 1048576).toFixed(2)} MB</td><td class="top">${esc(d.status || "")}${d.check ? " · " + esc(d.check) : ""}</td></tr>`).join("")}</tbody></table></div>`;
+}
+
+function vActivity() {
+  const L = S.live || {}, ev = (S.events || []).slice().reverse(), tracks = S.tracks || [];
+  if (!once("activity", [L.jobs, (L.runs || []).map(r => [r.stem, r.done, r.active, r.frac, r.files.map(f => f.last)]), ev.length, ui.kind, ui.shown, tracks, L.commits, ui.file])) return;
+  const evs = ev.filter(e => ui.kind === "all" || e.kind === ui.kind), cnt = k => ev.filter(e => e.kind === k).length, runs = L.runs || [];
+  $("#v-activity").innerHTML = `<div class="vhead"><div><h2>Activity</h2><p>What the machine is doing now, the result files of the last 30 hours, and the log of findings.</p></div></div>
+  <div class="grid g2">
+    <div class="card"><div class="over">Processes</div>${(L.jobs || []).map(j => `<div class="run"><div class="hd"><span><code>${esc(j.script)}</code> ${esc(j.mode || "")}</span><span class="muted num">${j.n > 1 ? j.n + " × · " : ""}${j.started ? ago(j.started) : ""}</span></div></div>`).join("") || '<div class="empty">No analysis process is running.</div>'}
+      <div class="over" style="margin-top:18px">Work tracks</div>${tracks.map(t => `<div class="run"><div class="hd"><span>${esc(t.name)} <span class="faint">· ${esc(t.who)}</span></span>${chip(t.status === "running" ? "c-blue" : t.status === "waiting" ? "c-brass" : "c-grey", t.status)}</div><div class="muted" style="font-size:13.5px;margin-top:4px">${md(t.note)}</div></div>`).join("")}</div>
+    <div class="card"><div class="over">Latest commits</div>${(L.commits || []).map(c => `<div class="run"><div class="hd"><span>${esc(c.subject)}</span><span class="muted num" style="white-space:nowrap">${esc(c.hash)} · ${ago(c.time)}</span></div></div>`).join("")}</div>
+  </div>
+  <h3 class="sub">Result files <small>${runs.length} runs · click a line to read the file's end</small></h3>
+  <div class="card">${runs.slice(0, 40).map(r => `<div class="run"><div class="hd"><span>${r.title ? esc(r.title) + ' <span class="faint">· </span>' : ""}<code>${esc(r.stem)}</code>${r.parts > 1 ? ` <span class="faint num">${r.done}/${r.parts} parts</span>` : ""}</span><span class="muted num">${r.active ? chip("c-blue", "writing") : ago(r.mtime) + " ago"}</span></div>
+    ${r.what ? `<div class="muted" style="font-size:13.5px;margin-top:3px">${esc(r.what)}</div>` : ""}${r.frac != null && r.frac < 1 ? `<div class="pbar"><b style="width:${(100 * r.frac).toFixed(1)}%"></b></div>` : ""}
+    <div class="last" data-file="${esc(r.files[r.files.length - 1].name)}">${esc(r.files[r.files.length - 1].last || "")}</div>${ui.file && r.files.some(f => f.name === ui.file.name) ? `<pre class="file">${esc(ui.file.lines.join("\n"))}</pre>` : ""}</div>`).join("") || '<div class="empty">No result files in the last 30 hours.</div>'}</div>
+  <h3 class="sub">Log</h3>
+  <div class="filters" style="margin-bottom:12px">${[["all", "All", ev.length], ...Object.keys(KIND).map(k => [k, KIND[k][1], cnt(k)])].map(([k, t, n]) => `<button data-k="${k}" class="${ui.kind === k ? "on" : ""}">${t}<span class="n">${n}</span></button>`).join("")}</div>
+  <div class="card feed">${evs.slice(0, ui.shown).map(e => `<div class="e"><time>${new Date(e.t * 1000).toLocaleDateString("en-GB", {day: "2-digit", month: "short"})} ${clock(e.t)}</time><span>${chip(...(KIND[e.kind] || KIND.info))}</span><span>${md(e.text)}</span></div>`).join("")}${evs.length > ui.shown ? `<div style="padding-top:12px"><button class="chip c-faint" id="more">show ${evs.length - ui.shown} older</button></div>` : ""}</div>`;
+  $$("#v-activity [data-k]").forEach(x => x.onclick = () => { ui.kind = x.dataset.k; render(); });
+  const m = $("#more"); if (m) m.onclick = () => { ui.shown += 200; render(); };
+  $$("#v-activity [data-file]").forEach(x => x.onclick = async () => { if (ui.file && ui.file.name === x.dataset.file) ui.file = null; else { try { ui.file = await (await fetch("/api/file?name=" + encodeURIComponent(x.dataset.file))).json(); } catch (e) { ui.file = null; } } render(); });
+}
+
+function vBook() {
+  if (!once("book", [S.sections, S.rounds, ui.sec])) return;
+  const secs = S.sections || [], rd = S.rounds || [];
+  $("#v-book").innerHTML = `<div class="vhead"><div><h2>The book</h2><p>Eighteen sections. Nine are read, and the code in this project reproduces their text from the raw runes; the nine in the middle are not. Click a read section for its text.</p></div></div>
+  <div class="card">${secs.map(s => `<div class="sec ${ui.sec === s.n ? "open" : ""}" data-n="${s.n}"><div class="hd"><span class="num faint">${String(s.n).padStart(2, "0")}</span><span>${s.solved ? esc(s.method) : '<span class="muted">not read</span>'} <span class="faint num">· ${fmt(s.runes)} runes · ${fmt(s.words)} words${s.echo != null ? " · five-apart " + s.echo + " %" : ""}</span></span>${chip(s.solved ? "c-green" : "c-red", s.solved ? "read" : "unread")}</div>${s.plain ? `<div class="plain">${esc(s.plain)}${s.recipe ? `<div class="muted" style="font:12.5px var(--mono);margin-top:8px">${esc(s.recipe)}</div>` : ""}</div>` : ""}</div>`).join("")}</div>
+  <h3 class="sub">Attack rounds <small>${rd.length} so far</small></h3>
+  <div class="card">${rd.slice().reverse().map(r => `<div class="run"><div class="hd"><span><span class="num faint">${String(r.n).padStart(2, "0")}</span> &nbsp;<strong style="font-weight:600">${esc(r.title)}</strong></span></div><div class="muted" style="font-size:14px;margin-top:4px">${md(r.outcome)}</div></div>`).join("")}</div>`;
+  $$("#v-book .sec").forEach(x => x.onclick = () => { ui.sec = ui.sec === +x.dataset.n ? null : +x.dataset.n; render(); });
+}
+
+async function loadNotebook() { try { NB = await (await fetch("/api/notebook")).json(); } catch (e) { NB = {sections: [], error: "notebook not reachable"}; } render(); }
+function vNotebook() {
+  if (!NB) { $("#v-notebook").innerHTML = '<div class="vhead"><div><h2>Notebook</h2><p>Loading the full write-up…</p></div></div>'; return; }
+  if (!once("notebook", [NB.mtime, ui.nbq])) return;
+  const q = ui.nbq.trim().toLowerCase(), mark = h => q ? h.replace(new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?![^<]*>)", "gi"), "<mark>$1</mark>") : h;
+  const item = it => it.rows ? `<div class="it"><table>${it.rows.map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join("")}</tr>`).join("")}</table></div>` : it.p ? `<div class="it">${mark(md(it.p))}</div>` : `<div class="it">${mark(md(it.t))}${it.sub && it.sub.length ? `<ul>${it.sub.map(s => `<li>${mark(md(s))}</li>`).join("")}</ul>` : ""}</div>`;
+  const txt = it => (it.t || it.p || "") + " " + (it.sub || []).join(" ") + " " + (it.rows || []).flat().join(" ");
+  let n = 0; const secs = (NB.sections || []).map(s => { const items = q ? s.items.filter(it => txt(it).toLowerCase().includes(q)) : s.items; n += items.length; return {s, items}; }).filter(x => x.items.length);
+  const el = $("#v-notebook"), had = $("#nq", el), pos = had ? had.selectionStart : null;
+  el.innerHTML = `<div class="vhead"><div><h2>Notebook</h2><p>The full write-up of every round, as kept in the vault: what was tried, with which control, and what came out. ${q ? `<span class="num">${n}</span> entries match.` : `<span class="num">${n}</span> entries in ${secs.length} chapters.`}</p></div><input class="search" id="nq" placeholder="Search the notebook" value="${esc(ui.nbq)}"></div>
+  <div class="card nb">${secs.map(({s, items}) => `<details ${q ? "open" : ""}><summary><span>${md(s.title)}</span><span class="n">${items.length}</span></summary>${items.map(item).join("")}</details>`).join("") || '<div class="empty">Nothing matches.</div>'}</div>`;
+  const inp = $("#nq"); let tm; inp.oninput = () => { clearTimeout(tm); tm = setTimeout(() => { ui.nbq = inp.value; render(); }, 220); }; if (pos != null) { inp.focus(); inp.setSelectionRange(pos, pos); }
+}
+
+const RENDER = {overview: vOverview, plan: vPlan, evidence: vEvidence, tests: vTests, sources: vSources, activity: vActivity, book: vBook, notebook: vNotebook};
+function render() { if (!S) return; try { RENDER[ui.view](); } catch (e) { console.error(e); } tick(); }
+function tick() { $$("[data-ago]").forEach(e => e.textContent = ago(+e.dataset.ago)); if (S && S.updated) $("#upd").textContent = "data from " + ago(S.updated) + " ago"; }
+function nav() { const b = S.board || {}, n = {plan: (b.plan || []).length, evidence: (b.evidence || []).length, tests: (S.tests || []).length, sources: (b.sources || []).length, activity: (S.events || []).length, book: (S.sections || []).length};
+  if (!once("nav", n)) return; $("#nav").innerHTML = VIEWS.map(([v, t]) => `<button data-v="${v}" class="${ui.view === v ? "on" : ""}">${t}${n[v] != null ? `<span class="n">${n[v]}</span>` : ""}</button>`).join(""); $$("#nav button").forEach(x => x.onclick = () => go(x.dataset.v)); }
+async function poll() {
+  try { const r = await fetch("/api/state", {cache: "no-store"}); S = await r.json(); $("#live").classList.remove("off"); $("#livetxt").textContent = "live"; nav(); render(); }
+  catch (e) { $("#live").classList.add("off"); $("#livetxt").textContent = "server not reachable"; }
+}
+go(location.hash.slice(1) || "overview"); poll(); setInterval(poll, 5000); setInterval(tick, 1000);
 </script>
 </body>
 </html>

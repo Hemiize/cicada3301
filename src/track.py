@@ -7,9 +7,12 @@
                                               (ledger row of round N; TESTS = number or -; a row with the same 'what' is replaced)
   track.py run STEM TOTAL "title" "what" ["control"]       (describe result files STEM_*.txt; TOTAL = items for the progress bar or -)
   track.py ask "text" | track.py ask clear    (question waiting for the owner)
-  track.py set key value                      (top-level text field, e.g. status_text)"""
+  track.py set key value                      (top-level text field, e.g. status_text)
+  track.py plan ID queued|running|done|negative|positive|blocked ["result"]     (plan step in board.json)
+  track.py grade ID firm|lead|weak|dropped ["note"]                             (evidence item in board.json)"""
 import sys, os, json, time
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dashboard", "progress.json")
+B = os.path.join(os.path.dirname(P), "board.json")
 
 
 def load():
@@ -60,5 +63,20 @@ if __name__ == "__main__":
         d["asks"] = [] if a[2] == "clear" else d.get("asks", []) + [{"text": a[2], "t": time.time()}]
     elif cmd == "set":
         d[a[2]] = a[3]
+    elif cmd in ("plan", "grade"):
+        with open(B, encoding="utf-8") as f:
+            b = json.load(f)
+        if cmd == "plan":
+            st = next(x for x in b["plan"] if x["id"] == a[2]); st["status"] = a[3]
+            if len(a) > 4:
+                st["result"] = a[4]
+        else:
+            ev = next(x for x in b["evidence"] if x["id"] == a[2]); ev["grade"] = a[3]
+            if len(a) > 4:
+                ev["note"] = a[4]
+        b["updated"] = time.time()
+        with open(B + ".tmp", "w", encoding="utf-8", newline=chr(10)) as f:
+            json.dump(b, f, ensure_ascii=False, indent=1)
+        os.replace(B + ".tmp", B)
     save(d)
     print("ok")

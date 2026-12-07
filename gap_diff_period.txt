@@ -1,0 +1,18 @@
+section: largest z over periods 1-120 (period) | shuffled differences' own largest | share >= real | z at periods 13, 26, 37
+   section  7 ( 729 runes): +2.21 (period  34) | 2.66 +- 0.54 | 0.800 | -1.8 -0.8 -1.7
+   section  8 (1145 runes): +2.74 (period 115) | 2.58 +- 0.52 | 0.335 | +0.8 +1.4 -0.4
+   section  9 (1729 runes): +2.99 (period  22) | 2.58 +- 0.51 | 0.190 | -0.4 +0.5 -1.8
+   section 11 (1894 runes): +2.82 (period  68) | 2.57 +- 0.48 | 0.285 | +0.9 +1.3 +1.9
+   section 12 (1021 runes): +2.83 (period 120) | 2.58 +- 0.50 | 0.245 | +0.2 -0.9 -0.9
+   section 13 (1524 runes): +2.60 (period  51) | 2.58 +- 0.54 | 0.425 | -0.3 -0.2 -1.3
+   section 14 (1589 runes): +2.68 (period  75) | 2.64 +- 0.51 | 0.440 | +0.5 -0.2 +1.2
+   section 15 (3316 runes): +3.14 (period 110) | 2.57 +- 0.48 | 0.120 | +2.4 +1.4 +0.1
+controls: Emerson, chain + key of length 37, doubles redrawn with probability 0.81
+   length  729: +15.82 (period  37) | 2.54 +- 0.46 | 0.000 | doubles 2
+   length 1145: +25.32 (period  37) | 2.49 +- 0.49 | 0.000 | doubles 15
+   length 1729: +33.87 (period  37) | 2.58 +- 0.50 | 0.000 | doubles 16
+   length 1894: +39.63 (period  37) | 2.51 +- 0.46 | 0.000 | doubles 12
+   length 1021: +25.20 (period  37) | 2.55 +- 0.46 | 0.000 | doubles 7
+   length 1524: +36.30 (period  37) | 2.56 +- 0.48 | 0.000 | doubles 14
+   length 1589: +30.91 (period  37) | 2.51 +- 0.39 | 0.000 | doubles 13
+   length 3316: +64.90 (period  37) | 2.48 +- 0.43 | 0.000 | doubles 28

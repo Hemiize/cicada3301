@@ -1,0 +1,33 @@
+reference values (Liber Primus 7-15): doubles 0.66%, lag5 all 4.94% even 6.93% odd 2.95%, lags 2,3,4,6 = 3.49 3.72 4.05 2.48, diff-chi2(even) 19.2 (df 27), F 2/529, E ratio 1.166
+Liber Primus (recomputed by the same code)   doubles  0.66%  count chi2   26.4  lag5 all  4.94% even  6.93% odd  2.95%  lags2,3,4,6 3.48 3.71 4.05 2.48  diff-chi2(even)  19.2  F 2/529 (flat 18.2)  E ratio 1.166
+
+plain English, no cipher:
+English plaintext                            doubles  3.12%  count chi2 12554.7  lag5 all  7.80% even  7.93% odd  7.68%  lags2,3,4,6 3.42 7.39 5.43 6.77  diff-chi2(even)  69.5  F 127/597 (flat 20.6)  E ratio 1.061
+
+M1 stream + doubles retry (q = 0.83), 3 runs:
+M1                                           doubles  0.66%  count chi2   25.4  lag5 all  2.79% even  2.79% odd  2.80%  lags2,3,4,6 3.72 3.09 3.62 3.24  diff-chi2(even)  24.8  F 19/553 (flat 19.1)  E ratio 0.956
+M1                                           doubles  0.68%  count chi2   25.7  lag5 all  3.80% even  4.45% odd  3.12%  lags2,3,4,6 3.65 3.12 3.99 3.68  diff-chi2(even)  18.0  F 20/587 (flat 20.2)  E ratio 1.007
+M1                                           doubles  0.67%  count chi2   38.4  lag5 all  3.48% even  3.32% odd  3.65%  lags2,3,4,6 3.59 3.73 3.28 4.86  diff-chi2(even)  20.4  F 24/565 (flat 19.5)  E ratio 0.991
+
+M2 two-mode, scrambled alphabets, parity flag, retry 0.83, no reuse, 3 runs:
+M2 r=0                                       doubles  0.63%  count chi2   26.5  lag5 all  5.13% even  6.60% odd  3.42%  lags2,3,4,6 3.33 4.07 3.21 3.16  diff-chi2(even)  23.0  F 19/487 (flat 16.8)  E ratio 1.003
+M2 r=0                                       doubles  0.49%  count chi2   27.7  lag5 all  4.55% even  6.09% odd  2.99%  lags2,3,4,6 3.40 3.27 2.55 3.95  diff-chi2(even)  32.1  F 15/445 (flat 15.3)  E ratio 0.995
+M2 r=0                                       doubles  0.48%  count chi2   28.2  lag5 all  4.94% even  5.21% odd  4.66%  lags2,3,4,6 3.12 3.99 3.98 2.14  diff-chi2(even)  27.0  F 26/872 (flat 30.1)  E ratio 0.962
+
+M2 with reuse of the previous even-mode alphabets, r = 0.10 / 0.25:
+M2 r=0.1                                     doubles  0.60%  count chi2   26.1  lag5 all  4.41% even  5.16% odd  3.57%  lags2,3,4,6 3.68 3.66 4.22 5.15  diff-chi2(even)  28.0  F 19/670 (flat 23.1)  E ratio 1.086
+M2 r=0.1                                     doubles  0.53%  count chi2   19.4  lag5 all  5.39% even  7.58% odd  3.16%  lags2,3,4,6 3.86 3.56 3.99 2.49  diff-chi2(even)  32.4  F 14/532 (flat 18.3)  E ratio 1.036
+M2 r=0.25                                    doubles  0.54%  count chi2   22.6  lag5 all  4.54% even  5.46% odd  3.61%  lags2,3,4,6 3.36 3.20 3.66 3.07  diff-chi2(even)  38.5  F 19/578 (flat 19.9)  E ratio 1.129
+M2 r=0.25                                    doubles  0.51%  count chi2   28.2  lag5 all  5.43% even  7.12% odd  3.65%  lags2,3,4,6 3.38 3.58 3.66 3.88  diff-chi2(even)  26.8  F 18/457 (flat 15.8)  E ratio 1.079
+
+M2a additive five shifts per word (what the difference test would see):
+M2a additive                                 doubles  0.49%  count chi2   35.8  lag5 all  4.83% even  6.42% odd  3.23%  lags2,3,4,6 3.64 3.65 3.83 3.12  diff-chi2(even)  51.6  F 20/686 (flat 23.7)  E ratio 1.021
+M2a additive                                 doubles  0.49%  count chi2   30.8  lag5 all  5.53% even  6.90% odd  3.93%  lags2,3,4,6 3.31 3.59 3.70 3.75  diff-chi2(even)  57.1  F 21/634 (flat 21.9)  E ratio 0.992
+
+M2 without the parity flag (cycle in half of the words, class not marked):
+M2 no flag                                   doubles  0.56%  count chi2   37.1  lag5 all  4.92% even  5.91% odd  3.83%  lags2,3,4,6 3.62 3.29 3.19 4.78  diff-chi2(even)  33.1  F 17/610 (flat 21.0)  E ratio 0.981
+M2 no flag                                   doubles  0.69%  count chi2   21.5  lag5 all  4.22% even  4.46% odd  3.97%  lags2,3,4,6 3.51 3.82 3.61 4.95  diff-chi2(even)  18.7  F 22/652 (flat 22.5)  E ratio 1.024
+
+M2 cycle in all words, no flag (only A+B):
+M2 all words cycle                           doubles  0.59%  count chi2   24.2  lag5 all  7.12% even  6.89% odd  7.32%  lags2,3,4,6 3.48 3.95 3.28 3.41  diff-chi2(even)  31.4  F 27/678 (flat 23.4)  E ratio 0.987
+M2 all words cycle                           doubles  0.50%  count chi2   24.9  lag5 all  6.19% even  5.20% odd  6.98%  lags2,3,4,6 3.71 3.77 3.01 2.97  diff-chi2(even)  27.9  F 21/686 (flat 23.7)  E ratio 1.018

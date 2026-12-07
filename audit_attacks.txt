@@ -1,0 +1,13 @@
+LM reference, 80 runes: English -167.9 +- 11.8; random -371.2 +- 15.8
+Attack 1 control: English planted in the odd-word runes of section 8 (primes-1 from element 137, 8 skips in 400 runes)
+   control, section 8 only, all keys/offsets: 5400 decodes; best five: -179.9 start 729 primes-1 p=c-k o=137; -186.6 start 729 primes-1 p=c-k o=136; -304.5 start 729 primes-1 p=c-k o=135; -315.8 start 729 primes p=c-k o=50; -318.4 start 729 primes-1 p=c+k o=234
+   score distribution: median -357.8, 99.9% -318.8, max -179.9
+Attack 1 on the real text, nine section starts:
+   real: 48600 decodes; best five: -308.7 start 9640 primes p=c+k o=100; -309.5 start 6527 primes-1 p=c-k o=54; -310.3 start 1874 primes-1 p=c+k o=25; -313.4 start 5506 primes p=k-c o=287; -314.1 start 5506 primes p=k-c o=288
+   score distribution: median -357.6, 99.9% -319.0, max -308.7
+Attack 2 control (all even-sum words planted, tableau random, primes-1, global W=5, o=37):
+   control: 27000 tests, best z 153.60 (primes, global W=5, o=37), next 153.60, 10.30; mean z -5.68
+   control with only half of the even-sum words planted: 27000 tests, best z 34.79 (primes, global W=5, o=37), next 34.79, 3.73; mean z -5.71
+Attack 2 on the real even-sum words:
+   real: 27000 tests, best z 4.04 (primes, global W=5, o=19), next 4.04, 3.46; mean z -5.80
+   null (random key sequences, one third of the offsets): best z [4.7  4.74 4.58]

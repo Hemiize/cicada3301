@@ -1,0 +1,16 @@
+lag-5 equality rate by word length (12 = 12+): English | even-sum hits/pairs | odd-sum hits/pairs | even-sum expected if all pairs at English rate
+   L  6: English  4.32%  even   8/ 122  odd   1/ 134  expected even   5.3
+   L  7: English  6.20%  even  13/ 196  odd   6/ 236  expected even  12.2
+   L  8: English  7.46%  even  16/ 243  odd   6/ 225  expected even  18.1
+   L  9: English  8.76%  even   9/ 152  odd   6/ 160  expected even  13.3
+   L 10: English  6.00%  even  13/ 130  odd   7/ 130  expected even   7.8
+   L 11: English  7.32%  even   4/  90  odd   4/ 102  expected even   6.6
+   L 12: English  6.70%  even  10/ 121  odd   1/  64  expected even   8.1
+   even-sum vs English-rate shape: chi2 8.0 on 7 cells, p 0.329
+by place of the later rune (9 = 9+):
+   place 5: English  4.91%  even  29/ 396 (expected  19.5)  odd 7/419
+   place 6: English  9.11%  even  18/ 274 (expected  25.0)  odd 9/285
+   place 7: English  6.42%  even  11/ 176 (expected  11.3)  odd 7/167
+   place 8: English  8.23%  even   8/  95 (expected   7.8)  odd 3/92
+   place 9: English  6.72%  even   7/ 113 (expected   7.6)  odd 5/88
+   even-sum vs English-rate shape by place: chi2 6.7 on 5 cells, p 0.245

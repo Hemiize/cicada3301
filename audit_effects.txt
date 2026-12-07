@@ -1,0 +1,122 @@
+== A. neighbouring equal runes ==
+all adjacent pairs: 86 / 12955; flat chance 446.7; frequency-based chance 447.6
+   inside a word: 63 / 10060 (chance 346.9);  across a word break: 23 / 2895 (chance 99.8)
+   all                  inside words   63 vs in-word shuffle  248.3+-13.0 (z -14.3);  across breaks   23 vs word permutation   99.7+- 9.7 (z -7.9)
+   sec 7-11             inside words   23 vs in-word shuffle  104.2+- 8.3 (z -9.8);  across breaks    6 vs word permutation   42.6+- 6.3 (z -5.8)
+   sec 12-15            inside words   40 vs in-word shuffle  144.1+- 9.8 (z -10.7);  across breaks   17 vs word permutation   57.2+- 7.5 (z -5.4)
+   odd-numbered words   inside words   35 vs in-word shuffle  128.6+- 9.1 (z -10.3);  across breaks   10 vs word permutation   49.9+- 6.9 (z -5.8)
+   even-numbered words  inside words   28 vs in-word shuffle  119.7+- 9.1 (z -10.1);  across breaks   13 vs word permutation   49.8+- 6.9 (z -5.4)
+   by section (all adjacent pairs incl. breaks, / pairs, ratio to 1/29):  7: 4/728 (0.16) 8: 6/1144 (0.15) 9: 9/1728 (0.15) 10: 0/8 (0.00) 11: 10/1893 (0.15) 12: 11/1020 (0.31) 13: 13/1523 (0.25) 14: 12/1588 (0.22) 15: 21/3315 (0.18)
+
+== B, C, D. in-word laws (null: runes shuffled inside each word, preserves word sum and length) ==
+   B lag5 equal     all                  even-sum    73 /  1054  shuffle   34.1+- 5.5  z +7.09  P(>=) 0.0000  flat 36.3
+   B lag5 equal     all                  odd-sum     31 /  1051  shuffle   27.1+- 5.1  z +0.76  P(>=) 0.2380  flat 36.2
+   B lag5 equal     all                  any        104 /  2105  shuffle   61.3+- 7.6  z +5.59  P(>=) 0.0000  flat 72.6
+   B lag5 equal     sec 7-11             even-sum    34 /   457  shuffle   14.6+- 3.5  z +5.51  P(>=) 0.0000  flat 15.8
+   B lag5 equal     sec 7-11             odd-sum     14 /   447  shuffle   11.6+- 3.2  z +0.75  P(>=) 0.2635  flat 15.4
+   B lag5 equal     sec 7-11             any         48 /   904  shuffle   26.1+- 4.8  z +4.56  P(>=) 0.0000  flat 31.2
+   B lag5 equal     sec 12-15            even-sum    39 /   597  shuffle   19.6+- 4.1  z +4.68  P(>=) 0.0000  flat 20.6
+   B lag5 equal     sec 12-15            odd-sum     17 /   604  shuffle   15.6+- 3.8  z +0.38  P(>=) 0.3725  flat 20.8
+   B lag5 equal     sec 12-15            any         56 /  1201  shuffle   35.2+- 5.8  z +3.61  P(>=) 0.0005  flat 41.4
+   B lag5 equal     odd-numbered words   even-sum    34 /   508  shuffle   16.3+- 3.8  z +4.64  P(>=) 0.0000  flat 17.5
+   B lag5 equal     odd-numbered words   odd-sum     15 /   514  shuffle   13.4+- 3.6  z +0.46  P(>=) 0.3755  flat 17.7
+   B lag5 equal     odd-numbered words   any         49 /  1022  shuffle   29.7+- 5.2  z +3.69  P(>=) 0.0000  flat 35.2
+   B lag5 equal     even-numbered words  even-sum    39 /   546  shuffle   17.8+- 4.0  z +5.29  P(>=) 0.0000  flat 18.8
+   B lag5 equal     even-numbered words  odd-sum     16 /   537  shuffle   13.8+- 3.6  z +0.63  P(>=) 0.3000  flat 18.5
+   B lag5 equal     even-numbered words  any         55 /  1083  shuffle   31.6+- 5.4  z +4.32  P(>=) 0.0000  flat 37.3
+   D lag6 c+2c'=24  all                  even-sum    38 /   658  shuffle   24.3+- 4.8  z +2.82  P(>=) 0.0050  flat 22.7
+   D lag6 c+2c'=24  all                  odd-sum     42 /   632  shuffle   21.1+- 4.5  z +4.66  P(>=) 0.0000  flat 21.8
+   D lag6 c+2c'=24  all                  any         80 /  1290  shuffle   45.4+- 6.6  z +5.27  P(>=) 0.0000  flat 44.5
+   D lag6 c+2c'=24  sec 7-11             even-sum    23 /   283  shuffle   11.3+- 3.3  z +3.55  P(>=) 0.0010  flat 9.8
+   D lag6 c+2c'=24  sec 7-11             odd-sum     12 /   264  shuffle    9.1+- 3.0  z +0.98  P(>=) 0.1940  flat 9.1
+   D lag6 c+2c'=24  sec 7-11             any         35 /   547  shuffle   20.4+- 4.6  z +3.22  P(>=) 0.0015  flat 18.9
+   D lag6 c+2c'=24  sec 12-15            even-sum    15 /   375  shuffle   13.0+- 3.5  z +0.56  P(>=) 0.3240  flat 12.9
+   D lag6 c+2c'=24  sec 12-15            odd-sum     30 /   368  shuffle   12.0+- 3.3  z +5.46  P(>=) 0.0000  flat 12.7
+   D lag6 c+2c'=24  sec 12-15            any         45 /   743  shuffle   25.1+- 4.7  z +4.20  P(>=) 0.0005  flat 25.6
+   D lag6 c+2c'=24  odd-numbered words   even-sum    18 /   321  shuffle   12.4+- 3.4  z +1.64  P(>=) 0.0720  flat 11.1
+   D lag6 c+2c'=24  odd-numbered words   odd-sum     19 /   311  shuffle    9.9+- 3.1  z +2.95  P(>=) 0.0070  flat 10.7
+   D lag6 c+2c'=24  odd-numbered words   any         37 /   632  shuffle   22.3+- 4.6  z +3.19  P(>=) 0.0015  flat 21.8
+   D lag6 c+2c'=24  even-numbered words  even-sum    20 /   337  shuffle   11.9+- 3.4  z +2.39  P(>=) 0.0130  flat 11.6
+   D lag6 c+2c'=24  even-numbered words  odd-sum     23 /   321  shuffle   11.2+- 3.2  z +3.64  P(>=) 0.0005  flat 11.1
+   D lag6 c+2c'=24  even-numbered words  any         43 /   658  shuffle   23.2+- 4.6  z +4.31  P(>=) 0.0000  flat 22.7
+
+   lag profile of in-word equality (hits/pairs; shuffle mean) by word class:
+   even-sum:  L1:31/5017  L2:126/3614  L3:97/2435  L4:70/1603  L5:73/1054  L6:17/658  L7:15/384  L8:5/208  L9:2/113  L10:1/56
+   odd -sum:  L1:32/5043  L2:126/3633  L3:84/2447  L4:61/1634  L5:31/1051  L6:15/632  L7:15/347  L8:5/180  L9:3/88  L10:1/36
+   even-sum shuffle means: L1:130.5  L2:100.6  L3:72.9  L4:49.8  L5:34.6  L6:22.0  L7:13.0  L8:7.3  L9:4.3  L10:1.9
+   odd -sum shuffle means: L1:118.2  L2:90.2  L3:61.5  L4:41.8  L5:27.3  L6:16.0  L7:9.3  L8:4.9  L9:2.4  L10:1.0
+
+== E. nearby even-sum words share runes at the same place (pairs up to 6 even-sum words apart; null: even-sum words permuted among even-sum slots of the same length) ==
+  even-sum words (index sum)
+   all                  places 0-2:  903 vs  774.5+-27.6 z +4.66 P 0.0000 | per place z: +3.7 +1.7 +2.8 +0.8 +0.5 +1.1 -0.9 -0.5 | pairs place0 8655
+   sec 7-11             places 0-2:  382 vs  323.0+-17.5 z +3.36 P 0.0010 | per place z: +1.2 +2.0 +2.8 -0.6 +0.6 -0.3 -0.5 +0.1 | pairs place0 3663
+   sec 12-15            places 0-2:  518 vs  449.3+-21.2 z +3.24 P 0.0020 | per place z: +3.9 +0.6 +1.1 +1.6 +0.2 +1.8 -0.6 -0.8 | pairs place0 4971
+   odd-numbered words   places 0-2:  205 vs  184.0+-13.0 z +1.61 P 0.0690 | per place z: +1.2 +0.2 +1.4 -1.1 -0.1 +0.2 -1.4 +1.2 | pairs place0 2055
+   even-numbered words  places 0-2:  226 vs  184.7+-13.8 z +2.99 P 0.0010 | per place z: +2.5 +1.3 +1.4 +0.4 +0.3 +1.5 +1.2 -1.1 | pairs place0 2058
+  odd-sum words (index sum), same statistic
+   all                  places 0-2:  734 vs  777.7+-27.1 z -1.61 P 0.9590 | per place z: -1.1 -0.5 -1.2 +1.4 +0.8 -0.1 -1.0 +1.3 | pairs place0 8679
+   sec 7-11             places 0-2:  303 vs  330.5+-17.8 z -1.55 P 0.9440 | per place z: -0.2 -0.6 -2.1 +1.4 -0.3 -0.2 -0.4 +0.1 | pairs place0 3693
+   sec 12-15            places 0-2:  429 vs  445.3+-20.9 z -0.78 P 0.7920 | per place z: -1.3 -0.2 +0.2 +0.7 +1.3 +0.1 -1.0 +1.7 | pairs place0 4965
+   odd-numbered words   places 0-2:  166 vs  183.1+-13.2 z -1.30 P 0.9150 | per place z: -0.7 -0.7 -0.9 +1.1 +1.7 +1.6 +0.0 -0.0 | pairs place0 2058
+   even-numbered words  places 0-2:  154 vs  184.3+-13.5 z -2.23 P 0.9900 | per place z: -1.7 -1.2 -0.9 -0.3 +1.7 -0.0 -1.8 +1.9 | pairs place0 2055
+
+== F. odd-sum words of equal length up to 5 text words apart, same first rune (null: words permuted among slots of the same class and length) ==
+   odd-odd, index sum           all                    2 /  529  null  18.4+- 4.1  P(<=) 0.0000
+   odd-odd, index sum           sec 7-11               0 /  246  null   8.6+- 2.8  P(<=) 0.0000
+   odd-odd, index sum           sec 12-15              2 /  280  null   9.7+- 3.1  P(<=) 0.0025
+   odd-odd, index sum           odd-numbered words     0 /  103  null   3.7+- 1.9  P(<=) 0.0285
+   odd-odd, index sum           even-numbered words    2 /   90  null   3.0+- 1.7  P(<=) 0.4125
+   even-even, index sum         all                   24 /  543  null  18.5+- 4.2  P(<=) 0.9190
+   even-even, index sum         sec 7-11               6 /  230  null   7.7+- 2.7  P(<=) 0.3300
+   even-even, index sum         sec 12-15             18 /  313  null  10.7+- 3.2  P(<=) 0.9855
+   even-even, index sum         odd-numbered words     1 /  109  null   3.6+- 1.9  P(<=) 0.1270
+   even-even, index sum         even-numbered words    4 /   99  null   3.4+- 1.8  P(<=) 0.7395
+
+== G. repeated runs ==
+   4-grams: repeated pairs 129, expected under flat iid 118.60
+   5-grams: repeated pairs 6, expected under flat iid 4.09
+   6-grams: repeated pairs 1, expected under flat iid 0.14; [('D-J-U-B-E-I', [6555, 12950])]
+   7-grams: repeated pairs 0, expected under flat iid 0.00; []
+   random flat text with 86 doubles: repeated 6-grams mean 0.160, P(>=1) 0.140
+   occurrence words: offset 6555: word 1462 pos 0 len 3, next word len 3, section 13 | offset 12950: word 2894 pos 0 len 3, next word len 3, section 15
+   context 1: S C P| N H G U IA H U| B F| D J U| B E I| AE F| P| AE P TH| R M L C| B G
+   context 2: TH TH E S| TH OE| C EA I M C X| D J U| B E I
+
+== H. class definitions: index sum vs 1-based sum vs prime sum vs random rune labelings ==
+   agreement of class labels: index vs 1-based 0.499, index vs prime 0.516, 1-based vs prime 0.501
+   note: 1-based parity = index parity + length parity; prime parity = length parity minus the number of F (prime 2) runes, so the 1-based and prime splits are nearly the same split
+   index sum     C: class0 73/1054 (0.069), class1 31/1051 (0.029) | E places0-2 z: class0 +4.83, class1 -1.81 | F first-rune equal: class1 2/529 (null 18.5, P 0.0000), class0 24/543 (null 18.3, P 0.9040)
+   1-based sum   C: class0 62/1098 (0.056), class1 42/1007 (0.042) | E places0-2 z: class0 -0.30, class1 -1.80 | F first-rune equal: class1 15/468 (null 16.0, P 0.4740), class0 11/604 (null 20.8, P 0.0080)
+   prime sum     C: class0 56/1122 (0.050), class1 48/983 (0.049) | E places0-2 z: class0 +2.34, class1 -1.86 | F first-rune equal: class1 28/939 (null 34.5, P 0.1660), class0 28/735 (null 26.4, P 0.7060)
+   random labelings (each rune gets a random bit, word class = parity of the bit sum); 400 labelings:
+   index parity: C contrast |z| 4.21, F min z -3.85
+   random labelings: C |z| >= index value in 0.000 of labelings (median 0.67, 95% 1.91); F min z <= index value in 0.000 (median -1.00, 5% -2.06)
+   single-rune flips of the index-parity labeling (C contrast |z| / F min z):
+   F:2.4 U:3.5 TH:2.4 O:2.5 R:2.3 C:4.0 G:1.8 W:2.8 H:2.7 N:3.4 I:3.1 J:2.2 EO:3.6 P:2.4 X:3.2 S:3.0 T:3.9 B:2.7 E:3.3 M:1.5 L:3.0 NG:2.6 OE:4.1 D:2.2 A:1.8 AE:1.5 Y:2.0 IA:2.4 EA:3.8
+
+== I. carrier words for B/C and D ==
+   B (lag5 equal): total hits 104 in 93 words; words with >=2 hits: 9 carrying 20 hits
+      word 513 sec 9 len 8 even-sum hits 2/3: NG-P-O-A-Y-NG-P-S
+      word 519 sec 9 len 11 odd-sum hits 2/6: W-IA-EA-R-AE-W-IA-D-A-TH-C
+      word 1220 sec 11 len 12 even-sum hits 2/7: W-B-M-R-N-M-H-M-I-N-A-D
+      word 1405 sec 12 len 8 odd-sum hits 2/3: EA-Y-P-OE-TH-S-Y-P
+      word 1500 sec 13 len 10 even-sum hits 2/5: N-A-EA-O-A-N-A-TH-G-O
+      word 1967 sec 14 len 10 even-sum hits 3/5: P-OE-J-A-NG-P-TH-P-A-NG
+      word 2148 sec 14 len 10 odd-sum hits 2/5: U-P-S-TH-I-C-P-S-I-W
+      word 2722 sec 15 len 8 even-sum hits 3/3: S-D-NG-G-L-S-D-NG
+      word 2891 sec 15 len 7 even-sum hits 2/2: E-S-EO-TH-TH-E-S
+      shuffle: words with >=2 hits 2.2, hits in them 4.5
+      after dropping words with >=2 hits (same rule applied to each shuffle): even-sum 59 vs shuffle 30.9+-5.0  z +5.66  P(>=) 0.0000
+      after dropping words with >=2 hits (same rule applied to each shuffle): odd-sum  25 vs shuffle 25.6+-4.9  z -0.13  P(>=) 0.5890
+      after dropping words with >=2 hits (same rule applied to each shuffle): all      84 vs shuffle 56.5+-7.0  z +3.90  P(>=) 0.0000
+   D (lag6 c+2c'=24): total hits 80 in 74 words; words with >=2 hits: 6 carrying 12 hits
+      word 13 sec 7 len 11 odd-sum hits 2/5: S-P-T-F-P-U-NG-Y-NG-X-IA
+      word 874 sec 11 len 12 even-sum hits 2/6: C-B-U-OE-C-B-L-N-OE-NG-X-O
+      word 1476 sec 13 len 12 odd-sum hits 2/6: EO-R-N-S-O-O-C-A-E-Y-E-E
+      word 1633 sec 13 len 9 odd-sum hits 2/3: P-H-NG-E-D-OE-O-H-J
+      word 2475 sec 15 len 10 odd-sum hits 2/4: M-L-I-TH-T-EA-S-N-G-L
+      word 2510 sec 15 len 9 odd-sum hits 2/3: W-NG-H-T-X-AE-I-J-U
+      shuffle: words with >=2 hits 1.6, hits in them 3.2
+      after dropping words with >=2 hits (same rule applied to each shuffle): even-sum 36 vs shuffle 22.5+-4.6  z +2.94  P(>=) 0.0020
+      after dropping words with >=2 hits (same rule applied to each shuffle): odd-sum  32 vs shuffle 19.8+-4.2  z +2.92  P(>=) 0.0030
+      after dropping words with >=2 hits (same rule applied to each shuffle): all      68 vs shuffle 42.3+-6.2  z +4.15  P(>=) 0.0000

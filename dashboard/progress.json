@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Both subagents finished; following up the equal-length gap and the words-or-pieces question",
-  "since": 1796633217.1789486
+  "text": "Evaluating every finding and source, working through the seven-step plan (see Plan), independent audit of the leads running",
+  "since": 1796640117.4940162
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1239,9 +1239,59 @@
    "t": 1796633216.53694,
    "kind": "clue",
    "text": "Both subagents done. Parity is a flag on the finished word (no arithmetic cause). Sharing lasts about five words and is absent between words of equal length"
+  },
+  {
+   "t": 1796635021.3420732,
+   "kind": "clue",
+   "text": "Odd-sum words of equal length up to five words apart never begin with the same rune: 2 of 529 pairs, chance 18.2 +- 4.2; sharp cut-off at five words"
+  },
+  {
+   "t": 1796635234.4132726,
+   "kind": "info",
+   "text": "Punctuation subagent finished: real word order excluded on a measured scale (unread 0.00, read pages 0.5-0.6, English 1.0); 137 reading orders excluded; printed word breaks are the units of the encipherment; no crib survives"
+  },
+  {
+   "t": 1796635415.818777,
+   "kind": "info",
+   "text": "Mechanism subagent finished: 43 concrete generators, none fits all facts (best joint fit 1.37, perfect is 1.0); it recounted the first-rune avoidance independently (2 of 529, z -3.83)"
+  },
+  {
+   "t": 1796638082.090146,
+   "kind": "clue",
+   "text": "Second law inside words reproduced from an outside source: runes six apart obey c = 24 - 2c' in 6.2 % of pairs (chance 3.45 %), the English rate of a repeated rune six apart; no parity split. Lead (1 in 200-700 after the scan)."
+  },
+  {
+   "t": 1796638082.7140043,
+   "kind": "info",
+   "text": "Outside material checked: wiki/forum/GitHub notes, three r/cicada posts, a clause-end finding, a diagnostics report, artwaste.land (51-rune red passage located at words 2,818-2,829), open-liber-primus and susurr.app ledgers being mapped by two Opus subagents."
+  },
+  {
+   "t": 1796638083.5029223,
+   "kind": "neg",
+   "text": "Streams under the skip rule, three-rune laws, powers of the lag-6 map, same-length rune map: all negative with controls."
+  },
+  {
+   "t": 1796638722.407208,
+   "kind": "info",
+   "text": "Two outside ledgers mapped (open-liber-primus, susurr.app): 970 + several hundred records, no plaintext anywhere; their counts agree with our index; none of our word-level leads appear there. Five untested gaps taken from the comparison."
+  },
+  {
+   "t": 1796640704.2970083,
+   "kind": "clue",
+   "text": "Independent audit: the echo and its parity split hold in both halves of the text and beat 400 random labellings of the runes; the six-apart law does not hold up (different word kinds carry it in the two halves)."
+  },
+  {
+   "t": 1796640704.3530262,
+   "kind": "neg",
+   "text": "Closed today: prime keys in any arrangement (count test), clock cipher, repeating key on differences per section, feedback inside words, odd-sum words as filler."
+  },
+  {
+   "t": 1796640704.4091036,
+   "kind": "info",
+   "text": "Dashboard rebuilt around the evaluation: graded evidence, hypotheses, seven-step plan, sources."
   }
  ],
- "updated": 1796633217.1789498,
+ "updated": 1796640704.4091065,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1316,11 +1366,11 @@
  "tracks": [
   {
    "id": "main",
-   "name": "Key sweeps and structure tests",
+   "name": "Evaluation, plan and gap tests",
    "who": "main",
    "status": "running",
-   "note": "Three passes over 66,000 composed number sequences; isomorph scan finished; rebuilding this page.",
-   "t": 1796598235.1526752
+   "note": "Full evaluation of every finding and source; seven-step plan; dashboard rebuilt; closing the gaps named by the outside ledgers.",
+   "t": 1796640115.9004662
   },
   {
    "id": "mech",
@@ -1345,6 +1395,22 @@
    "status": "finished",
    "note": "All negative, all controls found: 279k OEIS sequences x 15 shapes x 11 offsets on 128 windows (about 5 billion decodes), one term per word, a null-tolerant decoder, and four books as word-value keys.",
    "t": 1796602474.0237324
+  },
+  {
+   "id": "audit2",
+   "name": "Independent audit of the leads",
+   "who": "subagent",
+   "status": "running",
+   "note": "Recounts every lead from the raw runes on two halves of the text and simulates candidate mechanisms.",
+   "t": 1796640116.5503657
+  },
+  {
+   "id": "sources3",
+   "name": "Outside sources, second pass",
+   "who": "subagent",
+   "status": "finished",
+   "note": "Second pass over outside sources: no decryption anywhere; new checkable items from aldegonde and LiberPrayground; method hints from the read pages.",
+   "t": 1796640116.8426754
   }
  ],
  "runs": {
@@ -2366,6 +2432,294 @@
    "control": "permuted even-sum words",
    "verdict": "open",
    "detail": "Equal-length words do not share; odd-sum equal-length pairs below chance (z -3.3)"
+  },
+  {
+   "round": 14,
+   "what": "Sharing by distance and length difference together",
+   "tests": 260,
+   "top": "no ridge; largest cell z 4.42 against 3.01 +- 0.59 in permuted tables",
+   "control": "equal-length column at chance at every distance",
+   "verdict": "negative",
+   "detail": "share_dist_len.txt"
+  },
+  {
+   "round": 14,
+   "what": "All dictionary readings of the strongest hot stretch (section 14)",
+   "tests": 2,
+   "top": "over 2,000,000 consistent readings",
+   "control": "nine linked words pin nothing down",
+   "verdict": "negative",
+   "detail": "seg14_enumerate.txt"
+  },
+  {
+   "round": 14,
+   "what": "Emerson and Mabinogion as key texts under parity laws",
+   "tests": 190,
+   "top": "largest z 6.00 over 38.6 million offsets",
+   "control": "a hit is far above 20",
+   "verdict": "negative",
+   "detail": "text_key_parity_0.txt, text_key_parity_1.txt"
+  },
+  {
+   "round": 14,
+   "what": "First-rune avoidance among odd-sum words of equal length",
+   "tests": 30,
+   "top": "2 of 529 against 18.2 +- 4.2 (z -3.82, 0 of 2,000 permutations)",
+   "control": "even-even 24 of 543, even-odd 38 of 1,033 at chance",
+   "verdict": "open",
+   "detail": "first_rune_avoid.txt, first_rune_avoid2.txt, first_rune_avoid3.txt"
+  },
+  {
+   "round": 14,
+   "what": "Doubles rule by parity class",
+   "tests": 30,
+   "top": "31 of 5,017 against 32 of 5,043",
+   "control": "the rule does not know the class",
+   "verdict": "negative",
+   "detail": "doubles_parity.txt"
+  },
+  {
+   "round": 14,
+   "what": "Sharing by rune distance and shifted places",
+   "tests": 120,
+   "top": "same place z +3.89, shifted places z -0.85",
+   "control": "tied to the place from the word start",
+   "verdict": "negative",
+   "detail": "share_rune_distance.txt, share_shift_len.txt"
+  },
+  {
+   "round": 14,
+   "what": "Key from the cipher of the previous eight words, by parity class",
+   "tests": 1889,
+   "top": "largest z 2.97",
+   "control": "control z 124",
+   "verdict": "negative",
+   "detail": "prev5_context.txt"
+  },
+  {
+   "round": 14,
+   "what": "Key from the plaintext of the previous five words (shifted sharing)",
+   "tests": 240,
+   "top": "no ridge, largest off-column z 3.1",
+   "control": "control ridge z 16.4",
+   "verdict": "negative",
+   "detail": "share_dist_shift.txt"
+  },
+  {
+   "round": 14,
+   "what": "Word order: 137 reading orders (subagent)",
+   "tests": 137,
+   "top": "best -53.1 nats, reached by 28 % of shuffled maxima",
+   "control": "planted controls +90 to +158",
+   "verdict": "negative",
+   "detail": "agp_reorder.txt"
+  },
+  {
+   "round": 14,
+   "what": "Words or free-cut pieces (subagent)",
+   "tests": 6,
+   "top": "moving breaks destroys the parity split; apostrophes LR 34",
+   "control": "printed breaks are the units",
+   "verdict": "positive",
+   "detail": "agp_breakshift.txt, agp_marks.txt"
+  },
+  {
+   "round": 14,
+   "what": "Concrete generators for the sharing tables (subagent)",
+   "tests": 43,
+   "top": "best joint fit 1.37; needs a fitted avoidance rule",
+   "control": "sticky and whole-key sharing excluded",
+   "verdict": "negative",
+   "detail": "agx_models2.txt"
+  },
+  {
+   "round": 14,
+   "what": "Indicator rune per length and parity class",
+   "tests": 9,
+   "top": "z +0.34 to +1.67",
+   "control": "control z 38-52",
+   "verdict": "negative",
+   "detail": "indicator_by_length.txt"
+  },
+  {
+   "round": 14,
+   "what": "Parity of a word from its agreement with the five words before",
+   "tests": 20,
+   "top": "74.6 % even-sum when the first rune repeats at equal length (z +4.5)",
+   "control": "forward-looking z +1.5",
+   "verdict": "open",
+   "detail": "parity_predictors.txt, ordered_pairs.txt"
+  },
+  {
+   "round": 14,
+   "what": "Missing first-rune differences between odd-sum words of different lengths",
+   "tests": 37,
+   "top": "72 empty cells against 82.6 +- 6.7",
+   "control": "the avoidance exists only at equal length",
+   "verdict": "negative",
+   "detail": "first_rune_holes.txt, eqlen_matrix.txt"
+  },
+  {
+   "round": 14,
+   "what": "Fixed rune map between an odd-sum word and its nearest same-length odd-sum neighbour",
+   "tests": 5,
+   "top": "whole text z +2.9, held out +0.2 to +2.4; composition test z -1.96",
+   "control": "planted same-length key: z 9-13",
+   "verdict": "negative",
+   "detail": "The map does not compose for second-nearest pairs; dropped."
+  },
+  {
+   "round": 14,
+   "what": "Affine laws between two runes of a word (811 maps, distances 1-8)",
+   "tests": 6488,
+   "top": "c(i) = 24 - 2 c(i-6): 80 of 1,290, z +5.42",
+   "control": "shuffled inside words: reached 9 times in 2,000",
+   "verdict": "positive",
+   "detail": "Second in-word law, found by an outside project and reproduced. Rate 6.2 % equals the English rate of a repeated rune six apart (6.4 %). No parity split. Lead, not a fact."
+  },
+  {
+   "round": 14,
+   "what": "Powers of the lag-6 map at other distances; fixed rune H",
+   "tests": 840,
+   "top": "largest z 3.5 at distance 1",
+   "control": "null 3.11 +- 0.49 (P 0.20)",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Three-rune linear laws inside words",
+   "tests": 636608,
+   "top": "largest z 5.74",
+   "control": "shuffled inside words 5.38 +- 0.35 (P 0.13)",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Word property deciding where the lag-6 law holds",
+   "tests": 299,
+   "top": "smallest P 0.009",
+   "control": "84 % of random deals reach it",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Key streams under the skip-instead-of-a-double rule (primes, primes-1, Fibonacci, naturals, squares, triangular)",
+   "tests": 140400,
+   "top": "best -320.1 (English -198, wrong keys -386 +- 17)",
+   "control": "control with 3 skipped key elements recovered at -200.5",
+   "verdict": "negative",
+   "detail": "Open task in the outside ledger open-liber-primus; branching decoder, 13 starts."
+  },
+  {
+   "round": 14,
+   "what": "Clause-end word length (outside claim), recount",
+   "tests": 1,
+   "top": "unread: last word 4.31 vs 4.48 overall, z -0.8",
+   "control": "read pages z +4.9, English z +11 to +38",
+   "verdict": "positive",
+   "detail": "Reproduced: no English clause shape in the printed word order."
+  },
+  {
+   "round": 14,
+   "what": "Sums 3301 and 1033 on pages 56-57 (r/cicada claim), recount",
+   "tests": 1,
+   "top": "3,303 - 2 and 1,031 + 2; together 4,334",
+   "control": "shuffled word order: 0.3 % (two pages), 12 % (all read pages)",
+   "verdict": "positive",
+   "detail": "Reproduced; concerns plaintext only."
+  },
+  {
+   "round": 14,
+   "what": "Two in-word laws read as tied alphabets (echo = same alphabet 5 apart, lag-6 = alphabet times g)",
+   "tests": 1296,
+   "top": "even-sum words 63 of 1,296 predicted pairs vs 45.6 +- 6.6 (z +2.62); fails at distances 7-8 and for neighbours",
+   "control": "odd-sum words 43 vs 44.2 (z -0.19); shuffle inside words",
+   "verdict": "open",
+   "detail": "Partial support only at pairs 3-4 apart across place 5; reading not established"
+  },
+  {
+   "round": 14,
+   "what": "Outside 'frame' claim (susurr.app): c[i]=c[i+5] and c[i+4]=c[i+9]",
+   "tests": 84,
+   "top": "count reproduced: 28 vs 15.4, 27 across a word break (z +3.1)",
+   "control": "largest z of 84 frame shapes +3.13; random texts with the doubles deficit reach it in 19 %",
+   "verdict": "negative",
+   "detail": "One cell of a table; does not contradict the echo stopping at word breaks"
+  },
+  {
+   "round": 14,
+   "what": "Prime or prime-1 key in any arrangement (directed count test)",
+   "tests": 58,
+   "top": "z -0.29 at the prime setting; most negative of 58 directions -1.89 (random -2.12 +- 0.48)",
+   "control": "Emerson with primes -4.38, primes-1 -4.89; expected -4.0",
+   "verdict": "negative",
+   "detail": "Holds whatever the skips, restarts, interrupters or word order"
+  },
+  {
+   "round": 14,
+   "what": "Repeated pair D-J-U B-E-I as constraint on stream keys (26 streams, 1,000 x 1,000 skips)",
+   "tests": 26000000,
+   "top": "primes 29 fitting skip pairs (prime gaps repeat), others 0-9",
+   "control": "shuffled streams 0-14; planted window found",
+   "verdict": "negative",
+   "detail": "Constraint not sharp for primes; primes out anyway by the count test"
+  },
+  {
+   "round": 14,
+   "what": "Clock cipher (Wheatstone type): running totals of cipher steps as plaintext",
+   "tests": 1896,
+   "top": "ring 30: z +0.9; largest of scan +3.8 (P 0.002 on 1,896 looks)",
+   "control": "Emerson through a clock with ring 30: z +12.5",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Repeating key on differences, per section, periods 1-120",
+   "tests": 960,
+   "top": "largest z 2.2-3.1 per section; shuffles' own largest 2.6 +- 0.5",
+   "control": "key of length 37 at each section's length: z +16 to +65",
+   "verdict": "negative",
+   "detail": "Closes the class left open by open-liber-primus on sections 8, 14, 15"
+  },
+  {
+   "round": 14,
+   "what": "In-word pair tables 1-8 apart: feedback, any one-to-one rule, multiplier classes",
+   "tests": 96,
+   "top": "all |z| < 2.4 apart from the known cells",
+   "control": "planted feedback table z +131; planted five-cycle +11.6",
+   "verdict": "negative",
+   "detail": "No feedback inside words. An arbitrary fixed permutation at half strength would not show"
+  },
+  {
+   "round": 14,
+   "what": "Odd-sum words as filler: English word order in one kind of word alone",
+   "tests": 7,
+   "top": "even-sum words: neighbour correlation -0.003 (z +0.1); odd-sum +0.032",
+   "control": "planted English with half filler: -0.09 to -0.14 (z -3.0 to -5.7)",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Outside claims, third batch: clause-end short word, period 13 at the end, prime clause sums",
+   "tests": 4,
+   "top": "last word z -1.2 (claimed -4.3: not reproduced); prime sums 31 of 168 vs 21.7 (P 0.024); period 13 weak",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "Nothing usable"
+  },
+  {
+   "round": 14,
+   "what": "Independent audit: every lead recounted on two halves of the text",
+   "tests": 9,
+   "top": "echo + parity split hold in both halves (34/457 vs 14/447; 39/597 vs 17/604); none of 400 random labellings reaches index parity",
+   "control": "two-kinds-of-word model reproduces doubles, echo, split and flat counts",
+   "verdict": "positive",
+   "detail": "Six-apart law downgraded (carried by even-sum words in 7-11, odd-sum in 12-15); sharing weak; first-rune avoidance holds in both halves"
   }
  ]
 }

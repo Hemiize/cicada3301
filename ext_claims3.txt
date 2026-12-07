@@ -1,0 +1,10 @@
+(a) 156 clauses with 3+ words; mean length first / last / second / last but one word: [4.49 4.21 4.82 4.41]; shuffled inside the clause [4.42 4.42 4.42 4.42] +- [0.18 0.18 0.18 0.17]; z [ 0.39 -1.16  2.31 -0.05]
+    last word shorter than the mean of its clause in 96 of 156 clauses; first word longer in 69
+(b) last 76 runes: 13 apart 3 equal pairs of 63 (chance 2.2); largest of lags 2-40: lag 26 with 5 (z +2.5)
+    all windows of 76 runes, lag 13: mean 2.2, largest 7, share >= the last window 0.381
+(b) last 308 runes: 13 apart 10 equal pairs of 295 (chance 10.2); largest of lags 2-40: lag 17 with 17 (z +2.2)
+    all windows of 308 runes, lag 13: mean 10.2, largest 21, share >= the last window 0.532
+    by period 13 on the last 76 runes, IoC x 29 of the 13 columns: 2.01 ; other periods 2-20: 2:0.99 3:0.87 4:1.06 5:0.90 6:0.77 7:0.77 8:1.25 9:1.29 10:0.45 11:1.05 12:1.22 13:2.01 14:0.90 15:0.90 16:0.91 17:1.88 18:0.70 19:1.53 20:0.48
+(c) clauses 168; prime Gematria sums 31; runes shuffled over the text 21.7 +- 4.3 (share >= real 0.024); clauses summing to 1,033: 1, to 3,301: 0
+    words with a prime Gematria sum: 604 of 2896; shuffled runes: 597.2 +- 18.9
+(d) pairs of identical words by length: 2: 106 (shuffled 117.6 +- 10.6), 3: 17 (shuffled 10.4 +- 3.3), 4: 0 (shuffled 0.2 +- 0.4), 5: 0 (shuffled 0.0 +- 0.0), 6: 0 (shuffled 0.0 +- 0.0), 7: 0 (shuffled 0.0 +- 0.0)

@@ -1,0 +1,8 @@
+REAL unread text: 1896 totals; largest z +5.1 (IoC x M 1.002, steps s+1, restart section, M 14); +3.5 (IoC x M 1.002, steps s+1, restart section, M 70); +3.5 (IoC x M 1.003, steps s+1, restart section, M 87); +3.4 (IoC x M 1.001, steps 0..28, restart section, M 5); +3.4 (IoC x M 1.001, steps 0->30, restart section, M 5)
+      the null texts' own largest z (in sample): 3.6 +- 0.4; outer ring 30, no restart: 0->29 z +0.9, 0..28 z -1.3, 0->30 z -1.3, s+1 z +0.4
+control, blank enciphered as a rune: doubles 273, rune counts IoC x 29 1.000
+   control: 948 totals; largest z +12.5 (IoC x M 1.005, steps 0->29, restart none, M 30); +8.8 (IoC x M 1.005, steps 0->29, restart none, M 60); +7.0 (IoC x M 1.005, steps 0->29, restart none, M 120); +6.8 (IoC x M 1.005, steps 0->29, restart none, M 90); +5.9 (IoC x M 1.002, steps 0->29, restart none, M 10)
+      the null texts' own largest z (in sample): 3.3 +- 0.4; outer ring 30, no restart: 0->29 z +12.5, 0..28 z +2.2, 0->30 z +2.2, s+1 z -1.5
+control, blank not on the ring: doubles 317, rune counts IoC x 29 1.000
+   control: 948 totals; largest z +30.7 (IoC x M 7.492, steps 0..28, restart word, M 119); +29.7 (IoC x M 6.730, steps 0..28, restart word, M 105); +29.2 (IoC x M 7.318, steps 0..28, restart word, M 116); +28.1 (IoC x M 6.860, steps 0..28, restart word, M 108); +28.0 (IoC x M 7.124, steps s+1, restart word, M 118)
+      the null texts' own largest z (in sample): 3.3 +- 0.4; outer ring 30, no restart: 0->29 z +5.7, 0..28 z +1.9, 0->30 z +1.9, s+1 z -1.1

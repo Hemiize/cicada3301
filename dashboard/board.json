@@ -1,0 +1,380 @@
+{
+ "verdict": {
+  "headline": "Not read. No plaintext for sections 7–15.",
+  "text": "Every fast route is closed with planted controls: known number streams, repeating keys, known key texts, random generators, autokeys. Two outside projects with more than a thousand recorded attacks have no plaintext either. What is left is slower: the text differs from random noise in only a few places, all of them inside or between printed words, and the plan below works on exactly those.",
+  "odds": "Honest odds: a full reading from analysis alone is unlikely in the short run. If the key comes from material outside the book (the book itself points to a web page known only by its hash, never found), analysis cannot recover it. The plan is ordered so that each step either yields text or removes a whole class for good."
+ },
+ "evidence": [
+  {
+   "id": "flat",
+   "grade": "firm",
+   "title": "All 29 runes are equally frequent",
+   "numbers": "evenness 1.000 (English 1.77), every section",
+   "z": null,
+   "who": "open-liber-primus, susurr.app, wiki, ours",
+   "means": "The key behaves like random numbers. Keys made of words, short keys and any single substitution are out."
+  },
+  {
+   "id": "doubles",
+   "grade": "firm",
+   "title": "A rune almost never follows itself",
+   "numbers": "86 of 12,955 neighbour pairs, chance 447",
+   "z": -17.4,
+   "who": "every outside project, ours",
+   "means": "A rule in the cipher avoids doubles in about four of five cases, inside words and across word breaks alike. Plain added keys cannot do this by themselves."
+  },
+  {
+   "id": "echo",
+   "grade": "firm",
+   "title": "Inside a word, runes five places apart agree too often",
+   "numbers": "104 of 2,105 pairs (4.94 %), chance 72.6",
+   "z": 3.8,
+   "who": "aldegonde, susurr.app (102 of 2,073), artwaste.land, ours",
+   "means": "The only repeat structure in the whole text, and it stops at word breaks. Words are enciphered as units; a cycle of five alphabets per word fits."
+  },
+  {
+   "id": "layout",
+   "grade": "firm",
+   "title": "Real words, but in no English order",
+   "numbers": "word lengths match English spelled letter by letter; order score 0.00 (read pages 0.5–0.6, shuffled text 0.00)",
+   "z": null,
+   "who": "ours; the outside clause-end finding agrees (read pages z +4.9, unread −0.8)",
+   "means": "Either the words stand in a keyed order, or the layout is not the plaintext's. Any key that runs through the text in reading order would then be applied in the wrong order by every stream attack."
+  },
+  {
+   "id": "marks",
+   "grade": "firm",
+   "title": "Punctuation behaves like real text",
+   "numbers": "4 of 4 apostrophes one rune before the word end; 13 of 13 quotation marks on a word boundary",
+   "z": null,
+   "who": "ours, from the page images",
+   "means": "The printed words are real words of a real text, not random cuts."
+  },
+  {
+   "id": "nokey",
+   "grade": "firm",
+   "title": "No period and no known key stream",
+   "numbers": "periods 1–6,500; about 1,700 number streams; 279,000 OEIS sequences; 107 key texts (outside); generators; all with planted controls found",
+   "z": null,
+   "who": "ours, open-liber-primus, susurr.app",
+   "means": "The methods of the read pages (Atbash, keyword, primes minus one) are not what hides the rest."
+  },
+  {
+   "id": "residue",
+   "grade": "firm",
+   "title": "No prime-number key in any arrangement",
+   "numbers": "directed count test z −0.3; a prime or prime−1 key gives −4.0 (controls −4.4, −4.9)",
+   "z": null,
+   "who": "ours, 2026-12-07 (gap named by the outside comparison)",
+   "means": "Holds whatever the skips, restarts, interrupters or word order: such a key can never produce one value, and that would show in the counts."
+  },
+  {
+   "id": "parity",
+   "grade": "lead",
+   "title": "The echo sits only in words with an even rune-number sum",
+   "numbers": "even-sum words 73 of 1,054 (6.93 %, the full English rate); odd-sum words 31 of 1,051 (2.95 %)",
+   "z": 4.1,
+   "who": "ours only; 1 in 1,200 after the scan that found it",
+   "means": "Two kinds of words. If real, the cipher word's own number says how the word was enciphered — which fits the book's hint that the numbers of the words are the direction.",
+   "note": "audit: holds in both halves; none of 400 random labellings of the runes reaches it"
+  },
+  {
+   "id": "lag6",
+   "grade": "weak",
+   "title": "Six places apart: later = 24 − 2 × earlier",
+   "numbers": "80 of 1,290 pairs, chance 44.5; best of 811 rules × 8 distances; all eight sections above chance",
+   "z": 5.4,
+   "who": "RiskAverseTech/cicada-ioc found it, we reproduced it on the same text; about 1 in 200 after the scan",
+   "means": "A second fixed relation inside words, at the full English rate. It does not combine with the echo into one rule.",
+   "note": "audit: carried by even-sum words in sections 7-11 and by odd-sum words in 12-15; probably chance"
+  },
+  {
+   "id": "sharing",
+   "grade": "weak",
+   "title": "Nearby even-sum words share runes at the same place",
+   "numbers": "1,095 of 27,749 against 953 ± 30; none of 2,000 shuffles as high; places 0–2, up to five words apart, inside a sentence",
+   "z": 4.7,
+   "who": "ours only",
+   "means": "Alphabets seem to stay for a few words. Only a tenth of the English strength, so it gives no usable depth.",
+   "note": "audit: gone under numbering from 1; places and window chosen after looking"
+  },
+  {
+   "id": "avoid",
+   "grade": "lead",
+   "title": "Odd-sum words of equal length nearby never start alike",
+   "numbers": "2 of 529 pairs, chance 18.2",
+   "z": -3.8,
+   "who": "ours only, found after looking",
+   "means": "Would mean a rule compares a word with the last word of the same length. No cipher procedure known that does this.",
+   "note": "audit: holds in both halves (0 of 246, 2 of 280); the window of five was fitted"
+  },
+  {
+   "id": "repeat",
+   "grade": "dropped",
+   "title": "One six-rune run occurs twice",
+   "numbers": "D-J-U B-E-I at runes 6,555 and 12,950 (the very end); five five-rune repeats, chance 4.1",
+   "z": null,
+   "who": "open-liber-primus, wiki, ours",
+   "means": "About 1 in 8 by chance. Not a repeating key (tested).",
+   "note": "audit: 14 % of random texts have one"
+  },
+  {
+   "id": "ea",
+   "grade": "weak",
+   "title": "As many doubles as an English text has EA runes",
+   "numbers": "86 against 87 ± 9",
+   "z": null,
+   "who": "ours, susurr.app (refuted there by word positions)",
+   "means": "A coincidence unless a decoder follows from it; none did."
+  },
+  {
+   "id": "sums",
+   "grade": "weak",
+   "title": "Number sums 3301 and 1033 on the last read pages",
+   "numbers": "74 runes sum to 3,301, the next 30 + 1 to 1,033; a neighbouring pair like this in 0.3 % of shuffles",
+   "z": null,
+   "who": "r/cicada (pasted by the owner), reproduced",
+   "means": "Shows the authors composed text by number sums. Concerns read pages; gives no key."
+  },
+  {
+   "id": "joint",
+   "grade": "dropped",
+   "title": "Echo and six-apart law as one system of tied alphabets",
+   "numbers": "predicted pairs 63 of 1,296 against 45.6 ± 6.6 (z +2.6); fails seven and eight apart and for neighbours",
+   "z": null,
+   "who": "ours",
+   "means": "Not established."
+  },
+  {
+   "id": "frame",
+   "grade": "dropped",
+   "title": "Outside claim: a ten-rune frame across word breaks",
+   "numbers": "28 against 15.4 reproduced, but 19 % of random texts reach it among 84 shapes",
+   "z": null,
+   "who": "susurr.app",
+   "means": "Noise."
+  },
+  {
+   "id": "map27",
+   "grade": "dropped",
+   "title": "Outside theory: section 7 as a 27 × 27 map with a route",
+   "numbers": "33 words read along a chosen route",
+   "z": null,
+   "who": "susurr.app",
+   "means": "Rests on free choices; not a decipherment."
+  }
+ ],
+ "hypotheses": [
+  {
+   "title": "Each word enciphered by itself with scrambled alphabets that change from word to word",
+   "fits": "echo, flat counts, no period, words as units",
+   "against": "needs a lot of key per word; nobody knows where it comes from",
+   "share": 35
+  },
+  {
+   "title": "Words in a keyed order, plus a per-word or running key",
+   "fits": "English word lengths without English order; every stream attack failing",
+   "against": "the weak sharing between neighbours suggests printed order matters",
+   "share": 20
+  },
+  {
+   "title": "Key from outside the book (the page behind the hash, lost onion pages)",
+   "fits": "the book's own last page; total silence of all key searches",
+   "against": "the echo should not exist under a truly random key",
+   "share": 25
+  },
+  {
+   "title": "Null runes or letter spelling shifting every alignment",
+   "fits": "longer words than on the read pages",
+   "against": "null-tolerant decoders found nothing on the families tried",
+   "share": 10
+  },
+  {
+   "title": "Something not yet imagined, or no message",
+   "fits": "—",
+   "against": "the punctuation is real",
+   "share": 10
+  }
+ ],
+ "plan": [
+  {
+   "id": "P1",
+   "title": "Gate: recount every lead on two halves of the text",
+   "why": "All four leads were found on the whole text after scanning. A lead that holds in sections 7–11 and again in 12–15 is real; one that does not is dropped before more time goes into it.",
+   "cost": "about an hour, independent subagent",
+   "kill": "lead absent in one half",
+   "status": "done",
+   "result": "Echo with its parity split: holds in both halves, probably real. First-rune avoidance: holds in both halves. Six-apart law: carried by different word kinds in the two halves, probably chance. Sharing: weak. Repeated run: chance."
+  },
+  {
+   "id": "P2",
+   "title": "Close the gaps named by the outside ledgers",
+   "why": "Comparing our 126 ledger rows with open-liber-primus and susurr.app left five untested classes.",
+   "cost": "minutes each",
+   "kill": "control found, real text silent",
+   "status": "running",
+   "result": "Closed: prime keys in any arrangement, repeated-pair constraint, clock cipher, repeating key on differences per section. Open: corrected base-60 block, order-2 recurrences with the skip rule."
+  },
+  {
+   "id": "P3",
+   "title": "Is there anything inside words beyond the two laws?",
+   "why": "Full pair tables for runes 1–8 places apart inside a word. If only two cells stand out, the echo is a pure 'same alphabet' effect; if rows or columns carry more, there is feedback inside the word and a decoder can be built from the table.",
+   "cost": "minutes",
+   "kill": "tables flat apart from the two cells",
+   "status": "negative",
+   "result": "Tables flat apart from the two known cells at every distance 1-8, for all, even-sum and odd-sum words: no feedback inside the word (planted control z +131, real text at most +1.9), no other one-to-one rule among all 29! maps. The echo is a plain same-alphabet effect."
+  },
+  {
+   "id": "P4",
+   "title": "Reading order from the words' own numbers",
+   "why": "The book's hint: the words are the map, their numbers the direction. The word-length order score tells a right reading order from a wrong one without any key (controls return the planted order every time).",
+   "cost": "an hour",
+   "kill": "no order rule lifts the score above shuffles",
+   "status": "queued",
+   "result": ""
+  },
+  {
+   "id": "P5",
+   "title": "Dictionary patterns for long words",
+   "why": "If the two laws are 'equal letter gives fixed relation', every word of seven or more runes has a letter pattern that few English words fit. Lists candidates; the four apostrophe words and the red 51-rune passage are the first targets.",
+   "cost": "an hour",
+   "kill": "pattern counts no different from shuffled words",
+   "status": "queued",
+   "result": ""
+  },
+  {
+   "id": "P6",
+   "title": "New outside material: hints on the method, untried key material",
+   "why": "A second pass over sources not yet read (LiberPrayground, forum threads, archives of the 2014 onion pages).",
+   "cost": "subagent, about an hour",
+   "kill": "nothing checkable",
+   "status": "done",
+   "result": "No decryption exists anywhere. New checkable items: repeated rune pairs five apart inside words (9 against 1.5), doubles across word breaks show that any reordering of words happened before enciphering, a hint of period 13 on the last 76 runes, method escalation on the read pages. Written up in sources_map3.md; recounts follow."
+  },
+  {
+   "id": "P7",
+   "title": "Build the decoder for whatever survives P1–P5",
+   "why": "Only now is a search worth its hours: the surviving effects fix the model, the model fixes the search space.",
+   "cost": "open",
+   "kill": "planted text not recovered",
+   "status": "blocked",
+   "result": "waits for P1–P5"
+  }
+ ],
+ "sources": [
+  {
+   "name": "open-liber-primus",
+   "url": "https://open-liber-primus.github.io/tried.txt",
+   "what": "Public ledger of attacks per section: exhaustive keys of 2–4 runes, streams, autokey, class tests by simulation.",
+   "gave": "Agrees with our index on every count. Five untested gaps. No lead of its own.",
+   "grade": "checked"
+  },
+  {
+   "name": "susurr.app/cicada",
+   "url": "https://susurr.app/cicada/#/",
+   "what": "970 records: 107 running-key texts, generators, a per-word walk of order five, a 27 × 27 map theory.",
+   "gave": "No plaintext. The 'frame' claim recounted: noise. Three corrected bytes for the base-60 block.",
+   "grade": "checked"
+  },
+  {
+   "name": "artwaste.land: Liber Primus, measured",
+   "url": "https://artwaste.land/strata/liber-primus-measured/",
+   "what": "Careful measurements; the 51-rune red passage.",
+   "gave": "Red passage located: words 2,818–2,829, one clause, directly before a titled start.",
+   "grade": "checked"
+  },
+  {
+   "name": "RiskAverseTech/cicada-ioc",
+   "url": "https://github.com/RiskAverseTech/cicada-ioc",
+   "what": "Scan of relations between runes inside words.",
+   "gave": "The six-apart law. Reproduced: 80 of 1,290.",
+   "grade": "lead"
+  },
+  {
+   "name": "Uncovering Cicada wiki",
+   "url": "https://uncovering-cicada.fandom.com/wiki/Frequency_Analysis_Unsolved_Pages",
+   "what": "Frequency analysis and repeated runs.",
+   "gave": "Repeats confirmed; its gap of 6,533 is 6,553 on our index.",
+   "grade": "checked"
+  },
+  {
+   "name": "r/cicada posts (pasted by the owner)",
+   "url": "",
+   "what": "Number sums 3301 / 1033 on pages 56–57, magic squares, Fibonacci-indexed primes in the 2016–17 messages.",
+   "gave": "Sums reproduce. All concern read material; no key.",
+   "grade": "checked"
+  },
+  {
+   "name": "Clause-end report (pasted by the owner)",
+   "url": "",
+   "what": "Last words of clauses are long on read pages, not on unread ones.",
+   "gave": "Reproduced (z +4.9 against −0.8); agrees with 'no word order'.",
+   "grade": "checked"
+  },
+  {
+   "name": "Leo-Y-Zhang/LiberPrimusAnalysis",
+   "url": "https://github.com/Leo-Y-Zhang/LiberPrimusAnalysis",
+   "what": "Chain and sequence keys.",
+   "gave": "Negative results, consistent with ours.",
+   "grade": "checked"
+  },
+  {
+   "name": "FlareZ123/liber-primus issues",
+   "url": "https://github.com/FlareZ123/liber-primus/issues/2083",
+   "what": "Issue threads with claimed structure.",
+   "gave": "Nothing that survives a recount.",
+   "grade": "checked"
+  }
+ ],
+ "excluded": [
+  {
+   "cls": "Repeating keys",
+   "how": "periods 1–6,500, slip-tolerant to 500, exhaustive 2–4 runes per section (outside)"
+  },
+  {
+   "cls": "Prime, prime−1, Fibonacci and other number streams",
+   "how": "1,700 streams × offsets to 20,000 × all shifts; with the skip rule; prime keys in any arrangement by the count test"
+  },
+  {
+   "cls": "OEIS sequences",
+   "how": "279,000 sequences × 15 shapes"
+  },
+  {
+   "cls": "Key texts",
+   "how": "Emerson, Mabinogion, Blake, Liber AL, the book itself; 107 texts outside"
+  },
+  {
+   "cls": "Random generators",
+   "how": "MT, NumPy, MSVC, glibc, Java; shell generator outside"
+  },
+  {
+   "cls": "Autokeys",
+   "how": "plaintext and ciphertext, distances 1–4,000, any table at distance 1"
+  },
+  {
+   "cls": "Hill, Quagmire, affine from streams",
+   "how": "any key up to 5 × 5; alphabet-free tests"
+  },
+  {
+   "cls": "Keys from the cipher's own running totals",
+   "how": "mod 2–130, per section, sentence, line, word"
+  },
+  {
+   "cls": "Clock (Wheatstone) cipher",
+   "how": "running totals as plaintext, ring 2–120"
+  },
+  {
+   "cls": "Word-level formulas",
+   "how": "8.3 million formula keys per word, one number per word, word values of four books"
+  },
+  {
+   "cls": "Other reading orders (rigid)",
+   "how": "137 orders; keyed orders stay open"
+  },
+  {
+   "cls": "Other languages, runes as digits, hidden image payloads",
+   "how": "round 14 and round 8"
+  }
+ ],
+ "updated": 1796640704.240321
+}
