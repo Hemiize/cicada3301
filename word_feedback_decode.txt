@@ -1,0 +1,21 @@
+21 functions: ['2x+1', 'Omega', 'digrev', 'digsum', 'gpf', 'lpf', 'nextprime', 'phi', 'pi', 'prevprime', 'prime', 'rad', 'sigma', 'sopfr', 'tau', 'x', 'x div 2', 'x(x+1)/2', 'x+1', 'x-1', 'x^2']
+segment sec 10+0 has only 9 runes: left out
+segment sec 13+1433 has only 91 runes: left out
+control plaintext state (phi, prime, S+j%5, start 77): -303.5 at f=phi S0=77 sign=(1, 1) t=0: EXTMANAGERFORPREPARINGTHESOURCEFOREXPRESSIONSITADDSSTARTTOTHEBUFFERANDENTERSAFTEREXITITADD
+   same control, scores of the wrong keys: median -577.8, second best -315.8
+control cipher state (phi, prime, S+j, start 1234): -303.5 at f=phi S0=1234 sign=(1, -1) t=0
+  cipher g=index law=S+j: best single so far -471.0; summed over segments (S0 free) max -6019.2 median -6163.6  [84s]
+  cipher g=index law=S+j%5: best single so far -471.0; summed over segments (S0 free) max -6025.1 median -6161.3  [160s]
+  cipher g=index law=S*(j%5+1): best single so far -470.8; summed over segments (S0 free) max -6030.6 median -6150.7  [236s]
+  cipher g=index+1 law=S+j: best single so far -469.4; summed over segments (S0 free) max -6025.2 median -6165.7  [312s]
+  cipher g=index+1 law=S+j%5: best single so far -462.8; summed over segments (S0 free) max -6023.8 median -6163.5  [389s]
+  cipher g=index+1 law=S*(j%5+1): best single so far -462.8; summed over segments (S0 free) max -6037.0 median -6152.8  [465s]
+  cipher g=prime law=S+j: best single so far -462.8; summed over segments (S0 free) max -6010.5 median -6166.1  [542s]
+  cipher g=prime law=S+j%5: best single so far -462.8; summed over segments (S0 free) max -6033.0 median -6167.3  [619s]
+  cipher g=prime law=S*(j%5+1): best single so far -462.8; summed over segments (S0 free) max -6022.7 median -6149.8  [696s]
+  cipher g=prime-1 law=S+j: best single so far -462.8; summed over segments (S0 free) max -6040.1 median -6163.5  [772s]
+  cipher g=prime-1 law=S+j%5: best single so far -462.8; summed over segments (S0 free) max -6030.3 median -6166.8  [848s]
+  cipher g=prime-1 law=S*(j%5+1): best single so far -462.8; summed over segments (S0 free) max -6031.3 median -6151.3  [925s]
+  cipher g=length law=S+j: best single so far -462.8; summed over segments (S0 free) max -6025.4 median -6167.5  [1002s]
+  cipher g=length law=S+j%5: best single so far -462.5; summed over segments (S0 free) max -6028.6 median -6171.2  [1078s]
+  cipher g=length law=S*(j%5+1): best single so far -462.5; summed over segments (S0 free) max -6033.5 median -6155.7  [1154s]

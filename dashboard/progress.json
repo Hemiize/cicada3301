@@ -1204,9 +1204,14 @@
    "t": 1796617062.5044365,
    "kind": "info",
    "text": "Correction: the echo patterns fit English words, but a plain copying habit with no English in it fits the same patterns equally well (+6.2 against +5.7); the patterns do not prove the echo is linguistic."
+  },
+  {
+   "t": 1796618883.9175594,
+   "kind": "info",
+   "text": "Three independent 2026 campaigns report the same fingerprint (86 doubles, flat counts, D-J-U B-E-I) and no plaintext; unread word lengths fit letter-by-letter spelling (chi-square 27) better than rune spelling (47)"
   }
  ],
- "updated": 1796617063.1061134,
+ "updated": 1796618883.9175615,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2016,6 +2021,24 @@
    "control": "planted restart z +58.7",
    "verdict": "negative",
    "detail": "Neither the 86 doubles nor the titles reset the key."
+  },
+  {
+   "round": 14,
+   "what": "Word number as code for the plaintext word (equal sums of cipher words)",
+   "tests": 15,
+   "top": "z +2.0",
+   "control": "English would add about 55,700 equal pairs",
+   "verdict": "negative",
+   "detail": "Prime sum, index sums, squares, product mod 3301; all words / same length / 4+ runes; all at chance"
+  },
+  {
+   "round": 14,
+   "what": "Known-text test on word lengths (Emerson, Blake, Liber AL, Mabinogion, read pages)",
+   "tests": 240,
+   "top": "no run of 12",
+   "control": "Emerson passage found in 2,885 of 2,885 windows",
+   "verdict": "negative",
+   "detail": "Also sentence lengths and sets of lengths per sentence; word order inside sentences is fully exchangeable"
   }
  ]
 }
