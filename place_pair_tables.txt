@@ -1,0 +1,5 @@
+real pages: 21 place pairs, total chi-square 15898; second rune from other words: 15877 +- 149 (z +0.1)
+   per place pair: (0, 1): 787  (0, 2): 720  (0, 3): 697  (0, 4): 721  (0, 5): 738  (0, 6): 804  (1, 2): 778  (1, 3): 727  (1, 4): 755  (1, 5): 735  (1, 6): 795  (2, 3): 762  (2, 4): 767  (2, 5): 738  (2, 6): 792  (3, 4): 780  (3, 5): 807  (3, 6): 757  (4, 5): 759  (4, 6): 760  (5, 6): 717
+planted (one tableau per place mod 5, key value per word), 6 texts: z +29.6 (range +18.0 to +43.4)
+planted (one tableau for all places, key value per word), 6 texts: z +24.9 (range +21.0 to +30.4)
+planted (one tableau per place mod 5, TWO key values per word (odd and even places)), 6 texts: z +7.2 (range +6.1 to +8.7)

@@ -1152,9 +1152,24 @@
    "t": 1796612177.8785064,
    "kind": "neg",
    "text": "Key as a running total of the cipher itself (189 variants, any alphabets): at chance, planted z 129-296."
+  },
+  {
+   "t": 1796612326.9963489,
+   "kind": "info",
+   "text": "Recheck of my own correction: the 'no word order' finding stands. The read pages end sentences on long words (z +5.9, only 4 % short); the unread pages do not (21 % short, six sentences end on a one-rune word). Only the neighbour correlation is weak. Marks behave like real text, word lengths carry no order: still unreconciled."
+  },
+  {
+   "t": 1796612834.2277644,
+   "kind": "neg",
+   "text": "One or two key values per word are out for any fixed alphabet tables (z +0.1 against planted +25 to +30). Each place inside a word has its own key value."
+  },
+  {
+   "t": 1796612834.6945536,
+   "kind": "neg",
+   "text": "The cipher's own earlier runes as key (9,992 lags and word offsets, any alphabets): at chance, planted z above 200."
   }
  ],
- "updated": 1796612178.3628967,
+ "updated": 1796612834.694556,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1874,6 +1889,33 @@
    "control": "chance 3.45 %",
    "verdict": "negative",
    "detail": "The repeated pair is real (chance 3 in 100,000) but not a repeating key and not part of a family of near-repeats."
+  },
+  {
+   "round": 14,
+   "what": "Fixed alphabets (five in turn or one) plus one shift per word",
+   "tests": 28,
+   "top": "chi-square / df 0.99",
+   "control": "planted 7.8 (6.5-9.8)",
+   "verdict": "negative",
+   "detail": "Differences between two places of a word do not see a word shift; they are flat."
+  },
+  {
+   "round": 14,
+   "what": "One key value per word with any fixed tableau per place",
+   "tests": 21,
+   "top": "z +0.1",
+   "control": "planted z +30, +25; two values per word still +7",
+   "verdict": "negative",
+   "detail": "Pair tables at fixed places of a word are flat. So every place of a word has its own key value."
+  },
+  {
+   "round": 14,
+   "what": "Earlier cipher runes as key, any tableau (rune lags, earlier words, five runes before the word)",
+   "tests": 9992,
+   "top": "z 4.2; shuffled reaches 4.0",
+   "control": "planted z 255, 212, 253",
+   "verdict": "negative",
+   "detail": "Full table of (key rune, cipher rune) instead of only equal runes."
   }
  ]
 }

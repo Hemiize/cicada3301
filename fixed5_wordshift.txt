@@ -1,0 +1,4 @@
+real pages: 28 place pairs, total chi-square 747 on 756 (z -0.2); largest: (1, 2): 44 (2344 pairs); (1, 3): 41 (1581 pairs); (4, 5): 39 (809 pairs); (0, 6): 36 (543 pairs); (5, 7): 33 (331 pairs)
+null (second rune taken from other words): total 753 +- 40
+planted (five fixed alphabets + shift per word), 10 texts: total chi-square / df = 7.8 (range 6.5-9.8); real pages: 0.99
+planted (one fixed alphabet + shift per word), 10 texts: total chi-square / df = 7.6 (range 6.4-9.3); real pages: 0.99
