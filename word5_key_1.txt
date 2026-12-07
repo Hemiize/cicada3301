@@ -1,0 +1,11 @@
+12956 runes, 25 index schemes x 21 offsets, 1734 sequences of length 14961
+  100 sequences, 48300 tests, 28 above 3.5, largest 4.2  [3s]
+  200 sequences, 96600 tests, 73 above 3.5, largest 4.2  [6s]
+  300 sequences, 144900 tests, 113 above 3.5, largest 4.2  [9s]
+  400 sequences, 193200 tests, 149 above 3.5, largest 5.9  [11s]
+  500 sequences, 241500 tests, 173 above 3.5, largest 5.9  [14s]
+  600 sequences, 289800 tests, 196 above 3.5, largest 5.9  [17s]
+  700 sequences, 338100 tests, 220 above 3.5, largest 5.9  [20s]
+  800 sequences, 386400 tests, 247 above 3.5, largest 5.9  [23s]
+real text, part 1 of 2: 418761 tests, 264 above z 3.5; largest: lpf(tau(composite_n)) / A1 wc / offset 3: z +5.9; x(x+1)/2(sopfr(squarefree_n)) / A7 wc / offset 8: z +5.2; digrev(prime(squarefree_n)) / A5 ws / offset 20: z +5.1; gpf(Omega(composite_n)) / A6 ws / offset 13: z +4.9; x+1(phi(semiprime_n)) / B section / offset 15: z +4.7; x div 2(phi(semiprime_n)) / B section / offset 15: z +4.7
+[25s]

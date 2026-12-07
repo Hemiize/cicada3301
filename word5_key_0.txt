@@ -1,0 +1,13 @@
+12956 runes, 25 index schemes x 21 offsets, 1734 sequences of length 14961
+control (planted: p_n, scheme A5 ws, offset 3, random tableau, 10 % of words out of step): 1932 tests, 106 above z 3.5; largest: p_n / A5 ws / offset 3: z +223.9; p_n / A5 ws / offset 4: z +24.4; p_n / A5 ws / offset 2: z +22.4; p_n / A5 ws / offset 5: z +15.5; p_n / A5 ws / offset 1: z +12.1; p_n / A5 ws / offset 0: z +9.3
+null (runes shuffled inside each section, first 150 sequences): 72450 tests, 27 above z 3.5; largest: rad(semiprime_n) / C book / offset 8: z +4.7; x-1(semiprime_n) / C book / offset 8: z +4.7; x+1(semiprime_n) / C book / offset 8: z +4.7; semiprime_n / C book / offset 8: z +4.7; 2x+1(semiprime_n) / C book / offset 8: z +4.7; Omega(squarefree_n) / A5 wb / offset 0: z +4.4
+  100 sequences, 48300 tests, 33 above 3.5, largest 4.7  [7s]
+  200 sequences, 96600 tests, 77 above 3.5, largest 4.7  [10s]
+  300 sequences, 144900 tests, 119 above 3.5, largest 4.7  [13s]
+  400 sequences, 193200 tests, 151 above 3.5, largest 5.0  [16s]
+  500 sequences, 241500 tests, 183 above 3.5, largest 5.1  [18s]
+  600 sequences, 289800 tests, 200 above 3.5, largest 5.1  [21s]
+  700 sequences, 338100 tests, 230 above 3.5, largest 5.1  [24s]
+  800 sequences, 386400 tests, 249 above 3.5, largest 5.1  [26s]
+real text, part 0 of 2: 418761 tests, 262 above z 3.5; largest: digrev(digsum(composite_n)) / A6 ws / offset 1: z +5.1; pi(lpf(composite_n)) / A1 wb / offset 9: z +5.1; nextprime(lpf(composite_n)) / A1 wb / offset 9: z +5.1; phi(sigma(composite_n)) / A1 wc / offset 16: z +5.0; x-1(phi(semiprime_n)) / B section / offset 15: z +4.7; phi(semiprime_n) / B section / offset 15: z +4.7
+[28s]

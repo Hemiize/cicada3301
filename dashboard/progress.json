@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Filler-tolerant decode over the 84,000 larger formula sequences (8 processes, a few hours)",
-  "since": 1796606436.5432138
+  "text": "Filler-tolerant decode over the 84,000 larger formula sequences (8 processes); side tests on the five-rune clock",
+  "since": 1796609110.2180636
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1062,9 +1062,34 @@
    "t": 1796606348.0443559,
    "kind": "neg",
    "text": "The five newly found titled starts as key starts: 84,340 formula sequences, best -183.6 (gibberish). No shared key between the titled segments either."
+  },
+  {
+   "t": 1796609107.2070944,
+   "kind": "neg",
+   "text": "Depth in the step-ratio domains: no shared or repeating key in the multiplicative or 28-step chain (pooled IoC 1.000, lags to 6,000)."
+  },
+  {
+   "t": 1796609107.6714346,
+   "kind": "neg",
+   "text": "No dependence on any two earlier cipher runes within 16 or any three within 9 (365 context tests, largest z 3.8; planted 47)."
+  },
+  {
+   "t": 1796609108.466934,
+   "kind": "neg",
+   "text": "Echo across word breaks is flat at every distance; no key that jumps at a word break (1,638 phase tests)."
+  },
+  {
+   "t": 1796609108.920821,
+   "kind": "neg",
+   "text": "Key taken in blocks at every word with period five inside the word, any tableau: 8.3 million tests, largest z 5.9; a planted key gives 224."
+  },
+  {
+   "t": 1796609109.7664342,
+   "kind": "info",
+   "text": "Read a public attack log on the same pages (pastebin ndrbx8aF, 12 Nov 2026). It reaches the same fingerprint. Checked two of its claims myself: sentence totals in the cipher text are prime 31 times where 21.5 are expected (p 0.017; section 13: 9 against 3.2), and 49 of 168 sentences have 5m+1 runes (33.6 expected)."
   }
  ],
- "updated": 1796606760.4768908,
+ "updated": 1796609110.2180653,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1667,6 +1692,42 @@
    "control": "1.09 on 300 runes",
    "verdict": "negative",
    "detail": "segment_depth.py: shifts -6..+6, runes and steps"
+  },
+  {
+   "round": 14,
+   "what": "Depth in the step-ratio domains (segments on each other, every lag to 6,000)",
+   "tests": 60000,
+   "top": "z 6.2 (sec 11, lag 581; 1 of ~20 scans by chance)",
+   "control": "z 6.8 on 700 runes; period 1000: z 21",
+   "verdict": "negative",
+   "detail": "dlog_depth.py: dlog of step and step - 1 mod 28; pooled segment pairs IoC 1.000"
+  },
+  {
+   "round": 14,
+   "what": "Rune as any function of two or three earlier cipher runes (lags to 16 / 9)",
+   "tests": 365,
+   "top": "z 3.8",
+   "control": "z 47-50 (pairs), 8-12 (triples)",
+   "verdict": "negative",
+   "detail": "context_any.py: IoC inside context cells, target rune and step"
+  },
+  {
+   "round": 14,
+   "what": "Five-apart echo across word breaks; key that jumps at a break",
+   "tests": 1900,
+   "top": "z 3.8 (period 31, jump 7)",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "echo_breaks.py: echo by distance x breaks between; phase classes period 2-40, jump 0..period-1"
+  },
+  {
+   "round": 14,
+   "what": "Key in blocks at every word, period five inside the word, any tableau",
+   "tests": 8300000,
+   "top": "z 5.9",
+   "control": "z 224 (10 % of words out of step)",
+   "verdict": "negative",
+   "detail": "word5_key.py: 1,734 formula sequences + 15,453 pair combinations x 25 index schemes x 21 offsets"
   }
  ]
 }

@@ -1,0 +1,3 @@
+102 level-1 sequences -> 7725 pair combinations in this part
+real text, pair combinations, part 1 of 2: 3731175 tests, 1949 above z 3.5; largest: x^2(n) + tau(semiprime_n) / A1 wc / offset 14: z +5.4; x^2(n) * tau(semiprime_n) / A1 wc / offset 14: z +5.1; sopfr(n) - sigma(composite_n) / B book / offset 8: z +5.1; 2x+1(composite_n) - digsum(semiprime_n) / A3 ws / offset 0: z +4.9; pi(n) * x-1(n) / A5 ws / offset 20: z +4.9; digrev(composite_n) * x-1(composite_n) / A4 ws / offset 1: z +4.9
+[224s]
