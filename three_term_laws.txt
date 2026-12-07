@@ -1,0 +1,17 @@
+laws tested: 636,608
+largest in the real text:
+   c_i = 24 c_(i-3) + 26 c_(i-8) + 10: 34 of 388 (chance 13.4), z +5.74
+   c_i = 24 c_(i-1) + 20 c_(i-8) + 17: 32 of 388 (chance 13.4), z +5.18
+   c_i = 25 c_(i-1) + 23 c_(i-2) + 22: 330 of 7247 (chance 249.9), z +5.16
+   c_i = 3 c_(i-6) + 15 c_(i-8) + 19: 31 of 388 (chance 13.4), z +4.90
+   c_i = 20 c_(i-5) + 9 c_(i-8) + 0: 31 of 388 (chance 13.4), z +4.90
+   c_i = 10 c_(i-3) + 26 c_(i-8) + 4: 31 of 388 (chance 13.4), z +4.90
+   c_i = 2 c_(i-1) + 9 c_(i-8) + 7: 31 of 388 (chance 13.4), z +4.90
+   c_i = 10 c_(i-5) + 21 c_(i-6) + 10: 75 of 1290 (chance 44.5), z +4.66
+   ... 25 null texts, largest z so far 5.35 +- 0.28
+   ... 50 null texts, largest z so far 5.30 +- 0.27
+   ... 75 null texts, largest z so far 5.36 +- 0.31
+   ... 100 null texts, largest z so far 5.36 +- 0.31
+   ... 125 null texts, largest z so far 5.38 +- 0.35
+   ... 150 null texts, largest z so far 5.38 +- 0.35
+null: largest z 5.38 +- 0.35, max 6.57; share >= real 0.133

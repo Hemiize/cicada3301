@@ -1,0 +1,21 @@
+360 features; largest chi-square z in permuted labels 3.56 +- 0.56 (max 5.56); largest |z| of the zero cell 3.01 +- 0.34 (max 4.47)
+by chi-square of the whole table:
+   z +3.50  last + second of the word -1  (n 2812)
+   z +3.47  last + last of the word -4  (n 2892)
+   z +2.86  second + first of the word +5  (n 2808)
+   z +2.42  second + last of the word +2, equal length  (n 415)
+   z +2.25  first + first of the word -1  (n 2895)
+   z +2.17  first - second of the word +3  (n 2810)
+   z +2.15  first - first of the word +3, equal length  (n 426)
+   z +2.13  second + second of the word -5  (n 2727)
+by the zero cell (value 0: even-sum words / all):
+   z +4.09  first - first of the word -4: 71 even of 101
+   z -3.53  last + last of the word -4: 29 even of 92
+   z -3.03  last + second of the word -4: 45 even of 124
+   z +2.87  first - first of the word -2: 62 even of 96
+   z -2.76  first - second of the word +3: 41 even of 111
+   z +2.74  first - first of the word -1, equal length: 10 even of 11
+   z -2.73  last + first of the word +5, equal length: 2 even of 14
+   z +2.58  first + last of the word -4: 60 even of 95
+   z +2.45  second + last of the word -1: 61 even of 98
+   z -2.38  last + last of the word -2, equal length: 3 even of 16

@@ -1,0 +1,18 @@
+control (even-slot words keyed by the last odd-sum word of the same length; parity of the planted words not forced): 96 tables; z mean +2.45, sd 3.05; largest z in permuted texts 2.37 +- 0.51
+   z +12.93  target even, key = nearest odd word of the same length before, within 12; place 2  (pairs 463)
+   z +11.98  target even, key = nearest odd word of the same length before, within 12; place 0  (pairs 463)
+   z  +9.98  target even, key = nearest odd word of the same length before, within 5; place 0  (pairs 259)
+   z  +9.92  target odd, key = nearest even word of the same length after, within 12; place 0  (pairs 673)
+   z  +9.79  target even, key = nearest odd word of the same length before, within 12; all places  (pairs 463)
+   z  +9.66  target odd, key = nearest even word of the same length after, within 5; place 1  (pairs 302)
+   z  +9.30  target even, key = nearest odd word of the same length before, within 12; place 1  (pairs 463)
+   z  +8.00  target odd, key = nearest even word of the same length after, within 5; place 0  (pairs 302)
+unread text: 96 tables; z mean -0.21, sd 1.08; largest z in permuted texts 2.43 +- 0.57
+   z  +3.62  target odd, key = nearest odd word of the same length before, within 12; all places  (pairs 811)
+   z  +3.62  target odd, key = nearest odd word of the same length after, within 12; all places  (pairs 811)
+   z  +2.07  target odd, key = nearest even word of the same length after, within 12; key j -> cipher j+1  (pairs 795)
+   z  +1.91  target odd, key = nearest odd word of the same length after, within 5; all places  (pairs 444)
+   z  +1.91  target odd, key = nearest odd word of the same length before, within 5; all places  (pairs 444)
+   z  +1.78  target odd, key = nearest even word of the same length after, within 5; key j -> cipher j+1  (pairs 417)
+   z  +1.19  target odd, key = nearest even word of the same length after, within 12; place 1  (pairs 795)
+   z  +1.01  target odd, key = nearest odd word of the same length after, within 12; place 0  (pairs 811)

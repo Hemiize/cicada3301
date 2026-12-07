@@ -1,0 +1,10 @@
+299 tests on 1290 pairs, 80 hits; the eight smallest P:
+   earlier rune mod 9: chi-square 20.3 on 8, P 0.0093
+   word length mod 3: chi-square 8.8 on 2, P 0.012;  0:28/342 1:16/452 2:36/496
+   first rune mod 2: chi-square 6.0 on 1, P 0.014;  0:30/655 1:50/635
+   rune after the earlier one mod 4: chi-square 10.4 on 3, P 0.016;  0:28/338 1:26/317 2:16/323 3:10/312
+   first rune mod 6: chi-square 14.0 on 5, P 0.016;  0:11/214 1:25/238 2:5/220 3:14/208 4:14/221 5:11/189
+   first rune mod 3: chi-square 7.9 on 2, P 0.019;  0:25/422 1:39/459 2:16/409
+   index sum of the word mod 4: chi-square 9.2 on 3, P 0.027;  0:29/344 1:20/291 2:9/314 3:22/341
+   earlier rune mod 12: chi-square 20.5 on 11, P 0.039
+random deals: share whose smallest P is at most the real 0.0093: 0.837

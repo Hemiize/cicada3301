@@ -1,0 +1,14 @@
+control (alphabets of the next word = this word's turned by a fixed map, half of the time)
+   best permutation (weight / permuted mean, z), then best additive line (z):
+   distance 1: EE 153/156 (z -0.6; line z -0.7)   oE 156/152 (z +0.9; line z -0.0)   Eo 161/152 (z +1.9; line z -0.8)   oo 161/153 (z +1.9; line z -0.0)   all 431/423 (z +1.1; line z -0.8)
+   distance 2: EE 159/152 (z +1.9; line z -0.5)   oE 163/157 (z +1.4; line z -1.2)   Eo 156/158 (z -0.5; line z +4.0)   oo 142/149 (z -1.8; line z -0.4)   all 425/425 (z -0.0; line z +0.3)
+   distance 3: EE 158/160 (z -0.5; line z +1.4)   oE 149/150 (z -0.3; line z -1.0)   Eo 150/151 (z -0.2; line z +1.1)   oo 163/155 (z +1.9; line z -0.1)   all 444/428 (z +2.1; line z +1.2)
+   distance 4: EE 167/156 (z +2.5; line z -0.5)   oE 152/156 (z -0.9; line z -1.0)   Eo 151/156 (z -1.0; line z -0.4)   oo 165/152 (z +3.3; line z -0.8)   all 445/427 (z +2.1; line z +0.0)
+   distance 5: EE 158/156 (z +0.4; line z -0.5)   oE 159/155 (z +0.8; line z +1.5)   Eo 159/154 (z +1.1; line z -0.3)   oo 145/153 (z -1.7; line z -1.0)   all 426/426 (z -0.0; line z -0.3)
+unread text
+   best permutation (weight / permuted mean, z), then best additive line (z):
+   distance 1: EE 167/157 (z +2.2; line z +2.1)   oE 146/153 (z -1.4; line z -0.3)   Eo 151/155 (z -0.8; line z -0.3)   oo 151/157 (z -1.4; line z -0.8)   all 425/431 (z -0.7; line z -0.3)
+   distance 2: EE 146/154 (z -1.9; line z -1.0)   oE 158/157 (z +0.2; line z -1.1)   Eo 166/159 (z +1.4; line z -1.2)   oo 150/153 (z -0.6; line z -1.5)   all 429/430 (z -0.2; line z -1.7)
+   distance 3: EE 151/160 (z -1.9; line z +0.7)   oE 140/151 (z -2.4; line z +1.3)   Eo 151/151 (z +0.0; line z +1.0)   oo 161/161 (z -0.0; line z -0.3)   all 431/430 (z +0.1; line z +0.0)
+   distance 4: EE 153/155 (z -0.5; line z +0.9)   oE 157/155 (z +0.5; line z -1.4)   Eo 151/155 (z -1.0; line z -0.2)   oo 158/156 (z +0.4; line z +1.8)   all 421/430 (z -1.2; line z +0.4)
+   distance 5: EE 153/157 (z -0.9; line z +0.9)   oE 156/151 (z +1.0; line z -0.3)   Eo 151/153 (z -0.4; line z -0.5)   oo 158/159 (z -0.2; line z -0.2)   all 435/430 (z +0.6; line z +0.5)

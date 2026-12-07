@@ -1,0 +1,35 @@
+(1) fixed point 8 (rune H); for each lag the multipliers with z >= 2.5 (m = power of g):
+   all words lag  1 (10060 pairs, chance  346.9): a=26 (g^5): 411 z +3.50, a=23 (g^20): 406 z +3.23
+   all words lag  2 ( 7247 pairs, chance  249.9): a=16 (g^4): 293 z +2.77
+   all words lag  3 ( 4882 pairs, chance  168.3): 
+   all words lag  4 ( 3237 pairs, chance  111.6): 
+   all words lag  5 ( 2105 pairs, chance   72.6): a=1 (g^0): 104 z +3.75
+   all words lag  6 ( 1290 pairs, chance   44.5): a=27 (g^1): 80 z +5.42
+   all words lag  7 (  731 pairs, chance   25.2): 
+   all words lag  8 (  388 pairs, chance   13.4): a=5 (g^22): 25 z +3.23
+   all words lag  9 (  201 pairs, chance    6.9): a=27 (g^1): 14 z +2.73
+   all words lag 10 (   92 pairs, chance    3.2): 
+   even-sum  lag  1 ( 5017 pairs, chance  173.0): a=14 (g^27): 215 z +3.25, a=28 (g^14): 212 z +3.02, a=23 (g^20): 212 z +3.02, a=26 (g^5): 209 z +2.79
+   even-sum  lag  2 ( 3614 pairs, chance  124.6): 
+   even-sum  lag  3 ( 2435 pairs, chance   84.0): 
+   even-sum  lag  4 ( 1603 pairs, chance   55.3): 
+   even-sum  lag  5 ( 1054 pairs, chance   36.3): a=1 (g^0): 73 z +6.19
+   even-sum  lag  6 (  658 pairs, chance   22.7): a=27 (g^1): 38 z +3.27
+   even-sum  lag  7 (  384 pairs, chance   13.2): 
+   even-sum  lag  8 (  208 pairs, chance    7.2): a=8 (g^17): 14 z +2.59
+   even-sum  lag  9 (  113 pairs, chance    3.9): a=5 (g^22): 11 z +3.66, a=23 (g^20): 10 z +3.15
+   even-sum  lag 10 (   56 pairs, chance    1.9): 
+   odd-sum   lag  1 ( 5043 pairs, chance  173.9): 
+   odd-sum   lag  2 ( 3633 pairs, chance  125.3): a=16 (g^4): 155 z +2.70
+   odd-sum   lag  3 ( 2447 pairs, chance   84.4): a=4 (g^2): 108 z +2.62
+   odd-sum   lag  4 ( 1634 pairs, chance   56.3): a=9 (g^10): 84 z +3.75
+   odd-sum   lag  5 ( 1051 pairs, chance   36.2): 
+   odd-sum   lag  6 (  632 pairs, chance   21.8): a=27 (g^1): 42 z +4.41
+   odd-sum   lag  7 (  347 pairs, chance   12.0): 
+   odd-sum   lag  8 (  180 pairs, chance    6.2): a=5 (g^22): 13 z +2.77
+   odd-sum   lag  9 (   88 pairs, chance    3.0): 
+   odd-sum   lag 10 (   36 pairs, chance    1.2): 
+(2) best affine map of each lag has fixed point: F: 1, H: 3, P: 1, B: 1, A: 1, Y: 2, IA: 1
+    largest z over multipliers and lags other than 6, by fixed point: F:3.23 U:2.40 TH:2.46 O:2.59 R:3.33 C:2.80 G:3.16 W:2.95 H:3.50 N:2.76 I:2.58 J:2.56 EO:3.12 P:2.88 X:2.68 S:3.51 T:2.76 B:3.00 E:3.33 M:2.54 L:2.72 NG:2.80 OE:2.68 D:2.73 A:3.79 AE:2.80 Y:5.04 IA:3.90 EA:3.33
+    null: largest z for one given fixed point 3.11 +- 0.49; share of null texts where it reaches the real 3.50: 0.196
+    null: most lags sharing one fixed point: mean 1.96; share with >= 3: 0.128

@@ -1,0 +1,7 @@
+56: AN END WITHIN THE DEEP WEB THERE EXISTS A PAGE THAT HASHES TO IT IS THE DUTY OF EUERY PILGRIM TO SEEC OUT THIS PAGE
+57: PARABLE LICE THE INSTAR TUNNELNG TO THE SURFACE WE MUST SHED OUR OWN CIRCUMFERENCES FIND THE DIUINITY WITHIN AND EMERGE
+(1) run A: 75 runes, prime sum 3303; unenciphered F inside: 1 (sum 2); without them 74 runes, sum 3301
+    run B: 30 runes, prime sum 1031; next rune F (2); with it 31 runes, sum 1033
+    halves of run A: [np.int64(37), 37]
+(2) pages 56-57: 45 words; runs hitting 3301 or 1033: 2 (shuffled order 0.5 +- 0.7); word breaks where one such run ends and another starts: 1 (shuffled 0.00; share of shuffles with at least 1: 0.003)
+(2) all read pages: 739 words; runs hitting 3301 or 1033: 16 (shuffled order 10.0 +- 3.3); word breaks where one such run ends and another starts: 1 (shuffled 0.12; share of shuffles with at least 1: 0.117)

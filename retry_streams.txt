@@ -1,0 +1,15 @@
+English windows of 80 runes: -198.2 +- 8.9; control has 3 skipped key elements
+control: best -200.5 (primes - 1 from 137, p = c - k): UERHEMOUESASBYPERSONALALLUSIONSATRUEASPIRANTTHEREFORENEUERNEEDSLOOCFOR;  all keys -386.3 +- 16.8, second -217.7
+section 7 from rune 0: best -320.1 (primes - 1 from 205, p = c + k, atbash): PERPHEGTHEOEASYDHCYEOTUEHNDIMOPEOONNDHBEFPSCMMYOAEJGPTPGEOEATHGYSEFGTH;  all keys -391.0 +- 16.8, second -323.5
+section 8 from rune 0: best -330.4 (primes - 1 from 231, p = c + k, atbash): FYSPIAIWIEAWOCLIATHUEADBLGTEALCWEMERUSXEILEOPOEAEOOEBUGNEOACILIADDLERE;  all keys -386.8 +- 16.2, second -332.0
+section 9 from rune 0: best -320.5 (triangular from 1, p = c + k, atbash): PSHEAEOOEITIEBLYUHNGEHAYTHXEAUMPHIAGSGSTHWHGNGOEYCCIAEARYACECTTWFUIPPO;  all keys -389.4 +- 18.1, second -320.5
+section 11 from rune 0: best -326.1 (primes from 95, p = c + k): UBLIAYDNGCLEBXFOELFMIERJDIACHONWMMGTGTYAEEOTHLLIDIBEPEEHILCOADEBXSOEAE;  all keys -388.6 +- 16.5, second -334.2
+section 12 from rune 0: best -327.6 (primes - 1 from 10, p = c - k): FBAEHELDRIAOMBSHYJWICJOEXTDUDLNRRMIAGMEOAEWAAEYHYOEEPRUFOXEOOGREFDIDGR;  all keys -386.3 +- 18.3, second -331.1
+section 13 from rune 0: best -336.0 (primes - 1 from 182, p = c - k): FMYXUEOIAGTEHNGPTNYBUOYMCMIAGACSOTRTCAROITAEAEBESIAGEUMYNCHEAEOLXNOOPL;  all keys -387.4 +- 16.6, second -336.7
+section 14 from rune 0: best -321.6 (primes from 1, p = c + k, atbash): RNGNWSGTOECOMTPOUTBJABOEXAICDEDEOTHNISSWLGBJEAXTHBOSBLXOGIAFMMMLUTGREX;  all keys -385.3 +- 17.2, second -326.5
+section 15 from rune 0: best -334.2 (primes - 1 from 175, p = c + k, atbash): APOEPIANGSUISHBFMIRHTHTOCWEEAAEANGCNDDIEDHNAGIXAMUDMETYCPHAYBJMNLUGLLJ;  all keys -388.5 +- 16.8, second -337.7
+section 8 from rune 119: best -329.2 (primes from 141, p = c + k, atbash): GDJEAWRTMUDCTEONEUBXUTTIFIOAEMSYPREOGYGAWTESHYPTHROITUCAXCDAFMUUULEAMO;  all keys -386.8 +- 17.4, second -332.9
+section 8 from rune 812: best -326.7 (primes - 1 from 207, p = c - k): ERFYANYTHTHOESOFJMMLTOULORMUWPIAUPNGXHIOOEAEPEDLWDJSBNGITDPWNTGNGDIAPP;  all keys -388.4 +- 17.8, second -334.6
+section 13 from rune 1433: best -325.0 (primes from 255, p = c + k): ENBERLNDMDIOEONMFEOXGFABTHOEIAFAHNCAGPUITRDWMNOHMBCIAETYFAELLFJTHTHLUS;  all keys -386.6 +- 16.7, second -334.1
+section 14 from rune 1468: best -329.2 (primes - 1 from 278, p = c - k, atbash): OGHEABJEHOTANGUMCFIFOEEOEANIRSGRAMAWBYLYLSFLNYDYGOOSSXSPOEEADFJFRPLBEA;  all keys -387.9 +- 17.5, second -330.0
+section 15 from rune 3008: best -333.0 (primes from 68, p = c + k): DLYCBIATTTHEETCTOOEDANXEUUOENGTSEOEOYAEEAAEOEPSIFYAIAUNYRCTHRYOCSSPNTA;  all keys -387.8 +- 16.6, second -337.1

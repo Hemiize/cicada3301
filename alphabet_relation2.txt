@@ -1,0 +1,24 @@
+control, alphabets turned by a fixed map with probability 1.0
+   distance 1: all words: assignment z +12.3, off-diagonal chi-square z +17.3;   even-even: assignment z +5.4, chi-square z +5.5
+   distance 2: all words: assignment z +25.6, off-diagonal chi-square z +24.2;   even-even: assignment z +6.7, chi-square z +7.4
+   distance 3: all words: assignment z +37.7, off-diagonal chi-square z +27.3;   even-even: assignment z +5.1, chi-square z +5.9
+   distance 4: all words: assignment z +38.4, off-diagonal chi-square z +30.3;   even-even: assignment z +11.8, chi-square z +9.2
+   distance 5: all words: assignment z +37.2, off-diagonal chi-square z +25.2;   even-even: assignment z +6.2, chi-square z +8.6
+control, alphabets turned by a fixed map with probability 0.75
+   distance 1: all words: assignment z +5.6, off-diagonal chi-square z +3.9;   even-even: assignment z +0.9, chi-square z +1.4
+   distance 2: all words: assignment z +5.8, off-diagonal chi-square z +2.9;   even-even: assignment z +0.4, chi-square z +0.9
+   distance 3: all words: assignment z +5.1, off-diagonal chi-square z +4.6;   even-even: assignment z +0.9, chi-square z +1.4
+   distance 4: all words: assignment z +2.5, off-diagonal chi-square z +1.9;   even-even: assignment z -0.5, chi-square z -0.7
+   distance 5: all words: assignment z +0.4, off-diagonal chi-square z +1.0;   even-even: assignment z -0.0, chi-square z +0.3
+control, alphabets turned by a fixed map with probability 0.5
+   distance 1: all words: assignment z +1.1, off-diagonal chi-square z +1.1;   even-even: assignment z -0.6, chi-square z +0.0
+   distance 2: all words: assignment z -0.0, off-diagonal chi-square z +0.2;   even-even: assignment z +1.9, chi-square z +2.2
+   distance 3: all words: assignment z +2.1, off-diagonal chi-square z +0.5;   even-even: assignment z -0.5, chi-square z -1.3
+   distance 4: all words: assignment z +2.1, off-diagonal chi-square z +3.5;   even-even: assignment z +2.5, chi-square z +2.6
+   distance 5: all words: assignment z -0.0, off-diagonal chi-square z +0.2;   even-even: assignment z +0.4, chi-square z +0.8
+unread text
+   distance 1: all words: assignment z -0.7, off-diagonal chi-square z -0.9;   even-even: assignment z +2.2, chi-square z +1.1
+   distance 2: all words: assignment z -0.2, off-diagonal chi-square z +0.4;   even-even: assignment z -1.9, chi-square z -0.8
+   distance 3: all words: assignment z +0.1, off-diagonal chi-square z -0.6;   even-even: assignment z -1.9, chi-square z -1.3
+   distance 4: all words: assignment z -1.2, off-diagonal chi-square z +0.0;   even-even: assignment z -0.5, chi-square z -0.1
+   distance 5: all words: assignment z +0.6, off-diagonal chi-square z +0.9;   even-even: assignment z -0.9, chi-square z +0.8

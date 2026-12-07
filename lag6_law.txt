@@ -1,0 +1,101 @@
+real text: largest z +5.42 at lag 6, c_i = 27 c + 24 (80 pairs)
+null A (runes shuffled inside each word, 2,000): largest z 4.02 +- 0.37, max 5.57, share >= real 0.0045
+null B (random runes without doubles, 2,000): largest z 4.03 +- 0.37, max 5.88, share >= real 0.0015
+(2) values of c_i + 2 c_(i-6): 0:51 1:49 2:54 3:37 4:44 5:25 6:36 7:36 8:36 9:44 10:50 11:57 12:51 13:48 14:39 15:52 16:49 17:34 18:38 19:53 20:38 21:41 22:36 23:40 24:80 25:47 26:35 27:44 28:46; chi-square without the value 24: 36.5 on 27
+(3) hits by the earlier rune (hits/pairs): F:1/43 U:3/45 TH:5/46 O:5/46 R:4/42 C:4/48 G:1/37 W:7/33 H:2/47 N:2/51 I:1/41 J:2/44 EO:3/32 P:4/43 X:2/47 S:3/39 T:5/40 B:3/61 E:2/57 M:3/36 L:0/39 NG:4/54 OE:2/52 D:1/42 A:0/56 AE:4/42 Y:4/35 IA:1/48 EA:2/44
+    earlier runes with at least one hit 27 of 29; chi-square of hits over the earlier rune 36.5 on 28
+(4) of the 80 hits, 6 also have c_i = c_(i-5) (all pairs: 68 of 1290); hits with c_(i-1) = c_(i-6): 3
+    by word length: 7: 8/216, 8: 21/312, 9: 20/234, 10: 7/208, 11: 14/160, 12: 8/108, 13: 1/28, 14: 1/24
+    by word-sum parity: even 38/658, odd 42/632
+    words with 1 / 2 / 3+ hits: 68 / 6 / 0
+    words of 7+ runes: 559; with a lag-6 hit 74; with a five-apart echo 84; with both 18 (independent: 11.1)
+(5) across word breaks: 402 of 11660 (402.1 by chance); one break between 228/6519
+(6) g(g(x)) = 4x + 5 at lag 12: 0 of 10 (0.3 by chance)
+(6) g at lag 11: 2 of 35 (1.2 by chance)
+(6) g at lag 12: 1 of 10 (0.3 by chance)
+(6) g at lag 7: 22 of 731 (25.2 by chance)
+(6) g at lag 1: 355 of 10060 (346.9 by chance)
+(6) g at lag 3: 192 of 4882 (168.3 by chance)
+(6) g at lag 2: 257 of 7247 (249.9 by chance)
+    lag 6, best maps: a=27 b=24: 80 (z +5.42), a=14 b=9: 65 (z +3.13), a=5 b=22: 64 (z +2.98), a=21 b=27: 63 (z +2.83), a=3 b=10: 63 (z +2.83), a=12 b=9: 63 (z +2.83)
+hit list (word number, parity, word, places):
+       5 even sec  7  N-E-W-B-A-S-OE-EO-I-NG-U   places 2,8: W..I
+      13 odd  sec  7  S-P-T-F-P-U-NG-Y-NG-X-IA   places 2,8: T..NG
+      13 odd  sec  7  S-P-T-F-P-U-NG-Y-NG-X-IA   places 4,10: P..IA
+      36 even sec  7  NG-G-M-J-R-O-L-EO   places 1,7: G..EO
+     123 even sec  7  B-EO-L-D-H-B-M   places 0,6: B..M
+     150 even sec  7  R-I-G-TH-EA-E-T-G   places 0,6: R..T
+     159 even sec  8  EO-H-NG-C-TH-T-AE-J-T-X-H   places 3,9: C..X
+     169 even sec  8  R-A-IA-G-OE-EO-T-M-X   places 0,6: R..T
+     241 even sec  8  R-L-R-B-A-P-T-X-L-T   places 0,6: R..T
+     277 even sec  8  P-NG-EO-P-O-I-L-E-F   places 2,8: EO..F
+     291 even sec  8  TH-Y-EO-TH-J-TH-R-U   places 1,7: Y..U
+     376 odd  sec  8  IA-AE-TH-W-H-P-EO-A-G-P-H-EA   places 4,10: H..H
+     512 even sec  9  A-S-IA-TH-S-TH-S-F-M-G-D-EA   places 4,10: S..D
+     554 even sec  9  N-EO-TH-OE-T-EO-C-F   places 1,7: EO..F
+     570 even sec  9  E-O-H-M-O-OE-B-TH   places 0,6: E..B
+     605 even sec  9  AE-EO-F-TH-C-L-O-X-L-O-L   places 0,6: AE..O
+     650 odd  sec  9  X-EA-P-A-O-G-F-C-IA-J   places 2,8: P..IA
+     695 odd  sec  9  EA-C-I-X-H-TH-Y   places 0,6: EA..Y
+     700 odd  sec  9  B-EO-R-W-T-X-N-EA-E-I   places 3,9: W..I
+     720 even sec  9  IA-OE-W-N-O-U-W-E-I   places 2,8: W..I
+     754 even sec  9  B-G-D-X-M-B-X-C-NG-TH-Y-D-AE-EA   places 6,12: X..AE
+     762 even sec  9  S-A-D-AE-W-J-D   places 0,6: S..D
+     871 even sec 11  J-T-S-M-D-OE-I-NG-A-X-E-P   places 1,7: T..NG
+     874 even sec 11  C-B-U-OE-C-B-L-N-OE-NG-X-O   places 2,8: U..OE
+     874 even sec 11  C-B-U-OE-C-B-L-N-OE-NG-X-O   places 4,10: C..X
+     910 even sec 11  EO-R-NG-IA-B-W-L-T   places 1,7: R..T
+     979 odd  sec 11  M-P-B-TH-NG-S-U-IA   places 1,7: P..IA
+     994 odd  sec 11  Y-AE-G-E-O-OE-U-R-W-U   places 0,6: Y..U
+    1010 even sec 11  EA-IA-AE-E-OE-D-NG-EA   places 1,7: IA..EA
+    1038 odd  sec 11  AE-H-O-J-U-R-O-Y   places 0,6: AE..O
+    1167 odd  sec 11  M-F-TH-X-TH-AE-S-P-Y-O-F   places 0,6: M..S
+    1188 odd  sec 11  NG-EA-NG-G-NG-D-J-T   places 0,6: NG..J
+    1217 even sec 11  IA-F-EA-Y-A-TH-L-T-B-U-NG   places 3,9: Y..U
+    1220 even sec 11  W-B-M-R-N-M-H-M-I-N-A-D   places 1,7: B..M
+    1228 odd  sec 11  E-W-B-P-G-NG-B   places 0,6: E..B
+    1256 odd  sec 12  OE-W-F-Y-NG-U-Y-I   places 1,7: W..I
+    1299 odd  sec 12  U-O-X-N-IA-S-F-E   places 1,7: O..E
+    1362 odd  sec 12  T-I-F-S-E-W-NG   places 0,6: T..NG
+    1405 odd  sec 12  EA-Y-P-OE-TH-S-Y-P   places 0,6: EA..Y
+    1417 even sec 12  O-I-D-S-L-TH-E-B-EO   places 0,6: O..E
+    1476 odd  sec 13  EO-R-N-S-O-O-C-A-E-Y-E-E   places 4,10: O..E
+    1476 odd  sec 13  EO-R-N-S-O-O-C-A-E-Y-E-E   places 5,11: O..E
+    1533 odd  sec 13  EO-R-H-N-NG-EA-F-N-F   places 0,6: EO..F
+    1554 odd  sec 13  EA-P-J-D-N-OE-O-U-N-W-M   places 3,9: D..W
+    1582 odd  sec 13  C-OE-I-TH-P-W-X   places 0,6: C..X
+    1632 odd  sec 13  W-B-M-OE-I-E-I-EA   places 0,6: W..I
+    1633 odd  sec 13  P-H-NG-E-D-OE-O-H-J   places 1,7: H..H
+    1633 odd  sec 13  P-H-NG-E-D-OE-O-H-J   places 2,8: NG..J
+    1697 odd  sec 13  U-TH-OE-G-E-A-OE-EO-EO   places 0,6: U..OE
+    1764 odd  sec 13  W-NG-H-W-B-M-S-OE-E-I-IA   places 3,9: W..I
+    1770 odd  sec 13  W-D-N-AE-X-T-Y-M-G   places 2,8: N..G
+    1846 even sec 14  C-TH-S-EA-F-U-NG-L-H   places 1,7: TH..L
+    1853 even sec 14  N-U-X-AE-M-T-D-T-AE   places 2,8: X..AE
+    1916 odd  sec 14  OE-AE-G-J-NG-IA-N-M-Y-OE-IA   places 0,6: OE..N
+    1947 even sec 14  EO-OE-H-OE-C-S-T-N-O   places 1,7: OE..N
+    1998 odd  sec 14  B-OE-G-J-A-N-M-AE   places 0,6: B..M
+    2000 even sec 14  I-B-NG-P-N-I-R-G   places 0,6: I..R
+    2046 even sec 14  M-NG-IA-D-F-B-S-T   places 0,6: M..S
+    2067 odd  sec 14  N-P-C-H-R-Y-W-L-X-R-B   places 2,8: C..X
+    2085 even sec 14  H-T-NG-H-A-G-O-NG-AE   places 1,7: T..NG
+    2179 odd  sec 15  D-O-L-I-X-EA-NG-E-R   places 1,7: O..E
+    2291 even sec 15  F-C-TH-M-J-W-R-A-L   places 2,8: TH..L
+    2333 odd  sec 15  D-EA-U-N-NG-F-N-E-AE-H-J   places 4,10: NG..J
+    2344 odd  sec 15  U-I-O-J-O-EO-OE-J-D-O   places 0,6: U..OE
+    2355 odd  sec 15  AE-T-I-R-A-M-O   places 0,6: AE..O
+    2375 even sec 15  AE-H-OE-F-AE-G-O-J   places 0,6: AE..O
+    2394 odd  sec 15  I-S-E-Y-TH-A-IA-NG-OE-EO-L   places 4,10: TH..L
+    2440 odd  sec 15  Y-E-A-S-OE-EO-U-A-IA   places 0,6: Y..U
+    2457 odd  sec 15  F-IA-U-OE-D-EO-A   places 0,6: F..A
+    2463 odd  sec 15  AE-J-R-A-U-H-R-TH-R   places 1,7: J..TH
+    2475 odd  sec 15  M-L-I-TH-T-EA-S-N-G-L   places 0,6: M..S
+    2475 odd  sec 15  M-L-I-TH-T-EA-S-N-G-L   places 3,9: TH..L
+    2510 odd  sec 15  W-NG-H-T-X-AE-I-J-U   places 0,6: W..I
+    2510 odd  sec 15  W-NG-H-T-X-AE-I-J-U   places 1,7: NG..J
+    2662 even sec 15  T-A-J-C-TH-U-T-W-TH   places 2,8: J..TH
+    2722 even sec 15  S-D-NG-G-L-S-D-NG   places 0,6: S..D
+    2752 even sec 15  P-C-EO-U-T-C-IA-EO-NG-N-U-H-TH   places 0,6: P..IA
+    2784 even sec 15  U-N-I-O-M-EA-I-G   places 1,7: N..G
+    2787 even sec 15  M-T-R-AE-U-H-I-NG   places 1,7: T..NG
+    2821 even sec 15  R-IA-D-IA-TH-A-I-EO-AE-X-L   places 4,10: TH..L

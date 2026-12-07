@@ -1,0 +1,6 @@
+odd-odd, W1 = 5: 444 rank-1 pairs, 258 rank-2 pairs; excess on g(g(x)) in the rank-2 pairs +6.1 against +1.4 +- 5.8 (z +0.80);  excess on g(x) itself in the rank-2 pairs -3.4 against +0.0 +- 5.9 (z -0.59)
+odd-odd, W1 = 8: 627 rank-1 pairs, 472 rank-2 pairs; excess on g(g(x)) in the rank-2 pairs -3.6 against +2.7 +- 7.1 (z -0.87);  excess on g(x) itself in the rank-2 pairs +0.4 against +0.1 +- 7.5 (z +0.04)
+odd-odd, W1 = 12: 811 rank-1 pairs, 697 rank-2 pairs; excess on g(g(x)) in the rank-2 pairs -15.8 against +2.7 +- 9.4 (z -1.96);  excess on g(x) itself in the rank-2 pairs +14.0 against +1.3 +- 9.5 (z +1.35)
+even-even, W1 = 5: 448 rank-1 pairs, 253 rank-2 pairs; excess on g(g(x)) in the rank-2 pairs +4.1 against +1.6 +- 5.7 (z +0.42);  excess on g(x) itself in the rank-2 pairs -1.5 against +0.2 +- 5.1 (z -0.34)
+even-even, W1 = 8: 606 rank-1 pairs, 460 rank-2 pairs; excess on g(g(x)) in the rank-2 pairs -6.9 against +2.0 +- 7.3 (z -1.21);  excess on g(x) itself in the rank-2 pairs -10.8 against -0.4 +- 7.1 (z -1.46)
+even-even, W1 = 12: 812 rank-1 pairs, 700 rank-2 pairs; excess on g(g(x)) in the rank-2 pairs -4.5 against +2.6 +- 9.1 (z -0.78);  excess on g(x) itself in the rank-2 pairs -15.5 against -0.4 +- 8.4 (z -1.79)

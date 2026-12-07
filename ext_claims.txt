@@ -1,0 +1,29 @@
+runes 12956, words 2896
+lag 1: 10060 in-word pairs; best affine map a = 26, b = 3: 411 (expected 346.9, z +3.50); a = 27, b = 24: 355 (z +0.44); a = 1, b = 0 (equal): 63
+lag 2: 7247 in-word pairs; best affine map a = 2, b = 0: 300 (expected 249.9, z +3.23); a = 27, b = 24: 257 (z +0.46); a = 1, b = 0 (equal): 252
+lag 3: 4882 in-word pairs; best affine map a = 6, b = 22: 205 (expected 168.3, z +2.88); a = 27, b = 24: 192 (z +1.86); a = 1, b = 0 (equal): 181
+lag 4: 3237 in-word pairs; best affine map a = 24, b = 28: 151 (expected 111.6, z +3.79); a = 27, b = 24: 120 (z +0.81); a = 1, b = 0 (equal): 131
+lag 5: 2105 in-word pairs; best affine map a = 23, b = 15: 105 (expected 72.6, z +3.87); a = 27, b = 24: 59 (z -1.62); a = 1, b = 0 (equal): 104
+lag 6: 1290 in-word pairs; best affine map a = 27, b = 24: 80 (expected 44.5, z +5.42); a = 27, b = 24: 80 (z +5.42); a = 1, b = 0 (equal): 32
+lag 7: 731 in-word pairs; best affine map a = 11, b = 4: 40 (expected 25.2, z +3.00); a = 27, b = 24: 22 (z -0.65); a = 1, b = 0 (equal): 30
+lag 8: 388 in-word pairs; best affine map a = 5, b = 26: 25 (expected 13.4, z +3.23); a = 27, b = 24: 11 (z -0.66); a = 1, b = 0 (equal): 10
+lag 6 law by parity of the word sum: even 38 of 658, odd 42 of 632
+   by place of the later rune: 6: 33/559, 7: 19/343, 8: 12/187, 9: 6/109, 10: 8/57, 11: 1/25, 12: 1/7
+   by section: 7: 6/79, 8: 6/106, 9: 10/184, 10: 0/0, 11: 13/178, 12: 5/100, 13: 11/152, 14: 9/154, 15: 20/337
+   commonest pairs: W..I x7, T..NG x5, O..E x5, TH..L x5, P..IA x4, Y..U x4, NG..J x4, AE..O x4
+null (300 permutations): largest z over 8 lags x 811 maps 5.42 +- 0.00, max 5.42; the lag-6 law itself 80.0 +- 0.0
+repeated runs of five runes:
+   B-M-R-N-M at runes [5448, 12001] (words [1220, 2685], sections [11, 15]), gap 6553, next runes H / O
+   D-J-U-B-E-I at runes [6555, 12950] (words [1462, 2894], sections [13, 15]), gap 6395, next runes AE / END
+   J-U-B-E-I at runes [6556, 12951] (words [1462, 2894], sections [13, 15]), gap 6395, next runes AE / END
+   O-U-N-W-M at runes [6985, 8016] (words [1554, 1796], sections [13, 13]), gap 1031, next runes J / L
+   O-F-L-OE-NG at runes [7393, 12385] (words [1657, 2772], sections [13, 15]), gap 4992, next runes P / TH
+   I-M-NG-Y-A at runes [10671, 12764] (words [2387, 2854], sections [15, 15]), gap 2093, next runes NG / AE
+   expected repeated five-runs by chance 4.1
+   repeated 3-run pairs 3580, flat chance 3439.9
+   repeated 4-run pairs 129, flat chance 118.6
+doubles 86: F 4, U 2, TH 4, O 4, R 2, C 1, G 5, W 6, H 2, N 4, I 2, J 4, EO 2, P 1, X 6, S 3, T 2, B 0, E 4, M 2, L 3, NG 2, OE 4, D 2, A 1, AE 7, Y 2, IA 2, EA 3
+triples: 
+doubles in order: TH X EA J L AE S NG G AE N OE J F Y G X U AE G IA O M H W D X J EA AE G IA O S N X U L S E L O E R C F EO AE M TH EO F N T D H R A TH J T AE F X W I OE W EA N OE I AE OE X E O E P W W W Y NG G TH
+doubles per section: 7: 4 of 729 (25 by chance), 8: 6 of 1145 (39 by chance), 9: 9 of 1729 (60 by chance), 10: 0 of 9 (0 by chance), 11: 10 of 1894 (65 by chance), 12: 11 of 1021 (35 by chance), 13: 13 of 1524 (53 by chance), 14: 12 of 1589 (55 by chance), 15: 21 of 3316 (114 by chance)
+gaps between doubles: mean 150.8, sd 142.4 (geometric would have sd about the mean), longest 712, shortest 6
