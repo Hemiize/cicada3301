@@ -1,0 +1,6 @@
+d1: 9997 pairs; chi-square 1127 (shuffled inside words 1126 +- 38; planted 1086); heaviest permutation 545 (shuffled 544 +- 8.9; planted 496, range 473-517)
+d2: 7247 pairs; chi-square 776 (shuffled inside words 790 +- 39; planted 796); heaviest permutation 420 (shuffled 420 +- 7.3; planted 374, range 352-395)
+d3: 4882 pairs; chi-square 732 (shuffled inside words 787 +- 45; planted 852); heaviest permutation 302 (shuffled 309 +- 7.7; planted 288, range 261-325)
+d4: 3237 pairs; chi-square 784 (shuffled inside words 777 +- 39; planted 845); heaviest permutation 224 (shuffled 228 +- 5.5; planted 214, range 199-236)
+d5: 2105 pairs; chi-square 800 (shuffled inside words 786 +- 38; planted 831); heaviest permutation 178 (shuffled 168 +- 3.9; planted 158, range 141-176)
+d6: 1290 pairs; chi-square 828 (shuffled inside words 786 +- 43; planted 818); heaviest permutation 126 (shuffled 122 +- 4.3; planted 116, range 94-140)

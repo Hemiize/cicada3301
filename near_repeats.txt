@@ -1,0 +1,23 @@
+single words: pairs agreeing in m of L places (found / expected)
+  L3 (720 words): 2/3: 952 / 891.49   3/3: 17 / 10.61
+  L4 (513 words): 2/4: 878 / 873.44   3/4: 20 / 20.80   4/4: 0 / 0.19
+  L5 (317 words): 2/5: 568 / 536.04   3/5: 25 / 19.14   4/5: 0 / 0.34   5/5: 0 / 0.00
+  L6 (256 words): 3/6: 30 / 24.09   4/6: 0 / 0.65   5/6: 0 / 0.01   6/6: 0 / 0.00
+  L7 (216 words): 4/7: 1 / 1.03   5/7: 0 / 0.02   6/7: 0 / 0.00   7/7: 0 / 0.00
+  L8 (156 words): 5/8: 0 / 0.03   6/8: 0 / 0.00   7/8: 0 / 0.00   8/8: 0 / 0.00
+  L9 (78 words): 6/9: 0 / 0.00   7/9: 0 / 0.00   8/9: 0 / 0.00   9/9: 0 / 0.00
+  L10 (52 words): 7/10: 0 / 0.00   8/10: 0 / 0.00   9/10: 0 / 0.00   10/10: 0 / 0.00
+  L11 (32 words): 8/11: 0 / 0.00   9/11: 0 / 0.00   10/11: 0 / 0.00   11/11: 0 / 0.00
+  L12 (18 words): 9/12: 0 / 0.00   10/12: 0 / 0.00   11/12: 0 / 0.00   12/12: 0 / 0.00
+neighbouring word pairs with the same two lengths: pairs agreeing in m of n places
+  4 runes: 0 off: 0 / 0.00   1 off: 0 / 0.36   2 off: 16 / 15.13
+  5 runes: 0 off: 0 / 0.00   1 off: 0 / 0.10   2 off: 5 / 5.64
+  6 runes: 0 off: 1 / 0.00   1 off: 0 / 0.01   2 off: 0 / 0.43
+  7 runes: 0 off: 0 / 0.00   1 off: 0 / 0.00   2 off: 0 / 0.02
+  8 runes: 0 off: 0 / 0.00   1 off: 0 / 0.00   2 off: 0 / 0.00
+  9 runes: 0 off: 0 / 0.00   1 off: 0 / 0.00   2 off: 0 / 0.00
+  10 runes: 0 off: 0 / 0.00   1 off: 0 / 0.00   2 off: 0 / 0.00
+  11 runes: 0 off: 0 / 0.00   1 off: 0 / 0.00   2 off: 0 / 0.00
+  12 runes: 0 off: 0 / 0.00   1 off: 0 / 0.00   2 off: 0 / 0.00
+closest neighbouring-pair repeats:
+  6 of 6: sec 13 D-J-U B-E-I   |   sec 15 D-J-U B-E-I

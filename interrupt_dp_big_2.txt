@@ -5,3 +5,5 @@
   2442 streams, best so far -392.2  [3004s]
   2950 streams, best so far -392.2  [3605s]
   3441 streams, best so far -392.2  [4205s]
+  3938 streams, best so far -392.2  [4806s]
+  4438 streams, best so far -392.2  [5407s]

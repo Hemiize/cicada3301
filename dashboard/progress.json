@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Filler-tolerant decode over the 84,000 larger formula sequences (8 processes); side tests on the five-rune clock",
-  "since": 1796609110.2180636
+  "text": "Hunting the mechanism behind the five-rune cycle inside words; filler-tolerant decode still running (about 40 %)",
+  "since": 1796612178.362895
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1142,9 +1142,19 @@
    "t": 1796611283.0174592,
    "kind": "info",
    "text": "Correction: 'the layout carries no word order' is not firm. Against the solved pages' own style the missing word-length correlation is only 1.5 sd. Plain reading now: real words in real order."
+  },
+  {
+   "t": 1796612176.9539683,
+   "kind": "clue",
+   "text": "D-J-U B-E-I are the last two words of the whole unread text and also words 3-4 after the title of pages 27-32. Not chance (3 in 100,000), not a repeating key, no simple transform reads it. Best reading: the same two words met the same key state twice."
+  },
+  {
+   "t": 1796612177.8785064,
+   "kind": "neg",
+   "text": "Key as a running total of the cipher itself (189 variants, any alphabets): at chance, planted z 129-296."
   }
  ],
- "updated": 1796611283.0174623,
+ "updated": 1796612178.3628967,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1846,6 +1856,24 @@
    "control": "planted: 122, right zero element in 30 of 30",
    "verdict": "negative",
    "detail": "Also on the steps inside a word: 29.3 against 25.3 ± 6.6, planted 118."
+  },
+  {
+   "round": 14,
+   "what": "Running totals of the cipher as key (runes and word sums)",
+   "tests": 189,
+   "top": "z 2.6; shuffled reaches 3.2",
+   "control": "planted: z 296 and 129",
+   "verdict": "negative",
+   "detail": "Sum of rune values over all earlier runes of the section, sentence, line or word, or the last 2-12 runes; word sums of the cipher words before; any tableau."
+  },
+  {
+   "round": 14,
+   "what": "Near-repeats of words and word pairs; the lag between the two D-J-U B-E-I",
+   "tests": null,
+   "top": "only D-J-U B-E-I repeats; rune lag 6,395: 3.03 %, word lag 1,432: 3.41 %",
+   "control": "chance 3.45 %",
+   "verdict": "negative",
+   "detail": "The repeated pair is real (chance 3 in 100,000) but not a repeating key and not part of a family of near-repeats."
   }
  ]
 }
