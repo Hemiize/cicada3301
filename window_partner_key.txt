@@ -1,0 +1,26 @@
+
+== the text: 1693 tests; z mean +0.13, sd 1.04, largest +4.2, smallest -3.1
+   z   +4.2  odd word, odd word at +2, any length: partner rune 1 against rune 5 (298 pairs)
+   z   +3.8  even word, even word at +3, any length: partner rune 3 against rune 4 (389 pairs)
+   z   +3.7  even word, nearest even word of the same length after within 5: partner rune 3 against rune 4 (208 pairs)
+   z   +3.5  even word, nearest even word of the same length before within 5: partner rune 4 against rune 3 (223 pairs)
+   z   +3.4  odd word, odd word at +3, any length: partner rune 4 against rune 5 (186 pairs)
+   z   +3.2  even word, even word at +5, any length: partner rune 2 against rune 4 (443 pairs)
+   z   +3.2  even word, even word at -3, any length: partner rune 3 against rune 4 (386 pairs)
+   z   +2.8  even word, nearest odd word of any length before within 5: partner rune 4 against rune 3 (762 pairs)
+
+control: even-sum words keyed by nearest odd-sum word of the same length before within 5 (else a random key); 412 words keyed
+
+== control: 1693 tests; z mean +0.24, sd 1.51, largest +20.2, smallest -3.3
+   z  +20.2  even word, nearest odd word of the same length before within 5: partner rune 2 against rune 2 (436 pairs)
+   z  +18.3  even word, nearest odd word of the same length before within 5: partner rune 3 against rune 3 (356 pairs)
+   z  +16.6  odd word, nearest even word of the same length after within 5: partner rune 2 against rune 2 (436 pairs)
+   z  +13.7  even word, nearest odd word of the same length before within 5: partner rune 1 against rune 1 (458 pairs)
+
+control: even-sum words keyed by the odd-sum word before, if the previous word is odd-sum (else a random key); 712 words keyed
+
+== control: 1693 tests; z mean +0.29, sd 1.98, largest +31.7, smallest -3.5
+   z  +31.7  odd word, even word at +1, any length: partner rune 2 against rune 2 (809 pairs)
+   z  +28.8  even word, odd word at -1, any length: partner rune 2 against rune 2 (797 pairs)
+   z  +18.9  even word, odd word at -1, any length: partner rune 1 against rune 1 (901 pairs)
+   z  +17.3  even word, nearest odd word of any length before within 12: partner rune 2 against rune 2 (1625 pairs)

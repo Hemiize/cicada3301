@@ -1,0 +1,26 @@
+
+== the text: 247 tests; z mean +0.24, sd 0.98, largest +2.9, smallest -2.3
+   z   +2.9  odd-sum word number 2 after, name (length, last rune): 815 equal (permuted 742) of 21737 rune pairs
+   z   +2.6  odd-sum word number 1 after, name whole word: 213 equal (permuted 180) of 5249 rune pairs
+   z   +2.6  the word at -2 if odd-sum, name (length, last rune) + own length: 39 equal (permuted 26) of 767 rune pairs
+   z   +2.6  odd-sum word number 1 before, name whole word: 202 equal (permuted 169) of 5014 rune pairs
+   z   +2.6  odd-sum word number 4 after, name whole word: 202 equal (permuted 171) of 5026 rune pairs
+   z   +2.5  odd-sum word number 3 after, name whole word: 206 equal (permuted 173) of 5079 rune pairs
+   z   +2.5  odd-sum word number 4 before, name whole word: 201 equal (permuted 171) of 5021 rune pairs
+   z   +2.4  odd-sum word number 4 before, name (length, first rune): 774 equal (permuted 714) of 20810 rune pairs
+
+control: the key of an even-sum word is fixed by the (length, first rune) of the odd-sum word number 1 before
+
+== control: 247 tests; z mean +6.99, sd 8.54, largest +48.8, smallest -2.2
+   z  +48.8  odd-sum word number 1 before, name (length, first rune) + own length: 723 equal (permuted 129) of 3746 rune pairs
+   z  +48.2  odd-sum word number 1 before, name (length, first rune): 2217 equal (permuted 753) of 21484 rune pairs
+   z  +26.1  odd-sum word number 1 before, name first rune + own length: 1356 equal (permuted 714) of 19823 rune pairs
+   z  +25.9  odd-sum word number 1 after, name whole word: 496 equal (permuted 185) of 5249 rune pairs
+
+control: the key of an even-sum word is fixed by the first rune of the odd-sum word number 2 after
+
+== control: 247 tests; z mean +7.12, sd 12.26, largest +118.0, smallest -2.1
+   z +118.0  odd-sum word number 2 after, name first rune + own length: 4203 equal (permuted 859) of 20866 rune pairs
+   z +102.4  odd-sum word number 2 after, name first rune: 12237 equal (permuted 4615) of 122969 rune pairs
+   z  +51.3  odd-sum word number 2 after, name (length, first rune) + own length: 785 equal (permuted 159) of 3882 rune pairs
+   z  +49.9  odd-sum word number 2 after, name (length, first rune): 2272 equal (permuted 841) of 22529 rune pairs

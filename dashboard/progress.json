@@ -1344,9 +1344,14 @@
    "t": 1796651321.455469,
    "kind": "neg",
    "text": "Five more key sources ruled out: odd-word runes as key stream, the rune before, the word's own numbers, parity classes kept by the alphabets, any visible feature of nearby words."
+  },
+  {
+   "t": 1796652316.0099387,
+   "kind": "clue",
+   "text": "The first-rune rule has a sharp edge: odd-sum words of equal length never begin alike within five words (2 of 522), and are back at chance at six."
   }
  ],
- "updated": 1796651322.3249395,
+ "updated": 1796652841.2263145,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -3152,6 +3157,51 @@
    "control": "dictionary search has no power",
    "verdict": "open",
    "detail": "Reads like one key held over 17 words; cannot be pinned"
+  },
+  {
+   "round": 14,
+   "what": "First-rune rule of odd-sum words: exact shape",
+   "tests": 9,
+   "top": "2 of 522 at 1-5 words, chance from 6 on",
+   "control": "only value of 17 with a hole",
+   "verdict": "positive",
+   "detail": "Equal length only, every length and section; total of coincidences conserved"
+  },
+  {
+   "round": 14,
+   "what": "Key from a partner word inside the five-word window",
+   "tests": 1693,
+   "top": "+4.2",
+   "control": "planted +20, +32",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Odd-sum words as key names (length + first rune and five other names)",
+   "tests": 247,
+   "top": "+2.9",
+   "control": "planted +48.8, +118",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "First rune of odd-sum words as a function of length and a counter",
+   "tests": 3680,
+   "top": "+3.5",
+   "control": "planted +389",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Even-sum words alone: prose order at clause edges?",
+   "tests": 6,
+   "top": "last word 4.47 vs mean 4.47",
+   "control": "English: +0.8 runes, 3.5 sd",
+   "verdict": "negative",
+   "detail": "Neither kind of word is in prose order"
   }
  ]
 }
