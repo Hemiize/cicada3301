@@ -1,0 +1,20 @@
+odd-odd pairs up to 5 words apart: first-rune difference (later - earlier) mod 29 by length difference
+   -3: n  257, expected per cell   8.9, smallest cell 2 at difference 27; smallest cell in permuted texts 3.5 +- 1.0; P(<=) 0.136;   chi-square 21.6
+   -2: n  314, expected per cell  10.8, smallest cell 6 at difference 2; smallest cell in permuted texts 4.7 +- 1.2; P(<=) 0.962;   chi-square 28.3
+   -1: n  503, expected per cell  17.3, smallest cell 12 at difference 0; smallest cell in permuted texts 9.4 +- 1.6; P(<=) 0.992;   chi-square 21.4
+   +0: n  529, expected per cell  18.2, smallest cell 2 at difference 0; smallest cell in permuted texts 10.1 +- 1.6; P(<=) 0.000;   chi-square 28.7
+   +1: n  465, expected per cell  16.0, smallest cell 9 at difference 20; smallest cell in permuted texts 8.6 +- 1.5; P(<=) 0.730;   chi-square 25.4
+   +2: n  366, expected per cell  12.6, smallest cell 6 at difference 26; smallest cell in permuted texts 6.1 +- 1.3; P(<=) 0.596;   chi-square 24.2
+   +3: n  262, expected per cell   9.0, smallest cell 4 at difference 14; smallest cell in permuted texts 3.6 +- 1.1; P(<=) 0.786;   chi-square 18.5
+   by ordered length pair: empty difference cells 72, permuted 82.6 +- 6.7
+      (2,2) n 75: min 0 at 0  (2,3) n 142: min 1 at 20  (2,4) n 106: min 1 at 2  (2,5) n 65: min 0 at 14  (2,6) n 55: min 0 at 18  (2,7) n 56: min 0 at 5  (3,2) n 151: min 1 at 4  (3,3) n 247: min 1 at 0  (3,4) n 155: min 1 at 1  (3,5) n 118: min 1 at 14  (3,6) n 77: min 1 at 15  (3,7) n 80: min 0 at 8  (3,8) n 54: min 0 at 10  (4,2) n 95: min 1 at 7  (4,3) n 164: min 2 at 1  (4,4) n 84: min 0 at 5  (4,5) n 68: min 0 at 1  (4,6) n 61: min 0 at 3  (4,7) n 48: min 0 at 2  (5,2) n 53: min 0 at 4  (5,3) n 103: min 0 at 17  (5,4) n 74: min 1 at 7  (5,5) n 40: min 0 at 0  (6,2) n 54: min 0 at 5  (6,3) n 99: min 0 at 27  (6,4) n 50: min 0 at 0  (7,2) n 42: min 0 at 0  (7,3) n 71: min 0 at 5  (7,4) n 48: min 0 at 3  (8,3) n 45: min 0 at 0
+even-even pairs up to 5 words apart: first-rune difference (later - earlier) mod 29 by length difference
+   -3: n  220, expected per cell   7.6, smallest cell 3 at difference 27; smallest cell in permuted texts 2.7 +- 0.9; P(<=) 0.812;   chi-square 27.3
+   -2: n  345, expected per cell  11.9, smallest cell 6 at difference 18; smallest cell in permuted texts 5.6 +- 1.2; P(<=) 0.766;   chi-square 25.1
+   -1: n  476, expected per cell  16.4, smallest cell 11 at difference 11; smallest cell in permuted texts 8.8 +- 1.6; P(<=) 0.982;   chi-square 27.5
+   +0: n  543, expected per cell  18.7, smallest cell 11 at difference 9; smallest cell in permuted texts 10.4 +- 1.7; P(<=) 0.724;   chi-square 29.1
+   +1: n  491, expected per cell  16.9, smallest cell 10 at difference 18; smallest cell in permuted texts 9.1 +- 1.6; P(<=) 0.826;   chi-square 27.3
+   +2: n  312, expected per cell  10.8, smallest cell 5 at difference 3; smallest cell in permuted texts 4.7 +- 1.2; P(<=) 0.724;   chi-square 40.8
+   +3: n  248, expected per cell   8.6, smallest cell 3 at difference 12; smallest cell in permuted texts 3.2 +- 1.0; P(<=) 0.586;   chi-square 18.6
+   by ordered length pair: empty difference cells 80, permuted 85.2 +- 6.9
+      (2,2) n 86: min 1 at 10  (2,3) n 137: min 1 at 17  (2,4) n 102: min 0 at 18  (2,5) n 63: min 0 at 6  (2,6) n 54: min 0 at 3  (2,7) n 44: min 0 at 1  (3,2) n 137: min 1 at 19  (3,3) n 213: min 3 at 1  (3,4) n 172: min 3 at 1  (3,5) n 67: min 0 at 10  (3,6) n 71: min 0 at 5  (3,7) n 52: min 0 at 1  (3,8) n 63: min 0 at 27  (4,2) n 104: min 0 at 15  (4,3) n 172: min 1 at 11  (4,4) n 153: min 1 at 4  (4,5) n 90: min 0 at 18  (4,6) n 56: min 0 at 0  (4,7) n 60: min 0 at 8  (5,2) n 48: min 0 at 0  (5,3) n 96: min 0 at 18  (5,4) n 69: min 0 at 14  (6,2) n 45: min 0 at 0  (6,3) n 67: min 0 at 21  (6,4) n 64: min 0 at 3  (6,5) n 44: min 0 at 1  (7,3) n 59: min 0 at 9  (7,4) n 51: min 0 at 3  (8,3) n 48: min 0 at 15  (8,4) n 49: min 0 at 3

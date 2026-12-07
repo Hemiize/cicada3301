@@ -1,0 +1,21 @@
+words that agree with a word up to 5 before (back) or after (forward) at one place: number, of these even-sum, permutation mean +- sd of the even count given the same procedure, z
+   place 0  equal length      back   :   63 words,   47 even (74.6 %)   null share 48.6 +- 5.8 %   z +4.48
+   place 0  equal length      forward:   63 words,   38 even (60.3 %)   null share 51.5 +- 5.8 %   z +1.51
+   place 0  different length  back   :  406 words,  230 even (56.7 %)   null share 50.1 +- 2.3 %   z +2.84
+   place 0  different length  forward:  411 words,  210 even (51.1 %)   null share 49.7 +- 2.3 %   z +0.64
+   place 1  equal length      back   :   62 words,   28 even (45.2 %)   null share 48.7 +- 5.7 %   z -0.63
+   place 1  equal length      forward:   62 words,   34 even (54.8 %)   null share 51.6 +- 5.8 %   z +0.56
+   place 1  different length  back   :  391 words,  196 even (50.1 %)   null share 49.9 +- 2.5 %   z +0.10
+   place 1  different length  forward:  390 words,  194 even (49.7 %)   null share 49.7 +- 2.4 %   z +0.02
+   place 2  equal length      back   :   52 words,   26 even (50.0 %)   null share 48.8 +- 6.5 %   z +0.19
+   place 2  equal length      forward:   52 words,   25 even (48.1 %)   null share 51.4 +- 6.4 %   z -0.52
+   place 2  different length  back   :  288 words,  162 even (56.2 %)   null share 49.7 +- 2.9 %   z +2.22
+   place 2  different length  forward:  283 words,  153 even (54.1 %)   null share 49.8 +- 3.0 %   z +1.44
+   place 3  equal length      back   :   36 words,   18 even (50.0 %)   null share 51.1 +- 8.8 %   z -0.12
+   place 3  equal length      forward:   36 words,   20 even (55.6 %)   null share 53.7 +- 8.9 %   z +0.21
+   place 3  different length  back   :  127 words,   60 even (47.2 %)   null share 51.8 +- 4.4 %   z -1.04
+   place 3  different length  forward:  129 words,   61 even (47.3 %)   null share 50.7 +- 4.5 %   z -0.77
+   last     equal length      back   :   72 words,   36 even (50.0 %)   null share 49.1 +- 5.9 %   z +0.15
+   last     equal length      forward:   72 words,   38 even (52.8 %)   null share 51.8 +- 5.8 %   z +0.18
+   last     different length  back   :  380 words,  192 even (50.5 %)   null share 50.0 +- 2.4 %   z +0.20
+   last     different length  forward:  378 words,  182 even (48.1 %)   null share 49.7 +- 2.3 %   z -0.69

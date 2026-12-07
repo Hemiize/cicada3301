@@ -1,0 +1,28 @@
+odd-odd, equal length, up to 5 words apart: agreements / flat expectation (rows = place in the earlier word, columns = place in the later word)
+     2/ 18.2   24/ 18.2   20/ 15.6    9/  7.1    9/  4.2    1/  2.8
+    20/ 18.2   16/ 18.2    8/ 15.6   10/  7.1    3/  4.2    1/  2.8
+    17/ 15.6   16/ 15.6   13/ 15.6    6/  7.1    1/  4.2    1/  2.8
+     9/  7.1    3/  7.1   15/  7.1   12/  7.1    4/  4.2    3/  2.8
+     5/  4.2    5/  4.2    2/  4.2    4/  4.2    1/  4.2    3/  2.8
+     5/  2.8    1/  2.8    2/  2.8    0/  2.8    4/  2.8    1/  2.8
+even-even, equal length, up to 5 words apart: agreements / flat expectation (rows = place in the earlier word, columns = place in the later word)
+    24/ 18.7   15/ 18.7   19/ 15.7   13/  8.3    2/  3.1    1/  1.8
+    25/ 18.7   17/ 18.7   18/ 15.7    3/  8.3    0/  3.1    4/  1.8
+    11/ 15.7   17/ 15.7   12/ 15.7    7/  8.3    5/  3.1    2/  1.8
+     9/  8.3   11/  8.3   14/  8.3   14/  8.3    1/  3.1    1/  1.8
+     4/  3.1    3/  3.1    4/  3.1    2/  3.1    0/  3.1    1/  1.8
+     2/  1.8    2/  1.8    1/  1.8    4/  1.8    2/  1.8    4/  1.8
+odd then even, equal length, up to 5 words apart: agreements / flat expectation (rows = place in the earlier word, columns = place in the later word)
+    23/ 16.9   22/ 16.9   11/ 14.2   10/  6.9    4/  3.5    2/  1.7
+    10/ 16.9   12/ 16.9   15/ 14.2    7/  6.9    1/  3.5    2/  1.7
+    18/ 14.2   14/ 14.2   14/ 14.2    7/  6.9    4/  3.5    2/  1.7
+     8/  6.9    6/  6.9    2/  6.9    4/  6.9    5/  3.5    3/  1.7
+     5/  3.5    1/  3.5    4/  3.5    0/  3.5    0/  3.5    4/  1.7
+     1/  1.7    0/  1.7    4/  1.7    3/  1.7    1/  1.7    1/  1.7
+even then odd, equal length, up to 5 words apart: agreements / flat expectation (rows = place in the earlier word, columns = place in the later word)
+    15/ 18.7   22/ 18.7   16/ 15.6   11/  7.9    3/  4.1    3/  2.6
+    14/ 18.7   18/ 18.7   11/ 15.6   11/  7.9    3/  4.1    1/  2.6
+    12/ 15.6   14/ 15.6   13/ 15.6    5/  7.9    5/  4.1    2/  2.6
+    14/  7.9    8/  7.9    7/  7.9    7/  7.9    6/  4.1    2/  2.6
+     3/  4.1    4/  4.1    3/  4.1    0/  4.1    9/  4.1    3/  2.6
+     3/  2.6    5/  2.6    1/  2.6    3/  2.6    3/  2.6    1/  2.6
