@@ -1,0 +1,21 @@
+448432 alphabets; English tables built  [14s]
+
+== even-sum words, 981 unequal pairs five apart
+  type III (one mixed alphabet for plaintext and cipher): mean -23.4, sd 10.5; largest SMEARED forward columnar +8.1; CRYSTALLOGRAPHY forward columnar +7.8; AMERITRADE forward +7.5; SOUNESS backward columnar +7.2; FULLSCREEN backward +6.9; FERMENTED forward +6.9; second runes shuffled, largest +7.6 (max +8.3)  [61s]
+     control (planted SEALIFE forward): +9.8, rank 2 of 448432
+     control (planted JEKYLL backward): +30.3, rank 1 of 448432
+     control (planted DRA forward): +5.5, rank 124 of 448432
+     control (planted BILLION backward columnar): +10.1, rank 5 of 448432
+     control (planted FINLANDIA backward columnar): +21.4, rank 1 of 448432
+  type I (plaintext mixed, cipher in Gematria order): mean -26.1, sd 11.1; largest BROADSWORD forward columnar +2.6; CARDSTOCK forward columnar +1.9; HANGOVERS forward +1.7; BEANS forward columnar +1.3; TEXTILE forward columnar +1.3; YHT forward +1.3; second runes shuffled, largest +4.6 (max +7.1)  [96s]
+     control (planted RESURRECT forward columnar): +19.6, rank 1 of 448432
+     control (planted LESBE backward columnar): +39.7, rank 1 of 448432
+     control (planted GEODETIC forward columnar): +36.1, rank 1 of 448432
+     control (planted RIPPING forward columnar): +14.0, rank 7 of 448432
+     control (planted SCOFF backward columnar): +12.0, rank 20 of 448432
+
+== odd-sum words, 1020 unequal pairs five apart
+  type III (one mixed alphabet for plaintext and cipher): mean -30.7, sd 13.2; largest NGE forward columnar +9.1; UPPING backward +7.5; HOOKAH backward columnar +7.4; JADA backward columnar +5.8; APOCRYPHA backward +5.4; FPI backward +5.3; second runes shuffled, largest +8.0 (max +9.4)  [126s]
+  type I (plaintext mixed, cipher in Gematria order): mean -27.0, sd 12.0; largest ENRIGHT backward +7.6; SPECIALIZED backward columnar +6.9; RETIREES forward columnar +5.3; GOAT forward columnar +5.1; LDI forward +4.8; CITRUS backward +4.7; second runes shuffled, largest +6.9 (max +13.6)  [126s]
+
+== type I for ANY plaintext numbering: chi-square of the 28 straight non-zero differences. Text 19.2; English under a random plaintext numbering 77.5 ± 22.7; share of numberings as flat as the text or flatter 0.0000; flat data 27 ± 7.3

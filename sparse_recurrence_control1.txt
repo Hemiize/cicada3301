@@ -1,0 +1,2 @@
+control 1: Emerson under key[i] = 27 key[i-31] + 17 key[i-49] + 24, 378 skips of the key: 1770 lag pairs x 784 coefficient pairs; largest chi-square per lag pair: mean 58.0, largest 90.2  [328s]
+   largest: 90.2 (c[i] - 3 c[i-28] - 22 c[i-41]); 80.9 (c[i] - 25 c[i-34] - 9 c[i-50]); 77.5 (c[i] - 20 c[i-19] - 16 c[i-30]); 77.3 (c[i] - 21 c[i-29] - 25 c[i-57]); 75.9 (c[i] - 19 c[i-31] - 27 c[i-37]); 75.1 (c[i] - 2 c[i-5] - 16 c[i-14]); 74.3 (c[i] - 28 c[i-8] - 5 c[i-22]); 74.2 (c[i] - 6 c[i-32] - 23 c[i-39])

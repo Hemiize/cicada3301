@@ -1,0 +1,2 @@
+the text: 1770 lag pairs x 784 coefficient pairs; largest chi-square per lag pair: mean 58.0, largest 85.4  [327s]
+   largest: 85.4 (c[i] - 3 c[i-35] - 14 c[i-47]); 83.1 (c[i] - 24 c[i-16] - 22 c[i-46]); 76.0 (c[i] - 16 c[i-5] - 23 c[i-36]); 74.9 (c[i] - 17 c[i-44] - 22 c[i-56]); 74.8 (c[i] - 14 c[i-43] - 3 c[i-53]); 74.3 (c[i] - 14 c[i-22] - 24 c[i-32]); 74.3 (c[i] - 22 c[i-8] - 24 c[i-28]); 74.0 (c[i] - 3 c[i-4] - 24 c[i-42])

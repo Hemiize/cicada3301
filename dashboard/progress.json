@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Keys consumed in blocks of five by even-sum words only (any tableau): sweep over the sequence library; keyword alphabets on even-sum words",
-  "since": 1796643051.7041354
+  "text": "Key of a place as a function of one rune of a neighbouring word; keys from lagged generators (two taps up to 60 back); composed sequences under the even-word laws",
+  "since": 1796644645.026989
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1304,9 +1304,24 @@
    "t": 1796642541.4322405,
    "kind": "info",
    "text": "Echo rate by the number of odd-index runes in a word alternates cleanly (2: 5.8 %, 3: 2.6 %, 4: 6.3 %, 5: 2.5 %, 6: 8.1 %): a true parity effect. The four apostrophe words have enciphered tails (W, Y, T, C)."
+  },
+  {
+   "t": 1796644645.1876028,
+   "kind": "neg",
+   "text": "The key of a word is not a function of anything the reader can see around it (104 features, planted control z +196)"
+  },
+  {
+   "t": 1796645054.822703,
+   "kind": "info",
+   "text": "Independent mechanism hunt (Opus subagent) finished: four tests negative with controls; place 1 of even-sum words echoes like the others (29/396), so it carries plaintext"
+  },
+  {
+   "t": 1796645659.4610705,
+   "kind": "neg",
+   "text": "Even-sum words: the five alphabets of a word are not shifts of the Gematria order, for any plaintext numbering; not a keyword square of types I-III; not XOR or arithmetic on prime values"
   }
  ],
- "updated": 1796643299.6168764,
+ "updated": 1796645659.5192754,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1426,6 +1441,14 @@
    "status": "finished",
    "note": "Second pass over outside sources: no decryption anywhere; new checkable items from aldegonde and LiberPrayground; method hints from the read pages.",
    "t": 1796640116.8426754
+  },
+  {
+   "id": "mech2",
+   "name": "Mechanism hunt",
+   "who": "Opus subagent",
+   "status": "finished",
+   "note": "No solve. Chaff copying lengths, 1:1 pairing, first rune as indicator or key address: negative with controls. The first-rune hole among nearby odd-sum words of equal length is exactly (length, first rune), window 5 words or 24 runes; behaves like a rejection rule",
+   "t": 1796645054.6999884
   }
  ],
  "runs": {
@@ -2825,6 +2848,123 @@
    "control": "-",
    "verdict": "negative",
    "detail": "Nearby even-sum words do not share a whole key"
+  },
+  {
+   "round": 14,
+   "what": "Indicator inside the word: does a rune at one place choose the alphabet of another place?",
+   "tests": 58,
+   "top": "z mean +0.1, sd 1.0, largest +2.1 (even-sum, odd-sum, all words)",
+   "control": "planted indicator: z +45",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Number sequences as key for even-sum words only (blocks of five, any tableau), base library",
+   "tests": 4139352,
+   "top": "largest z 5.0 over 1,146 sequences x 12 laws x 301 offsets",
+   "control": "planted key: z 124-264",
+   "verdict": "negative",
+   "detail": "Composed set done: 63,510 sequences, largest 6.5 (tau(n) + p_n, one stretch of the text only, chance), all others up to 5.2"
+  },
+  {
+   "round": 14,
+   "what": "Key of a word as a function of what the reader sees around it (104 features: neighbours' lengths, runes, sums, positions, running sums)",
+   "tests": 312,
+   "top": "z mean +0.2, sd 1.0, largest +3.1",
+   "control": "planted key from one feature: z +137 to +196; on every second word only: +49",
+   "verdict": "negative",
+   "detail": "Any alphabets. Also rules out a key taken from the plaintext of the word before (the length of the cipher word would show it)"
+  },
+  {
+   "round": 14,
+   "what": "Nearby even-sum words: shared runes at shifted places (key passed on rotated or consumed continuously)",
+   "tests": 432,
+   "top": "only the same place shares (z +4.6, gaps 1-6); every shift -5..+5 at chance; coincidences by lag in the even-sum runes alone: largest z 3.4",
+   "control": "permuted words: largest cell 3.4",
+   "verdict": "negative",
+   "detail": "The same-place sharing is the known weak lead; it sits in short words, first runes, inside a sentence"
+  },
+  {
+   "round": 14,
+   "what": "Shifted echo in odd-sum words (rune differences 1-10 apart inside words, every value)",
+   "tests": 580,
+   "top": "all flat; only difference 0 at five apart in even-sum words stands out (73, z +6.2)",
+   "control": "-",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Key of one place as a function of one rune of a neighbouring word (3 words before to 3 after, nearest even-sum / odd-sum word; any alphabets)",
+   "tests": 1588,
+   "top": "z mean +0.1, sd 1.1, largest +4.4 on 90 pairs (small counts, heavy tails)",
+   "control": "planted: z +130 and +166",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Pair tables of runes 1-60 apart in the running text (key as a function of an earlier cipher rune)",
+   "tests": 60,
+   "top": "z of chi-square: mean 0.0, largest +1.7",
+   "control": "random texts: largest +2.0 to +3.8; planted: +18",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Keys from lagged generators: key[i] = a key[i-r] + b key[i-s], lags up to 60",
+   "tests": 1387680,
+   "top": "largest chi-square 85.4 (random text 81.4)",
+   "control": "planted key NOT found beyond lag 3 (chi-square 25-84 at the true taps)",
+   "verdict": "open",
+   "detail": "No power: three letters from different words add up to a nearly flat sum. Excludes nothing beyond lag 3; cannot be tested this way"
+  },
+  {
+   "round": 14,
+   "what": "Additive key in plain Gematria order for the even-sum words (differences of runes five apart)",
+   "tests": 981,
+   "top": "LLR -14.0; English under such a key +16.6 +- 8.2 (smallest of 200: -3.9)",
+   "control": "share of even-sum pairs following the cycle: 1.05 +- 0.24",
+   "verdict": "negative",
+   "detail": "3.7 sd if all even-sum words follow; 2 sd if only 57 % do"
+  },
+  {
+   "round": 14,
+   "what": "Key texts for even-sum words only (blocks of five, any tableau): the book as printed, Emerson, Mabinogion, Blake, the read pages' plaintext; every start",
+   "tests": 3200000,
+   "top": "largest z 6.0",
+   "control": "planted: z 126",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Mixed-alphabet Vigenere squares on the even-sum words: one keyword alphabet for plaintext and cipher (type III), mixed plaintext with straight cipher (type I)",
+   "tests": 896864,
+   "top": "type III largest +8.1 (shuffled +7.6, up to +8.3); type I +2.6 (shuffled +4.6)",
+   "control": "planted alphabet ranks 1, 1, 2, 5, 124 (III) and 1, 1, 1, 7, 20 (I) of 448,432",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Straight Gematria shifts as cipher alphabets with ANY numbering of the plaintext (even-sum words)",
+   "tests": 4000,
+   "top": "chi-square of the 28 non-zero differences 19.2 (flat: 27 +- 7)",
+   "control": "English under 4,000 random plaintext numberings: 77.5 +- 22.7, none as flat",
+   "verdict": "negative",
+   "detail": "Whatever the plaintext alphabet or language: the alphabets of even-sum words are not shifts of the Gematria order"
+  },
+  {
+   "round": 14,
+   "what": "Same key combined with the plaintext by other arithmetic (XOR, index mod 30-32, prime values mod 29-127, sums, products, ratios): 21 operations",
+   "tests": 21,
+   "top": "all at the level of shuffled pairs",
+   "control": "English under such a key: +13 to +200 against shuffled -13 to -290",
+   "verdict": "negative",
+   "detail": ""
   }
  ]
 }

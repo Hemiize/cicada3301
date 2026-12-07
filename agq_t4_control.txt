@@ -1,0 +1,18 @@
+T4/T5 real text, odd-sum words of equal length >= 3, agreement at places 1.. :
+     d 1-5: same first rune 0/5 (0.00 %), different 44/1391 (3.16 %), z -0.40
+     d 6-15: same first rune 1/106 (0.94 %), different 85/2634 (3.23 %), z -1.33
+     d 16-50: same first rune 7/293 (2.39 %), different 271/8667 (3.13 %), z -0.73
+     d 51-end: same first rune 482/12975 (3.71 %), different 12382/361385 (3.43 %), z +1.81
+     d 1-end: same first rune 490/13379 (3.66 %), different 12782/374077 (3.42 %), z +1.56
+control A: (length, indicator) selects a fixed key for the whole text:
+     d 1-5: same first rune 8/57 (14.04 %), different 39/1339 (2.91 %), z +4.99
+     d 6-15: same first rune 14/90 (15.56 %), different 80/2650 (3.02 %), z +6.95
+     d 16-50: same first rune 44/296 (14.86 %), different 291/8664 (3.36 %), z +10.99
+     d 51-end: same first rune 1794/12775 (14.04 %), different 12366/361585 (3.42 %), z +66.07
+     d 1-end: same first rune 1860/13218 (14.07 %), different 12776/374238 (3.41 %), z +67.48
+control B: slot key renewed when unused for more than 30 words:
+     d 1-5: same first rune 3/36 (8.33 %), different 52/1360 (3.82 %), z +1.41
+     d 6-15: same first rune 8/88 (9.09 %), different 99/2652 (3.73 %), z +2.65
+     d 16-50: same first rune 23/348 (6.61 %), different 300/8612 (3.48 %), z +3.18
+     d 51-end: same first rune 459/12708 (3.61 %), different 12502/361652 (3.46 %), z +0.96
+     d 1-end: same first rune 493/13180 (3.74 %), different 12953/374276 (3.46 %), z +1.76

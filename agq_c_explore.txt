@@ -1,0 +1,101 @@
+(a) odd-odd equal length, first rune equal, by text distance d: real / pairs, null mean
+   d= 1:   0 /  110   null  3.80 +- 1.93
+   d= 2:   2 /  100   null  3.47 +- 1.85
+   d= 3:   0 /  114   null  3.95 +- 2.00
+   d= 4:   0 /   93   null  3.27 +- 1.74
+   d= 5:   0 /  112   null  3.85 +- 1.96
+   d= 6:   4 /  104   null  3.52 +- 1.84
+   d= 7:   7 /  107   null  3.62 +- 1.92
+   d= 8:   3 /  119   null  4.06 +- 1.96
+   d= 9:   2 /  117   null  4.05 +- 2.08
+   d=10:   4 /   91   null  3.15 +- 1.77
+   d=11:   5 /  109   null  3.63 +- 1.83
+   d=12:   6 /  111   null  3.87 +- 1.94
+   d=13:   2 /   99   null  3.32 +- 1.72
+   d=14:   1 /  106   null  3.64 +- 1.90
+   d=15:   4 /  113   null  3.83 +- 1.91
+   d 1-5 total: 2 / 529  null 18.34 +- 4.32  P(<=) 0.0000
+
+(b) window variable. Agreements in cells of text distance (1-5 / 6-15) x rune distance bins
+   d 1-5: r(0,10]: 2/236 (8.2)  r(10,15]: 0/106 (3.6)  r(15,20]: 0/107 (3.8)  r(20,25]: 0/49 (1.7)  r(25,30]: 0/27 (0.9)  r(30,40]: 0/4 (0.1)  r(40,60]: 0/0 (0.0)  r(60,200]: 0/0 (0.0)
+   d 6-15: r(0,10]: 0/0 (0.0)  r(10,15]: 0/0 (0.0)  r(15,20]: 0/8 (0.2)  r(20,25]: 1/73 (2.5)  r(25,30]: 7/111 (3.7)  r(30,40]: 8/226 (7.8)  r(40,60]: 15/472 (16.1)  r(60,200]: 7/186 (6.3)
+   by number of odd-sum words strictly between (all pairs up to 15 apart):
+     k=0: d<=5 0/198 (6.8)   d>5 0/3 (0.1)
+     k=1: d<=5 2/170 (5.9)   d>5 3/48 (1.6)
+     k=2: d<=5 0/111 (3.9)   d>5 3/106 (3.6)
+     k=3: d<=5 0/40 (1.4)   d>5 7/170 (5.8)
+     k=4: d<=5 0/10 (0.3)   d>5 6/177 (6.0)
+     k=5: d<=5 0/0 (0.0)   d>5 7/171 (5.9)
+     k=6: d<=5 0/0 (0.0)   d>5 5/154 (5.2)
+     k=7: d<=5 0/0 (0.0)   d>5 3/106 (3.6)
+   rank gap inside the (odd, length) class x text distance:
+     same-class words between=0: d<=5 1/444 (15.4)   d>5 15/467 (16.0)
+     same-class words between=1: d<=5 1/74 (2.5)   d>5 11/364 (12.4)
+     same-class words between=2: d<=5 0/11 (0.4)   d>5 8/167 (5.6)
+     same-class words between=3: d<=5 0/0 (0.0)   d>5 2/58 (2.0)
+   best window: log-likelihood of a two-rate model (rate inside, rate outside) for windows in text words and runes
+     words <= 2: gain   1.48   inside 2/210
+     words <= 3: gain   3.90   inside 2/324
+     words <= 4: gain   6.30   inside 2/417
+     words <= 5: gain   9.65   inside 2/529
+     words <= 6: gain   5.85   inside 6/633
+     words <= 7: gain   1.57   inside 13/740
+     words <= 8: gain   1.51   inside 16/859
+     words <= 9: gain   2.09   inside 18/976
+     runes <= 12: gain   2.87   inside 2/279
+     runes <= 16: gain   4.84   inside 2/362
+     runes <= 20: gain   7.44   inside 2/457
+     runes <= 24: gain  10.27   inside 2/548
+     runes <= 28: gain   5.17   inside 7/656
+     runes <= 32: gain   2.26   inside 13/785
+     runes <= 40: gain   1.63   inside 18/947
+
+(c) feature scan, odd-odd pairs up to 5 words apart: equality of word features, equal / different length
+   first         equal    :    2 /   527   null   18.1 +-  4.2   z -3.84
+   first         different:   91 /  2944   null  102.3 +-  9.7   z -1.17
+   second        equal    :   16 /   527   null   18.3 +-  4.1   z -0.56
+   second        different:  113 /  2944   null  100.7 +-  9.5   z +1.29
+   last          equal    :   18 /   527   null   18.4 +-  4.1   z -0.09
+   last          different:  100 /  2944   null  102.2 +-  9.8   z -0.22
+   sum mod 29    equal    :   15 /   527   null   21.1 +-  4.3   z -1.42
+   sum mod 29    different:  100 /  2944   null   99.1 +- 10.5   z +0.09
+   first+second  equal    :   14 /   527   null   18.9 +-  4.0   z -1.21
+   first+second  different:  104 /  2944   null  101.0 +-  9.6   z +0.31
+   second-first  equal    :   17 /   527   null   19.3 +-  4.3   z -0.54
+   second-first  different:  126 /  2944   null  104.4 +-  9.9   z +2.18
+   last-first    equal    :   25 /   527   null   19.6 +-  4.3   z +1.26
+   last-first    different:  103 /  2944   null  100.3 +- 10.3   z +0.27
+   first+L       equal    :    2 /   527   null   18.1 +-  4.2   z -3.84
+   first+L       different:  102 /  2944   null  101.1 +-  9.7   z +0.09
+   first-L       equal    :    2 /   527   null   18.1 +-  4.2   z -3.84
+   first-L       different:  119 /  2944   null  101.1 +- 10.0   z +1.79
+   first+last    equal    :   22 /   527   null   19.1 +-  4.4   z +0.66
+   first+last    different:   86 /  2944   null   99.3 +-  9.7   z -1.37
+   sum-first     equal    :   24 /   527   null   18.5 +-  4.4   z +1.25
+   sum-first     different:  116 /  2944   null  101.5 +- 10.0   z +1.45
+
+(d) first runes of odd-sum words as sequences per length class: repeats among the last k members of the class
+   L= 1 n= 40: k1: 2 (2.5)  k2: 3 (5.1)  k3: 4 (7.0)  k5: 7 (10.9)  k10: 17 (18.2)  k29: 27 (26.7)
+   L= 2 n=224: k1: 5 (7.6)  k2: 10 (14.8)  k3: 20 (21.5)  k5: 32 (34.8)  k10: 69 (64.5)  k29: 138 (134.8)
+   L= 3 n=373: k1: 6 (13.2)  k2: 12 (24.9)  k3: 28 (37.6)  k5: 53 (60.2)  k10: 110 (109.9)  k29: 234 (232.0)
+      sequence (first runes, gap in text words before each): F P/5 EO/1 B/2 Y F F OE/4 NG/4 EA/2 B/1 G D R/1 C/2 U EA N T I EO I OE NG/2 EA C/1 B/4 O C EO X E/4 EO/1 C/3 A C/1 O/1 X/3 AE/1 EA/1 E/1 Y/5 NG C/1 J D/3 EO L/3 B TH EO B/5 E/5 C/3 G/2 P/5 Y O/4 IA/3 TH
+   L= 4 n=230: k1: 7 (7.4)  k2: 14 (14.6)  k3: 18 (21.1)  k5: 35 (35.1)  k10: 64 (63.6)  k29: 141 (136.5)
+      sequence (first runes, gap in text words before each): H A/3 Y D/1 Y/5 OE AE C/3 L U IA P M B J/1 C P TH P/5 O/3 AE/2 C/5 IA TH E/3 Y I/3 I A G/2 C D EA B N L/3 EO/5 OE X/4 S P EO/5 O/1 T EA/5 H/2 G EO IA TH/3 C S M H/1 W EA T L/2 F N/5
+   L= 5 n=164: k1: 6 (5.4)  k2: 14 (10.7)  k3: 16 (16.2)  k5: 26 (25.6)  k10: 49 (46.9)  k29: 96 (96.5)
+      sequence (first runes, gap in text words before each): S Y EO NG OE N M L/4 W W H G P E/3 X EA TH X O X O EA H S OE P W I/4 OE N/1 A OE TH TH N P/3 Y F E X/5 EO/1 EO B OE/2 I NG H/2 Y L/1 R EO OE NG D C S/3 TH D/2 F T
+   L= 6 n=134: k1: 3 (5.0)  k2: 11 (10.4)  k3: 13 (13.9)  k5: 26 (23.2)  k10: 37 (41.7)  k29: 76 (80.8)
+   L= 7 n=118: k1: 7 (4.2)  k2: 11 (7.8)  k3: 14 (11.9)  k5: 20 (18.0)  k10: 40 (32.6)  k29: 67 (67.7)
+   L= 8 n= 75: k1: 2 (2.8)  k2: 4 (5.2)  k3: 8 (7.5)  k5: 11 (11.8)  k10: 17 (22.1)  k29: 40 (41.8)
+   L= 9 n= 40: k1: 0 (1.4)  k2: 2 (2.8)  k3: 4 (4.0)  k5: 7 (6.4)  k10: 10 (10.6)  k29: 17 (17.3)
+
+(e) rebound: odd-odd equal-length pairs (a,b) 6-7 words apart, split by whether a same-class word m sits inside both windows
+   d 6-7, bridging word present: 4/70  null 2.34 +- 1.53
+   d 6-7, bridging word absent : 7/141  null 4.80 +- 2.18
+   d 6-10, bridging word present: 5/138  null 4.73 +- 2.16
+   d 6-10, bridging word absent : 15/400  null 13.67 +- 3.55
+
+(f) is the avoided set exactly the recent same-length odd first runes? For each odd word with k forbidden runes (distinct first
+    runes of same-length odd words up to 5 words before), the share that hits the forbidden set, and same for even words
+   target odd : words with a non-empty set 444, hits 2, flat expectation 18.2
+   target even: words with a non-empty set 416, hits 23, flat expectation 16.9
+   target odd, set from EVEN same-length words: 437 words, hits 14, flat 18.5

@@ -1,0 +1,48 @@
+
+== the text: 312 feature tests; z mean +0.16, sd 1.01, largest +3.1, smallest -2.4
+   z  +3.1  all       word two ahead: first rune: 16131 equal (shuffled 15725) of 457883 rune pairs
+   z  +2.9  even-sum  word three back: prime sum mod 29: 4044 equal (shuffled 3861) of 112607 rune pairs
+   z  +2.8  even-sum  place in line: 20257 equal (shuffled 19908) of 581468 rune pairs
+   z  +2.7  odd-sum   previous word: second rune: 3898 equal (shuffled 3742) of 108955 rune pairs
+   z  +2.5  all       next word: index sum: 4176 equal (shuffled 4024) of 117284 rune pairs
+   z  +2.4  all       word three back: prime sum mod 5: 91696 equal (shuffled 91035) of 2646307 rune pairs
+   z  +2.2  odd-sum   word two ahead: first rune: 4102 equal (shuffled 3963) of 115528 rune pairs
+   z  +2.2  even-sum  runes before in line: 8698 equal (shuffled 8501) of 248176 rune pairs
+   z  +2.1  even-sum  last odd-sum word before: index sum mod 29: 4236 equal (shuffled 4101) of 119844 rune pairs
+   z  +2.1  even-sum  runes before in line mod 29: 8698 equal (shuffled 8508) of 248176 rune pairs
+   z  +2.1  odd-sum   word three back: index sum: 1070 equal (shuffled 1003) of 29244 rune pairs
+   z  +2.1  even-sum  word two back: index sum: 1032 equal (shuffled 967) of 28281 rune pairs
+   z  -2.1  even-sum  word two ahead: second rune: 3597 equal (shuffled 3726) of 108599 rune pairs
+   z  -2.3  even-sum  word three back: index sum: 909 equal (shuffled 976) of 28433 rune pairs
+   z  -2.4  all       word two ahead: second rune: 14586 equal (shuffled 14860) of 432375 rune pairs
+   z  -2.4  even-sum  word three back: length: 15927 equal (shuffled 16175) of 472372 rune pairs
+
+== control, key from (last rune of the previous word): 312 feature tests; z mean +3.83, sd 18.68, largest +195.6, smallest -2.1
+   z +195.6  all       previous word: last rune: 41106 equal (shuffled 16995) of 470632 rune pairs
+   z +165.8  all       previous word: last rune, own length: 10622 equal (shuffled 2939) of 79021 rune pairs
+   z +104.2  odd-sum   previous word: last rune, own length: 4198 equal (shuffled 864) of 21414 rune pairs
+   z +103.9  even-sum  previous word: last rune: 10667 equal (shuffled 4191) of 116003 rune pairs
+   z  -1.8  odd-sum   word number in section mod 11: 11171 equal (shuffled 11350) of 310171 rune pairs
+   z  -1.8  even-sum  previous word: prime sum mod 5: 23629 equal (shuffled 23846) of 659626 rune pairs
+   z  -1.9  even-sum  next length, own length: 3019 equal (shuffled 3123) of 80624 rune pairs
+   z  -2.1  odd-sum   word number in section mod 19: 6401 equal (shuffled 6556) of 179436 rune pairs
+
+== control, key from (length of the previous word, own length): 312 feature tests; z mean +3.39, sd 13.46, largest +136.6, smallest -2.7
+   z +136.6  all       previous length, own length: 46109 equal (shuffled 17622) of 328963 rune pairs
+   z +87.8  even-sum  previous length, own length: 20219 equal (shuffled 6515) of 100565 rune pairs
+   z +84.6  all       previous word: length: 105944 equal (shuffled 76230) of 1974705 rune pairs
+   z +73.0  odd-sum   previous length, own length: 12825 equal (shuffled 4364) of 73912 rune pairs
+   z  -1.9  odd-sum   word three back: prime sum mod 29: 4193 equal (shuffled 4324) of 107192 rune pairs
+   z  -2.2  even-sum  word two ahead: second rune: 5153 equal (shuffled 5311) of 133614 rune pairs
+   z  -2.3  odd-sum   word three back: length: 17871 equal (shuffled 18192) of 450565 rune pairs
+   z  -2.7  odd-sum   word three back: length mod 5: 26269 equal (shuffled 26745) of 661703 rune pairs
+
+== control, key from (last rune of the previous word), every second word; the others random: 312 feature tests; z mean +0.72, sd 4.52, largest +49.1, smallest -2.9
+   z +49.1  all       previous word: last rune: 21447 equal (shuffled 16154) of 463844 rune pairs
+   z +35.1  all       previous word: last rune, own length: 4446 equal (shuffled 2687) of 77203 rune pairs
+   z +26.3  odd-sum   previous word: last rune, own length: 1381 equal (shuffled 658) of 18713 rune pairs
+   z +23.9  even-sum  previous word: last rune: 5577 equal (shuffled 4102) of 117580 rune pairs
+   z  -2.1  odd-sum   word two ahead: length: 16485 equal (shuffled 16717) of 478403 rune pairs
+   z  -2.2  odd-sum   word two ahead: first rune: 3854 equal (shuffled 3995) of 113690 rune pairs
+   z  -2.3  all       word number in section mod 23: 19928 equal (shuffled 20267) of 582259 rune pairs
+   z  -2.9  even-sum  next word: parity: 59048 equal (shuffled 59548) of 1707463 rune pairs

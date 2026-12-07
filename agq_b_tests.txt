@@ -1,0 +1,28 @@
+T1 chaff copies a nearby real word's length: odd-sum words with an even-sum word of equal length within +-k
+   k=1 real   :  184   null(whole text)   201.5 +- 12.1 z -1.44   null(in sentence)   201.5 +- 12.3 z -1.43
+   k=1 control:  561   null(whole text)   199.4 +- 13.1 z +27.66   null(in sentence)   284.8 +- 12.9 z +21.43
+   k=2 real   :  362   null(whole text)   370.5 +- 15.2 z -0.56   null(in sentence)   376.8 +- 14.5 z -1.02
+   k=2 control: 1047   null(whole text)   365.7 +- 15.7 z +43.44   null(in sentence)   515.7 +- 16.5 z +32.13
+   k=3 real   :  493   null(whole text)   500.6 +- 17.0 z -0.45   null(in sentence)   510.5 +- 16.9 z -1.03
+   k=3 control: 1402   null(whole text)   495.9 +- 17.2 z +52.77   null(in sentence)   686.4 +- 17.3 z +41.27
+   k=5 real   :  706   null(whole text)   714.1 +- 18.4 z -0.44   null(in sentence)   724.6 +- 15.4 z -1.21
+   k=5 control: 1408   null(whole text)   704.7 +- 17.7 z +39.79   null(in sentence)   936.0 +- 17.1 z +27.68
+   equal length at distance d (pairs), by class pair, real vs null (lengths permuted within parity class):
+     d=1: EE 113 (107.9, z +0.56)  EO 100 (104.3, z -0.44)  OE 94 (106.1, z -1.29)  OO 110 (107.2, z +0.31)
+     d=2: EE 102 (105.0, z -0.31)  EO 115 (108.5, z +0.74)  OE 100 (107.7, z -0.82)  OO 100 (103.8, z -0.42)
+     d=3: EE 110 (110.5, z -0.05)  EO 103 (101.4, z +0.18)  OE 99 (101.3, z -0.26)  OO 114 (111.0, z +0.32)
+
+T2 1:1 pairing of even/odd words: sum of squared deviations of #even from half (sentence; blocks of 2,4,6,10,20 words)
+   real   : sent 678 (716 +- 104, z -0.36)  m2 738 (723 +- 19, z +0.77)  m4 748 (723 +- 33, z +0.76)  m6 791 (721 +- 42, z +1.66)  m10 837 (720 +- 56, z +2.08)  m20 759 (717 +- 83, z +0.50)
+   control: sent 45 (717 +- 106, z -6.33)  m2 0 (724 +- 19, z -38.10)  m4 0 (723 +- 33, z -21.65)  m6 0 (722 +- 43, z -16.62)  m10 0 (721 +- 58, z -12.50)  m20 0 (718 +- 84, z -8.53)
+   counts: even 1446, odd 1450
+
+T3 echo by place in even-sum words (pair j, j+5): equal / pairs
+   real: j0: 29/396  j1: 18/274  j2: 11/176  j3: 8/95  j4: 3/57  j5: 1/31   pairs ending on the last rune 25/396 (6.3 %), other pairs 48/658 (7.3 %)
+   P(last-rune pairs <= 25 | rate of other pairs) = 0.262
+   control (fix-up last rune): last-rune pairs 67/1352 (5.0 %), other 135/2028 (6.7 %)
+   control (no fix-up (free key choice)): last-rune pairs 80/1352 (5.9 %), other 135/2028 (6.7 %)
+
+T4 odd-sum words, equal length >= 3, anywhere in the text: agreement at places 1.. given same / different first rune
+   real: same first rune 490/13379 (3.66 %), different 12782/374077 (3.42 %)
+   z (binomial on the same-first-rune cell) +1.56

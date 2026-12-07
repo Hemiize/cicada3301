@@ -53,6 +53,7 @@ def build():
 
 
 C, EVEN, LAWS = build()
+ONLY_EVEN = os.environ.get("EVEN_ONLY") == "1"      # the mixed laws F were already swept in word_key_parity.py
 EVONLY = {"A2", "E2", "B2", "A2s", "E2s", "B2s"}
 NEED = max(int(v.max()) for v in LAWS.values()) + NOFF + 3
 
@@ -61,6 +62,8 @@ def run(s, c=None):
     c = C if c is None else c
     out = {}
     for nm, idx in LAWS.items():
+        if ONLY_EVEN and nm not in EVONLY:
+            continue
         if nm in EVONLY:
             z = X.tab(s, c[EVEN], idx[EVEN], NOFF)
         else:

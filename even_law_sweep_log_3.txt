@@ -1,0 +1,95 @@
+200 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [32s]
+400 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [64s]
+600 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [97s]
+800 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [129s]
+1000 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [161s]
+1200 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [194s]
+1400 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [225s]
+1600 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [256s]
+1800 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [290s]
+2000 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [324s]
+2200 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [358s]
+2400 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [393s]
+2600 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [427s]
+2800 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [460s]
+3000 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [494s]
+3200 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [528s]
+3400 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [562s]
+3600 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [595s]
+3800 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [629s]
+4000 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [664s]
+4200 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [699s]
+4400 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [733s]
+4600 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [767s]
+4800 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [802s]
+5000 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [836s]
+5200 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [871s]
+5400 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [905s]
+5600 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [938s]
+5800 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [971s]
+6000 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1007s]
+6200 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1043s]
+6400 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1101s]
+6600 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1161s]
+6800 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1221s]
+7000 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1282s]
+7200 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1342s]
+7400 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1390s]
+7600 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1425s]
+7800 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1459s]
+8000 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1494s]
+8200 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1529s]
+8400 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1567s]
+8600 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1601s]
+8800 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1636s]
+9000 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1670s]
+9200 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1705s]
+9400 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1740s]
+9600 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1775s]
+9800 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1810s]
+10000 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1844s]
+10200 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1878s]
+10400 sequences, largest so far 6.5 (tau(n) + gpf(p_n), B2, offset 34)  [1916s]
+10468 sequences x 12 laws x 301 offsets; largest z per (sequence, law): mean 3.02, sd 0.58
+   6.47  B2   offset  34  tau(n) + gpf(p_n)
+   5.91  B2s  offset 162  n + sigma(n) + rad(n)
+   5.86  A2   offset 234  pi(n) * squarefree_n
+   5.76  B2   offset  25  pi(semiprime_n) + x^2(squarefree_n)
+   5.60  B2s  offset 103  gpf(semiprime_n) * x-1(composite_n)[n+1]
+   5.50  A2   offset 176  digsum(prime(phi(n)))
+   5.47  A2   offset 229  digsum(p_n) + gpf(p_n)[n+1]
+   5.45  E2   offset  33  pi(n) - composite_n
+   5.44  B2s  offset 231  gpf(digrev(gpf(n)))
+   5.26  B2   offset  60  tau(n) - semiprime_n
+   5.25  A2   offset 298  pi(p_n) * semiprime_n[n+1]
+   5.25  A2   offset 298  n * semiprime_n[n+1]
+   5.24  B2s  offset 190  gpf(sopfr(2x+1(composite_n)))
+   5.23  B2   offset 160  sigma(composite_n) * tau(squarefree_n)[n+1]
+   5.19  B2s  offset  76  pi(composite_n) - gpf(p_n)[n+1]
+   5.18  A2   offset 273  x-1(p_n) - semiprime_n[n+1]
+   5.18  A2   offset 273  x+1(p_n) - semiprime_n[n+1]
+   5.18  A2   offset 273  sopfr(p_n) - semiprime_n[n+1]
+   5.18  A2   offset 273  sigma(p_n) - semiprime_n[n+1]
+   5.18  A2   offset 273  rad(p_n) - semiprime_n[n+1]
+   5.18  A2   offset 273  prime(n) - semiprime_n[n+1]
+   5.18  A2   offset 273  phi(p_n) - semiprime_n[n+1]
+   5.18  A2   offset 273  p_n - semiprime_n[n+1]
+   5.18  A2   offset 273  lpf(p_n) - semiprime_n[n+1]
+   5.18  A2   offset 273  gpf(p_n) - semiprime_n[n+1]
+   5.18  A2   offset  19  phi(p_n) - tau(semiprime_n)
+   5.18  A2   offset  19  rad(p_n) - tau(semiprime_n)
+   5.17  B2   offset 149  digsum(sopfr(x div 2(p_n)))
+   5.15  A2s  offset 107  tau(composite_n) + digrev(semiprime_n)
+   5.13  A2s  offset 109  nextprime(sopfr(phi(composite_n)))
+   5.12  A2   offset 144  nextprime(squarefree_n) + x(x+1)/2(squarefree_n)
+   5.11  B2s  offset 276  composite_n + semiprime_n - squarefree_n
+   5.10  B2s  offset  67  semiprime_n - nextprime(semiprime_n)
+   5.10  B2s  offset  67  nextprime(semiprime_n) - x-1(semiprime_n)
+   5.08  A2s  offset 135  prime(semiprime_n) - x div 2(semiprime_n)
+   5.07  A2   offset  71  digsum(semiprime_n) * gpf(squarefree_n)
+   5.07  A2   offset 159  sopfr(composite_n) * pi(composite_n)[n+1]
+   5.06  B2   offset 160  digrev(n) * lpf(semiprime_n)[n+1]
+   5.03  A2   offset  19  rad(p_n) + tau(semiprime_n)
+   5.03  A2   offset  19  phi(p_n) + tau(semiprime_n)
+
+[1928s]

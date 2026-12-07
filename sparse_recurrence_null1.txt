@@ -1,0 +1,2 @@
+random text 1 with the doubles rule: 1770 lag pairs x 784 coefficient pairs; largest chi-square per lag pair: mean 57.9, largest 81.4  [327s]
+   largest: 81.4 (c[i] - 11 c[i-1] - 17 c[i-60]); 77.5 (c[i] - 17 c[i-34] - 26 c[i-50]); 77.4 (c[i] - 8 c[i-3] - 26 c[i-25]); 74.5 (c[i] - 9 c[i-1] - 24 c[i-42]); 73.7 (c[i] - 24 c[i-31] - 28 c[i-52]); 73.5 (c[i] - 13 c[i-25] - 28 c[i-33]); 73.4 (c[i] - 16 c[i-3] - 19 c[i-39]); 73.3 (c[i] - 18 c[i-35] - 8 c[i-47])

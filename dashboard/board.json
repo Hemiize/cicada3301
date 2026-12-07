@@ -267,7 +267,7 @@
    "cost": "open",
    "kill": "no candidate generator beats random text on the echo pairs and the first-rune rule together",
    "status": "running",
-   "result": "So far: the flag is a property of the whole word and looks like a fair coin; a fixed scrambled alphabet with an added key fits everything and cannot be tested from the echo alone."
+   "result": "Closed so far: the flag is a whole-word fair coin; every even-sum word follows the five-cycle (73 equal pairs, English predicts 71); its alphabets are not Gematria shifts for any plaintext numbering, not keyword squares (448,432 keywords, three types), not XOR or prime arithmetic; the key is not a function of anything visible around the word (104 features, single runes of neighbours), not an indicator inside it, not a library sequence or key text consumed by the even-sum words alone. Open: alphabets that are unrelated permutations (a table or device), which pairs cannot identify."
   }
  ],
  "sources": [
@@ -437,5 +437,5 @@
    "how": "word-length order in even-sum or odd-sum words alone; planted z −3 to −6"
   }
  ],
- "updated": 1796642316.67548
+ "updated": 1796645659.518037
 }
