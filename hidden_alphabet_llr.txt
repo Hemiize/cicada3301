@@ -1,0 +1,5 @@
+English difference table (x 29): 1.91 0.95 0.82 0.89 0.90 0.75 1.08 0.59 1.07 1.32 0.89 0.71 0.80 0.85 1.16 1.56 0.85 0.95 0.80 0.97 1.14 1.00 0.81 1.15 1.30 0.79 0.97 0.81 1.19
+real pages, Gematria order itself: -13.6
+real pages: climbed log-likelihood +41.2   [1s]
+shuffled second runes, 20 texts: mean +28.3, sd 5.1, range +19.0 to +43.4   [14s]
+planted, 8 texts: climbed +54.6 (range +51.6 to +57.5); the true alphabet scores +47.5 (range +33.4 to +56.8)   [19s]

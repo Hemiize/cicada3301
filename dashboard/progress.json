@@ -1097,9 +1097,39 @@
    "t": 1796609553.5738432,
    "kind": "info",
    "text": "Repeated cipher words are at the chance count for every length (1 rune: 107 against 117, 2: 106 against 119, 3: 17 against 10.6, 4 and longer: none). The single exception stays the word pair DJU BEI: words 5-6 of section 13 and the last two words of the whole unread text."
+  },
+  {
+   "t": 1796610150.3008988,
+   "kind": "clue",
+   "text": "Quotation marks show real sentences: each of the 7 closing marks is followed by a full stop at once or after exactly two words (chance about 2 in 10 million). The unread text holds dialogue with two-word speech tags such as IH OELNT before a quote (the shape of HE SAID) and FU XFAEDFIAJN after one (HE ANSWERED)."
+  },
+  {
+   "t": 1796610151.1345413,
+   "kind": "info",
+   "text": "This removes the reading that the layout has nothing to do with the plaintext. The EA lead needed that reading and loses its support."
+  },
+  {
+   "t": 1796610151.6975195,
+   "kind": "neg",
+   "text": "Fillers that the key skips are disfavoured: they would raise the echo six apart to 4.6 %; the pages have 2.5 %, below all 60 simulated texts."
+  },
+  {
+   "t": 1796610152.5916626,
+   "kind": "neg",
+   "text": "Words that follow identical cipher words do not share alphabets (4.0 % equal runes against 6.5 % expected)."
+  },
+  {
+   "t": 1796610778.3253095,
+   "kind": "neg",
+   "text": "448,438 keyword-mixed alphabets tested under the five-apart echo: none stands out (best 69, chance reaches 74, a planted one scores 132)."
+  },
+  {
+   "t": 1796610779.1900673,
+   "kind": "info",
+   "text": "Free search for any hidden alphabet and a per-word multiplier: nothing seen, but both tests are weak on 2,105 pairs. Counted as open, not as ruled out."
   }
  ],
- "updated": 1796609553.573846,
+ "updated": 1796610779.1900704,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1747,6 +1777,42 @@
    "control": "z 119",
    "verdict": "negative",
    "detail": "word_state_key.py: 17,187 sequences x 13 schemes x 12 offsets"
+  },
+  {
+   "round": 14,
+   "what": "Word before sets the alphabets of the next word (depth after identical words)",
+   "tests": 12,
+   "top": "z 1.8 (3.6 only through DJU BEI)",
+   "control": "6.5 % expected, 4.0 % found",
+   "verdict": "negative",
+   "detail": "identical word, first or last 2-3 runes, sums"
+  },
+  {
+   "round": 14,
+   "what": "Keyword-mixed cipher alphabets under the five-apart echo",
+   "tests": 448438,
+   "top": "chi-square 69 (CRACKLE columnar); shuffled pairs reach 74",
+   "control": "planted CIRCUMFERENCE alphabet: rank 1 of 448,438 with 132",
+   "verdict": "negative",
+   "detail": "One fixed scrambled alphabet, fresh key per word and place mod 5. Keywords: 120,000 frequent English words, solved pages, Cicada vocabulary."
+  },
+  {
+   "round": 14,
+   "what": "Any hidden alphabet: free climb on the five-apart pairs",
+   "tests": null,
+   "top": "chi-square climb 134 vs shuffled 138 ± 12; likelihood climb +37.4 vs shuffled 40.2 ± 2.5",
+   "control": "planted: 157 and +44.2 (about 1.6 sd above shuffled)",
+   "verdict": "open",
+   "detail": "Low power on 2,105 pairs. A first likelihood run looked positive and was an artefact of the echo's equal pairs; unequal pairs only show nothing."
+  },
+  {
+   "round": 14,
+   "what": "A multiplier per word (ratios of five-apart differences)",
+   "tests": 2462,
+   "top": "chi-square 16.7 on 27; shuffled inside words 27.4 ± 7.7",
+   "control": "planted: 40 on average, range 11-72 (weak)",
+   "verdict": "open",
+   "detail": "English ratios are nearly flat, so the test has little power. Nothing seen."
   }
  ]
 }

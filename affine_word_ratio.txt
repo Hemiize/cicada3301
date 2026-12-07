@@ -1,0 +1,4 @@
+English ratio table (x 28): 0.93 1.01 0.92 0.99 0.93 0.96 1.03 0.98 1.05 1.00 1.06 0.94 1.00 1.03 1.04 1.13 1.03 0.93 1.04 0.89 1.02 1.08 0.96 1.09 0.89 1.02 1.04 1.03
+real pages: 2462 ratios, chi-square 16.7 on 27, log-likelihood under English -0.4
+runes shuffled inside each word, 200 texts: chi-square 27.4 +- 7.7, log-likelihood -4.5 +- 3.0; share at or above the real: chi-square 0.930, log-likelihood 0.080
+planted (multiplier per word, shift per place mod 5), 40 texts: chi-square 40.2 (range 10.7-71.6), log-likelihood -0.2 (range -4.8 to +6.8)

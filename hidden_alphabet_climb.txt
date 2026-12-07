@@ -1,0 +1,3 @@
+real pages: climbed chi-square 134   [0s]
+shuffled second runes, 12 texts: mean 138, sd 12, range 119-160   [5s]
+planted, 6 texts: climbed 157 (range 137-164); the true alphabet itself scores 91 (range 60-126)   [8s]

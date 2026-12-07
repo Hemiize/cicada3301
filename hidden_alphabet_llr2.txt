@@ -1,0 +1,3 @@
+unequal pairs only (2001). real pages: climbed log-likelihood +37.4 (three climbs: +36.6, +36.1, +37.4)   [2s]
+shuffled, 40 texts: mean +40.2, sd 2.5, range +35.9 to +45.8; share at or above the real value 0.925   [25s]
+planted, 12 texts: climbed +44.2 (range +40.9 to +48.6); the true alphabet scores +33.1 (range +21.4 to +46.2)   [31s]

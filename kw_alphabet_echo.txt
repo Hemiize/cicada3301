@@ -1,0 +1,5 @@
+2105 pairs five apart inside words; 120000 + 260 + 28 keywords -> 448438 distinct mixed alphabets  [3s]
+real pages: chi-square mean 26.3, sd 6.7; largest: CRACKLE forward columnar 69; THORNYBUSH forward columnar 68; BATTLETECH forward columnar 67; NOLITA forward columnar 66; FLOSSING forward columnar 66; SARTORE backward columnar 65; NUTTALL forward columnar 65; LIARS backward columnar 65
+null (second runes shuffled): mean 28.2, sd 7.3, largest 74
+control (planted: CIRCUMFERENCE forward, fresh keys per word, forward dodge): rank of the true alphabet 1 of 448438, chi-square 132; best others: CIRCUMFERENCE forward 132; IMMUNOL backward 94; MOULIN backward 94; HOLOCENE backward 91
+[194s]
