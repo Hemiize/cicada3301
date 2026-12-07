@@ -1,0 +1,15 @@
+== the text (sections 7-15)
+   lag 5, even-sum words: 981 pairs; printed order z -1.0; fitted on one half z +19.0 / +16.6, on the other half z +1.9 / -1.2
+   lag 5, odd-sum words : 1020 pairs; printed order z +0.5; fitted on one half z +15.8 / +19.5, on the other half z +1.2 / -0.9
+   lag 1, all words     : 9997 pairs; printed order z +1.0; fitted on one half z +13.5 / +13.6, on the other half z -0.4 / -0.0
+   lag 2, all words     : 6995 pairs; printed order z -0.8; fitted on one half z +15.9 / +14.1, on the other half z -0.2 / -1.3
+   lag 3, all words     : 4701 pairs; printed order z +0.1; fitted on one half z +14.3 / +15.1, on the other half z +0.0 / -0.9
+   lag 4, all words     : 3106 pairs; printed order z +0.3; fitted on one half z +16.5 / +16.8, on the other half z +0.2 / -1.2
+
+== planted: mixed cipher alphabet slid by five key runes per word, plain alphabet in normal order
+   lag 5, planted words  : 993 pairs; printed order z -0.2; fitted on one half z +19.5 / +17.7, on the other half z +1.3 / -0.7
+   lag 5, other words    : 1020 pairs; printed order z +0.4; fitted on one half z +19.0 / +18.5, on the other half z +0.2 / -1.2
+
+== planted: mixed cipher alphabet slid by five key runes per word, plain alphabet mixed too
+   lag 5, planted words  : 995 pairs; printed order z -0.4; fitted on one half z +16.5 / +21.2, on the other half z +0.6 / -0.7
+   lag 5, other words    : 1020 pairs; printed order z +0.4; fitted on one half z +17.0 / +20.3, on the other half z -1.1 / -1.4

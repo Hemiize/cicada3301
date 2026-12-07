@@ -1354,9 +1354,14 @@
    "t": 1796654522.330154,
    "kind": "info",
    "text": "Sixth batch: doubles are a flat per-pair leak (not redo-once, no phase); no other local rule; first-rune rule is not draw + length; echo also leans on the last rune's parity (weak)"
+  },
+  {
+   "t": 1796655463.1668522,
+   "kind": "neg",
+   "text": "Seventh batch: 18 in-word cipher families and period-five shifts ruled out against an 85,000-word dictionary, each with a planted control"
   }
  ],
- "updated": 1796654522.5481865,
+ "updated": 1796655463.7940643,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -3252,6 +3257,60 @@
    "control": "fitted colouring fails on held-out sections",
    "verdict": "open",
    "detail": "Echo by (sum, last rune): 9.3 / 5.2 / 4.7 / 1.2 %. Weak lead."
+  },
+  {
+   "round": 14,
+   "what": "Echo = five shifts repeated inside the word (dictionary signature)",
+   "tests": 187,
+   "top": "2 of 95 long even-sum words match (chance 0.5)",
+   "control": "planted: 46 of 92",
+   "verdict": "negative",
+   "detail": "Also periods 2-4, 6, 7. Differences five apart are flat apart from zero."
+  },
+  {
+   "round": 14,
+   "what": "18 in-word cipher families against a dictionary",
+   "tests": 18,
+   "top": "all at chance (e.g. 145 vs 148)",
+   "control": "planted: 293-908 matches",
+   "verdict": "negative",
+   "detail": "One shift, progressive, quadratic, plaintext/ciphertext autokey, reversed, any order, affine."
+  },
+  {
+   "round": 14,
+   "what": "Fixed shift pattern by place + free shift per word (vote)",
+   "tests": 28,
+   "top": "80 votes, next 79, 79",
+   "control": "planted: 564 vs 126",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Key = plaintext of a neighbouring word",
+   "tests": 36,
+   "top": "2-8 of 700 pairs (shuffled 3-4)",
+   "control": "planted: 180-206 of 700",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Other arithmetic at distance five (XOR, mod 28-32, ratios)",
+   "tests": 25,
+   "top": "+1.7",
+   "control": "-",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Keyed mixed alphabet behind the echo (order search)",
+   "tests": 6,
+   "top": "held-out +1.9 / -1.2",
+   "control": "planted not recovered: +1.3 / -0.7",
+   "verdict": "open",
+   "detail": "No power at 1,000 pairs."
   }
  ]
 }
