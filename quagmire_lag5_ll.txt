@@ -1,0 +1,9 @@
+== planted: Emerson words in the even-sum word slots, one mixed cipher alphabet, five key runes per word (tables from other texts)
+   planted 1: 983 pairs.  fitted on one half: +41.7 (z +9.4) / +36.9 (z +10.6); the same order on the other half: -125.2 (z -0.4) / -114.1 (z +0.2); all pairs: -5.2; the true order scores -69.1; runes placed as in the true order (up to a slide): 3 of 29
+   planted 2: 984 pairs.  fitted on one half: +43.0 (z +10.7) / +37.5 (z +10.6); the same order on the other half: -124.2 (z -0.2) / -134.9 (z -1.3); all pairs: -5.3; the true order scores -61.3; runes placed as in the true order (up to a slide): 3 of 29
+   planted 3: 997 pairs.  fitted on one half: +40.2 (z +10.0) / +37.4 (z +10.8); the same order on the other half: -120.5 (z +0.2) / -112.2 (z +0.2); all pairs: -6.4; the true order scores -22.7; runes placed as in the true order (up to a slide): 3 of 29
+
+== the text (sections 7-15)
+   even-sum words: 981 pairs.  fitted on one half: +49.9 (z +10.0) / +51.4 (z +11.2); the same order on the other half: -94.2 (z +0.8) / -92.2 (z -0.5); all pairs: +19.5
+      best order found (even-sum words): Y EO D TH N T O G U A W X OE B L C F AE M I R E S EA P H IA J NG
+   odd-sum words : 1020 pairs.  fitted on one half: +44.2 (z +10.4) / +48.4 (z +10.8); the same order on the other half: -101.7 (z -0.9) / -92.8 (z +0.1); all pairs: +9.7

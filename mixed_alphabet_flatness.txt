@@ -1,0 +1,8 @@
+the text, even-sum words: chi-square 19.2 on 27 over 981 unequal pairs (73 equal)
+the text, odd-sum words: chi-square 31.4 on 27 over 1020 unequal pairs (31 equal)
+planted, cipher alphabet mixed, plain in normal order: chi-square mean 28.5, sd 8.1, 5th percentile 17.0, smallest 10.7; share at or below the text's value: 0.115; equal pairs 67
+planted, both alphabets mixed (different): chi-square mean 29.6, sd 8.0, 5th percentile 18.3, smallest 9.1; share at or below the text's value: 0.075; equal pairs 67
+planted, both mixed (the same alphabet): chi-square mean 28.7, sd 7.5, 5th percentile 18.5, smallest 11.8; share at or below the text's value: 0.080; equal pairs 68
+planted, plain alphabet mixed, cipher in normal order: chi-square mean 81.1, sd 22.6, 5th percentile 47.6, smallest 30.8; share at or below the text's value: 0.000; equal pairs 67
+planted, no mixing: five shifts per word: chi-square mean 71.2, sd 16.9, 5th percentile 45.2, smallest 33.6; share at or below the text's value: 0.000; equal pairs 67
+planted, an unrelated random alphabet for every word and place (five per word): chi-square mean 28.3, sd 8.1, 5th percentile 16.0, smallest 10.3; share at or below the text's value: 0.115; equal pairs 67

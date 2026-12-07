@@ -1,42 +1,42 @@
 
 == the text (sections 7-15)
-   all words, from the start, c = p + g + a      : 1132 words; votes per pattern 17.8 +- 5.4; most 80 (z +11.5) for differences [16, 23, 2, 3]; next 79, 79
-   all words, from the start, c = g + a - p      : 1132 words; votes per pattern 17.8 +- 5.4; most 84 (z +12.2) for differences [24, 21, 22, 11]; next 79, 79
-   all words, from the end, c = p + g + a        : 1132 words; votes per pattern 17.8 +- 6.4; most 201 (z +28.8) for differences [5, 20, 5, 5]; next 198, 193
-   all words, from the end, c = g + a - p        : 1132 words; votes per pattern 17.8 +- 6.4; most 192 (z +27.4) for differences [8, 24, 19, 4]; next 189, 188
-   even-sum words, from the start, c = p + g + a :  549 words; votes per pattern 8.6 +- 3.8; most 68 (z +15.8) for differences [16, 23, 2, 3]; next 66, 63
-   even-sum words, from the start, c = g + a - p :  549 words; votes per pattern 8.6 +- 3.8; most 66 (z +15.2) for differences [14, 8, 6, 4]; next 66, 65
-   even-sum words, from the end, c = p + g + a   :  549 words; votes per pattern 8.6 +- 4.4; most 190 (z +41.0) for differences [5, 20, 5, 5]; next 182, 182
-   even-sum words, from the end, c = g + a - p   :  549 words; votes per pattern 8.6 +- 4.4; most 179 (z +38.5) for differences [22, 5, 17, 21]; next 178, 178
-   odd-sum words, from the start, c = p + g + a  :  583 words; votes per pattern 9.2 +- 3.9; most 66 (z +14.6) for differences [25, 14, 1, 23]; next 66, 64
-   odd-sum words, from the start, c = g + a - p  :  583 words; votes per pattern 9.2 +- 3.9; most 71 (z +15.8) for differences [21, 5, 19, 28]; next 66, 64
-   odd-sum words, from the end, c = p + g + a    :  583 words; votes per pattern 9.2 +- 4.6; most 183 (z +38.1) for differences [20, 19, 1, 16]; next 181, 180
-   odd-sum words, from the end, c = g + a - p    :  583 words; votes per pattern 9.2 +- 4.6; most 185 (z +38.6) for differences [10, 17, 12, 24]; next 179, 178
-   words of 5 runes, from the start, c = p + g + a:  317 words; votes per pattern 4.8 +- 2.2; most 17 (z +5.6) for differences [2, 19, 8, 10]; next 17, 17
-   words of 5 runes, from the start, c = g + a - p:  317 words; votes per pattern 4.8 +- 2.2; most 21 (z +7.4) for differences [28, 18, 25, 10]; next 18, 18
-   words of 5 runes, from the end, c = p + g + a :  317 words; votes per pattern 4.8 +- 2.2; most 17 (z +5.6) for differences [21, 12, 7, 2]; next 17, 17
-   words of 5 runes, from the end, c = g + a - p :  317 words; votes per pattern 4.8 +- 2.2; most 21 (z +7.4) for differences [19, 4, 11, 1]; next 18, 18
-   words of 6 runes, from the start, c = p + g + a:  256 words; votes per pattern 4.8 +- 2.6; most 25 (z +7.7) for differences [24, 24, 18, 1]; next 24, 24
-   words of 6 runes, from the start, c = g + a - p:  256 words; votes per pattern 4.8 +- 2.6; most 24 (z +7.3) for differences [3, 24, 6, 2]; next 23, 23
-   words of 6 runes, from the end, c = p + g + a :  256 words; votes per pattern 4.8 +- 2.9; most 31 (z +9.1) for differences [22, 12, 5, 5]; next 28, 28
-   words of 6 runes, from the end, c = g + a - p :  256 words; votes per pattern 4.8 +- 2.9; most 28 (z +8.1) for differences [4, 15, 21, 2]; next 27, 27
-   words of 7 runes, from the start, c = p + g + a:  216 words; votes per pattern 4.0 +- 2.7; most 26 (z +8.2) for differences [19, 9, 13, 21]; next 24, 24
-   words of 7 runes, from the start, c = g + a - p:  216 words; votes per pattern 4.0 +- 2.7; most 25 (z +7.8) for differences [19, 28, 22, 5]; next 25, 24
-   words of 7 runes, from the end, c = p + g + a :  216 words; votes per pattern 4.0 +- 2.9; most 41 (z +12.7) for differences [9, 20, 1, 3]; next 38, 36
-   words of 7 runes, from the end, c = g + a - p :  216 words; votes per pattern 4.0 +- 2.9; most 40 (z +12.4) for differences [21, 28, 13, 24]; next 38, 34
-   words of 8 runes, from the start, c = p + g + a:  156 words; votes per pattern 2.5 +- 2.3; most 34 (z +13.8) for differences [7, 24, 1, 4]; next 32, 32
-   words of 8 runes, from the start, c = g + a - p:  156 words; votes per pattern 2.5 +- 2.3; most 33 (z +13.3) for differences [15, 8, 27, 12]; next 31, 31
-   words of 8 runes, from the end, c = p + g + a :  156 words; votes per pattern 2.5 +- 2.6; most 48 (z +17.6) for differences [21, 0, 8, 1]; next 46, 44
-   words of 8 runes, from the end, c = g + a - p :  156 words; votes per pattern 2.5 +- 2.6; most 53 (z +19.5) for differences [4, 16, 25, 27]; next 44, 44
+   all words, from the start, c = p + g + a      : 1132 words; votes per pattern 18.0 +- 5.5; most 85 (z +12.3) for differences [14, 8, 13, 21]; next 82, 81
+   all words, from the start, c = g + a - p      : 1132 words; votes per pattern 18.0 +- 5.5; most 85 (z +12.3) for differences [24, 21, 22, 11]; next 82, 82
+   all words, from the end, c = p + g + a        : 1132 words; votes per pattern 18.0 +- 5.9; most 106 (z +14.8) for differences [27, 23, 27, 15]; next 105, 101
+   all words, from the end, c = g + a - p        : 1132 words; votes per pattern 18.0 +- 5.9; most 100 (z +13.8) for differences [18, 22, 11, 27]; next 98, 98
+   even-sum words, from the start, c = p + g + a :  549 words; votes per pattern 8.7 +- 3.8; most 70 (z +16.2) for differences [16, 23, 2, 3]; next 68, 65
+   even-sum words, from the start, c = g + a - p :  549 words; votes per pattern 8.7 +- 3.8; most 71 (z +16.5) for differences [14, 8, 6, 4]; next 69, 68
+   even-sum words, from the end, c = p + g + a   :  549 words; votes per pattern 8.7 +- 4.1; most 94 (z +20.7) for differences [12, 13, 6, 6]; next 92, 84
+   even-sum words, from the end, c = g + a - p   :  549 words; votes per pattern 8.7 +- 4.1; most 86 (z +18.7) for differences [22, 16, 0, 21]; next 83, 83
+   odd-sum words, from the start, c = p + g + a  :  583 words; votes per pattern 9.4 +- 3.9; most 69 (z +15.2) for differences [25, 14, 1, 23]; next 68, 66
+   odd-sum words, from the start, c = g + a - p  :  583 words; votes per pattern 9.4 +- 3.9; most 74 (z +16.5) for differences [21, 5, 19, 28]; next 68, 67
+   odd-sum words, from the end, c = p + g + a    :  583 words; votes per pattern 9.4 +- 4.3; most 94 (z +19.8) for differences [23, 28, 18, 5]; next 90, 85
+   odd-sum words, from the end, c = g + a - p    :  583 words; votes per pattern 9.4 +- 4.3; most 88 (z +18.4) for differences [11, 20, 10, 10]; next 86, 84
+   words of 5 runes, from the start, c = p + g + a:  317 words; votes per pattern 5.1 +- 2.2; most 18 (z +5.7) for differences [14, 2, 6, 2]; next 18, 18
+   words of 5 runes, from the start, c = g + a - p:  317 words; votes per pattern 5.1 +- 2.2; most 22 (z +7.5) for differences [28, 18, 25, 10]; next 20, 19
+   words of 5 runes, from the end, c = p + g + a :  317 words; votes per pattern 5.1 +- 2.2; most 18 (z +5.7) for differences [12, 24, 13, 22]; next 18, 18
+   words of 5 runes, from the end, c = g + a - p :  317 words; votes per pattern 5.1 +- 2.2; most 22 (z +7.5) for differences [19, 4, 11, 1]; next 20, 19
+   words of 6 runes, from the start, c = p + g + a:  256 words; votes per pattern 4.9 +- 2.7; most 28 (z +8.6) for differences [24, 24, 18, 1]; next 24, 24
+   words of 6 runes, from the start, c = g + a - p:  256 words; votes per pattern 4.9 +- 2.7; most 23 (z +6.7) for differences [10, 17, 18, 25]; next 23, 23
+   words of 6 runes, from the end, c = p + g + a :  256 words; votes per pattern 4.9 +- 2.8; most 32 (z +9.7) for differences [22, 12, 5, 5]; next 27, 27
+   words of 6 runes, from the end, c = g + a - p :  256 words; votes per pattern 4.9 +- 2.8; most 28 (z +8.2) for differences [4, 15, 21, 2]; next 26, 26
+   words of 7 runes, from the start, c = p + g + a:  216 words; votes per pattern 4.0 +- 2.6; most 26 (z +8.4) for differences [19, 9, 13, 21]; next 25, 23
+   words of 7 runes, from the start, c = g + a - p:  216 words; votes per pattern 4.0 +- 2.6; most 27 (z +8.8) for differences [23, 4, 21, 21]; next 24, 24
+   words of 7 runes, from the end, c = p + g + a :  216 words; votes per pattern 4.0 +- 2.8; most 38 (z +12.0) for differences [28, 19, 17, 9]; next 35, 35
+   words of 7 runes, from the end, c = g + a - p :  216 words; votes per pattern 4.0 +- 2.8; most 38 (z +12.0) for differences [6, 18, 20, 24]; next 34, 34
+   words of 8 runes, from the start, c = p + g + a:  156 words; votes per pattern 2.5 +- 2.3; most 35 (z +14.3) for differences [7, 24, 1, 4]; next 33, 32
+   words of 8 runes, from the start, c = g + a - p:  156 words; votes per pattern 2.5 +- 2.3; most 33 (z +13.4) for differences [15, 8, 27, 12]; next 32, 32
+   words of 8 runes, from the end, c = p + g + a :  156 words; votes per pattern 2.5 +- 2.5; most 48 (z +18.1) for differences [21, 0, 8, 1]; next 42, 39
+   words of 8 runes, from the end, c = g + a - p :  156 words; votes per pattern 2.5 +- 2.5; most 56 (z +21.2) for differences [4, 16, 25, 27]; next 41, 38
 
 == runes shuffled
-   all words, from the start, c = p + g + a      : 1132 words; votes per pattern 17.8 +- 5.4; most 79 (z +11.3) for differences [26, 8, 1, 8]; next 78, 78
-   even-sum words, from the start, c = p + g + a :  573 words; votes per pattern 8.9 +- 3.8; most 68 (z +15.4) for differences [16, 8, 9, 27]; next 66, 65
-   odd-sum words, from the start, c = p + g + a  :  559 words; votes per pattern 8.9 +- 3.8; most 72 (z +16.5) for differences [3, 21, 3, 10]; next 65, 65
+   all words, from the start, c = p + g + a      : 1132 words; votes per pattern 18.0 +- 5.4; most 82 (z +11.8) for differences [8, 10, 3, 2]; next 79, 79
+   even-sum words, from the start, c = p + g + a :  573 words; votes per pattern 9.0 +- 3.8; most 70 (z +15.8) for differences [16, 8, 9, 27]; next 70, 68
+   odd-sum words, from the start, c = p + g + a  :  559 words; votes per pattern 9.0 +- 3.8; most 72 (z +16.4) for differences [3, 21, 3, 10]; next 69, 67
 
 (control: every fourth word is an English word + pattern + free shift; true differences [0, 14, 5, 2])
 
 == control
-   all words, from the start, c = p + g + a      : 1132 words; votes per pattern 17.8 +- 5.7; most 564 (z +96.4) for differences [0, 14, 5, 2]; next 126, 101
-   even-sum words, from the start, c = p + g + a :  552 words; votes per pattern 8.6 +- 3.9; most 306 (z +77.0) for differences [0, 14, 5, 2]; next 91, 69
-   odd-sum words, from the start, c = p + g + a  :  580 words; votes per pattern 9.2 +- 4.0; most 258 (z +62.0) for differences [0, 14, 5, 2]; next 83, 77
+   all words, from the start, c = p + g + a      : 1132 words; votes per pattern 18.0 +- 5.8; most 694 (z +117.1) for differences [0, 14, 5, 2]; next 159, 135
+   even-sum words, from the start, c = p + g + a :  544 words; votes per pattern 8.6 +- 3.9; most 328 (z +82.4) for differences [0, 14, 5, 2]; next 103, 75
+   odd-sum words, from the start, c = p + g + a  :  588 words; votes per pattern 9.4 +- 4.0; most 366 (z +88.5) for differences [0, 14, 5, 2]; next 85, 69

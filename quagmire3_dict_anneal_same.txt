@@ -1,0 +1,14 @@
+mode same; words of 9+ runes; 60000 steps x 24 runs; the 1,500 most frequent dictionary words per length
+
+== planted: 95 words; score of the true alphabets -1043.2; of random ones -1563.1
+   best scores of the runs: -1435.2 -1439.8 -1440.8 -1443.9 -1444.0 -1445.6 -1447.1 -1450.2; words read without a mismatch by the best: 0
+
+== the text, even-sum words: 95 words; random alphabets score -1556.2
+   best scores of the runs: -1441.5 -1446.8 -1452.3 -1453.2 -1454.0 -1454.3 -1455.3 -1456.2
+   words read without a mismatch by the best: 1: 1328:P-R-E-E-X-I-S-T-S
+   cipher alphabet order: IA AE EA X W U OE N A C P L M S E G R B NG H F T D I J Y EO O TH
+
+== the text, odd-sum words: 92 words; random alphabets score -1448.5
+   best scores of the runs: -1340.6 -1343.3 -1343.8 -1349.7 -1350.3 -1353.1 -1353.4 -1354.5
+   words read without a mismatch by the best: 0: 
+   cipher alphabet order: F I EA M B TH D A O N H J T U IA G OE E X AE R C S Y L NG EO W P

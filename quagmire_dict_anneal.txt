@@ -1,0 +1,27 @@
+dictionary words by length: {9: 4081, 10: 2717, 11: 1507, 12: 812, 13: 355, 14: 151} ; words of 9+ runes; mismatch factor 0.03; 150000 steps x 32 runs
+
+== planted 1 (Emerson words in the even-sum slots, one mixed alphabet, five key runes per word): 95 words
+   score of the true order -672.3 (95 words read without a mismatch); of random orders -1539.6
+   run: best score -672.3; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -672.3; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -672.3; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -672.3; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+
+== planted 2 (Emerson words in the even-sum slots, one mixed alphabet, five key runes per word): 95 words
+   score of the true order -653.6 (95 words read without a mismatch); of random orders -1552.2
+   run: best score -653.6; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -653.6; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -653.6; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -653.6; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+
+== the text, even-sum words: 95 words; random orders score -1567.1
+   best scores of the runs: -1421.2 -1422.4 -1423.1 -1425.5 -1426.2 -1427.6 -1428.2 -1428.3
+   words read without a mismatch by the best order: 0
+   best order: L J TH N F D A B Y S X T E EO AE R G P U H IA I C M NG EA OE O W
+   read: 
+
+== the text, odd-sum words: 92 words; random orders score -1452.6
+   best scores of the runs: -1314.4 -1316.1 -1319.3 -1319.6 -1321.7 -1325.0 -1325.0 -1325.4
+   words read without a mismatch by the best order: 2
+   best order: EO S H U A N M W NG X G O C T EA TH Y D R L J AE E P B OE F IA I
+   read: 452:W-H-I-C-H-E-U-E-R, 648:S-U-B-S-C-R-I-B-E

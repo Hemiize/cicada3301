@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Why equal runes are avoided in three places (neighbours, starts of odd-sum words, five apart in one class) and favoured in one",
-  "since": 1796654522.5481853
+  "text": "Mixed alphabets on both sides: giving the dictionary-guided search enough power to find a planted alphabet",
+  "since": 1796658536.564693
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1359,9 +1359,19 @@
    "t": 1796655463.1668522,
    "kind": "neg",
    "text": "Seventh batch: 18 in-word cipher families and period-five shifts ruled out against an 85,000-word dictionary, each with a planted control"
+  },
+  {
+   "t": 1796658535.4882293,
+   "kind": "clue",
+   "text": "Spelling fix: the book writes ing as NG and io as IA. Dictionary coverage of long words 22 -> 31 of 33; all dictionary tests rerun, verdicts unchanged."
+  },
+  {
+   "t": 1796658535.7142797,
+   "kind": "neg",
+   "text": "Eighth batch: mixed cipher alphabet (plain normal), affine period five, running keys from text and number sequences all rejected with planted controls."
   }
  ],
- "updated": 1796655463.7940643,
+ "updated": 1796658536.5646942,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -3311,6 +3321,78 @@
    "control": "planted not recovered: +1.3 / -0.7",
    "verdict": "open",
    "detail": "No power at 1,000 pairs."
+  },
+  {
+   "round": 14,
+   "what": "One keyed mixed cipher alphabet slid by five key runes per word (plain alphabet normal), dictionary-guided annealing",
+   "tests": 4800000,
+   "top": "even-sum best -1421, odd-sum best -1314 (random orders -1567 / -1453)",
+   "control": "both planted alphabets rebuilt 29 of 29, 95 of 95 words read (score -672 / -654)",
+   "verdict": "negative",
+   "detail": "150,000 steps x 32 runs; words of 9+ runes; book spelling. Same before the spelling fix."
+  },
+  {
+   "round": 14,
+   "what": "Affine keys with period five: one multiplier + five shifts, five multipliers + one shift",
+   "tests": 187,
+   "top": "25 and 25 of 187 words match (shuffled 14-24)",
+   "control": "planted 102 and 105 of 187",
+   "verdict": "negative",
+   "detail": "A multiplier and a shift per place is not testable this way (48 of 57 against 47-50)."
+  },
+  {
+   "round": 14,
+   "what": "Running key from an unknown English text (key fragment scored as English)",
+   "tests": 343,
+   "top": "means +5.19 / +5.34 / +5.07 (shuffled +5.3 +- 0.17)",
+   "control": "planted 128 of 343 above the shuffled 99th percentile",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Word key = run of nine terms of any OEIS sequence (42,380,045 distinct runs)",
+   "tests": 187,
+   "top": "14 words with a solution (shuffled 10.1; 4 of 24 shuffles reach 14)",
+   "control": "planted 101 of 94",
+   "verdict": "negative",
+   "detail": "One direction alone 10 against 3.2 +- 1.4; matches are unrelated words (MANAGERIAL, JABBERWACKY)."
+  },
+  {
+   "round": 14,
+   "what": "Seventh-batch dictionary tests rerun with the book's spelling (ing = NG, io = IA)",
+   "tests": 1645,
+   "top": "one shift 149 (chance 153); progressive 112 (123); autokey 134 (119) and 82 (88)",
+   "control": "planted 902 / 634 / 640 / 618",
+   "verdict": "negative",
+   "detail": "Dictionary coverage of the read sections' long words rose from 22 to 31 of 33."
+  },
+  {
+   "round": 14,
+   "what": "A rune of the word as indicator for the key of the rest of the word",
+   "tests": 12,
+   "top": "first rune + length: 3.8 % agreement (chance 3.45)",
+   "control": "planted 16.2 %",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Hidden reuse of whole word keys anywhere in the text",
+   "tests": 9,
+   "top": "z +0.9 over all lengths",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "Inside one kind the count is raised by the parity constraint alone."
+  },
+  {
+   "round": 14,
+   "what": "Same mixed alphabet on both sides (dictionary-guided annealing)",
+   "tests": 1440000,
+   "top": "text -1441 (random -1556)",
+   "control": "planted alphabet NOT found (-1435 against true -1043)",
+   "verdict": "open",
+   "detail": "No power yet at 60,000 steps x 24 runs with 60 % dictionary coverage."
   }
  ]
 }

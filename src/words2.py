@@ -29,9 +29,18 @@ def text_words(path):
     return re.findall(r"[A-Z]+", raw)
 
 
-def rune_spell(w):
+def rune_spell(w, book=True):
+    """Rune spelling of an English word.  book=True follows the read sections of the book, which write
+    'ing' with the one rune NG (WARNNG, THNGS, BENG: 28 of 28 cases) and 'io' with the rune IA (INSTRUCTIAN,
+    BEHAUIARS: 16 of 16).  Until 2026-12-07 this function spelled I-NG and I-O (rune_spell_old)."""
     w = w.replace("V", "U").replace("K", "C").replace("QU", "CW").replace("Q", "C").replace("Z", "S")
+    if book:
+        w = w.replace("ING", "NG").replace("IO", "IA")
     return lp.word_key(w)
+
+
+def rune_spell_old(w):
+    return rune_spell(w, book=False)
 
 
 def plain_spell(w):

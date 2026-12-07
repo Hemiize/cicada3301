@@ -267,7 +267,7 @@
    "cost": "open",
    "kill": "no candidate generator beats random text on the echo pairs and the first-rune rule together",
    "status": "running",
-   "result": "Fourth batch: five more key sources negative with controls; echo follows whole-word parity; sharing is about one nearby pair in five to ten; one stretch of 17 words stands out"
+   "result": "Eight batches: additive, affine and running-key families are out, and one mixed cipher alphabet against the normal plain alphabet; open: mixed alphabets on both sides, unrelated alphabets per word, freely chosen keys"
   }
  ],
  "sources": [
@@ -437,5 +437,5 @@
    "how": "word-length order in even-sum or odd-sum words alone; planted z −3 to −6"
   }
  ],
- "updated": 1796651322.323474
+ "updated": 1796658536.3403485
 }

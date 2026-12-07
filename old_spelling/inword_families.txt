@@ -1,0 +1,67 @@
+
+== the text (sections 7-15)
+   A  one shift per word, c = p + k                        :  1645 words tested,  145 with a dictionary match (chance 147.8)
+   A' one shift per word, c = k - p                        :  1645 words tested,  138 with a dictionary match (chance 147.8)
+   B  progressive shift, c = p + k + s*j                   :  1132 words tested,  113 with a dictionary match (chance 118.2)
+   B' progressive, c = k + s*j - p                         :  1132 words tested,  114 with a dictionary match (chance 118.2)
+   Q  quadratic shift, c = p + k + s*j + u*j*j             :   559 words tested,    3 with a dictionary match (chance 4.1)
+   C1 plaintext autokey, c[j] = p[j] + p[j-1] + t          :  1132 words tested,  126 with a dictionary match (chance 113.8)
+   C2 plaintext autokey, c[j] = p[j] - p[j-1] + t          :  1132 words tested,  119 with a dictionary match (chance 118.2)
+   C3 plaintext autokey, c[j] = p[j-1] - p[j] + t          :  1132 words tested,  120 with a dictionary match (chance 118.2)
+   C4 plaintext autokey lag 2, c[j] = p[j] + p[j-2] + t    :   559 words tested,    6 with a dictionary match (chance 4.1)
+   C5 plaintext autokey lag 2, c[j] = p[j] - p[j-2] + t    :   559 words tested,    3 with a dictionary match (chance 4.1)
+   D1 ciphertext autokey, c[j] = p[j] + c[j-1] + t         :  1132 words tested,   81 with a dictionary match (chance 83.6)
+   D2 ciphertext autokey, c[j] = p[j] - c[j-1] + t         :  1132 words tested,   81 with a dictionary match (chance 83.6)
+   D3 ciphertext autokey, c[j] = c[j-1] - p[j] + t         :  1132 words tested,   84 with a dictionary match (chance 83.6)
+   D4 ciphertext autokey lag 2, c[j] = p[j] + c[j-2] + t   :   559 words tested,    4 with a dictionary match (chance 3.1)
+   D5 ciphertext autokey lag 2, c[j] = c[j-2] - p[j] + t   :   559 words tested,    0 with a dictionary match (chance 3.1)
+   F  word reversed + one shift                            :  1645 words tested,  158 with a dictionary match (chance 147.8)
+   G  runes in any order + one shift                       :   559 words tested,   14 with a dictionary match
+   H  affine per word, c = a*p + b                         :  1132 words tested,  111 with a dictionary match (chance 115.7)
+         word 346 (8 runes) AE-AE-I-E-F-NG-TH-H ~ FFERYLLT
+
+== runes shuffled
+   A  one shift per word, c = p + k                        :  1645 words tested,  163 with a dictionary match (chance 147.8)
+   A' one shift per word, c = k - p                        :  1645 words tested,  147 with a dictionary match (chance 147.8)
+   B  progressive shift, c = p + k + s*j                   :  1132 words tested,  111 with a dictionary match (chance 118.2)
+   B' progressive, c = k + s*j - p                         :  1132 words tested,  108 with a dictionary match (chance 118.2)
+   Q  quadratic shift, c = p + k + s*j + u*j*j             :   559 words tested,    6 with a dictionary match (chance 4.1)
+   C1 plaintext autokey, c[j] = p[j] + p[j-1] + t          :  1132 words tested,  116 with a dictionary match (chance 113.8)
+   C2 plaintext autokey, c[j] = p[j] - p[j-1] + t          :  1132 words tested,  122 with a dictionary match (chance 118.2)
+   C3 plaintext autokey, c[j] = p[j-1] - p[j] + t          :  1132 words tested,  115 with a dictionary match (chance 118.2)
+   C4 plaintext autokey lag 2, c[j] = p[j] + p[j-2] + t    :   559 words tested,    2 with a dictionary match (chance 4.1)
+   C5 plaintext autokey lag 2, c[j] = p[j] - p[j-2] + t    :   559 words tested,    3 with a dictionary match (chance 4.1)
+   D1 ciphertext autokey, c[j] = p[j] + c[j-1] + t         :  1132 words tested,   88 with a dictionary match (chance 83.6)
+   D2 ciphertext autokey, c[j] = p[j] - c[j-1] + t         :  1132 words tested,   80 with a dictionary match (chance 83.6)
+   D3 ciphertext autokey, c[j] = c[j-1] - p[j] + t         :  1132 words tested,   94 with a dictionary match (chance 83.6)
+   D4 ciphertext autokey lag 2, c[j] = p[j] + c[j-2] + t   :   559 words tested,    2 with a dictionary match (chance 3.1)
+   D5 ciphertext autokey lag 2, c[j] = c[j-2] - p[j] + t   :   559 words tested,    2 with a dictionary match (chance 3.1)
+   F  word reversed + one shift                            :  1645 words tested,  133 with a dictionary match (chance 147.8)
+   G  runes in any order + one shift                       :   559 words tested,   14 with a dictionary match
+   H  affine per word, c = a*p + b                         :  1132 words tested,  152 with a dictionary match (chance 115.7)
+
+controls: every second word is an English word enciphered by the family named
+
+== control for family A
+   A  one shift per word, c = p + k                        :  1645 words tested,  899 with a dictionary match (chance 147.8)
+
+== control for family B
+   B  progressive shift, c = p + k + s*j                   :  1132 words tested,  636 with a dictionary match (chance 118.2)
+
+== control for family Q
+   Q  quadratic shift, c = p + k + s*j + u*j*j             :   559 words tested,  293 with a dictionary match (chance 4.1)
+
+== control for family C1
+   C1 plaintext autokey, c[j] = p[j] + p[j-1] + t          :  1132 words tested,  638 with a dictionary match (chance 113.8)
+
+== control for family D1
+   D1 ciphertext autokey, c[j] = p[j] + c[j-1] + t         :  1132 words tested,  616 with a dictionary match (chance 83.6)
+
+== control for family F
+   F  word reversed + one shift                            :  1645 words tested,  908 with a dictionary match (chance 147.8)
+
+== control for family G
+   G  runes in any order + one shift                       :   559 words tested,  296 with a dictionary match
+
+== control for family H
+   H  affine per word, c = a*p + b                         :  1132 words tested,  632 with a dictionary match (chance 115.7)

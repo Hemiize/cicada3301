@@ -1,0 +1,27 @@
+dictionary words by length: {9: 4150, 10: 2826, 11: 1644, 12: 898, 13: 467, 14: 191} ; words of 9+ runes; mismatch factor 0.03; 150000 steps x 32 runs
+
+== planted 1 (Emerson words in the even-sum slots, one mixed alphabet, five key runes per word): 95 words
+   score of the true order -655.2 (95 words read without a mismatch); of random orders -1539.6
+   run: best score -655.2; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -655.2; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -655.2; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -655.2; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+
+== planted 2 (Emerson words in the even-sum slots, one mixed alphabet, five key runes per word): 95 words
+   score of the true order -663.2 (95 words read without a mismatch); of random orders -1544.5
+   run: best score -663.2; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -663.2; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -663.2; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+   run: best score -663.2; runes placed as in the true order (up to a slide): 29 of 29; words read without a mismatch: 95
+
+== the text, even-sum words: 95 words; random orders score -1565.6
+   best scores of the runs: -1406.0 -1418.0 -1419.5 -1421.0 -1421.8 -1421.9 -1421.9 -1422.2
+   words read without a mismatch by the best order: 3
+   best order: O EO L N OE A U E X J I IA D NG M S Y T TH H F B G EA P W R AE C
+   read: 1360:A-L-E-X-A-N-D-E-R, 1853:C-O-N-D-E-M-N-E-D, 2492:C-O-M-M-A-N-D-E-D
+
+== the text, odd-sum words: 92 words; random orders score -1453.9
+   best scores of the runs: -1297.8 -1316.3 -1318.0 -1318.8 -1319.0 -1320.2 -1320.7 -1322.3
+   words read without a mismatch by the best order: 2
+   best order: O AE I B D P E NG R N TH A Y W M OE X IA J L H C EO S F U T G EA
+   read: 1527:G-U-I-D-E-L-I-N-E-S, 2509:C-O-M-M-U-N-I-S-T

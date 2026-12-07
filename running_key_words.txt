@@ -1,0 +1,22 @@
+[rune spelling] fragments of 8 runes: English text mean +8.4 (10th percentile +2.2); random runes mean -9.4
+[rune spelling] fragments of 10 runes: English text mean +10.8 (10th percentile +3.5); random runes mean -11.1
+[rune spelling] c = p + k: 343 words of 8+ runes; best key-fragment score per word: mean +5.19 (shuffled +5.32 +- 0.17); above the shuffled 99th percentile (+11.5): 5 (expected 3.4)
+[rune spelling] c = p - k: 343 words of 8+ runes; best key-fragment score per word: mean +5.34 (shuffled +5.22 +- 0.16); above the shuffled 99th percentile (+11.2): 5 (expected 3.4)
+[rune spelling] c = k - p: 343 words of 8+ runes; best key-fragment score per word: mean +5.07 (shuffled +5.32 +- 0.16); above the shuffled 99th percentile (+11.1): 4 (expected 3.4)
+      best: word 696 c = p - k: plain INFECTIONS, key TH-E-L-O-U-E-TH-E-M  score +14.9
+      best: word 650 c = k - p: plain SHARPENERS, key F-W-H-EA-T-A-N-D-TH-Y  score +14.6
+      best: word 1909 c = p + k: plain HERDSMAN, key B-R-NG-F-O-R-TH-E  score +14.4
+      best: word 460 c = p - k: plain PERVERTETH, key R-A-T-IA-N-TH-E-I-N  score +13.1
+      best: word 1299 c = p + k: plain SHIGELLA, key S-A-R-O-N-A-N-D  score +12.0
+[rune spelling] control (Emerson words + Mabinogion as running key in rune spelling) c = p + k: mean +10.41; above the shuffled 99th percentile: 128 of 343
+[letter spelling] fragments of 8 runes: English text mean +9.3 (10th percentile +4.1); random runes mean -10.5
+[letter spelling] fragments of 10 runes: English text mean +11.9 (10th percentile +5.3); random runes mean -11.7
+[letter spelling] c = p + k: 343 words of 8+ runes; best key-fragment score per word: mean +4.70 (shuffled +4.64 +- 0.17); above the shuffled 99th percentile (+11.3): 2 (expected 3.4)
+[letter spelling] c = p - k: 343 words of 8+ runes; best key-fragment score per word: mean +4.89 (shuffled +4.82 +- 0.17); above the shuffled 99th percentile (+11.6): 5 (expected 3.4)
+[letter spelling] c = k - p: 343 words of 8+ runes; best key-fragment score per word: mean +4.81 (shuffled +4.65 +- 0.16); above the shuffled 99th percentile (+10.9): 6 (expected 3.4)
+      best: word 2044 c = p - k: plain TRACEBACK, key H-E-E-I-H-A-U-I-D  score +14.0
+      best: word 46 c = p - k: plain WHENEVER, key H-E-Y-A-R-E-A-T  score +13.7
+      best: word 2528 c = p - k: plain JOURNALER, key T-E-N-T-S-I-N-T-O  score +12.8
+      best: word 2279 c = k - p: plain BACKPLANE, key U-N-G-U-S-H-A-L-L  score +12.3
+      best: word 46 c = k - p: plain QUADRANT, key R-Y-T-H-E-W-O-R  score +12.3
+[letter spelling] control (Emerson words + Mabinogion as running key in letter spelling) c = p + k: mean +10.94; above the shuffled 99th percentile: 147 of 343

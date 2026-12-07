@@ -1,0 +1,54 @@
+dictionary words by rune length: {9: 8630, 10: 5882, 11: 3437, 12: 1897, 13: 962, 14: 471}
+
+== the text (sections 7-15)
+   I1: 187 words tested, 25 with a dictionary word of the same signature
+         word 140 (9 runes) P-T-F-H-R-D-E-F-T ~ GWALCHMAI
+         word 157 (9 runes) H-D-N-IA-U-P-S-U-W ~ GLOSSPOST
+         word 277 (9 runes) P-NG-EO-P-O-I-L-E-F ~ EMPHYSEMA
+         word 580 (9 runes) F-R-C-B-U-J-R-AE-NG ~ BRASSERIE
+         word 629 (9 runes) EA-IA-EA-I-U-IA-EO-NG-D ~ BLACKSMITH
+         word 647 (9 runes) W-C-E-NG-R-EA-D-T-H ~ EXEMPLARS
+   I2: 187 words tested, 25 with a dictionary word of the same signature
+         word 2440 (9 runes) Y-E-A-S-OE-EO-U-A-IA ~ INTERESTS
+         word 2230 (9 runes) AE-A-F-O-Y-IA-A-N-H ~ SCEPTICAL
+         word 2279 (9 runes) P-X-U-AE-TH-B-F-J-TH ~ TRICYCLEN
+         word 612 (9 runes) D-X-EA-NG-F-R-IA-C-EO ~ HANNAFORD
+         word 591 (9 runes) NG-Y-X-S-A-OE-R-X-C ~ LIBBONOBO
+         word 978 (9 runes) EA-D-EO-X-C-EA-O-OE-E ~ EPHEMERAL
+   I4: 57 words tested, 48 with a dictionary word of the same signature
+         word 5 (11 runes) N-E-W-B-A-S-OE-EO-I-NG-U ~ FREEMASONRY
+         word 13 (11 runes) S-P-T-F-P-U-NG-Y-NG-X-IA ~ FULFILLMENT
+         word 159 (11 runes) EO-H-NG-C-TH-T-AE-J-T-X-H ~ FORESHADOWING
+         word 189 (11 runes) S-X-O-H-W-D-M-E-M-A-F ~ UNSOUNDNESS
+         word 473 (11 runes) OE-H-F-TH-X-J-OE-S-TH-Y-TH ~ FORGIVENESS
+         word 506 (11 runes) F-I-J-U-M-AE-N-C-M-EA-I ~ FORGETTABLE
+
+== runes shuffled (1)
+   I1: 187 words tested, 20 with a dictionary word of the same signature
+   I2: 187 words tested, 24 with a dictionary word of the same signature
+   I4: 57 words tested, 48 with a dictionary word of the same signature
+
+== runes shuffled (2)
+   I1: 187 words tested, 19 with a dictionary word of the same signature
+   I2: 187 words tested, 14 with a dictionary word of the same signature
+   I4: 57 words tested, 50 with a dictionary word of the same signature
+
+== runes shuffled (3)
+   I1: 187 words tested, 23 with a dictionary word of the same signature
+   I2: 187 words tested, 22 with a dictionary word of the same signature
+   I4: 57 words tested, 47 with a dictionary word of the same signature
+
+== control for I1: every second word of 9+ runes is a dictionary word under this family
+   I1: 187 words tested, 102 with a dictionary word of the same signature
+   I2: 187 words tested, 22 with a dictionary word of the same signature
+   I4: 57 words tested, 52 with a dictionary word of the same signature
+
+== control for I2: every second word of 9+ runes is a dictionary word under this family
+   I1: 187 words tested, 23 with a dictionary word of the same signature
+   I2: 187 words tested, 105 with a dictionary word of the same signature
+   I4: 57 words tested, 51 with a dictionary word of the same signature
+
+== control for I4: every second word of 9+ runes is a dictionary word under this family
+   I1: 187 words tested, 27 with a dictionary word of the same signature
+   I2: 187 words tested, 21 with a dictionary word of the same signature
+   I4: 57 words tested, 52 with a dictionary word of the same signature
