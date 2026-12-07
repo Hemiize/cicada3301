@@ -1,0 +1,40 @@
+pairs 2105 equal 104
+by number of odd-index runes in the word:
+   0 odd runes:   1/  10 = 10.00 %
+   1 odd runes:   2/  85 =  2.35 %
+   2 odd runes:  14/ 243 =  5.76 %
+   3 odd runes:  11/ 430 =  2.56 %
+   4 odd runes:  29/ 462 =  6.28 %
+   5 odd runes:  10/ 398 =  2.51 %
+   6 odd runes:  22/ 272 =  8.09 %
+   7 odd runes:   8/ 132 =  6.06 %
+   8 odd runes:   6/  60 = 10.00 %
+   9 odd runes:   0/   6 =  0.00 %
+  10 odd runes:   1/   7 = 14.29 %
+by number of even-index runes in the word:
+   0 even runes:   0/   4 =  0.00 %
+   1 even runes:   2/  65 =  3.08 %
+   2 even runes:  14/ 200 =  7.00 %
+   3 even runes:  17/ 370 =  4.59 %
+   4 even runes:  28/ 538 =  5.20 %
+   5 even runes:  18/ 397 =  4.53 %
+   6 even runes:  17/ 283 =  6.01 %
+   7 even runes:   2/ 149 =  1.34 %
+   8 even runes:   3/  73 =  4.11 %
+   9 even runes:   3/  26 = 11.54 %
+by sum of the halves (index // 2) mod 2, inside each parity class:
+  word sum even, halves sum even: 38/512 = 7.42 %
+  word sum even, halves sum odd: 35/542 = 6.46 %
+  word sum odd, halves sum even: 16/515 = 3.11 %
+  word sum odd, halves sum odd: 15/536 = 2.80 %
+by word length and parity:
+  L= 6: even 8/122  odd 1/134
+  L= 7: even 13/196  odd 6/236
+  L= 8: even 16/243  odd 6/225
+  L= 9: even 9/152  odd 6/160
+  L=10: even 13/130  odd 7/130
+  L=11: even 4/90  odd 4/102
+  L=12: even 6/70  odd 0/56
+  L=13: even 2/24  odd 1/8
+  L=14: even 2/27  odd 0/0
+parity of the echo rune itself (equal pairs only): even-index 46 odd-index 58

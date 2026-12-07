@@ -1299,9 +1299,14 @@
    "t": 1796642316.790274,
    "kind": "info",
    "text": "The parity flag belongs to the whole word (not to the runes between an echo pair) and behaves like a fair coin."
+  },
+  {
+   "t": 1796642541.4322405,
+   "kind": "info",
+   "text": "Echo rate by the number of odd-index runes in a word alternates cleanly (2: 5.8 %, 3: 2.6 %, 4: 6.3 %, 5: 2.5 %, 6: 8.1 %): a true parity effect. The four apostrophe words have enciphered tails (W, Y, T, C)."
   }
  ],
- "updated": 1796642316.8459697,
+ "updated": 1796642541.4322422,
  "fingerprint": [
   [
    "Runes in sections 7-15",
