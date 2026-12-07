@@ -1,0 +1,33 @@
+chance agreement of bits 0-4 for flat independent runes: 0.501 0.501 0.505 0.505 0.505
+unread text, all words:
+   d=2: 7247 pairs; XOR histogram without zero: chi-square 27.8 on 30; agreement of bits 0-4: 0.501 0.501 0.512 0.513 0.504
+   d=3: 4882 pairs; XOR histogram without zero: chi-square 15.8 on 30; agreement of bits 0-4: 0.503 0.503 0.515 0.500 0.509
+   d=4: 3237 pairs; XOR histogram without zero: chi-square 37.1 on 30; agreement of bits 0-4: 0.515 0.511 0.523 0.510 0.501
+   d=5: 2105 pairs; XOR histogram without zero: chi-square 32.0 on 30; agreement of bits 0-4: 0.505 0.510 0.527 0.522 0.510
+   d=6: 1290 pairs; XOR histogram without zero: chi-square 38.5 on 30; agreement of bits 0-4: 0.500 0.533 0.499 0.467 0.505
+   d=7: 731 pairs; XOR histogram without zero: chi-square 27.4 on 30; agreement of bits 0-4: 0.502 0.498 0.514 0.517 0.492
+   d=8: 388 pairs; XOR histogram without zero: chi-square 41.1 on 30; agreement of bits 0-4: 0.456 0.510 0.503 0.495 0.505
+unread text, words with an even index sum:
+  even d=2: 3614 pairs; XOR histogram without zero: chi-square 36.9 on 30; agreement of bits 0-4: 0.507 0.506 0.511 0.508 0.507
+  even d=3: 2435 pairs; XOR histogram without zero: chi-square 23.9 on 30; agreement of bits 0-4: 0.504 0.503 0.509 0.505 0.506
+  even d=4: 1603 pairs; XOR histogram without zero: chi-square 40.4 on 30; agreement of bits 0-4: 0.517 0.518 0.540 0.505 0.506
+  even d=5: 1054 pairs; XOR histogram without zero: chi-square 35.6 on 30; agreement of bits 0-4: 0.519 0.528 0.545 0.546 0.516
+  even d=6: 658 pairs; XOR histogram without zero: chi-square 38.0 on 30; agreement of bits 0-4: 0.491 0.527 0.517 0.465 0.502
+  even d=7: 384 pairs; XOR histogram without zero: chi-square 28.1 on 30; agreement of bits 0-4: 0.495 0.479 0.536 0.534 0.479
+  even d=8: 208 pairs; XOR histogram without zero: chi-square 34.5 on 30; agreement of bits 0-4: 0.452 0.553 0.486 0.471 0.486
+unread text, words with an odd index sum:
+  odd d=2: 3633 pairs; XOR histogram without zero: chi-square 39.6 on 30; agreement of bits 0-4: 0.494 0.497 0.514 0.519 0.501
+  odd d=3: 2447 pairs; XOR histogram without zero: chi-square 21.6 on 30; agreement of bits 0-4: 0.503 0.503 0.520 0.495 0.511
+  odd d=4: 1634 pairs; XOR histogram without zero: chi-square 24.7 on 30; agreement of bits 0-4: 0.514 0.503 0.506 0.514 0.497
+  odd d=5: 1051 pairs; XOR histogram without zero: chi-square 25.7 on 30; agreement of bits 0-4: 0.491 0.491 0.509 0.497 0.503
+  odd d=6: 632 pairs; XOR histogram without zero: chi-square 34.3 on 30; agreement of bits 0-4: 0.509 0.540 0.481 0.470 0.508
+  odd d=7: 347 pairs; XOR histogram without zero: chi-square 32.0 on 30; agreement of bits 0-4: 0.510 0.519 0.490 0.499 0.507
+  odd d=8: 180 pairs; XOR histogram without zero: chi-square 30.0 on 30; agreement of bits 0-4: 0.461 0.461 0.522 0.522 0.528
+control (English, five fresh XOR keys per word):
+   d=2: 7311 pairs; XOR histogram without zero: chi-square 24.4 on 30; agreement of bits 0-4: 0.493 0.496 0.510 0.518 0.503
+   d=3: 5002 pairs; XOR histogram without zero: chi-square 31.2 on 30; agreement of bits 0-4: 0.497 0.510 0.505 0.515 0.514
+   d=4: 3444 pairs; XOR histogram without zero: chi-square 29.8 on 30; agreement of bits 0-4: 0.489 0.507 0.501 0.497 0.519
+   d=5: 2283 pairs; XOR histogram without zero: chi-square 105.2 on 30; agreement of bits 0-4: 0.533 0.521 0.536 0.520 0.536
+   d=6: 1453 pairs; XOR histogram without zero: chi-square 27.8 on 30; agreement of bits 0-4: 0.502 0.487 0.512 0.503 0.482
+   d=7: 872 pairs; XOR histogram without zero: chi-square 30.7 on 30; agreement of bits 0-4: 0.453 0.485 0.526 0.516 0.499
+   d=8: 510 pairs; XOR histogram without zero: chi-square 35.8 on 30; agreement of bits 0-4: 0.488 0.494 0.531 0.498 0.539

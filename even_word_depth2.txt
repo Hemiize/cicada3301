@@ -1,0 +1,46 @@
+even-sum words
+   k = 1..3: 565 of 13894 equal; permuted 476.5 ± 21.5 (largest 547); z +4.12; P 0.0000
+   k = 1..6: 1095 of 27749 equal; permuted 952.7 ± 30.1 (largest 1052); z +4.72; P 0.0000
+   k = 1..10: 1691 of 46153 equal; permuted 1581.7 ± 39.5 (largest 1716); z +2.77; P 0.0010
+odd-sum words
+   k = 1..3: 466 of 14048 equal; permuted 481.6 ± 21.9 (largest 551); z -0.71; P 0.7695
+   k = 1..6: 934 of 28003 equal; permuted 962.8 ± 30.6 (largest 1076); z -0.94; P 0.8310
+   k = 1..10: 1585 of 46647 equal; permuted 1602.8 ± 37.9 (largest 1742); z -0.47; P 0.6805
+all words
+   k = 1..3: 969 of 27933 equal; permuted 961.3 ± 30.1 (largest 1072); z +0.26; P 0.3990
+   k = 1..6: 1951 of 55883 equal; permuted 1920.5 ± 43.9 (largest 2072); z +0.69; P 0.2430
+   k = 1..10: 3269 of 93054 equal; permuted 3201.5 ± 54.6 (largest 3446); z +1.24; P 0.1075
+even-sum words, k = 1..6, by place (permutation null 500):
+   place 0: 361 of 8655 (4.17 %); permuted 299.9 ± 16.5; z +3.71
+   place 1: 309 of 8145 (3.79 %); permuted 278.9 ± 15.7; z +1.91
+   place 2: 233 of 5754 (4.05 %); permuted 196.1 ± 13.9; z +2.65
+   place 3: 107 of 2890 (3.70 %); permuted 99.3 ± 9.2; z +0.84
+   place 4: 46 of 1225 (3.76 %); permuted 43.1 ± 6.3; z +0.45
+   place 5: 26 of 615 (4.23 %); permuted 21.3 ± 4.8; z +0.97
+   place 6: 7 of 280 (2.50 %); permuted 9.9 ± 3.0; z -0.97
+   place 7: 3 of 125 (2.40 %); permuted 3.9 ± 1.8; z -0.46
+by length of the shorter word of the pair:
+   shorter word 1-1 runes: 26 of 510 (5.10 %), far pairs 3.35 %, z +2.20
+   shorter word 2-2 runes: 207 of 4782 (4.33 %), far pairs 3.38 %, z +3.64
+   shorter word 3-3 runes: 329 of 8592 (3.83 %), far pairs 3.39 %, z +2.24
+   shorter word 4-4 runes: 280 of 6660 (4.20 %), far pairs 3.39 %, z +3.67
+   shorter word 5-6 runes: 179 of 5060 (3.54 %), far pairs 3.49 %, z +0.18
+   shorter word 7-14 runes: 74 of 2145 (3.45 %), far pairs 3.37 %, z +0.20
+by section:
+   section 7: 61 of 1218 (5.01 %)
+   section 8: 99 of 2365 (4.19 %)
+   section 9: 130 of 4023 (3.23 %)
+   section 10: 0 of 4 (0.00 %)
+   section 11: 151 of 3767 (4.01 %)
+   section 12: 78 of 2013 (3.87 %)
+   section 13: 132 of 3289 (4.01 %)
+   section 14: 141 of 3287 (4.29 %)
+   section 15: 281 of 7252 (3.87 %)
+in blocks of 100 even-sum words (rate in %, k = 1..6):
+   4.4 4.5 2.6 3.9 4.0 4.1 3.8 4.1 4.0 4.3 3.9 4.4 3.5 3.8
+pairs of even-sum words (k <= 6) that share 3 or more runes at the same place: 4
+   3 shared: word 2877 H-EA-A-C-I-M-X-J-M-E   word 2886 B-EA-F-X-I-M-U-C-P-H-NG-L-EO
+   3 shared: word 1946 I-R-G-T-EA   word 1948 I-R-G
+   3 shared: word 1940 I-AE-L-S-NG-J-J-IA   word 1945 I-AE-L-M
+   3 shared: word 372 EA-IA-I-C   word 379 L-IA-I-C
+   permuted: 1.4 ± 1.2 (largest 5)

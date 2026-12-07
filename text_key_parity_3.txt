@@ -1,0 +1,15 @@
+  Blake, Songs, runes (rune spelling) (36143 elements) done, largest z so far 5.64  [78s]
+  Blake, Songs, letters (38016 elements) done, largest z so far 5.68  [172s]
+  Blake, Songs, word prime sums (8704 elements) done, largest z so far 5.68  [180s]
+  Blake, Songs, word index sums (8704 elements) done, largest z so far 5.68  [188s]
+  Blake, Songs, word lengths (letters) (8704 elements) done, largest z so far 5.68  [196s]
+Blake, Songs: 65 combinations, 1239871 offsets; largest z:
+   z =  5.68  letters  law B all  offset 5704 of 25060
+   z =  5.64  runes (rune spelling)  law B sec  offset 7577 of 32827
+   z =  5.34  letters  law P3 all  offset 5704 of 25060
+   z =  5.04  runes (rune spelling)  law P2 all  offset 8961 of 24241
+   z =  5.02  runes (rune spelling)  law P3 sec  offset 32099 of 32827
+   z =  4.97  runes (rune spelling)  law Q3 sec  offset 7577 of 32827
+   z =  4.93  word index sums  law Q1 sec  offset 2293 of 5196
+   z =  4.82  runes (rune spelling)  law A sec  offset 2278 of 32470
+   mean of the largest z per combination 4.31

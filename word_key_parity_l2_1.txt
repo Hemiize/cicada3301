@@ -1,0 +1,13 @@
+laws: P1 sec (max index 3480), P1 all (max index 13722), P2 sec (max index 3039), P2 all (max index 11901), P3 sec (max index 3315), P3 all (max index 12955), Q1 sec (max index 3507), Q1 all (max index 13710), Q2 sec (max index 3049), Q2 all (max index 11904), Q3 sec (max index 3315), Q3 all (max index 12955)
+control (tau(n), law P1 sec, offset 777): z = 260.4 at offset 777; other offsets at most 44.84; the same text read with law P3 sec: 4.90
+  200 streams, largest z so far 5.25  [218s]
+two-level sequences part 1/5, offsets 0-300: 321 streams x 6 index laws; largest z:
+   z =  5.25  digrev(Omega(n))  law Q1 sec  offset 25 (of 301)
+   z =  5.24  x div 2(phi(semiprime_n))  law Q3 sec  offset 15 (of 301)
+   z =  5.20  digrev(Omega(n))  law P2 all  offset 43 (of 301)
+   z =  5.15  x(x+1)/2(phi(p_n))  law P2 all  offset 77 (of 301)
+   z =  5.14  digrev(x^2(composite_n))  law Q3 sec  offset 111 (of 301)
+   z =  5.10  nextprime(Omega(n))  law Q1 sec  offset 25 (of 301)
+   z =  5.08  gpf(tau(n))  law Q1 sec  offset 297 (of 301)
+   z =  5.06  lpf(Omega(composite_n))  law P3 sec  offset 93 (of 301)
+[310s]

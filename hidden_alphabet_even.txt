@@ -1,0 +1,5 @@
+even-sum words: 981 unequal pairs, identity chi-square 19.2, after the climb 133.5  [0s]
+odd-sum words: 1020 unequal pairs, identity chi-square 31.4, after the climb 142.4  [0s]
+shuffled second runes (even-sum pairs, 8 times): 137.7 ± 11.6 (largest 157.6)  [1s]
+planted (letters, hidden alphabet, fresh added key per word and place, 981 pairs, 4 texts): 150.7 ± 15.3 (smallest 137.8)  [1s]
+planted (runes, hidden alphabet, fresh added key per word and place, 981 pairs, 4 texts): 154.0 ± 11.0 (smallest 144.8)  [1s]

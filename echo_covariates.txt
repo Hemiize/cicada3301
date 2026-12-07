@@ -1,0 +1,11 @@
+2105 five-apart pairs inside words, 104 equal
+304 tests; largest z 11.82; flags dealt at random: largest z 4.31 ± 1.28, share of deals at least as large 0.000
+  z +11.82  index sum of the word itself mod 2: 73/1054 31/1051
+  z +9.07  index sum of the word itself mod 4: 47/550 11/497 26/504 20/554
+  z +8.49  last rune of the word mod 2: 38/1131 66/974
+  z +7.74  last rune of the word mod 8: 8/303 11/291 13/306 19/339 9/314 22/166 8/208 14/178
+  z +6.61  last rune of the word mod 6: 12/336 17/368 16/432 35/349 10/363 14/257
+  z +6.07  index sum of the word itself mod 8: 21/280 8/250 15/224 10/258 26/270 3/247 11/280 10/296
+  z +4.75  running index sum of all earlier words mod 2: 40/1089 64/1016
+  z +4.72  index sum of the word itself mod 6: 27/379 11/338 17/303 12/365 29/372 8/348
+control (echo only after words with an even prime sum): largest z 14.99 at prime sum of the word before mod 2

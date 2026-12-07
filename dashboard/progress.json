@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Hunting the mechanism behind the five-rune cycle inside words; looking at the 86 remaining doubles and at single-word patterns",
-  "since": 1796616128.4453132
+  "text": "Parity lead confirmed by a second test; mapping the hot stretches where even-sum words share one alphabet per place",
+  "since": 1796627231.6595304
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1214,9 +1214,19 @@
    "t": 1796623093.9737475,
    "kind": "clue",
    "text": "Five-apart echo measured by words: repeated rune pairs five apart (shape of RESTORES, REQUIRE) are as frequent as in English (8 against 7-9, chance 1.6); single pairs at about half the English rate. Fits a five-cycle that holds in about half of the long words."
+  },
+  {
+   "t": 1796624742.9643924,
+   "kind": "clue",
+   "text": "New lead: five-apart equal pairs sit in words whose rune indices add up to an even number (6.9 % against 3.0 %; chance 3.45 %, English 6-8 %). About 1 in 1,200 for the scan it came from. If real, the words are of two kinds and only one kind reuses its alphabets five apart."
+  },
+  {
+   "t": 1796627230.9292314,
+   "kind": "clue",
+   "text": "Second sign for the parity lead: nearby even-sum words share runes at the same place (z 4.7, 0 of 2,000 deals); it sits in hot stretches such as I-R / I-R-G / I-R-G-T-EA in section 14"
   }
  ],
- "updated": 1796623093.9737494,
+ "updated": 1796627231.659532,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2107,6 +2117,69 @@
    "control": "words shuffled in sections",
    "verdict": "negative",
    "detail": "short words repeat at chance: key has full entropy at every word"
+  },
+  {
+   "round": 14,
+   "what": "Which words carry the five-apart echo? 23 word coordinates mod 2-12, 28, 29",
+   "tests": 304,
+   "top": "even index sum 73/1054, odd 31/1051",
+   "control": "5 of 6,000 random deals as large",
+   "verdict": "open",
+   "detail": "lead at about 1 in 1,200 for the scan; three strong echo words have odd sums; wider scans (1,538 numberings and moduli, 511 parity masks, free two-class split) find nothing stronger"
+  },
+  {
+   "round": 14,
+   "what": "Bitwise XOR between runes of a word (five fresh XOR keys per word)",
+   "tests": 21,
+   "top": "chi 35.6 on 30",
+   "control": "chi 105 planted",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Key streams under index laws split by word parity (sequences, compositions, three texts)",
+   "tests": 600000,
+   "top": "largest z 5.34",
+   "control": "control z 260 and 288",
+   "verdict": "negative",
+   "detail": "word_key_parity.py, text_key_parity.py"
+  },
+  {
+   "round": 14,
+   "what": "Key of even-sum words as a function of visible coordinates (920 class systems)",
+   "tests": 920,
+   "top": "largest honest z 3.47",
+   "control": "control z 126",
+   "verdict": "negative",
+   "detail": "even_class_kappa.py"
+  },
+  {
+   "round": 14,
+   "what": "Nearby even-sum words share runes at the same place",
+   "tests": 2000,
+   "top": "1,095 against 953 ± 30, z 4.7, none of 2,000 deals as high",
+   "control": "odd-sum words z -0.9",
+   "verdict": "positive",
+   "detail": "even_word_depth2.py; second sign for the parity split"
+  },
+  {
+   "round": 14,
+   "what": "Hot stretches: windows of 8 even-sum words",
+   "tests": 500,
+   "top": "15 windows above z 4 against 2.2 ± 2.1",
+   "control": "permutation null",
+   "verdict": "positive",
+   "detail": "even_hot_stretches.py"
+  },
+  {
+   "round": 14,
+   "what": "Hot stretches as English under one shift per place",
+   "tests": 20,
+   "top": "differences z 2.6; dictionary search z -2.0 to +2.9",
+   "control": "planted z 6.0; English stretches solved",
+   "verdict": "negative",
+   "detail": "hot_differences.py, hot_shift_search.py"
   }
  ]
 }

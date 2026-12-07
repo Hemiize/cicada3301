@@ -1,0 +1,34 @@
+even-sum words
+   same sentence: k=1: 3.61 (+0.6)  k=2: 4.39 (+2.9)  k=3: 4.68 (+4.1)  k=4: 3.84 (+1.3)  k=5: 3.70 (+0.7)  k=6: 4.01 (+1.5)  k=7: 3.47 (+0.1)  k=8: 2.78 (-1.5)  k=9: 3.29 (-0.3)  k=10: 4.07 (+1.3)  k=11: 3.33 (-0.2)  k=12: 3.48 (+0.0)  k=13: 3.15 (-0.5)  k=14: 3.85 (+0.8)  k=15: 5.45 (+2.9)  k=16: 3.97 (+0.7)
+      k = 1..3: 465 of 11112; permuted 381.1 ± 19.6; z +4.29
+      k = 1..6: 766 of 18943; permuted 649.8 ± 25.3; z +4.60
+      k = 7..16: 410 of 11581; permuted 397.5 ± 18.2; z +0.69
+      k = 1..16: 1176 of 30524; permuted 1047.2 ± 31.4; z +4.11
+   different sentence: k=1: 4.95 (+1.8)  k=2: 3.52 (+0.1)  k=3: 3.16 (-0.5)  k=4: 3.69 (+0.5)  k=5: 3.75 (+0.8)  k=6: 3.93 (+1.3)  k=7: 2.79 (-1.7)  k=8: 3.50 (+0.3)  k=9: 3.50 (+0.2)  k=10: 2.87 (-1.7)  k=11: 3.61 (+0.7)  k=12: 3.33 (-0.2)  k=13: 3.48 (+0.2)  k=14: 3.53 (+0.3)  k=15: 3.35 (-0.3)  k=16: 3.40 (-0.1)
+      k = 1..3: 100 of 2782; permuted 95.3 ± 9.7; z +0.48
+      k = 1..6: 329 of 8806; permuted 302.2 ± 16.5; z +1.62
+      k = 7..16: 1154 of 34448; permuted 1178.0 ± 33.5; z -0.71
+      k = 1..16: 1483 of 43254; permuted 1480.2 ± 37.9; z +0.07
+   all pairs inside a sentence, any distance: 1363 of 35730 (3.81 %); permuted 1223.3 ± 33.0; z +4.24
+   per sentence (96 sentences with 30+ pairs): z mean +0.36, sd 1.07 (permuted sd 0.99 ± 0.08); largest z +4.48 (permuted largest 3.03 ± 0.68); sentences above z = 2: 5 (permuted 3.6)
+      sentence 7 (section 7, 26 words, 10 even): 12 of 109 = 11.0 %, z +4.5
+      sentence 114 (section 14, 64 words, 34 even): 88 of 1705 = 5.2 %, z +3.9
+      sentence 85 (section 13, 24 words, 12 even): 16 of 236 = 6.8 %, z +3.0
+      sentence 131 (section 15, 17 words, 12 even): 12 of 192 = 6.2 %, z +2.2
+      sentence 100 (section 13, 13 words, 6 even): 4 of 45 = 8.9 %, z +2.2
+      sentence 139 (section 15, 9 words, 5 even): 3 of 33 = 9.1 %, z +1.9
+      sentence 80 (section 12, 16 words, 8 even): 6 of 93 = 6.5 %, z +1.9
+      sentence 8 (section 7, 36 words, 21 even): 31 of 680 = 4.6 %, z +1.8
+odd-sum words
+   same sentence: k=1: 3.48 (+0.1)  k=2: 3.12 (-1.1)  k=3: 3.42 (-0.0)  k=4: 3.20 (-0.7)  k=5: 3.31 (-0.4)  k=6: 3.33 (-0.3)  k=7: 3.59 (+0.4)  k=8: 3.44 (-0.1)  k=9: 3.80 (+0.8)  k=10: 2.92 (-1.1)  k=11: 3.12 (-0.6)  k=12: 3.26 (-0.3)  k=13: 3.42 (-0.0)  k=14: 3.07 (-0.6)  k=15: 3.00 (-0.6)  k=16: 3.07 (-0.5)
+      k = 1..3: 370 of 11071; permuted 380.4 ± 19.2; z -0.54
+      k = 1..6: 617 of 18619; permuted 640.2 ± 24.4; z -0.95
+      k = 7..16: 398 of 11933; permuted 410.5 ± 20.2; z -0.62
+      k = 1..16: 1015 of 30552; permuted 1050.7 ± 32.2; z -1.11
+   different sentence: k=1: 4.05 (+0.7)  k=2: 3.33 (-0.2)  k=3: 2.85 (-1.1)  k=4: 2.74 (-1.7)  k=5: 3.87 (+1.1)  k=6: 3.62 (+0.5)  k=7: 3.33 (-0.3)  k=8: 2.90 (-1.6)  k=9: 4.00 (+1.7)  k=10: 3.72 (+0.9)  k=11: 3.38 (-0.1)  k=12: 3.59 (+0.5)  k=13: 3.53 (+0.4)  k=14: 3.35 (-0.3)  k=15: 3.62 (+0.8)  k=16: 3.32 (-0.4)
+      k = 1..3: 96 of 2977; permuted 102.3 ± 10.1; z -0.63
+      k = 1..6: 317 of 9384; permuted 322.6 ± 17.2; z -0.32
+      k = 7..16: 1198 of 34429; permuted 1180.6 ± 35.9; z +0.48
+      k = 1..16: 1515 of 43813; permuted 1503.2 ± 39.9; z +0.30
+   all pairs inside a sentence, any distance: 1265 of 37745 (3.35 %); permuted 1298.9 ± 36.5; z -0.93
+   per sentence (97 sentences with 30+ pairs): z mean -0.12, sd 0.92 (permuted sd 0.99 ± 0.08); largest z +2.64 (permuted largest 3.14 ± 0.69); sentences above z = 2: 3 (permuted 3.6)

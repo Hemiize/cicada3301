@@ -1,0 +1,13 @@
+English, share of the non-zero differences, place 0 (flat 3.57 %): 3.8 3.3 3.0 2.5 4.2 3.2 5.0 4.7 3.1 2.7 2.8 3.4 4.2 4.1 4.1 4.2 3.4 2.8 2.7 3.1 4.7 5.0 3.2 4.2 2.5 3.0 3.3 3.8
+   information per pair against flat (nats), places 0..5: 0.023 0.121 0.009 0.021 0.024 0.018
+hot windows above z = 4.0: 65 even-sum words, 660 non-zero same-place differences; score -13.7; random differences -33.2 ± 7.4; z +2.62; best scaled difference (x11): -15.4
+   cold rest: 29346 differences; score -1324.6; random -1361.7 ± 45.1; z +0.82
+hot windows above z = 3.0: 155 even-sum words, 1874 non-zero same-place differences; score -67.7; random differences -90.9 ± 13.3; z +1.75; best scaled difference (x11): -58.0
+   cold rest: 26700 differences; score -1216.2; random -1225.4 ± 53.1; z +0.17
+hot windows above z = 2.5: 225 even-sum words, 2764 non-zero same-place differences; score -113.1; random differences -131.7 ± 16.0; z +1.16; best scaled difference (x2): -86.0
+   cold rest: 24606 differences; score -1122.8; random -1146.7 ± 40.9; z +0.58
+hot windows above z = 2.0: 408 even-sum words, 5532 non-zero same-place differences; score -241.7; random differences -263.9 ± 22.2; z +1.00; best scaled difference (x2): -220.5
+   cold rest: 20045 differences; score -911.7; random -920.1 ± 42.2; z +0.20
+control (Emerson, one shift per place, every second word, all 1446 words): 27042 differences; score +1230.0; random -1318.4 ± 56.9; z +44.8; per pair 0.045 nats
+control 2 (12 % of the windows English under place shifts, rest noise), hot windows above z = 3.0: 148 words, 1775 differences; score -5.8; random -82.2 ± 12.7; z +6.03
+control 2 (12 % of the windows English under place shifts, rest noise), hot windows above z = 2.0: 332 words, 4448 differences; score -77.5; random -203.8 ± 20.3; z +6.21

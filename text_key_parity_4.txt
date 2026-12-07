@@ -1,0 +1,15 @@
+  Liber AL, runes (rune spelling) (199656 elements) done, largest z so far 5.76  [496s]
+  Liber AL, letters (204807 elements) done, largest z so far 5.76  [883s]
+  Liber AL, word prime sums (48875 elements) done, largest z so far 5.76  [962s]
+  Liber AL, word index sums (48875 elements) done, largest z so far 5.76  [1042s]
+  Liber AL, word lengths (letters) (48875 elements) done, largest z so far 5.76  [1121s]
+Liber AL: 95 combinations, 9681332 offsets; largest z:
+   z =  5.76  runes (rune spelling)  law C sec  offset 169753 of 196882
+   z =  5.73  letters  law B all  offset 78592 of 191851
+   z =  5.53  word lengths (letters)  law P3 all  offset 3778 of 35919
+   z =  5.52  letters  law C all  offset 146712 of 193956
+   z =  5.41  letters  law Q3 sec  offset 118316 of 201491
+   z =  5.34  runes (rune spelling)  law C all  offset 178090 of 188805
+   z =  5.33  letters  law B sec  offset 195710 of 201491
+   z =  5.30  letters  law Q3 all  offset 59971 of 191851
+   mean of the largest z per combination 4.68

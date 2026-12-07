@@ -1,0 +1,7 @@
+index parity: chi-square 17.7
+best split found: chi-square 24.6: even count 23/963, odd count 81/1142
+   class 1: F U O G H J EO P X S T B E L OE A AE EA | class 0: TH R C W N I M NG D Y IA
+   runes on which it differs from index parity (or its complement): 11
+control (flags dealt at random, same search): best chi-square 17.1 ± 2.6, largest 24.0; share at least as large as the real 0.000
+single runes (parity of that rune's count in the word): chi-square
+   F:0.5 U:1.0 TH:0.5 O:1.2 R:0.0 C:0.4 G:0.0 W:3.9 H:2.5 N:3.3 I:3.7 J:1.0 EO:3.0 P:0.3 X:1.3 S:0.0 T:9.4 B:8.1 E:8.0 M:1.1 L:1.2 NG:1.9 OE:1.7 D:0.0 A:0.0 AE:1.5 Y:0.1 IA:3.7 EA:0.8

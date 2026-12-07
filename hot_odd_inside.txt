@@ -1,0 +1,13 @@
+hot windows above z = 4.0: 105 words of the text, 64 even-sum and 41 odd-sum (61.0 % even; whole text 49.9 %)
+   odd-sum with odd-sum inside hot ranges: 18 of 464 (3.88 %); permuted 16.0 ± 3.9; z +0.51
+   odd-sum with even-sum inside hot ranges: 29 of 1075 (2.70 %); permuted 36.5 ± 7.4; z -1.01
+hot windows above z = 3.0: 254 words of the text, 149 even-sum and 105 odd-sum (58.7 % even; whole text 49.9 %)
+   odd-sum with odd-sum inside hot ranges: 44 of 1166 (3.77 %); permuted 40.6 ± 6.1; z +0.56
+   odd-sum with even-sum inside hot ranges: 96 of 2973 (3.23 %); permuted 100.3 ± 11.5; z -0.37
+hot windows above z = 2.5: 427 words of the text, 235 even-sum and 192 odd-sum (55.0 % even; whole text 49.9 %)
+   odd-sum with odd-sum inside hot ranges: 87 of 2394 (3.63 %); permuted 82.1 ± 8.9; z +0.55
+   odd-sum with even-sum inside hot ranges: 172 of 5263 (3.27 %); permuted 179.7 ± 15.2; z -0.51
+hot windows above z = 2.0: 738 words of the text, 396 even-sum and 342 odd-sum (53.7 % even; whole text 49.9 %)
+   odd-sum with odd-sum inside hot ranges: 163 of 4813 (3.39 %); permuted 164.8 ± 12.4; z -0.14
+   odd-sum with even-sum inside hot ranges: 311 of 9914 (3.14 %); permuted 343.0 ± 20.4; z -1.57
+text words spanned by 8 even-sum words: all windows mean 15.01; windows above z = 3: 12.60; above z = 4: 12.67; sd over all windows 4.04

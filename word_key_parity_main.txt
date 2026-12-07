@@ -1,0 +1,22 @@
+laws: P1 sec (max index 3480), P1 all (max index 13722), P2 sec (max index 3039), P2 all (max index 11901), P3 sec (max index 3315), P3 all (max index 12955), Q1 sec (max index 3507), Q1 all (max index 13710), Q2 sec (max index 3049), Q2 all (max index 11904), Q3 sec (max index 3315), Q3 all (max index 12955)
+control (tau(n), law P1 sec, offset 777): z = 260.4 at offset 777; other offsets at most 44.84; the same text read with law P3 sec: 4.90
+50 main streams  [165s]
+main streams, offsets 0-3000: 50 streams x 6 index laws; largest z:
+   z =  5.24  rad(n)  law P2 all  offset 1695 (of 3001)
+   z =  5.03  1/3301 b29  law Q3 sec  offset 320 (of 874)
+   z =  4.83  sigma(n)  law P3 all  offset 2559 (of 3001)
+   z =  4.82  semiprimes  law Q2 all  offset 301 (of 3001)
+   z =  4.80  p_n * p_(n+1)  law P2 sec  offset 96 (of 3001)
+   z =  4.79  Collatz steps  law Q2 all  offset 2512 (of 3001)
+   z =  4.78  composites  law P3 sec  offset 2990 (of 3001)
+   z =  4.78  prime gaps  law Q1 all  offset 797 (of 3001)
+one-level sequences, offsets 0-3000: 101 streams x 6 index laws; largest z:
+   z =  5.49  tau(semiprime_n)  law Q3 sec  offset 1716 (of 3001)
+   z =  5.43  tau(semiprime_n)  law P1 all  offset 2948 (of 3001)
+   z =  5.31  x(x+1)/2(semiprime_n)  law Q1 all  offset 1052 (of 3001)
+   z =  5.29  tau(semiprime_n)  law P2 all  offset 2689 (of 3001)
+   z =  5.24  phi(semiprime_n)  law Q3 sec  offset 15 (of 3001)
+   z =  5.24  rad(n)  law P2 all  offset 1695 (of 3001)
+   z =  5.21  lpf(composite_n)  law Q1 all  offset 2076 (of 3001)
+   z =  5.19  gpf(squarefree_n)  law Q1 all  offset 2607 (of 3001)
+[905s]

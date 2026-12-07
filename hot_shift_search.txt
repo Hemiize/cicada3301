@@ -1,0 +1,25 @@
+control: English stretches of 10 words (every second word) under a random place key
+   best score -75.3 (true key found: True); place-shuffled -156.0;  A-R-E TH-E C-L-I-M-A-T-E TH-E S-O-I-L N-O-T F-E-U-E-R-S T-I-G-E-R-S S-C-O-R-P-I-O-N-S S-A-M-E
+   best score -77.5 (true key found: True); place-shuffled -155.9;  U-N-D-E-R-L-I-E-S N-A-T-U-R-E C-O-N-D-I-T-I-O-N M-A-N E-X-C-E-S-S A E-U-E-R-Y A-N E-U-E-R-Y H-A-TH
+   best score -65.1 (true key found: True); place-shuffled -160.9;  S-O-U-R E-U-I-L G-O-O-D F-A-C-U-L-T-Y I-S R-E-C-E-I-U-E-R P-L-EA-S-U-R-E A-N P-E-N-A-L-T-Y O-N
+hot stretches (even-sum words only), score per word in brackets:
+   words 1939..1955 (12 words), p = c - k: best -176.0 [-14.67]; place-shuffled -177.9 ± 4.6 (best -169.6); z +0.4;  S-T D-I-S-R-J-A-AE-OE D-E J-OE-S-C-Y-IA-Y B-U-D D-I-S-H D-E-U-C-E AE-W-O-J-A-EA-U-R-NG D-E-U R-E R-Y-NG-C F-I-AE
+   words 1939..1955 (12 words), p = k - c: best -170.5 [-14.21]; place-shuffled -179.0 ± 6.9 (best -166.4); z +1.2;  O-B A-D-D-M-OE-D-H-T A-S W-J-D-E-W-L-W U-O-S A-D-D-S A-S-H-E-S OE-Y-G-EO-N-M-O-C-TH A-S-H X-S X-W-B-E E-D-P
+   words 96..110 (8 words), p = c - k: best -96.2 [-12.02]; place-shuffled -91.3 ± 6.0 (best -81.3); z -0.8;  A-U-S B-N-C A-U Y-N A-T B-OE-A-W TH-N-L-S-L-OE-H B-R-A-N-D
+   words 96..110 (8 words), p = k - c: best -96.7 [-12.08]; place-shuffled -91.3 ± 3.8 (best -82.1); z -1.4;  M-A-P Y-T-D M-A B-T M-N Y-O-R-C EO-T-H-Y-D-NG-B Y-NG-R-O-L
+   words 1164..1177 (8 words), p = c - k: best -141.1 [-17.63]; place-shuffled -137.2 ± 3.2 (best -129.0); z -1.2;  S-T-A-S-H E-TH-A-OE-Y-B-EA-F-B-I U-L-J-EA-F E-B-A-Y A-T M-T-A-H EA-OE-J-B-R G-OE-IA-EA-Y-M-C
+   words 1164..1177 (8 words), p = k - c: best -138.8 [-17.35]; place-shuffled -138.9 ± 4.5 (best -129.4); z +0.0;  J-E-N-N-Y H-O-N-TH-H-N-G-R-W-A AE-X-OE-AE-C H-B-N-IA TH-E W-E-N-T IA-EO-OE-W-U L-EO-G-AE-H-W-F
+   words 393..408 (8 words), p = c - k: best -70.4 [-8.80]; place-shuffled -69.7 ± 5.8 (best -53.5); z -0.1;  S-S S-S T-O-NG F S-U-P-E-R-B D-O-C X-H S-Y
+   words 393..408 (8 words), p = k - c: best -71.8 [-8.97]; place-shuffled -69.7 ± 4.4 (best -60.0); z -0.5;  A-T A-T D-EA-R I A-U-EO-R-OE-OE T-EA-L AE-D A-C
+   words 850..857 (8 words), p = c - k: best -113.9 [-14.24]; place-shuffled -109.8 ± 3.8 (best -103.3); z -1.1;  C-T B-O-I C-T-G-O I-B-T-D T-O-C-Y-O F-O-R O-O-I-T A-T-S
+   words 850..857 (8 words), p = k - c: best -104.8 [-13.10]; place-shuffled -110.0 ± 2.4 (best -106.8); z +2.2;  TH-Y M-I-S TH-Y-M-E Y-AE-N-IA L-I-L-A-C W-I-NG R-I-S-C EO-Y-I
+   words 2354..2368 (8 words), p = c - k: best -108.2 [-13.53]; place-shuffled -102.8 ± 2.9 (best -97.1); z -1.9;  A-IA-S-O-AE-A-EA-Y-E-F S-E-R-O J-M-S O-EO-J J-N-J-O W-A-NG A-N I-N
+   words 2354..2368 (8 words), p = k - c: best -96.9 [-12.12]; place-shuffled -100.0 ± 3.4 (best -94.6); z +0.9;  TH-F-S-I-R-TH-EA-R-A-F J-N-Y-I S-H-S D-S-M S-E-M-I M-O-N TH-E T-E
+   words 780..789 (8 words), p = c - k: best -116.2 [-14.52]; place-shuffled -116.4 ± 3.7 (best -110.1); z +0.1;  F-J H-X-R-OE-S-T R-O-S-E-S S-W F-EA-U-NG-F-S-EO-B-C S-EA-N S-O-N-Y S-F-X-EO-IA-IA-R-H
+   words 780..789 (8 words), p = k - c: best -116.9 [-14.62]; place-shuffled -119.3 ± 2.3 (best -116.1); z +1.0;  N-I U-W-L-OE-A-OE C-E-N-Y-A D-X N-OE-D-D-I-D-N-W-I D-OE-S D-E-S-E D-NG-I-O-EO-J-B-T
+   words 2374..2383 (5 words), p = c - k: best -60.1 [-12.01]; place-shuffled -65.7 ± 2.5 (best -61.0); z +2.2;  D-O-N R-OE-EA-F-U-X-B-B P-O-T-L-U-C-C P-S-T H-O
+   words 2374..2383 (5 words), p = k - c: best -68.2 [-13.63]; place-shuffled -67.4 ± 1.9 (best -64.1); z -0.4;  H-O-W IA-P-B-F-R-B-E-EA E-O-F-N-R-Y-U E-L-F D-O
+   words 2784..2790 (5 words), p = c - k: best -90.9 [-18.18]; place-shuffled -88.4 ± 1.4 (best -85.5); z -1.8;  OE-H-T-F-M-L-N-EO X-U-I-D J-S-I-OE-U-F-N-IA O-H-I-O X-C-X-D-H-R-A-C-OE-Y
+   words 2784..2790 (5 words), p = k - c: best -90.9 [-18.18]; place-shuffled -87.5 ± 1.7 (best -84.4); z -2.0;  A-U-R-Y-I-Y-F-H O-H-I-O G-D-I-R-EA-B-F-OE X-U-I-D O-R-G-O-NG-P-X-S-R-O
+   words 1369..1374 (5 words), p = c - k: best -50.9 [-10.17]; place-shuffled -61.3 ± 3.6 (best -52.6); z +2.9;  D-O-U-G B-O-R-EA-L B-C-C D-E-N L-O-F-T
+   words 1369..1374 (5 words), p = k - c: best -62.4 [-12.49]; place-shuffled -61.6 ± 3.2 (best -54.7); z -0.3;  B-E-OE-AE D-E-M-O-S D-T-E B-O-X L-E-D-S

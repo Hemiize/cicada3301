@@ -1,0 +1,16 @@
+control (key = letters of Blake, Marriage at offset 1234, law P2 all): z = 287.6 at 1234; other offsets at most 22.50
+  Blake, Marriage, runes (rune spelling) (33641 elements) done, largest z so far 5.04  [141s]
+  Blake, Marriage, letters (35320 elements) done, largest z so far 5.77  [222s]
+  Blake, Marriage, word prime sums (7734 elements) done, largest z so far 5.77  [228s]
+  Blake, Marriage, word index sums (7734 elements) done, largest z so far 5.77  [233s]
+  Blake, Marriage, word lengths (letters) (7734 elements) done, largest z so far 5.77  [239s]
+Blake, Marriage: 65 combinations, 1114919 offsets; largest z:
+   z =  5.77  letters  law Q2 all  offset 4698 of 23415
+   z =  5.30  letters  law A all  offset 15834 of 20842
+   z =  5.06  word lengths (letters)  law Q2 sec  offset 3739 of 4684
+   z =  5.04  runes (rune spelling)  law A all  offset 7860 of 19163
+   z =  5.02  runes (rune spelling)  law P3 sec  offset 29597 of 30325
+   z =  4.98  runes (rune spelling)  law P3 all  offset 9206 of 20685
+   z =  4.91  letters  law P3 all  offset 2596 of 22364
+   z =  4.75  runes (rune spelling)  law B all  offset 2667 of 20685
+   mean of the largest z per combination 4.19

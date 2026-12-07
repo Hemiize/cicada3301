@@ -1,0 +1,27 @@
+distance 5: 2105 pairs, 104 equal; 1538 tests
+largest z 11.82; random deals: largest z 4.68 ± 1.02 (max 8.62); share of deals at least as large 0.000
+  z +11.82  index, whole word, mod 2: 73/1054 31/1051
+  z +11.82  index squared, whole word, mod 2: 73/1054 31/1051
+  z +11.82  odd index, whole word, mod 2: 73/1054 31/1051
+  z +11.82  28-index, whole word, mod 2: 73/1054 31/1051
+  z +11.82  index mod 4, whole word, mod 2: 73/1054 31/1051
+  z +10.23  index mod 4, other runes, mod 2: 73/1082 31/1023
+  z +10.23  index squared, other runes, mod 2: 73/1082 31/1023
+  z +10.23  index, other runes, mod 2: 73/1082 31/1023
+  z +10.23  28-index, other runes, mod 2: 73/1082 31/1023
+  z +10.23  odd index, other runes, mod 2: 73/1082 31/1023
+  z +9.07  28-index, whole word, mod 4: 47/550 20/554 26/504 11/497
+  z +9.07  index mod 4, whole word, mod 4: 47/550 11/497 26/504 20/554
+  z +9.07  index, whole word, mod 4: 47/550 11/497 26/504 20/554
+  z +7.11  28-index, other runes, mod 4: 30/518 9/496 43/564 22/527
+  z +7.11  index mod 4, other runes, mod 4: 30/518 22/527 43/564 9/496
+  z +7.11  index, other runes, mod 4: 30/518 22/527 43/564 9/496
+  z +6.97  index squared, whole word, mod 6: 33/344 7/345 23/380 13/333 17/330 11/373
+  z +6.37  index, other runes, mod 14: 17/163 2/159 5/142 3/107 12/140 3/163 6/163 12/154 7/142 4/159 18/168 2/146 8/164 5/135
+  z +6.37  28-index, other runes, mod 14: 17/163 5/135 8/164 2/146 18/168 4/159 7/142 12/154 6/163 3/163 12/140 3/107 5/142 2/159
+  z +6.24  index squared, other runes, mod 4: 39/490 15/477 34/592 16/546
+  z +6.23  index squared, whole word, mod 4: 36/532 12/489 37/522 19/562
+  z +6.07  index, whole word, mod 8: 21/280 8/250 15/224 10/258 26/270 3/247 11/280 10/296
+  z +5.77  index mod 5, whole word, mod 48
+  z +5.77  index mod 5, whole word, mod 45
+  z +5.77  index mod 5, whole word, mod 42

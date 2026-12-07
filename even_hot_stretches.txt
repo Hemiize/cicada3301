@@ -1,0 +1,41 @@
+windows of 5 even-sum words: mean coincidences 1.28 (permuted 1.10); variance 1.37 (permuted 1.13 ± 0.09); largest z 6.66 (permuted 5.16 ± 0.95, largest 11.21)
+   windows with z > 2: 88 (permuted 61.1 ± 10.6)
+   windows with z > 3: 26 (permuted 16.2 ± 5.2)
+   windows with z > 4: 12 (permuted 3.5 ± 2.2)
+   count: windows (permuted mean):  0: 400 (474)  1: 523 (555)  2: 336 (275)  3: 125 (95)  4: 33 (31)  5: 15 (8)  6: 5 (2)  7: 4 (1)  8: 1 (0)  9: 0 (0)  10: 0 (0)  11: 0 (0)  12: 0 (0)  13: 0 (0)
+   z +6.7: 8 of 33 pairs, text words 784..789 (section 9): X-TH  EA-D-C-B-G-X-W-NG  X-D-P  X-IA-P-OE  X-A-E-H-R-Y-EA-EO
+   z +6.4: 7 of 30 pairs, text words 1945..1951 (section 14): I-AE-L-M  I-R-G-T-EA  EO-OE-H-OE-C-S-T-N  I-R-G  L-R
+   z +5.4: 5 of 21 pairs, text words 96..102 (section 7): W-S-TH  F-D-NG  W-S  N-D  W-U
+   z +5.0: 6 of 30 pairs, text words 2374..2383 (section 15): S-E-O  AE-H-OE-F-AE-G-O-J  C-E-I-L-AE-Y-L  C-U-I  F-E
+   z +4.9: 6 of 33 pairs, text words 2354..2362 (section 15): B-IA-D-EA-AE-B-EA-C  H-E-EO-EA  R-M-D  AE-EO-M  R-N-M-EA
+   z +4.7: 4 of 17 pairs, text words 393..399 (section 8): D-NG  D-NG  A-N-NG  H  D-W-P-AE-W-AE
+   z +4.3: 7 of 52 pairs, text words 2784..2790 (section 15): U-N-I-O-M-EA-I-G  OE-TH-R-Y  M-T-R-AE-U-H-I-NG  J-N-R-G  OE-G-H-Y-H-EO-AE-EA
+   z +3.7: 5 of 33 pairs, text words 1369..1374 (section 12): N-L-W-E  O-L-I-J-T  O-OE-J  N-G-S  G-L-G-EA
+windows of 8 even-sum words: mean coincidences 3.52 (permuted 3.07); variance 4.44 (permuted 3.28 ± 0.30); largest z 8.46 (permuted 4.59 ± 0.84, largest 8.85)
+   windows with z > 2: 114 (permuted 55.4 ± 12.7)
+   windows with z > 3: 39 (permuted 11.4 ± 5.4)
+   windows with z > 4: 15 (permuted 2.2 ± 2.1)
+   count: windows (permuted mean):  0: 50 (61)  1: 160 (213)  2: 271 (331)  3: 337 (321)  4: 231 (233)  5: 165 (141)  6: 113 (75)  7: 57 (36)  8: 22 (16)  9: 10 (7)  10: 11 (3)  11: 6 (1)  12: 3 (1)  13: 0 (0)  14: 1 (0)  15: 1 (0)
+   z +8.5: 19 of 100 pairs, text words 1940..1948 (section 14): I-AE-L-S-NG-J-J-IA  I-R  IA-H-L-T-W-X-EO  R-T-EA  I-AE-L-M  I-R-G-T-EA  EO-OE-H-OE-C-S-T-N  I-R-G
+   z +5.4: 11 of 70 pairs, text words 96..110 (section 7): W-S-TH  F-D-NG  W-S  N-D  W-U  F-W-J-Y  X-D-W-C-G-C-OE  F-E-J-EA-N
+   z +5.1: 14 of 110 pairs, text words 1164..1177 (section 11): I-W-S-J-W  P-OE-S-E-AE-EO-M-L  AE-J-TH-A-EA  P-H-S-OE  M-W  X-W-S-R  D-P-TH-P-O  U-P-E-A-AE-X-AE
+   z +4.8: 8 of 52 pairs, text words 393..408 (section 8): D-NG  D-NG  A-N-NG  H  D-W-P-AE-W-AE  TH-N-C  OE-X  D-O
+   z +4.8: 11 of 83 pairs, text words 850..857 (section 11): H-G  L-OE-F  H-G-AE-S  P-W-G-G  M-OE-A-N-R  O-OE-D  G-OE-F-EA  IA-G-C
+   z +4.7: 10 of 74 pairs, text words 2354..2368 (section 15): B-IA-D-EA-AE-B-EA-C  H-E-EO-EA  R-M-D  AE-EO-M  R-N-M-EA  F-A-F  B-N  O-N
+   z +4.4: 11 of 92 pairs, text words 780..789 (section 9): EA-G  W-N-H-E-NG-S  O-IA-M-X-NG  X-TH  EA-D-C-B-G-X-W-NG  X-D-P  X-IA-P-OE  X-A-E-H-R-Y-EA-EO
+   z +3.5: 9 of 91 pairs, text words 1692..1706 (section 13): M-E-AE-D-EA-I-M  B-OE-N-C-O-R-X  H-E  S-F-N  S-IA  L-I-H-N-NG-R  L-H-X-C-P  I-M-X-C
+   without pairs inside windows above z = 3.0 (142 words): k = 1..6: 927 of 25942 (3.57 %); permuted 889.6 ± 25.7; z +1.46
+   without pairs inside windows above z = 2.5 (245 words): k = 1..6: 835 of 24615 (3.39 %); permuted 846.7 ± 26.8; z -0.44
+windows of 12 even-sum words: mean coincidences 7.99 (permuted 7.22); variance 10.35 (permuted 8.07 ± 0.80); largest z 8.00 (permuted 4.19 ± 0.71, largest 6.87)
+   windows with z > 2: 115 (permuted 50.3 ± 14.7)
+   windows with z > 3: 41 (permuted 9.3 ± 5.9)
+   windows with z > 4: 9 (permuted 1.5 ± 1.9)
+   count: windows (permuted mean):  0: 1 (1)  1: 3 (7)  2: 18 (28)  3: 52 (72)  4: 97 (129)  5: 158 (181)  6: 189 (208)  7: 177 (205)  8: 161 (180)  9: 148 (141)  10: 145 (103)  11: 99 (70)  12: 71 (45)  13: 45 (28)  14: 28 (16)  15: 16 (9)
+   z +8.0: 27 of 196 pairs, text words 1939..1955 (section 14): TH-TH  I-AE-L-S-NG-J-J-IA  I-R  IA-H-L-T-W-X-EO  R-T-EA  I-AE-L-M  I-R-G-T-EA  EO-OE-H-OE-C-S-T-N  I-R-G  L-R  L-EO-Y-T  T-AE-U
+   z +4.3: 17 of 186 pairs, text words 2354..2372 (section 15): B-IA-D-EA-AE-B-EA-C  H-E-EO-EA  R-M-D  AE-EO-M  R-N-M-EA  F-A-F  B-N  O-N  E-S-T-B-W-IA  H-T  O-OE-O  B-N-E-C-I-W-Y-OE
+   z +4.2: 18 of 193 pairs, text words 850..865 (section 11): H-G  L-OE-F  H-G-AE-S  P-W-G-G  M-OE-A-N-R  O-OE-D  G-OE-F-EA  IA-G-C  X-EA-F-L  J-M-EA  X-A  J-G-X-O-TH-J-C-Y
+   z +4.1: 18 of 207 pairs, text words 1164..1187 (section 11): I-W-S-J-W  P-OE-S-E-AE-EO-M-L  AE-J-TH-A-EA  P-H-S-OE  M-W  X-W-S-R  D-P-TH-P-O  U-P-E-A-AE-X-AE  EA  E-NG-TH-J-J-F-L-N  X-G  IA-C-X
+   z +4.0: 13 of 134 pairs, text words 393..416 (section 8): D-NG  D-NG  A-N-NG  H  D-W-P-AE-W-AE  TH-N-C  OE-X  D-O  X-EA  U-X-M-C-TH-P-O-B  IA-N-T  EA-X
+   z +3.9: 17 of 206 pairs, text words 275..294 (section 8): X-T-Y  R-EO  P-NG-EO-P-O-I-L-E  F-D-N-L  Y-EA-N-T-G-C-A  TH-J-Y-J-L-OE-E-L  Y  P-IA  H-D-EO-S  TH-Y-EO-TH-J-TH-R-U  U-J-IA-P  Y-AE-EO-S
+   z +3.7: 16 of 187 pairs, text words 1693..1718 (section 13): B-OE-N-C-O-R-X  H-E  S-F-N  S-IA  L-I-H-N-NG-R  L-H-X-C-P  I-M-X-C  T-L-IA-O-S-M  L-D-N  J-C-I  T-L  B-F-B
+   z +3.6: 13 of 157 pairs, text words 93..122 (section 7): O-L-C  W-S-TH  F-D-NG  W-S  N-D  W-U  F-W-J-Y  X-D-W-C-G-C-OE  F-E-J-EA-N  H-R  G-I-TH  H-T
