@@ -1,0 +1,2 @@
+control (Emerson under the Mabinogion from rune 206239, law B2, odd-sum words noise): A2 5@228431; E2 4@205563; B2 126@206239; F5 4@211528; Fm 4@220542; FL 4@206321; A2s 5@225314; E2s 4@226776; B2s 10@210239; F5s 4@225469; Fms 5@227163; FLs 4@218256
+the book as printed (all runes) (15933 runes): A2 4.6@7352 of 8706; E2 4.3@3676 of 14484; B2 4.6@5376 of 10524; F5 4.3@2136 of 2210; Fm 3.8@2722 of 4031; FL 7760.6@2797 of 2977; A2s 4.4@3780 of 14086; E2s 3.8@15011 of 15560; B2s 4.4@8895 of 14524; F5s 4.0@11 of 12452; Fms 4.2@11984 of 12893; FLs 504.3@12437 of 12617  [37s]

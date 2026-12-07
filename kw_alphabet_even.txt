@@ -1,0 +1,18 @@
+
+== even-sum words: 981 unequal pairs five apart; 448440 alphabets  [2s]
+  LLR, alphabet as written: mean -18.3, sd 6.0; largest: INCOMPLETELY backward columnar +9.4; UNITY forward columnar +9.0; VIDEOGAME forward +9.0; UNZIP backward columnar +8.7; PREVIA backward columnar +8.4; UNISYS forward columnar +8.1
+  LLR, any multiplier:      mean -8.9, sd 3.3; largest: PAGEANT backward columnar +14.5 (m=14); MCEACHERN backward columnar +12.0 (m=7); UNINSTALLER forward +11.6 (m=15); BETRAYING backward +10.4 (m=14); RINGLEADER forward +10.1 (m=17); MEPHISTOPHELES forward columnar +10.0 (m=4)
+  chi-square:               mean 27.0, sd 7.0; largest: STACIE forward columnar 79; AUSTERITY backward 70; AMBLE forward columnar 70; BOTANARY backward columnar 68; PRIMERA forward 68; REINTRODUCING forward 67
+  second runes shuffled (4 times), largest: LLR as written +8.4 (max +10.0); any multiplier +10.9 (max +12.1); chi-square 68 (max 72)  [65s]
+  control 1 (planted CONGREGANTS forward columnar): LLR +7.5, rank 4 of 448440; with any multiplier rank 47; chi-square 48, rank 4157  [77s]
+  control 2 (planted WINAPI forward columnar): LLR +33.8, rank 1 of 448440; with any multiplier rank 1; chi-square 108, rank 1  [90s]
+  control 3 (planted PLAG forward columnar): LLR +21.8, rank 1 of 448440; with any multiplier rank 1; chi-square 82, rank 1  [103s]
+  control 4 (planted SUBLIME backward columnar): LLR +22.0, rank 1 of 448440; with any multiplier rank 1; chi-square 81, rank 7  [115s]
+  control 5 (planted QUEBECERS forward): LLR +27.9, rank 1 of 448440; with any multiplier rank 1; chi-square 95, rank 1  [127s]
+  control 6 (planted KWON backward columnar): LLR +16.2, rank 5 of 448440; with any multiplier rank 5; chi-square 53, rank 902  [140s]
+
+== odd-sum words: 1020 unequal pairs five apart; 448440 alphabets  [140s]
+  LLR, alphabet as written: mean -19.3, sd 5.9; largest: FEDERALIST forward columnar +8.0; HEADLAMP backward columnar +7.2; COUNTERTOP forward +7.1; HATEBREED forward columnar +7.0; KEMPTHORNE forward +6.8; TOUPEE forward +6.5
+  LLR, any multiplier:      mean -9.6, sd 3.3; largest: BULBOPHYLLUM backward +10.5 (m=20); THUNDERSTONE backward +9.6 (m=3); TERRESTRIS forward columnar +9.5 (m=14); PLUMA backward +9.5 (m=13); LINDOS forward columnar +9.5 (m=13); SHAHIN forward columnar +9.4 (m=6)
+  chi-square:               mean 28.6, sd 7.3; largest: CALCULATE forward columnar 79; NEVERMIND backward columnar 75; DIESER forward columnar 72; VALUERS forward 72; WINTERS forward columnar 72; PROCRASTINATING backward columnar 72
+  second runes shuffled (4 times), largest: LLR as written +9.4 (max +12.3); any multiplier +12.6 (max +14.8); chi-square 75 (max 78)  [206s]

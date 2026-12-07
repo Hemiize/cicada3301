@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Plan steps P1-P6 closed. Working on what generates the per-word alphabets (the only open question left)",
-  "since": 1796642316.8459682
+  "text": "Keys consumed in blocks of five by even-sum words only (any tableau): sweep over the sequence library; keyword alphabets on even-sum words",
+  "since": 1796643051.7041354
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1306,7 +1306,7 @@
    "text": "Echo rate by the number of odd-index runes in a word alternates cleanly (2: 5.8 %, 3: 2.6 %, 4: 6.3 %, 5: 2.5 %, 6: 8.1 %): a true parity effect. The four apostrophe words have enciphered tails (W, Y, T, C)."
   }
  ],
- "updated": 1796642541.4322422,
+ "updated": 1796643299.6168764,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2789,6 +2789,42 @@
    "control": "words permuted among slots of the same kind",
    "verdict": "info",
    "detail": "The two word-level leads seen again; odd-sum differences flatter than chance (0.7 %)"
+  },
+  {
+   "round": 14,
+   "what": "Hidden echo in odd-sum words: all equal pairs 2-13 apart, every place pair per length",
+   "tests": 110,
+   "top": "341 of 10,059 (flat 346.9; z -0.5); no cell above z +3.0",
+   "control": "even-sum words: 407 of 10,162 (z +2.4), all of it five apart",
+   "verdict": "negative",
+   "detail": "Odd-sum words have no structure inside"
+  },
+  {
+   "round": 14,
+   "what": "Keyword-mixed alphabets, c = PI[p + k], on even-sum words only (full strength)",
+   "tests": 12556320,
+   "top": "largest log-likelihood +9.4 (shuffled up to +10.0); with multipliers +14.5 (nulls up to +14.8)",
+   "control": "planted alphabet ranked 1st of 448,440 in 4 of 6 texts, 4th and 5th in the others",
+   "verdict": "negative",
+   "detail": "Gematria order with an added key per word is out for even-sum words too"
+  },
+  {
+   "round": 14,
+   "what": "Does the cipher keep the index parity of the plaintext rune?",
+   "tests": 3,
+   "top": "odd-index share 48.0 % (English 40.1 %); parity-bit patterns flat",
+   "control": "English patterns chi-square 61 / 98",
+   "verdict": "negative",
+   "detail": "The flag is not a plaintext property"
+  },
+  {
+   "round": 14,
+   "what": "Identical printed words by kind and distance",
+   "tests": 6,
+   "top": "17 three-rune pairs (9 even, 8 odd; random 5.5 and 5.7 +- 2.4), none within 40 words",
+   "control": "-",
+   "verdict": "negative",
+   "detail": "Nearby even-sum words do not share a whole key"
   }
  ]
 }

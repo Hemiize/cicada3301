@@ -1,0 +1,4 @@
+share of odd-index runes: unread text 0.4798; English in rune spelling 0.4012; flat 14/29 = 0.4828
+2 consecutive parity bits inside words: chi-square against independent bits: unread 9.0, English (same number of patterns) 1.0  (df 2)
+3 consecutive parity bits inside words: chi-square against independent bits: unread 13.4, English (same number of patterns) 60.7  (df 6)
+4 consecutive parity bits inside words: chi-square against independent bits: unread 18.1, English (same number of patterns) 98.2  (df 14)
