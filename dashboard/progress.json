@@ -1127,9 +1127,24 @@
    "t": 1796610779.1900673,
    "kind": "info",
    "text": "Free search for any hidden alphabet and a per-word multiplier: nothing seen, but both tests are weak on 2,105 pairs. Counted as open, not as ruled out."
+  },
+  {
+   "t": 1796611281.6879902,
+   "kind": "neg",
+   "text": "Neighbouring words share no alphabets: a key that slides on per word is out (409 cells at chance, planted z 7-9)."
+  },
+  {
+   "t": 1796611282.5361843,
+   "kind": "neg",
+   "text": "A multiplier per word and place is out (all 29 zero elements at chance, planted found 30 of 30)."
+  },
+  {
+   "t": 1796611283.0174592,
+   "kind": "info",
+   "text": "Correction: 'the layout carries no word order' is not firm. Against the solved pages' own style the missing word-length correlation is only 1.5 sd. Plain reading now: real words in real order."
   }
  ],
- "updated": 1796610779.1900704,
+ "updated": 1796611283.0174623,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1813,6 +1828,24 @@
    "control": "planted: 40 on average, range 11-72 (weak)",
    "verdict": "open",
    "detail": "English ratios are nearly flat, so the test has little power. Nothing seen."
+  },
+  {
+   "round": 14,
+   "what": "Neighbouring words sharing alphabets (key sliding per word)",
+   "tests": 409,
+   "top": "z 3.2; shuffled inside words reaches 3.6",
+   "control": "planted slides: z 6.7 to 8.7",
+   "verdict": "negative",
+   "detail": "Echo between every pair of places of words up to six apart, by word lengths; also alphabets set by the layout alone (IoC 0.991-1.003)."
+  },
+  {
+   "round": 14,
+   "what": "A multiplier per word and place (logarithm differences five apart)",
+   "tests": 29,
+   "top": "chi-square 41.0 on 26; shuffled 42.7 ± 4.7",
+   "control": "planted: 122, right zero element in 30 of 30",
+   "verdict": "negative",
+   "detail": "Also on the steps inside a word: 29.3 against 25.3 ± 6.6, planted 118."
   }
  ]
 }

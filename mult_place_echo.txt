@@ -1,0 +1,5 @@
+real pages, runes: chi-square on 26 for the 29 zero elements: largest t=23: 41.0, t=2: 40.7, t=11: 32.4, t=16: 31.8, t=7: 30.6; mean 25.3; pairs 1860
+real pages, steps inside the word: chi-square 29.3 on 26 (1219 pairs)
+runes shuffled inside the words, 100 texts: largest of the 29: 42.7 +- 4.7 (up to 58.1); steps: 25.3 +- 6.6
+planted c + 7 = (p + 1) m, 30 texts: largest chi-square 122.2 (range 85.8-179.7), at t=7 in 30 of 30
+planted step = (p + 1) m, 30 texts: chi-square 117.7 (range 72.3-173.8)

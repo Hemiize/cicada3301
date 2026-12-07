@@ -1,0 +1,20 @@
+part 1: 150 cells, mean z -0.14, sd 1.09; largest: (6, 0, 3): 111/2384 (z +3.2); (6, 2, 3): 82/1703 (z +3.1); (6, 3, 0): 101/2385 (z +2.1); (4, 3, 1): 92/2154 (z +2.1); (6, 0, 1): 177/4403 (z +2.1)
+part 2: 130 cells, mean z -0.14, sd 1.03; largest: (6, 3, 1): 18/302 (z +2.4); (7, 0, 2): 21/392 (z +2.1); (4, 2, 2): 24/502 (z +1.6); (6, 4, 0): 17/338 (z +1.6); (6, 2, 0): 17/338 (z +1.6)
+part 3: 129 cells, mean z -0.06, sd 0.94; largest: (6, 3, 3, 1): 13/203 (z +2.3); (3, 3, 0, 1): 12/184 (z +2.3); (6, 4, 1, 1): 10/151 (z +2.1); (6, 6, 2, 0): 12/210 (z +1.8); (4, 6, 3, 1): 9/158 (z +1.5)
+   null part 1 (runes shuffled inside words, 12 texts): largest z 2.6 on average, up to 3.6
+   null part 2 (runes shuffled inside words, 12 texts): largest z 2.7 on average, up to 3.1
+   null part 3 (runes shuffled inside words, 12 texts): largest z 2.8 on average, up to 3.3
+   planted (slides by 1 per word, any tableau): largest ('1', 1, 2, 1): 192/3172 (z +8.0); ('1', 4, 4, 0): 115/1626 (z +8.0); ('1', 1, 3, 2): 119/1728 (z +7.8)
+   planted (slides by 2 per word, any tableau): largest ('1', 2, 4, 0): 120/1627 (z +8.7); ('1', 1, 2, 0): 189/3514 (z +6.3); ('1', 1, 3, 1): 126/2150 (z +6.1)
+   planted (slides by the word length capped at 4, any tableau): largest ('1', 1, 4, 0): 104/1597 (z +6.7); ('2', 7, 4, 0): 24/269 (z +4.9); ('2', 6, 4, 0): 28/338 (z +4.9)
+4. alphabets set by the layout alone (IoC x 29 inside classes, z)
+   word length, place: 0.9993 (z -0.2)
+   word length, places from the end: 0.9993 (z -0.2)
+   length of the word before, place: 0.9993 (z -0.2)
+   length of the next word, place: 0.9960 (z -1.1)
+   length of the word before, word length, place mod 5: 1.0021 (z +0.2)
+   word number in the sentence, place mod 5: 1.0026 (z +0.4)
+   words to the end of the sentence, place mod 5: 0.9966 (z -0.5)
+   word number in the sentence, place: 0.9987 (z -0.2)
+   word number in the section mod 5, place mod 5: 0.9983 (z -0.6)
+   section, word length, place: 0.9909 (z -1.0)
