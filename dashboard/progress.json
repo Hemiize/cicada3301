@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Parity lead confirmed by a second test; mapping the hot stretches where even-sum words share one alphabet per place",
-  "since": 1796627231.6595304
+  "text": "Two subagents running (parity mechanism, hot-stretch solver); own track: the number tables as key material for the even-sum words",
+  "since": 1796630503.6812499
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1224,9 +1224,14 @@
    "t": 1796627230.9292314,
    "kind": "clue",
    "text": "Second sign for the parity lead: nearby even-sum words share runes at the same place (z 4.7, 0 of 2,000 deals); it sits in hot stretches such as I-R / I-R-G / I-R-G-T-EA in section 14"
+  },
+  {
+   "t": 1796630502.956255,
+   "kind": "info",
+   "text": "Two more Opus subagents started: one on why the five-cycle key goes with an even word sum, one on segmenting and reading the hot stretches"
   }
  ],
- "updated": 1796630098.6376338,
+ "updated": 1796630503.6812508,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2216,6 +2221,15 @@
    "control": "permutation null",
    "verdict": "negative",
    "detail": "hot_page_position.py"
+  },
+  {
+   "round": 14,
+   "what": "Key periods 2-400 over the even-sum words (word, even-word, sentence, line number x place mod 5)",
+   "tests": 3192,
+   "top": "z 5.04",
+   "control": "permuted text largest 4.99; planted period 256: z 30.1",
+   "verdict": "negative",
+   "detail": "No periodic key over the even-sum words; table sizes 16-256 within +-1.5"
   }
  ]
 }

@@ -1,0 +1,29 @@
+even-sum words: 3192 class systems; largest z 5.04; null largest 4.63 ± 0.26 (largest 4.99)
+   z +5.04  sentence number mod 76 x place mod 5
+   z +5.02  word number mod 272 x place mod 5
+   z +4.68  sentence number mod 80 x place mod 5
+   z +4.63  sentence number mod 97 x place mod 5
+   z +4.59  sentence number mod 152 x place mod 5
+   z +4.48  line number mod 183 x place mod 5
+   z +4.42  line number mod 290 x place mod 5
+   z +4.29  line number mod 295 x place mod 5
+   mod 16: word number +0.1; even-sum word number +0.1; word number in the section -1.1
+   mod 32: word number +0.3; even-sum word number +0.2; word number in the section -0.9
+   mod 64: word number +1.2; even-sum word number +0.5; word number in the section -0.0
+   mod 128: word number +2.2; even-sum word number -0.1; word number in the section +0.4
+   mod 256: word number +1.3; even-sum word number -0.2; word number in the section +1.0
+all words: 3192 class systems; largest z 3.71; null largest 3.27 ± 0.31 (largest 3.97)
+   z +3.71  line number mod 337 x place mod 5
+   z +3.32  word number mod 125 x place mod 5
+   z +3.28  word number mod 272 x place mod 5
+   z +3.10  line number mod 366 x place mod 5
+   z +3.09  rune number among these words mod 345 one value per rune
+   z +3.09  word number in the section mod 132 x place mod 5
+   z +3.03  line number mod 183 x place mod 5
+   z +2.98  rune number among these words mod 30 one value per rune
+   mod 16: word number -0.4; even-sum word number +0.7; word number in the section -0.6
+   mod 32: word number +0.6; even-sum word number +0.8; word number in the section -0.9
+   mod 64: word number +0.1; even-sum word number +1.1; word number in the section -1.5
+   mod 128: word number +1.0; even-sum word number +1.2; word number in the section -0.4
+   mod 256: word number +0.8; even-sum word number +0.8; word number in the section -0.1
+control (even-sum words replaced by English under 256 x 5 scrambled alphabets by even-sum word number): even-sum word number mod 256: z +30.1; even-sum word number mod 128: z +21.0; even-sum word number mod 64: z +13.4
