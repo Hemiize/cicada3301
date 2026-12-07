@@ -19,3 +19,57 @@ control cipher state (phi, prime, S+j, start 1234): -303.5 at f=phi S0=1234 sign
   cipher g=length law=S+j: best single so far -462.8; summed over segments (S0 free) max -6025.4 median -6167.5  [1002s]
   cipher g=length law=S+j%5: best single so far -462.5; summed over segments (S0 free) max -6028.6 median -6171.2  [1078s]
   cipher g=length law=S*(j%5+1): best single so far -462.5; summed over segments (S0 free) max -6033.5 median -6155.7  [1154s]
+  cipher g=one law=S+j: best single so far -462.5; summed over segments (S0 free) max -6024.0 median -6184.6  [1231s]
+  cipher g=one law=S+j%5: best single so far -462.5; summed over segments (S0 free) max -6033.5 median -6182.6  [1307s]
+  cipher g=one law=S*(j%5+1): best single so far -462.5; summed over segments (S0 free) max -6034.1 median -6156.2  [1390s]
+  plain g=index law=S+j: best single so far -462.5; summed over segments (S0 free) max -6190.9 median -6358.0  [1417s]
+  plain g=index law=S+j%5: best single so far -459.6; summed over segments (S0 free) max -6187.4 median -6354.8  [1443s]
+  plain g=index law=S*(j%5+1): best single so far -459.6; summed over segments (S0 free) max -6186.7 median -6362.4  [1470s]
+  plain g=index+1 law=S+j: best single so far -459.6; summed over segments (S0 free) max -6209.9 median -6358.0  [1496s]
+  plain g=index+1 law=S+j%5: best single so far -459.6; summed over segments (S0 free) max -6196.1 median -6359.0  [1523s]
+  plain g=index+1 law=S*(j%5+1): best single so far -459.6; summed over segments (S0 free) max -6206.0 median -6360.1  [1550s]
+  plain g=prime law=S+j: best single so far -459.6; summed over segments (S0 free) max -6184.9 median -6339.5  [1576s]
+  plain g=prime law=S+j%5: best single so far -459.6; summed over segments (S0 free) max -6197.9 median -6338.4  [1603s]
+  plain g=prime law=S*(j%5+1): best single so far -459.6; summed over segments (S0 free) max -6179.8 median -6338.0  [1630s]
+  plain g=prime-1 law=S+j: best single so far -459.6; summed over segments (S0 free) max -6198.2 median -6341.3  [1657s]
+  plain g=prime-1 law=S+j%5: best single so far -459.6; summed over segments (S0 free) max -6158.5 median -6340.7  [1683s]
+  plain g=prime-1 law=S*(j%5+1): best single so far -459.6; summed over segments (S0 free) max -6168.4 median -6337.3  [1710s]
+  plain g=length law=S+j: best single so far -459.6; summed over segments (S0 free) max -6168.8 median -6298.7  [1734s]
+  plain g=length law=S+j%5: best single so far -459.6; summed over segments (S0 free) max -6154.1 median -6296.9  [1758s]
+  plain g=length law=S*(j%5+1): best single so far -459.6; summed over segments (S0 free) max -6142.4 median -6292.9  [1782s]
+  plain g=one law=S+j: best single so far -459.6; summed over segments (S0 free) max -6143.7 median -6304.1  [1804s]
+  plain g=one law=S+j%5: best single so far -459.6; summed over segments (S0 free) max -6161.0 median -6303.5  [1827s]
+  plain g=one law=S*(j%5+1): best single so far -459.6; summed over segments (S0 free) max -6156.8 median -6293.5  [1849s]
+best single decodes:
+  -459.6  sec 8+119, plain state, g=index, law=S+j%5, f=Omega, S0=262, sign=(1, -1), t=7
+       EFRTIATFDNUSRINDTHRWINGGNPDDYMITHOIMNGMBHEOEOIAOEDDFRCUNUEOMGJNSSNAREITHYRIRYTHNGWHIAWBOCLTHOEGMPUINGLLOGTSSXPHAPRXMOUBETIDNXAIEASUNEECHOEO
+  -462.5  sec 8+812, cipher state, g=length, law=S+j%5, f=sopfr, S0=2235, sign=(-1, 1), t=17
+       COWURGAAINACNSRCMAONFXOEMNGSSUAMLUFHTSEOGIYSTRFFLUARTMYALLPEAIANWRORREAXFAPLEANOERTHAEEOGOWIUBEAUBLEUEOGFODADMGHPSTHEYOTHMALEAXXBIGIUEOU
+  -462.8  sec 15+3008, cipher state, g=index+1, law=S+j%5, f=nextprime, S0=1428, sign=(1, -1), t=0
+       TIEOXEOECUIAEBWSACEPSDXHEXDTHADEOXYWRRANANEOYOEESMCFARNGOMTHNGFDPLMBURSTMDIOPPOUNMLTHERFWLUOPDPRNOEOTPBIOYATEIMORIAJLCEATIAEATINGTMAPTED
+  -463.2  sec 12+0, cipher state, g=length, law=S+j%5, f=prime, S0=1875, sign=(-1, -1), t=12
+       OUTHCEYPOLEMJCSEBNOCITUMNGTCOTHYETNTUIXJEATEOLOWGIAEADTCDMTHUPLDCPUNNTFESXCTSFRAIYMLEPRDWEAYDOEHEODUPTBYFLJLIONILILLDORHOMRYCOEIBCXP
+  -464.2  sec 7+0, cipher state, g=index+1, law=S+j%5, f=sopfr, S0=87, sign=(1, -1), t=7
+       MIADYOEDBCCEGTLEALSJYBMHMYMYUIODTHDWEWNDXIAEYTAGRIDENAEASINGJASBMORYHOATTDJCHBLRDPUMFTYRYOUBOAGJUITYXTBYSEALRXANGIIOCRANCONHWYE
+  -464.4  sec 8+812, cipher state, g=prime, law=S+j, f=gpf, S0=1795, sign=(1, -1), t=7
+       LNTHOEPFLIOPOAEOANUHBATHOIORENIFTREIPEREADREAOEJMUUBOPBAEFSROEAIUMCIDISYSTXDRSEARLUGBPUTTFRLCIASDWRANGRYNGRMUREGREEONBIEOJTYCDACNCOENGTING
+  -465.1  sec 11+0, cipher state, g=length, law=S+j%5, f=tau, S0=1409, sign=(1, -1), t=20
+       NCHDMPRPOTRESEMORDENGMIYATHONPWJOGUIXMEONGPBNXIASWAEXOOEAXTOOEFTNGTEBELEAMAITHNFATIATOBCNGTRXMTHOEEOOEFPRERTHERALTIOMTHJBLUITHIYFWSTYILNHRWY
+  -465.9  sec 9+0, cipher state, g=prime, law=S*(j%5+1), f=Omega, S0=2825, sign=(-1, -1), t=4
+       TMSNFSIDIABYEOCOESOTEYRFYOJIYBJFILXYXAOSNLCOECERARLITYOYPCOJPSHEOFDSENFTEAEATUTTHMOAGLCITNONAETNGTEOGYSNOPLYHTRALEATTHEBYOIRODSIAAEOEOY
+  -466.1  sec 8+812, cipher state, g=prime, law=S+j%5, f=gpf, S0=1795, sign=(1, -1), t=7
+       LNTHOEPFLIOPOAEOANUJBATHOIOHENIFTREIPEREADREAOEJMUUBOCIYFSROEAAENGTHCIDISYSTXDRSAFLUGBPUTTFRLCIASDWRANGRYNGRMUREGREEONBSEOJTYCTACNCOENGTING
+  -467.1  sec 8+812, cipher state, g=one, law=S+j, f=nextprime, S0=457, sign=(-1, -1), t=0
+       HTESPYCSPEEANGIAULCLTHIDLTCEINGTFSIRJGIONAETJLMIABPCITHEERAEXOEEOGFRNGEARAMPONEAWCBJUFIDENGIATOUALEAXTNGWLSMFTHOCLIAJNDHSCIAOEEAASFXTCATDYDIS
+single bests per (segment, model): mean -481.2 sd 7.0 max -459.6
+summed over the 12 segments, best configurations:
+  ('cipher', 'prime', 'S+j', 'S0 same'): max -6580.7, median -6945.3, sd 65.0 (z +5.6)  f=sigma S0=1804 sign=(1, -1) t=17
+  ('cipher', 'index+1', 'S*(j%5+1)', 'S0 same'): max -6581.5, median -6943.3, sd 65.6 (z +5.5)  f=digrev S0=1211 sign=(-1, -1) t=23
+  ('cipher', 'length', 'S*(j%5+1)', 'S0 same'): max -6580.0, median -6943.4, sd 66.0 (z +5.5)  f=Omega S0=2672 sign=(-1, 1) t=0
+  ('cipher', 'index+1', 'S+j', 'S0 same'): max -6588.5, median -6944.1, sd 65.3 (z +5.4)  f=prevprime S0=2058 sign=(1, 1) t=25
+  ('cipher', 'index', 'S+j', 'S0 same'): max -6581.4, median -6944.1, sd 67.6 (z +5.4)  f=Omega S0=1575 sign=(-1, 1) t=16
+  ('cipher', 'one', 'S+j%5', 'S0 same'): max -6597.1, median -6947.4, sd 65.5 (z +5.4)  f=prime S0=1087 sign=(-1, -1) t=20
+  ('cipher', 'index+1', 'S+j%5', 'S0 same'): max -6589.2, median -6943.7, sd 66.3 (z +5.3)  f=phi S0=667 sign=(-1, 1) t=1
+  ('cipher', 'prime', 'S+j%5', 'S0 same'): max -6595.1, median -6944.5, sd 65.8 (z +5.3)  f=prime S0=721 sign=(1, -1) t=11
+  ('cipher', 'one', 'S+j', 'S0 same'): max -6595.6, median -6947.4, sd 66.3 (z +5.3)  f=gpf S0=315 sign=(1, -1) t=25
+  ('plain', 'one', 'S+j', 'S0 same'): max -6595.6, median -6947.3, sd 66.5 (z +5.3)  f=gpf S0=315 sign=(1, -1) t=25

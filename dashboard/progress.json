@@ -1211,7 +1211,7 @@
    "text": "Three independent 2026 campaigns report the same fingerprint (86 doubles, flat counts, D-J-U B-E-I) and no plaintext; unread word lengths fit letter-by-letter spelling (chi-square 27) better than rune spelling (47)"
   }
  ],
- "updated": 1796618883.9175615,
+ "updated": 1796619652.135173,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2039,6 +2039,15 @@
    "control": "Emerson passage found in 2,885 of 2,885 windows",
    "verdict": "negative",
    "detail": "Also sentence lengths and sets of lengths per sentence; word order inside sentences is fully exchangeable"
+  },
+  {
+   "round": 14,
+   "what": "Word-level feedback decode: key state grows by the number of the word before",
+   "tests": 1800000000,
+   "top": "best -459.6 (English -303)",
+   "control": "planted English recovered exactly",
+   "verdict": "negative",
+   "detail": "Plaintext and cipher words as feed, 21 functions, three index laws, 12 segment openings"
   }
  ]
 }

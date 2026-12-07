@@ -1,0 +1,5 @@
+19 distinct blobs of 58,152 bytes: 06.txt, 07.txt, 09.txt, 17.txt, 21.txt, 43.txt, 57.txt, 58.txt, 59.txt, 60.txt, 61.txt, 62.txt, 63.txt, 64.txt, 65.txt, 68.txt, 69.txt, 70.txt, 71.txt
+control (English under a scrambled tableau, pad = blob 06.txt, law A all, 4 bytes, offset 100): z = 318.6 at offset 100; other offsets at most 4.1
+  blob 06.txt done, largest z so far 5.03  [201s]
+  blob 07.txt done, largest z so far 5.45  [403s]
+  blob 09.txt done, largest z so far 5.90  [596s]
