@@ -1,0 +1,12 @@
+even from start: p0: 24.9 (n 1446)  p1: 17.9 (n 1403)  p2: 11.3 (n 1179)  p3: 20.2 (n 832)  p4: 34.2 (n 549)  p5: 26.0 (n 396)  p6: 27.4 (n 274)  p7: 16.8 (n 176) | places 0-4 pooled 108.6 on 140, z -1.87
+    from end: e0: 37.9  e1: 29.0  e2: 25.6  e3: 24.3  e4: 18.2 | pooled z -0.30
+    place mod 5 pooled z -2.02
+odd from start: p0: 31.0 (n 1450)  p1: 21.4 (n 1410)  p2: 17.8 (n 1186)  p3: 15.3 (n 813)  p4: 28.9 (n 583)  p5: 20.7 (n 419)  p6: 27.7 (n 285)  p7: 32.2 (n 167) | places 0-4 pooled 114.4 on 140, z -1.53
+    from end: e0: 35.7  e1: 37.0  e2: 40.7  e3: 19.2  e4: 24.0 | pooled z +1.00
+    place mod 5 pooled z -1.89
+even length 1 first rune counts: 1 0 3 0 3 0 3 0 4 0 5 0 1 0 1 0 5 0 1 0 2 0 3 0 2 0 5 0 4
+even length 2 first rune counts: 11 4 4 6 5 4 7 8 12 9 9 7 12 8 10 9 6 7 8 4 6 7 8 5 11 11 5 8 13
+even length 3 first rune counts: 16 11 14 13 12 15 14 7 4 10 10 11 9 13 13 11 13 10 17 12 17 15 13 11 13 12 6 10 15
+odd length 1 first rune counts: 0 3 0 3 0 0 0 4 0 4 0 3 0 5 0 2 0 3 0 5 0 3 0 3 0 1 0 1 0
+odd length 2 first rune counts: 5 12 8 9 3 6 3 4 10 9 6 11 8 6 7 6 11 5 10 11 10 6 7 6 11 12 7 7 8
+odd length 3 first rune counts: 18 17 9 21 10 15 12 6 11 11 16 10 15 10 10 10 12 19 12 6 9 13 15 14 15 8 17 13 19

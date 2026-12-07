@@ -1,0 +1,23 @@
+unread text: 298 tables; largest z +2.81; null largest 2.97 +- 0.43 (largest 4.51); mean z +0.16, sd 1.01
+   z +2.81  word after, place 2 -> place 4 of odd-sum words
+   z +2.55  next odd-sum word after, place 0 -> place 1 of even-sum words
+   z +2.52  last odd-sum word before, place 2 -> place 1 of even-sum words
+   z +2.47  last odd-sum word before, place 1 -> place 2 of even-sum words
+   z +2.27  word after, place 0 -> place 1 of even-sum words
+   z +2.16  last even-sum word before, place 4 -> place 1 of even-sum words
+   z +2.16  next even-sum word after, place 1 -> place 4 of even-sum words
+   z +2.06  word before, place 0 -> place 1 of even-sum words
+   same place, last even-sum word before -> even-sum words: z +0.34
+   same place, last even-sum word before -> odd-sum words: z -1.33
+   same place, last odd-sum word before -> even-sum words: z -0.27
+   same place, last odd-sum word before -> odd-sum words: z +0.02
+   same place, next even-sum word after -> even-sum words: z +0.34
+   same place, next even-sum word after -> odd-sum words: z -0.20
+   same place, next odd-sum word after -> even-sum words: z +0.49
+   same place, next odd-sum word after -> odd-sum words: z +0.02
+   same place, word after -> even-sum words: z -0.34
+   same place, word after -> odd-sum words: z -1.25
+   same place, word before -> even-sum words: z -0.46
+   same place, word before -> odd-sum words: z +0.68
+control (alphabet of place j of an even-sum word chosen by rune j of the last odd-sum word before): largest z +59.7 at ('last odd-sum word before', 0, 1, 1)
+   same-place tables: +48.0 +59.7 +41.3 +17.1 +2.5

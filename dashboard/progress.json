@@ -1231,7 +1231,7 @@
    "text": "Two more Opus subagents started: one on why the five-cycle key goes with an even word sum, one on segmenting and reading the hot stretches"
   }
  ],
- "updated": 1796630503.6812508,
+ "updated": 1796631436.5119085,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2230,6 +2230,51 @@
    "control": "permuted text largest 4.99; planted period 256: z 30.1",
    "verdict": "negative",
    "detail": "No periodic key over the even-sum words; table sizes 16-256 within +-1.5"
+  },
+  {
+   "round": 14,
+   "what": "Even-sum or odd-sum words alone as a text in natural order (word-length order)",
+   "tests": 6,
+   "top": "corr -0.003",
+   "control": "Emerson in the even slots: -0.12 to -0.15, z -4.3 to -5.4",
+   "verdict": "negative",
+   "detail": "Neither kind is a text in natural order"
+  },
+  {
+   "round": 14,
+   "what": "Odd-sum words as key carriers for neighbouring words (rune tables, places 0-4)",
+   "tests": 298,
+   "top": "z 2.81",
+   "control": "permuted largest 2.97; planted z 59.7",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Small pool of keys for even-sum words (rune counts by place)",
+   "tests": 10,
+   "top": "chi-square 108.6 on 140",
+   "control": "a pool of K keys adds about 1,900 / K at place 0",
+   "verdict": "negative",
+   "detail": "No pool below about 100 keys"
+  },
+  {
+   "round": 14,
+   "what": "Odd-sum words as five-cycle words under one more step (sums, differences, place-dependent offsets)",
+   "tests": 558,
+   "top": "z 2.49",
+   "control": "shuffled 2.99; planted running sums z 6.15",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Common alphabets plus one shift / multiplier / reflection per word",
+   "tests": 9,
+   "top": "815 vs 775 (z 1.5)",
+   "control": "planted: 1,157 where chance gives 750",
+   "verdict": "negative",
+   "detail": ""
   }
  ]
 }

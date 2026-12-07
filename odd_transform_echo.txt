@@ -1,0 +1,31 @@
+unread text
+   as printed                       even d4:  63/1450 z +1.9   even d5:  73/1054 z +6.2   even d6:  17/ 658 z -1.2   odd  d4:  54/1470 z +0.5   odd  d5:  31/1051 z -0.9   odd  d6:  15/ 632 z -1.5
+   differences                      even d4:  35/1054 z -0.2   even d5:  27/ 658 z +0.9   even d6:  12/ 384 z -0.3   odd  d4:  35/1051 z -0.2   odd  d5:  28/ 632 z +1.4   odd  d6:  12/ 347 z +0.0
+   second differences               even d4:  18/ 658 z -1.0   even d5:  17/ 384 z +1.1   even d6:   6/ 208 z -0.4   odd  d4:  18/ 632 z -0.8   odd  d5:  13/ 347 z +0.3   odd  d6:   9/ 180 z +1.1
+   running sums                     even d4:  42/1450 z -1.2   even d5:  30/1054 z -1.1   even d6:  23/ 658 z +0.1   odd  d4:  47/1470 z -0.5   odd  d5:  30/1051 z -1.1   odd  d6:  23/ 632 z +0.3
+   running sums twice               even d4:  46/1450 z -0.6   even d5:  38/1054 z +0.3   even d6:  20/ 658 z -0.6   odd  d4:  56/1470 z +0.8   odd  d5:  34/1051 z -0.4   odd  d6:  19/ 632 z -0.6
+   alternating running sums         even d4:  56/1450 z +0.9   even d5:  48/1054 z +2.0   even d6:  24/ 658 z +0.3   odd  d4:  56/1470 z +0.8   odd  d5:  48/1051 z +2.0   odd  d6:  24/ 632 z +0.5
+   sums of neighbours               even d4:  39/1054 z +0.4   even d5:  27/ 658 z +0.9   even d6:  10/ 384 z -0.9   odd  d4:  40/1051 z +0.6   odd  d5:  21/ 632 z -0.2   odd  d6:  11/ 347 z -0.3
+   minus first rune times place     even d4:  57/1450 z +1.0   even d5:  46/1054 z +1.6   even d6:  25/ 658 z +0.5   odd  d4:  40/1470 z -1.5   odd  d5:  26/1051 z -1.7   odd  d6:  22/ 632 z +0.0
+   minus last rune times place      even d4:  47/1450 z -0.4   even d5:  42/1054 z +1.0   even d6:  25/ 658 z +0.5   odd  d4:  46/1470 z -0.7   odd  d5:  38/1051 z +0.3   odd  d6:  22/ 632 z +0.0
+   minus word sum times place       even d4:  54/1450 z +0.6   even d5:  33/1054 z -0.6   even d6:  19/ 658 z -0.8   odd  d4:  51/1470 z +0.0   odd  d5:  33/1051 z -0.5   odd  d6:  28/ 632 z +1.4
+   divided by (place + 1)           even d4:  57/1450 z +1.0   even d5:  48/1054 z +2.0   even d6:  21/ 658 z -0.4   odd  d4:  51/1470 z +0.0   odd  d5:  23/1051 z -2.2   odd  d6:  26/ 632 z +0.9
+   times (place + 1)                even d4:  53/1450 z +0.4   even d5:  37/1054 z +0.1   even d6:  26/ 658 z +0.7   odd  d4:  56/1470 z +0.8   odd  d5:  38/1051 z +0.3   odd  d6:  22/ 632 z +0.0
+   largest z, even-sum words: minus 12 x triangular number of place d6 +2.63; minus 22 x place squared d4 +2.59; minus 5 x place d4 +2.45; minus 14 x triangular number of place d4 +2.30
+   largest z, odd-sum words: minus 8 x place d5 +2.49; minus 12 x triangular number of place d5 +2.49; minus 7 x place squared d6 +2.44; minus 5 x place squared d5 +2.16
+largest z over all transforms: odd-sum words +2.49 (runes shuffled inside words: 2.99 +- 0.39, largest 3.97); even-sum words without 'as printed' +2.63 (shuffled 3.04 +- 0.47, largest 4.03)
+control (Emerson, five fresh alphabets per word; 'odd' words stored as running sums)
+   as printed                       even d4:  45/1508 z -1.0   even d5:  88/1083 z +8.4   even d6:  19/ 658 z -0.8   odd  d4:  34/1412 z -2.1   odd  d5:  50/1022 z +2.5   odd  d6:  17/ 632 z -1.0
+   differences                      even d4:  42/1083 z +0.8   even d5:  38/ 658 z +3.3   even d6:  13/ 367 z +0.1   odd  d4:  36/1022 z +0.1   odd  d5:  50/ 632 z +6.1   odd  d6:  13/ 364 z +0.1
+   second differences               even d4:  21/ 658 z -0.4   even d5:  23/ 367 z +3.0   even d6:   7/ 187 z +0.2   odd  d4:  26/ 632 z +0.9   odd  d5:  12/ 364 z -0.2   odd  d6:   7/ 201 z +0.0
+   running sums                     even d4:  46/1508 z -0.8   even d5:  32/1083 z -0.9   even d6:  17/ 658 z -1.2   odd  d4:  45/1412 z -0.5   odd  d5:  35/1022 z -0.0   odd  d6:  22/ 632 z +0.0
+   running sums twice               even d4:  47/1508 z -0.7   even d5:  39/1083 z +0.3   even d6:  31/ 658 z +1.8   odd  d4:  53/1412 z +0.6   odd  d5:  35/1022 z -0.0   odd  d6:  19/ 632 z -0.6
+   alternating running sums         even d4:  61/1508 z +1.3   even d5:  51/1083 z +2.3   even d6:  15/ 658 z -1.6   odd  d4:  55/1412 z +0.9   odd  d5:  30/1022 z -0.9   odd  d6:  19/ 632 z -0.6
+   sums of neighbours               even d4:  45/1083 z +1.3   even d5:  34/ 658 z +2.4   even d6:  11/ 367 z -0.5   odd  d4:  32/1022 z -0.6   odd  d5:  23/ 632 z +0.3   odd  d6:  12/ 364 z -0.2
+   minus first rune times place     even d4:  42/1508 z -1.4   even d5:  35/1083 z -0.4   even d6:  26/ 658 z +0.7   odd  d4:  56/1412 z +1.1   odd  d5:  50/1022 z +2.5   odd  d6:  10/ 632 z -2.6
+   minus last rune times place      even d4:  61/1508 z +1.3   even d5:  38/1083 z +0.1   even d6:  14/ 658 z -1.9   odd  d4:  41/1412 z -1.1   odd  d5:  50/1022 z +2.5   odd  d6:  16/ 632 z -1.3
+   minus word sum times place       even d4:  65/1508 z +1.8   even d5:  38/1083 z +0.1   even d6:  32/ 658 z +2.0   odd  d4:  40/1412 z -1.3   odd  d5:  30/1022 z -0.9   odd  d6:  24/ 632 z +0.5
+   divided by (place + 1)           even d4:  49/1508 z -0.4   even d5:  46/1083 z +1.4   even d6:  25/ 658 z +0.5   odd  d4:  46/1412 z -0.4   odd  d5:  41/1022 z +1.0   odd  d6:  16/ 632 z -1.3
+   times (place + 1)                even d4:  50/1508 z -0.3   even d5:  49/1083 z +1.9   even d6:  31/ 658 z +1.8   odd  d4:  49/1412 z +0.0   odd  d5:  33/1022 z -0.4   odd  d6:  24/ 632 z +0.5
+   largest z, even-sum words: differences d5 +3.27; second differences d5 +2.96; sums of neighbours d5 +2.42; alternating running sums d5 +2.27
+   largest z, odd-sum words: differences d5 +6.15; minus 26 x place squared d5 +2.70; minus 23 x place squared d6 +2.66; minus last rune times place d5 +2.53
