@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Hunting the mechanism behind the five-rune cycle inside words; pattern-level tests on single words; filler-tolerant decode about 70 % done",
-  "since": 1796616041.6499677
+  "text": "Hunting the mechanism behind the five-rune cycle inside words; looking at the 86 remaining doubles and at single-word patterns",
+  "since": 1796616128.4453132
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1194,9 +1194,14 @@
    "t": 1796616040.9336214,
    "kind": "clue",
    "text": "Echo patterns of the long words fit English only if a quarter to a half of the words follow the five-cycle; no positional rule tells which words do."
+  },
+  {
+   "t": 1796616127.717376,
+   "kind": "neg",
+   "text": "The long filler-tolerant decode finished: nothing above noise in 84,000 formula sequences."
   }
  ],
- "updated": 1796616041.649969,
+ "updated": 1796616128.4453144,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1988,6 +1993,15 @@
    "control": "all words following it fits worse than chance",
    "verdict": "open",
    "detail": "Multi-echo words have English fits such as RESTORES, REQUIRED, STATISTICS, MESSAGES; candidates only."
+  },
+  {
+   "round": 14,
+   "what": "Filler-tolerant decode (inserted runes, skipped key values) over 84,000 formula sequences",
+   "tests": 84000,
+   "top": "best score -385.8 = noise level",
+   "control": "planted with fillers and skips -313",
+   "verdict": "negative",
+   "detail": "Windows of sections 14 and 15, runes and differences; 8 processes, 2.5 hours."
   }
  ]
 }
