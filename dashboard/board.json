@@ -1,8 +1,8 @@
 {
  "verdict": {
   "headline": "Not read. No plaintext for sections 7–15.",
-  "text": "Every fast route is closed with planted controls: known number streams, repeating keys, known key texts, random generators, autokeys. Two outside projects with more than a thousand recorded attacks have no plaintext either. What is left is slower: the text differs from random noise in only a few places, all of them inside or between printed words, and the plan below works on exactly those.",
-  "odds": "Honest odds: a full reading from analysis alone is unlikely in the short run. If the key comes from material outside the book (the book itself points to a web page known only by its hash, never found), analysis cannot recover it. The plan is ordered so that each step either yields text or removes a whole class for good."
+  "text": "The six cheap steps of the plan are done. Every fast route is closed with planted controls: known number streams, prime keys in any arrangement, repeating keys (also on differences), recurrence keys of order 1–4, known key texts, random generators, autokeys, clock ciphers, reading orders driven by the words' own numbers. Three outside projects with more than a thousand recorded attacks have no plaintext either. An independent audit kept two effects as probably real: the five-apart echo sits in words whose index sum is even, and odd-sum words of equal length close to each other never begin alike.",
+  "odds": "Honest answer to 'the fastest way': there is no shortcut left to try. What survives says how the text was enciphered (word by word, with scrambled alphabets that change from word to word, two kinds of word) but not where the alphabets come from, and the echo pairs hold too little information to rebuild an alphabet (about 20 bits against about 93). If the alphabets come from material outside the book, analysis cannot recover them."
  },
  "evidence": [
   {
@@ -167,33 +167,33 @@
  "hypotheses": [
   {
    "title": "Each word enciphered by itself with scrambled alphabets that change from word to word",
-   "fits": "echo, flat counts, no period, words as units",
+   "fits": "echo in even-sum words, flat counts, no period, words as units; the audit's model of two kinds of word reproduces every firm count",
    "against": "needs a lot of key per word; nobody knows where it comes from",
-   "share": 35
+   "share": 40
   },
   {
    "title": "Words in a keyed order, plus a per-word or running key",
    "fits": "English word lengths without English order; every stream attack failing",
-   "against": "the weak sharing between neighbours suggests printed order matters",
-   "share": 20
+   "against": "198 orders driven by the words' own numbers give nothing; any reordering must have come before the enciphering",
+   "share": 10
   },
   {
    "title": "Key from outside the book (the page behind the hash, lost onion pages)",
    "fits": "the book's own last page; total silence of all key searches",
    "against": "the echo should not exist under a truly random key",
-   "share": 25
+   "share": 30
   },
   {
    "title": "Null runes or letter spelling shifting every alignment",
    "fits": "longer words than on the read pages",
    "against": "null-tolerant decoders found nothing on the families tried",
-   "share": 10
+   "share": 8
   },
   {
    "title": "Something not yet imagined, or no message",
    "fits": "—",
    "against": "the punctuation is real",
-   "share": 10
+   "share": 12
   }
  ],
  "plan": [
@@ -259,6 +259,15 @@
    "kill": "planted text not recovered",
    "status": "blocked",
    "result": "Nothing survived P1-P5 that a decoder could use: the two remaining leads (echo in even-sum words, first-rune avoidance) describe the cipher but give no key."
+  },
+  {
+   "id": "P8",
+   "title": "What makes the per-word alphabets?",
+   "why": "The only open question left. The surviving model needs five scrambled alphabets per even-sum word and one per rune in odd-sum words. A generator the reader can follow must exist, and it must be fed by something the reader has.",
+   "cost": "open",
+   "kill": "no candidate generator beats random text on the echo pairs and the first-rune rule together",
+   "status": "running",
+   "result": "So far: the flag is a property of the whole word and looks like a fair coin; a fixed scrambled alphabet with an added key fits everything and cannot be tested from the echo alone."
   }
  ],
  "sources": [
@@ -324,6 +333,34 @@
    "what": "Issue threads with claimed structure.",
    "gave": "Nothing that survives a recount.",
    "grade": "checked"
+  },
+  {
+   "name": "micheloosterhof/aldegonde",
+   "url": "https://github.com/micheloosterhof/aldegonde",
+   "what": "Cipher-analysis library with a Liber Primus log: 119 observations, 75 hypotheses.",
+   "gave": "Agrees on the echo (repeated pairs five apart inside words, held in both of its held-out halves) and on 23 doubles across word breaks, which shows that any reordering of words came before the enciphering. Its 'short last word of a clause' did not reproduce here (z −1.2, claimed −4.3).",
+   "grade": "checked"
+  },
+  {
+   "name": "Dukotah/cicada3301 and njloof/cicada-lp2-sweeps",
+   "url": "https://github.com/Dukotah/cicada3301",
+   "what": "Attack logs and sweep scripts (key streams, doublet statistics).",
+   "gave": "The gaps between doubles correlate (+0.38), which we had. No lead.",
+   "grade": "read"
+  },
+  {
+   "name": "relikd/LiberPrayground",
+   "url": "https://relikd.github.io/LiberPrayground/",
+   "what": "Interactive tools and solved-page walkthroughs.",
+   "gave": "The order of methods on the read pages: fixed transform, word key from the book, two combined, word key from the preceding text, number stream. Every key so far was something the book names.",
+   "grade": "read"
+  },
+  {
+   "name": "Independent audit (Opus subagent)",
+   "url": "",
+   "what": "Recounted every lead from the raw runes on two halves of the text, before reading our notes.",
+   "gave": "Echo with parity split and first-rune avoidance: probably real. Six-apart law: probably chance. Sharing: weak. Repeated run: chance. A model with two kinds of word reproduces all firm counts.",
+   "grade": "checked"
   }
  ],
  "excluded": [
@@ -374,6 +411,30 @@
   {
    "cls": "Other languages, runes as digits, hidden image payloads",
    "how": "round 14 and round 8"
+  },
+  {
+   "cls": "Clock cipher (two rings of different size)",
+   "how": "running totals modulo 2–120, four step conventions, four restart rules; control z +12.5, text +0.9"
+  },
+  {
+   "cls": "Repeating key on differences, per section",
+   "how": "periods 1–120 in every section; controls z +16 to +65, text at the level of shuffles"
+  },
+  {
+   "cls": "Keys obeying a linear recurrence, order 1–4",
+   "how": "all 732,540 coefficient sets, any seed, constant and slips; controls 97–1,826, text at the random level"
+  },
+  {
+   "cls": "Reading order from the words' own numbers",
+   "how": "198 sort orders inside clause, line, section; planted order found at z −4 to −6"
+  },
+  {
+   "cls": "Feedback inside a word",
+   "how": "full pair tables 1–8 apart; planted feedback z +131"
+  },
+  {
+   "cls": "One kind of word as filler",
+   "how": "word-length order in even-sum or odd-sum words alone; planted z −3 to −6"
   }
  ],
  "updated": 1796642316.67548
