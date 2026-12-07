@@ -1,0 +1,38 @@
+frames, real count (z); rows distance d, columns separation s = 1..12; chance about 15.4 each (s = d is a run of three, not a frame)
+   d=2:  12(-1.0)  21(+1.4)  18(+0.5)  20(+1.0)  11(-1.1)  16(+0.0)  19(+0.7)  11(-1.2)  20(+0.9)  19(+0.7)  14(-0.5)  15(-0.3)
+   d=3:  18(+0.5)  17(+0.5)  15(-0.0)  15(-0.1)  15(-0.1)  12(-0.8)   9(-1.6)  15(-0.1)  18(+0.7)  15(-0.1)  14(-0.3)  14(-0.4)
+   d=4:  18(+0.5)  21(+1.4)  12(-0.8)  14(-0.4)  16(+0.1)  13(-0.6)  16(+0.1)  17(+0.4)  10(-1.3)  10(-1.3)  14(-0.4)  14(-0.4)
+   d=5:  29(+3.1)  15(-0.1)  14(-0.4)  28(+3.1)  19(+0.9)  15(-0.1)  17(+0.3)  18(+0.5)  12(-0.9)  18(+0.6)  11(-1.1)  21(+1.3)
+   d=6:  16(+0.1)  12(-0.9)  17(+0.4)  16(+0.3)  22(+1.7)  15(-0.0)  18(+0.7)  15(-0.0)  12(-0.9)  15(-0.1)  10(-1.3)  20(+1.2)
+   d=7:  19(+0.7)   7(-2.0)  12(-0.8)  13(-0.6)  19(+0.9)  18(+0.6)  17(+0.3)  15(-0.1)  18(+0.6)  17(+0.4)  18(+0.5)  12(-0.9)
+   d=8:  10(-1.5)  17(+0.6)  15(-0.1)  17(+0.4)  20(+1.1)  14(-0.4)  13(-0.6)  11(-1.1)   9(-1.5)  17(+0.4)  14(-0.4)  14(-0.4)
+largest z of the table: real +3.13; null texts 2.63 +- 0.58, share >= real 0.190
+frames d = 5, s = 4: 28; inside one word 1; the pairs each inside one word but in different words 0
+   rune   255 sec  7: R NG| D A M R| W A I M   words [56, 57, 58] parities [0, 0, 0] places [1, 2, 3, 3]
+   rune  1982 sec  9: O AE E D| A O J IA U A   words [439, 440] parities [1, 0] places [0, 0, 1, 5]
+   rune  2100 sec  9: OE N| M L B| OE T| N D B   words [457, 458, 459, 460] parities [0, 0, 0, 0] places [6, 2, 0, 2]
+   rune  2189 sec  9: OE| TH F F Y OE IA| EO C Y   words [476, 477, 478] parities [0, 1, 1] places [2, 3, 4, 2]
+   rune  2676 sec  9: F E I W| N F M U G N|   words [588, 589] parities [1, 0] places [3, 0, 1, 5]
+   rune  3505 sec  9: AE N| IA L Y AE S E| OE Y   words [774, 775, 776] parities [0, 1, 0] places [5, 2, 3, 1]
+   rune  3768 sec 11: EA E EA X C EA T| O D C   words [833, 834] parities [0, 0] places [6, 10, 11, 2]
+   rune  4004 sec 11: F L| I| Y G F NG IA P G   words [886, 888] parities [0, 0] places [3, 1, 2, 6]
+   rune  4442 sec 11: OE U R W U| OE IA J EO U   words [994, 995] parities [1, 0] places [5, 9, 0, 4]
+   rune  4446 sec 11: U| OE IA J EO U D X| B EO   words [994, 995, 996] parities [1, 0, 0] places [9, 3, 4, 1]
+   rune  5759 sec 12: NG M| E TH U NG IA| P Y U|   words [1288, 1289, 1290] parities [1, 1, 0] places [2, 2, 3, 2]
+   rune  6286 sec 12: P| X U| EA Y P OE TH S Y   words [1403, 1405] parities [0, 1] places [3, 1, 2, 6]
+   rune  6447 sec 12: M IA M U A M NG| Y IA| A   words [1439, 1441] parities [0, 0] places [0, 4, 5, 0]
+   rune  6913 sec 13: EO O W| EA J EO I EA AE| J   words [1539, 1540, 1541] parities [0, 0, 0] places [1, 1, 2, 0]
+   rune  7029 sec 13: T| TH D G| U T L T Y| U   words [1566, 1568, 1569] parities [0, 1, 0] places [7, 0, 1, 0]
+   rune  7235 sec 13: J| E AE NG L| J R EO| P L   words [1619, 1620, 1621, 1622] parities [1, 0, 1, 0] places [3, 3, 0, 1]
+   rune  8682 sec 14: L I M B U| L R| T I U|   words [1950, 1951, 1952] parities [1, 0, 1] places [3, 7, 0, 2]
+   rune  8747 sec 14: P OE J A NG P TH P A NG|   words [1967] parities [0] places [0, 4, 5, 9]
+   rune  8826 sec 14: T| Y W N| OE T X| W I OE   words [1980, 1982, 1983] parities [0, 0, 1] places [4, 0, 1, 2]
+   rune  9771 sec 15: L AE L TH X| L| E X O X   words [2191, 2192, 2193] parities [1, 0, 0] places [0, 4, 0, 3]
+   rune  9926 sec 15: F W NG| AE A F O Y IA A   words [2229, 2230] parities [0, 0] places [0, 1, 2, 6]
+   rune 10414 sec 15: E AE H J| I E T IA| G I   words [2333, 2334, 2335] parities [1, 1, 0] places [7, 0, 1, 1]
+   rune 10708 sec 15: IA NG OE EO L| IA T NG| I L|   words [2394, 2395, 2396] parities [1, 0, 0] places [6, 10, 0, 1]
+   rune 10904 sec 15: J R C E T J G| IA P T   words [2437, 2438] parities [1, 0] places [0, 4, 5, 2]
+   rune 11249 sec 15: M X J P| D M NG| EO L D   words [2513, 2514, 2515] parities [1, 1, 1] places [0, 0, 1, 2]
+   rune 12159 sec 15: NG G L S D NG| OE| S J D|   words [2722, 2724] parities [0, 1] places [2, 6, 7, 2]
+   rune 12163 sec 15: D NG| OE| S J D| L OE F J   words [2722, 2724, 2725] parities [0, 1, 0] places [6, 1, 2, 3]
+   rune 12221 sec 15: OE R B| IA R OE| W T G R   words [2734, 2735, 2736] parities [1, 1, 0] places [4, 1, 2, 3]

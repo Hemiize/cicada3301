@@ -1,0 +1,7 @@
+pairs per word: L 7: 1, L 8: 4, L 9: 10, L 10: 19
+even-sum words (prediction: about 6 %): 63 of 1296 (4.86 %; flat chance 44.7); shuffled inside words 45.6 +- 6.6 (z +2.62); if the reading held, about 82
+   by (distance, power of g): (3, -2): 14/235, (3, +3): 8/180, (4, -1): 29/478, (4, +4): 3/52, (7, +2): 6/235, (8, +3): 2/90, (9, +4): 1/26
+odd-sum words (no prediction): 43 of 1312 (3.28 %; flat chance 45.2); shuffled inside words 44.2 +- 6.5 (z -0.19); if the reading held, about 83
+   by (distance, power of g): (3, -2): 10/233, (3, +3): 7/184, (4, -1): 10/492, (4, +4): 2/52, (7, +2): 8/233, (8, +3): 5/92, (9, +4): 1/26
+input laws in even-sum words of 7-10 runes: echo 51/721 (7.1 %), lag-6 law 26/478 (5.4 %)
+input laws in odd-sum words of 7-10 runes: echo 25/751 (3.3 %), lag-6 law 30/492 (6.1 %)
