@@ -1,0 +1,20 @@
+unsolved runes 12956 | block sits after global rune 12114
+byte mod 29 (256 values): best -134.0  text pos 8344 key off 162 sign -1: YESWORMOCNOJHENACALIAJEDYEWUMPICANOSMFOEFP
+bytes<232 mod 29 (231 values): best -124.6  text pos 11215 key off 78 sign +1: MPWESBTSRILECONPIECINDAYLLUEOIANGXISOGSSFOU
+control: score -97.2 at key off 100 (expected 100)
+base-29 digits (big-endian) (422 values): best -130.2  text pos 12538 key off 30 sign +1: MOFNGINHSYOBETMMAGESINGIXITHAAMNUEDOUCASCLE
+base-29 digits (little-endian) (422 values): best -120.8  text pos 2808 key off 115 sign -1: AEBCALNDDESETHTHRENGIXAEEASURIMAUFARWPONBSTTST
+base-60 digits mod 29 (512 values): best -129.5  text pos 8980 key off 469 sign -1: XIGABEWUROEBLSYDSEINWAEHARIGAENGCERTHNASHARAI
+byte pairs mod 29 (128 values): best -131.8  text pos 2262 key off 19 sign +1: OETCOLCEMESPRTIRNAIMPEADGSDRNRATESITHHWIAITHI
+byte sums cumulative (256 values): best -135.8  text pos 5074 key off 88 sign -1: TRGOLTFOEAYPCMIESMUACECNUETHUPUISITEOSUELD
+columns (8 per row) read down (256 values): best -131.3  text pos 208 key off 188 sign -1: EOYSFREARAFRCFUITERWSCIUCEYINRDYEONDCAEMANOG
+byte mod 29 reversed (256 values): best -132.9  text pos 7714 key off 36 sign +1: IALFORTHLEASWREIMOWWUBALAPAIFDWPTHCNIPYXCLLL
+bytes<232 mod 29 reversed (231 values): best -131.7  text pos 7569 key off 15 sign -1: JUELYNREAASYEDDATNINGPAGENLTETHASTHYCSMYPODI
+base-29 digits (big-endian) reversed (422 values): best -128.2  text pos 5686 key off 223 sign -1: EAUALLEAEWICOAONWLWOCISOEFANYINABDTGEYTHEDEN
+base-29 digits (little-endian) reversed (422 values): best -121.7  text pos 554 key off 317 sign -1: EOJESGITEYEATHEONTXTENTSAITHECOEMPEMGWIGRRTAA
+base-60 digits mod 29 reversed (512 values): best -133.0  text pos 7599 key off 56 sign +1: JRURMIJPONONFSTLYOTBILTJUSANAFUETWYHPRNC
+byte pairs mod 29 reversed (128 values): best -133.6  text pos 4475 key off 18 sign +1: HECIXEEASCCELBECHWFBAEIERRIATHIULTOISENGUMOTHE
+byte sums cumulative reversed (256 values): best -135.0  text pos 11959 key off 105 sign -1: GITTEACMTPYSROBJIAGCLEFRNINIOGENCALFEOJOOEGN
+columns (8 per row) read down reversed (256 values): best -131.2  text pos 471 key off 83 sign +1: AEYSDECNELTCNFLSDMJTELTTHAMIRSWTSIAITEDINGTH
+English 40-rune windows score -101.9 +- 7.5
+with shifts at page starts: -133.7 base-29 digits (big-endian) reversed at sec 15 page start (pos 11777) key off 13 c+1 s+1 shift 8: NLCGGNCTDHXOALAUHEONAEABTHEWNTENCOTHINDTHIMU

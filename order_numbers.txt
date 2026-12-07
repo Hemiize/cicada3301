@@ -1,0 +1,31 @@
+2896 words; printed order, neighbour correlation of lengths inside clauses: -0.009
+Emerson + Mabinogion in rune spelling, same clause sizes: -0.143
+unit clause: done (66 keys)
+unit line: done (66 keys)
+unit section: done (66 keys)
+
+most negative (English direction):
+  clause   index sum mod 3        r -0.041 (dealt +0.003 +- 0.017)  z -2.61   control z -1.2
+  section  prime sum mod 20       r -0.050 (dealt -0.002 +- 0.019)  z -2.46   control z -1.3
+  line     prime sum mod 11       r -0.046 (dealt -0.011 +- 0.015)  z -2.35   control z -4.8
+  section  index sum mod 3        r -0.039 (dealt -0.001 +- 0.017)  z -2.26   control z -0.0
+  line     prime sum mod 12       r -0.039 (dealt -0.010 +- 0.014)  z -2.06   control z -5.1
+  line     second rune            r -0.040 (dealt -0.010 +- 0.015)  z -2.01   control z -5.8
+  clause   second rune            r -0.029 (dealt +0.005 +- 0.018)  z -1.91   control z -5.3
+  line     index sum mod 21       r -0.040 (dealt -0.011 +- 0.015)  z -1.87   control z -6.2
+  clause   last minus first       r -0.029 (dealt +0.006 +- 0.019)  z -1.85   control z -5.6
+  clause   prime sum mod 20       r -0.024 (dealt +0.007 +- 0.018)  z -1.72   control z -4.9
+  section  index sum mod 4        r -0.028 (dealt +0.000 +- 0.017)  z -1.66   control z -0.7
+  clause   index sum mod 23       r -0.024 (dealt +0.006 +- 0.018)  z -1.61   control z -4.3
+most positive:
+  section  index sum mod 19       r +0.032 (dealt -0.001 +- 0.018)  z +1.83   control z -0.1
+  line     prime of first rune    r +0.017 (dealt -0.012 +- 0.015)  z +1.95   control z -4.8
+  line     first rune             r +0.017 (dealt -0.011 +- 0.015)  z +1.95   control z -5.5
+  line     index sum mod 23       r +0.025 (dealt -0.006 +- 0.015)  z +2.00   control z -5.6
+  line     prime sum mod 30       r +0.022 (dealt -0.010 +- 0.015)  z +2.04   control z -5.6
+  line     prime sum mod 10       r +0.017 (dealt -0.012 +- 0.014)  z +2.09   control z -4.8
+
+198 tests: z mean +0.04, sd 1.03, min -2.61, max +2.09
+control z by unit clause: median -3.9, weakest +0.1, strongest -5.7
+control z by unit line: median -5.1, weakest -1.3, strongest -6.2
+control z by unit section: median -0.2, weakest +1.2, strongest -1.3

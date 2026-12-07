@@ -1,0 +1,25 @@
+lag 5 pairs 2105 equal 104
+by parity of (prefix, between, suffix): equal / pairs
+  pre 0 bet 0 suf 0:  36/ 532 =  6.77 %   total parity (if equal) 0
+  pre 0 bet 0 suf 1:   9/ 238 =  3.78 %   total parity (if equal) 1
+  pre 0 bet 1 suf 0:   7/ 464 =  1.51 %   total parity (if equal) 1
+  pre 0 bet 1 suf 1:  20/ 226 =  8.85 %   total parity (if equal) 0
+  pre 1 bet 0 suf 0:   8/ 227 =  3.52 %   total parity (if equal) 1
+  pre 1 bet 0 suf 1:   6/  94 =  6.38 %   total parity (if equal) 0
+  pre 1 bet 1 suf 0:  11/ 230 =  4.78 %   total parity (if equal) 0
+  pre 1 bet 1 suf 1:   7/  94 =  7.45 %   total parity (if equal) 1
+  between          even  59/1091 (5.41 %)  odd  45/1014 (4.44 %)
+  prefix           even  72/1460 (4.93 %)  odd  32/ 645 (4.96 %)
+  suffix           even  62/1453 (4.27 %)  odd  42/ 652 (6.44 %)
+  prefix+between   even  63/1094 (5.76 %)  odd  41/1011 (4.06 %)
+  between+suffix   even  71/1079 (6.58 %)  odd  33/1026 (3.22 %)
+  prefix+suffix    even  56/1184 (4.73 %)  odd  48/ 921 (5.21 %)
+  all three        even  73/1082 (6.75 %)  odd  31/1023 (3.03 %)
+  L=6: other-runes even 8/138  odd 1/118   | between even 8/138  odd 1/118
+  L=7: other-runes even 13/231  odd 6/201   | between even 7/197  odd 12/235
+  L=8: other-runes even 16/243  odd 6/225   | between even 15/255  odd 7/213
+  L>=9: other-runes even 36/470  odd 18/479   | between even 29/501  odd 25/448
+  whole-word sum mod 4: ['47/550', '11/497', '26/504', '20/554']
+  whole-word sum mod 8: ['21/280', '8/250', '15/224', '10/258', '26/270', '3/247', '11/280', '10/296']
+  first rune of pair even: other-runes even 36/550  odd 10/521
+  first rune of pair odd: other-runes even 37/532  odd 21/502

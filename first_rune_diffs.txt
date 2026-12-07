@@ -1,0 +1,18 @@
+odd-odd: pairs 527, equal 2; differences 1..28: [16, 22, 19, 17, 17, 17, 17, 27, 19, 16, 25, 22, 18, 16, 16, 16, 16, 20, 18, 18, 17, 21, 17, 18, 18, 17, 22, 23]
+    chi-square of the non-zero differences 12.4 (df 27); permuted 26.8 +- 7.4; share >= 0.993
+even-even: pairs 541, equal 24; differences 1..28: [15, 21, 15, 15, 23, 29, 13, 19, 11, 15, 20, 21, 18, 12, 18, 16, 15, 28, 14, 24, 16, 20, 21, 18, 24, 18, 20, 18]
+    chi-square of the non-zero differences 28.8 (df 27); permuted 27.3 +- 7.3; share >= 0.347
+odd-even: pairs 489, equal 23; differences 1..28: [18, 15, 15, 15, 16, 17, 16, 23, 19, 12, 11, 17, 15, 18, 15, 19, 13, 11, 14, 17, 12, 18, 20, 22, 20, 15, 25, 18]
+    chi-square of the non-zero differences 19.5 (df 27); permuted 27.3 +- 7.1; share >= 0.870
+even-odd: pairs 542, equal 15; differences 1..28: [19, 25, 22, 23, 15, 18, 23, 14, 16, 20, 18, 13, 18, 19, 24, 19, 14, 17, 21, 21, 28, 17, 16, 18, 12, 24, 22, 11]
+    chi-square of the non-zero differences 25.0 (df 27); permuted 26.9 +- 7.5; share >= 0.557
+  odd-odd gap 1: pairs 110, equal first 0, expected 3.8
+  odd-odd gap 2: pairs 99, equal first 2, expected 3.4
+  odd-odd gap 3: pairs 114, equal first 0, expected 3.9
+  odd-odd gap 4: pairs 93, equal first 0, expected 3.2
+  odd-odd gap 5: pairs 111, equal first 0, expected 3.8
+  odd-odd gap 6: pairs 104, equal first 4, expected 3.6
+  odd-odd gap 7: pairs 107, equal first 7, expected 3.7
+  odd-odd gap 8: pairs 119, equal first 3, expected 4.1
+odd-odd: sums of the two first runes chi-square 33.4 (df 28)
+even-even: sums of the two first runes chi-square 20.3 (df 28)

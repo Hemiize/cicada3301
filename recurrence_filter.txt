@@ -1,0 +1,48 @@
+12956 runes; flat chi-square has mean 28, sd 7.5
+
+order 1: 29 coefficient sets; random texts' largest chi-square 44.4 +- 5.1 (max 58.0, 40 texts)
+  real text, largest: 41.0 at a=(9,); 40.4 at a=(10,); 40.3 at a=(11,); 39.2 at a=(4,); 37.1 at a=(15,)
+  control, Emerson under key (5,): chi-square at the true set 1944.1; largest 1944.1 at (5,)
+  control, Emerson under key (5,) with the skip rule: chi-square at the true set 1826.0; largest 1826.0 at (5,)
+  section 7 (729 runes): largest 43.3 at (2,); random 44.9 +- 5.5
+  section 8 (1145 runes): largest 46.3 at (28,); random 47.0 +- 5.8
+  section 9 (1729 runes): largest 42.6 at (14,); random 46.3 +- 4.1
+  section 10 (9 runes): largest 50.0 at (26,); random 44.2 +- 5.4
+  section 11 (1894 runes): largest 38.4 at (10,); random 47.8 +- 6.7
+  section 12 (1021 runes): largest 41.5 at (23,); random 46.9 +- 6.4
+  section 13 (1524 runes): largest 45.5 at (15,); random 43.4 +- 5.4
+  section 14 (1589 runes): largest 48.5 at (22,); random 44.4 +- 4.3
+  section 15 (3316 runes): largest 53.2 at (9,); random 47.7 +- 8.0
+
+order 2: 841 coefficient sets; random texts' largest chi-square 57.8 +- 4.7 (max 69.4, 40 texts)
+  real text, largest: 59.5 at a=(21, 21); 59.0 at a=(19, 25); 57.3 at a=(3, 25); 55.1 at a=(17, 16); 55.0 at a=(19, 2)
+  control, Emerson under key (1, 1): chi-square at the true set 319.9; largest 334.8 at (14, 0)
+  control, Emerson under key (1, 1) with the skip rule: chi-square at the true set 304.6; largest 304.6 at (1, 1)
+  section 7 (729 runes): largest 58.9 at (18, 2); random 57.9 +- 3.7
+  section 8 (1145 runes): largest 54.4 at (5, 25); random 60.2 +- 5.1
+  section 9 (1729 runes): largest 52.0 at (17, 24); random 58.5 +- 4.2
+  section 10 (9 runes): largest 55.1 at (14, 0); random 70.9 +- 6.9
+  section 11 (1894 runes): largest 65.6 at (14, 26); random 58.9 +- 4.4
+  section 12 (1021 runes): largest 58.0 at (25, 28); random 58.4 +- 2.5
+  section 13 (1524 runes): largest 71.6 at (2, 13); random 58.7 +- 5.7
+  section 14 (1589 runes): largest 56.9 at (0, 11); random 60.5 +- 6.2
+  section 15 (3316 runes): largest 53.6 at (9, 0); random 56.0 +- 1.9
+
+order 3: 24389 coefficient sets; random texts' largest chi-square 69.3 +- 2.6 (max 73.3, 12 texts)
+  real text, largest: 71.2 at a=(25, 24, 19); 65.1 at a=(16, 28, 1); 63.2 at a=(16, 1, 24); 63.2 at a=(11, 11, 11); 61.1 at a=(3, 21, 8)
+  control, Emerson under key (3, 0, 7): chi-square at the true set 159.4; largest 159.4 at (3, 0, 7)
+  control, Emerson under key (3, 0, 7) with the skip rule: chi-square at the true set 127.2; largest 127.2 at (3, 0, 7)
+  section 7 (729 runes): largest 68.2 at (28, 21, 28); random 69.0 +- 3.8
+  section 8 (1145 runes): largest 80.4 at (25, 3, 14); random 68.1 +- 3.3
+  section 9 (1729 runes): largest 72.6 at (22, 2, 4); random 70.0 +- 2.0
+  section 10 (9 runes): largest 81.0 at (14, 18, 9); random 85.8 +- 11.6
+  section 11 (1894 runes): largest 67.8 at (9, 27, 8); random 68.3 +- 3.3
+  section 12 (1021 runes): largest 69.4 at (24, 18, 6); random 71.0 +- 4.3
+  section 13 (1524 runes): largest 71.4 at (2, 13, 0); random 69.7 +- 2.7
+  section 14 (1589 runes): largest 68.1 at (17, 25, 11); random 69.9 +- 2.5
+  section 15 (3316 runes): largest 71.9 at (21, 17, 12); random 69.6 +- 3.0
+
+order 4: 707281 coefficient sets; random texts' largest chi-square 76.7 +- 0.9 (max 77.8, 3 texts)
+  real text, largest: 76.7 at a=(8, 8, 24, 7); 75.7 at a=(12, 8, 10, 14); 75.0 at a=(1, 11, 27, 6); 74.9 at a=(7, 21, 17, 3); 74.6 at a=(25, 20, 4, 9)
+  control, Emerson under key (1, 0, 0, 2): chi-square at the true set 103.1; largest 103.1 at (1, 0, 0, 2)
+  control, Emerson under key (1, 0, 0, 2) with the skip rule: chi-square at the true set 97.1; largest 102.8 at (2, 27, 2, 0)

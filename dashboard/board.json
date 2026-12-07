@@ -212,8 +212,8 @@
    "why": "Comparing our 126 ledger rows with open-liber-primus and susurr.app left five untested classes.",
    "cost": "minutes each",
    "kill": "control found, real text silent",
-   "status": "running",
-   "result": "Closed: prime keys in any arrangement, repeated-pair constraint, clock cipher, repeating key on differences per section. Open: corrected base-60 block, order-2 recurrences with the skip rule."
+   "status": "negative",
+   "result": "All gaps closed: prime keys in any arrangement, repeated-pair constraint, clock cipher, repeating key on differences per section, corrected base-60 block, recurrence keys of order 1-4 with slips. Nothing."
   },
   {
    "id": "P3",
@@ -230,8 +230,8 @@
    "why": "The book's hint: the words are the map, their numbers the direction. The word-length order score tells a right reading order from a wrong one without any key (controls return the planted order every time).",
    "cost": "an hour",
    "kill": "no order rule lifts the score above shuffles",
-   "status": "queued",
-   "result": ""
+   "status": "negative",
+   "result": "198 orders (sort by index sum, prime sum, first / last rune ... inside clause, line, section): z -2.6 to +2.1; planted order found at z -4 to -6. No power for small moduli."
   },
   {
    "id": "P5",
@@ -239,8 +239,8 @@
    "why": "If the two laws are 'equal letter gives fixed relation', every word of seven or more runes has a letter pattern that few English words fit. Lists candidates; the four apostrophe words and the red 51-rune passage are the first targets.",
    "cost": "an hour",
    "kill": "pattern counts no different from shuffled words",
-   "status": "queued",
-   "result": ""
+   "status": "done",
+   "result": "Pattern search done: the nine words with two or more echoes each fit 5-10 common English words; decides nothing without the alphabets. Counts fit a quarter to a half of long words following the cycle."
   },
   {
    "id": "P6",
@@ -258,7 +258,7 @@
    "cost": "open",
    "kill": "planted text not recovered",
    "status": "blocked",
-   "result": "waits for P1–P5"
+   "result": "Nothing survived P1-P5 that a decoder could use: the two remaining leads (echo in even-sum words, first-rune avoidance) describe the cipher but give no key."
   }
  ],
  "sources": [
@@ -376,5 +376,5 @@
    "how": "round 14 and round 8"
   }
  ],
- "updated": 1796640704.240321
+ "updated": 1796642316.67548
 }

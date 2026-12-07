@@ -16,8 +16,13 @@ from deep_offset_sweep import LOGA
 A = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
 blk = S[15][S[15].index("3N-3p"):]
 blk = blk[:blk.index("&")]
-VALS = [A.index(x[0]) * 60 + A.index(x[1]) for x in re.findall(r"[0-9A-Za-z]{2}", blk)]
-assert len(VALS) == 256
+TOK = re.findall(r"[0-9A-Za-z]{2}", blk)
+if "--fix" in sys.argv:          # reading of three unclear glyphs taken from the susurr.app image audit
+    for i, t in ((45, "1l"), (50, "0l"), (246, "3I")):
+        TOK[i] = t
+    blk = "-".join(TOK)
+VALS = [A.index(x[0]) * 60 + A.index(x[1]) for x in TOK]
+assert len(VALS) == 256 and max(VALS) < 256
 B = bytes(VALS)
 
 

@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Evaluating every finding and source, working through the seven-step plan (see Plan), independent audit of the leads running",
-  "since": 1796640117.4940162
+  "text": "Plan steps P1-P6 closed. Working on what generates the per-word alphabets (the only open question left)",
+  "since": 1796642316.8459682
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1289,9 +1289,19 @@
    "t": 1796640704.4091036,
    "kind": "info",
    "text": "Dashboard rebuilt around the evaluation: graded evidence, hypotheses, seven-step plan, sources."
+  },
+  {
+   "t": 1796642316.733857,
+   "kind": "neg",
+   "text": "Plan steps P2, P4, P5 closed: corrected base-60 block, recurrence keys of order 1-4, reading order from the words' numbers. All negative with controls found."
+  },
+  {
+   "t": 1796642316.790274,
+   "kind": "info",
+   "text": "The parity flag belongs to the whole word (not to the runes between an echo pair) and behaves like a fair coin."
   }
  ],
- "updated": 1796640704.4091065,
+ "updated": 1796642316.8459697,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1398,11 +1408,11 @@
   },
   {
    "id": "audit2",
-   "name": "Independent audit of the leads",
-   "who": "subagent",
-   "status": "running",
-   "note": "Recounts every lead from the raw runes on two halves of the text and simulates candidate mechanisms.",
-   "t": 1796640116.5503657
+   "name": "Independent audit",
+   "who": "Opus subagent",
+   "status": "finished",
+   "note": "All leads recounted on two halves; report audit_independent.md",
+   "t": 1796640824.4948497
   },
   {
    "id": "sources3",
@@ -2720,6 +2730,60 @@
    "control": "two-kinds-of-word model reproduces doubles, echo, split and flat counts",
    "verdict": "positive",
    "detail": "Six-apart law downgraded (carried by even-sum words in 7-11, odd-sum in 12-15); sharing weak; first-rune avoidance holds in both halves"
+  },
+  {
+   "round": 14,
+   "what": "Base-60 block of section 15 as key, three glyphs corrected (1l, 0l, 3I)",
+   "tests": 16,
+   "top": "best -120.8 over every text position and key offset",
+   "control": "planted -97.2; English windows -101.9 +- 7.5",
+   "verdict": "negative",
+   "detail": "Same result as with the earlier reading"
+  },
+  {
+   "round": 14,
+   "what": "Keys obeying a linear recurrence mod 29, order 1-4, any seed, constant and slips",
+   "tests": 732540,
+   "top": "largest chi-square 41.0 / 59.5 / 71.2 / 76.7 (random 44.4 / 57.8 / 69.3 / 76.7)",
+   "control": "Emerson under such a key with the skip rule: 1,826 / 305 / 127 / 97",
+   "verdict": "negative",
+   "detail": "Covers Fibonacci-like, arithmetic, geometric and polynomial keys and all shift registers of order 4 or less. Section 13 outlier (2,13) checked: chance"
+  },
+  {
+   "round": 14,
+   "what": "Recurrence keys, likelihood against the English profile, orders 1-2 per section",
+   "tests": 7569,
+   "top": "nothing above random texts (shares 0.07-1.0)",
+   "control": "planted key found in 21 of 27 controls",
+   "verdict": "negative",
+   "detail": "Partial power in sections 7 and 8"
+  },
+  {
+   "round": 14,
+   "what": "Reading order from the words' own numbers (sort inside clause, line, section)",
+   "tests": 198,
+   "top": "z between -2.6 and +2.1, mean +0.04",
+   "control": "planted order: z -4 to -6 for clauses and lines",
+   "verdict": "negative",
+   "detail": "No power for small moduli and whole-section sorting"
+  },
+  {
+   "round": 14,
+   "what": "Is the parity condition local (runes between the echo pair) or the whole word?",
+   "tests": 7,
+   "top": "whole word 6.75 % / 3.03 %; between 5.4 / 4.4; before 4.9 / 5.0; after 4.3 / 6.4",
+   "control": "-",
+   "verdict": "info",
+   "detail": "Whole word. The flag is a fair coin: 49.9 % even, no order, same at every length and section"
+  },
+  {
+   "round": 14,
+   "what": "First runes of neighbouring words by distance and kind",
+   "tests": 6,
+   "top": "odd-sum equal length 2 of 527 at 1-5 apart, then 11 at 6-7 (7.3); even-sum other length 123 of 2-5 apart against 80.5",
+   "control": "words permuted among slots of the same kind",
+   "verdict": "info",
+   "detail": "The two word-level leads seen again; odd-sum differences flatter than chance (0.7 %)"
   }
  ]
 }
