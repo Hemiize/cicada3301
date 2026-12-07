@@ -1,0 +1,6 @@
+even-sum words, by distance g in same-class words:
+   g1: 174 (159, z +1.2)  g2: 195 (159, z +2.9)  g3: 196 (158, z +3.1)  g4: 175 (158, z +1.4)  g5: 171 (158, z +1.1)  g6: 184 (159, z +2.1)  g7: 144 (160, z -1.3)  g8: 149 (158, z -0.7)  g9: 157 (157, z -0.0)  g10: 146 (156, z -0.8)
+   text-word gap between consecutive even words: mean 2.00
+odd-sum words, by distance g in same-class words:
+   g1: 166 (161, z +0.4)  g2: 149 (162, z -1.0)  g3: 151 (160, z -0.7)  g4: 142 (162, z -1.6)  g5: 165 (159, z +0.5)  g6: 161 (159, z +0.2)  g7: 160 (159, z +0.1)  g8: 145 (161, z -1.2)  g9: 184 (161, z +1.9)  g10: 162 (160, z +0.2)
+   text-word gap between consecutive odd words: mean 2.00

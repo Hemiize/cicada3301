@@ -1,0 +1,30 @@
+== planted control (key chosen by S mod 4): pairs k=1..6; concentration = z(same) - z(different)
+   S mod 58                   same:  705/ 1527 (null   42.5) z +88.42 | different: 1251/26092 (null  922.5) z +11.13 | conc +77.29
+   S mod 29 (odd m)           same:  705/ 1527 (null   42.5) z +88.42 | different: 1251/26092 (null  922.5) z +11.13 | conc +77.29
+   (S/2) mod 29               same:  705/ 1527 (null   42.5) z +88.42 | different: 1251/26092 (null  922.5) z +11.13 | conc +77.29
+   S mod 29                   same:  705/ 1527 (null   42.5) z +88.42 | different: 1251/26092 (null  922.5) z +11.13 | conc +77.29
+   S mod 28                   same:  762/ 2491 (null   76.9) z +73.65 | different: 1194/25128 (null  888.1) z +10.65 | conc +62.99
+   S mod 11 (odd m)           same:  777/ 3015 (null   95.5) z +69.85 | different: 1179/24604 (null  869.5) z +11.10 | conc +58.75
+   S mod 24                   same:  797/ 2908 (null   86.9) z +66.09 | different: 1159/24711 (null  878.1) z +9.72 | conc +56.37
+   S mod 30                   same:  735/ 2317 (null   72.7) z +66.80 | different: 1221/25302 (null  892.3) z +11.20 | conc +55.60
+   S mod 13 (odd m)           same:  745/ 2598 (null   81.0) z +65.83 | different: 1211/25021 (null  884.0) z +11.49 | conc +54.33
+   S mod 20                   same:  815/ 3278 (null  107.3) z +62.39 | different: 1141/24341 (null  857.7) z +10.06 | conc +52.33
+   S mod 18                   same:  792/ 3605 (null  115.4) z +63.01 | different: 1164/24014 (null  849.6) z +11.12 | conc +51.90
+   S mod 9 (odd m)            same:  792/ 3605 (null  115.4) z +63.01 | different: 1164/24014 (null  849.6) z +11.12 | conc +51.90
+   S mod 16                   same:  837/ 4025 (null  128.9) z +59.78 | different: 1119/23594 (null  836.1) z +10.29 | conc +49.49
+   S mod 12                   same:  906/ 5017 (null  166.1) z +57.82 | different: 1050/22602 (null  798.9) z +9.12 | conc +48.70
+   S mod 14                   same:  844/ 4530 (null  144.4) z +57.01 | different: 1112/23089 (null  820.6) z +10.86 | conc +46.15
+   S mod 7 (odd m)            same:  844/ 4530 (null  144.4) z +57.01 | different: 1112/23089 (null  820.6) z +10.86 | conc +46.15
+   length                     same:  905/ 5213 (null  190.0) z +54.98 | different: 1051/22406 (null  775.0) z +10.37 | conc +44.62
+   S mod 4                    same: 1446/13856 (null  490.9) z +43.11 | different:  510/13763 (null  474.1) z +1.63 | conc +41.47
+   S//2 mod 2                 same: 1446/13856 (null  490.9) z +43.11 | different:  510/13763 (null  474.1) z +1.63 | conc +41.47
+   S mod 8                    same: 1050/ 7284 (null  250.8) z +47.62 | different:  906/20335 (null  714.2) z +7.04 | conc +40.58
+   length mod 5               same: 1001/ 7127 (null  257.0) z +48.15 | different:  955/20492 (null  708.0) z +9.48 | conc +38.67
+   S mod 10                   same:  899/ 5972 (null  202.2) z +45.12 | different: 1057/21647 (null  762.8) z +10.61 | conc +34.51
+   S mod 5 (odd m)            same:  899/ 5972 (null  202.2) z +45.12 | different: 1057/21647 (null  762.8) z +10.61 | conc +34.51
+   S//2 mod 5                 same:  899/ 5972 (null  202.2) z +45.12 | different: 1057/21647 (null  762.8) z +10.61 | conc +34.51
+   S mod 6                    same: 1065/ 9681 (null  324.3) z +40.57 | different:  891/17938 (null  640.7) z +9.83 | conc +30.75
+   S mod 3 (odd m)            same: 1065/ 9681 (null  324.3) z +40.57 | different:  891/17938 (null  640.7) z +9.83 | conc +30.75
+   number of odd runes        same: 1242/11260 (null  428.2) z +36.61 | different:  714/16359 (null  536.8) z +7.64 | conc +28.97
+   number of odd runes mod 4  same: 1393/15071 (null  541.0) z +35.06 | different:  563/12548 (null  424.0) z +6.75 | conc +28.31
+   best concentration +77.29; on permuted data +2.36 ± 1.02 (max +5.14)

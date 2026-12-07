@@ -1,0 +1,54 @@
+unread text, even-sum words
+   place 0                                         361   permuted    296.2 +-  16.7   z +3.89   ratio 1.22
+   place 1                                         309   permuted    278.1 +-  16.1   z +1.93   ratio 1.11
+   place 2                                         233   permuted    196.5 +-  13.0   z +2.81   ratio 1.19
+   place 3                                         107   permuted     99.0 +-   9.3   z +0.86   ratio 1.08
+   place 4                                          46   permuted     43.0 +-   6.4   z +0.47   ratio 1.07
+   place 5                                          26   permuted     21.4 +-   4.6   z +1.01   ratio 1.22
+   place 6                                           7   permuted      9.6 +-   3.1   z -0.86   ratio 0.73
+   place 7                                           3   permuted      4.1 +-   2.0   z -0.54   ratio 0.74
+   places 1-4, first runes equal                    39   permuted     22.2 +-   5.0   z +3.36   ratio 1.76
+      (pairs of places there)                      720   permuted    615.4 +-  38.3   z +2.73   ratio 1.17
+   places 1-4, first runes differ                  656   permuted    594.5 +-  22.4   z +2.75   ratio 1.10
+   place 1, first runes differ                     292   permuted    267.6 +-  15.8   z +1.55   ratio 1.09
+   place 2, first two runes differ                 205   permuted    183.0 +-  12.7   z +1.73   ratio 1.12
+   place 2, first rune or second rune equal         28   permuted     13.5 +-   3.5   z +4.11   ratio 2.07
+   pairs agreeing at 1 of places 0-4               933   permuted    834.8 +-  25.4   z +3.86   ratio 1.12
+   pairs agreeing at 2 of places 0-4                57   permuted     37.5 +-   6.4   z +3.06   ratio 1.52
+   pairs agreeing at 3+ of places 0-4                3   permuted      1.0 +-   1.0   z +1.92   ratio 2.91
+unread text, odd-sum words
+   place 0                                         281   permuted    300.4 +-  16.3   z -1.19   ratio 0.94
+   place 1                                         274   permuted    283.5 +-  15.7   z -0.61   ratio 0.97
+   place 2                                         179   permuted    197.3 +-  13.6   z -1.35   ratio 0.91
+   place 3                                         105   permuted     91.8 +-   9.5   z +1.39   ratio 1.14
+   place 4                                          53   permuted     48.0 +-   7.0   z +0.71   ratio 1.10
+   place 5                                          24   permuted     25.0 +-   4.9   z -0.20   ratio 0.96
+   place 6                                           9   permuted     12.6 +-   3.2   z -1.11   ratio 0.72
+   place 7                                           7   permuted      4.4 +-   2.0   z +1.31   ratio 1.60
+   places 1-4, first runes equal                    18   permuted     22.1 +-   4.8   z -0.85   ratio 0.82
+      (pairs of places there)                      572   permuted    625.6 +-  37.4   z -1.43   ratio 0.91
+   places 1-4, first runes differ                  593   permuted    598.6 +-  23.5   z -0.24   ratio 0.99
+   place 1, first runes differ                     264   permuted    273.1 +-  15.4   z -0.59   ratio 0.97
+   place 2, first two runes differ                 163   permuted    183.7 +-  13.5   z -1.54   ratio 0.89
+   place 2, first rune or second rune equal         16   permuted     13.6 +-   3.6   z +0.65   ratio 1.17
+   pairs agreeing at 1 of places 0-4               808   permuted    842.7 +-  27.2   z -1.28   ratio 0.96
+   pairs agreeing at 2 of places 0-4                42   permuted     38.0 +-   5.8   z +0.69   ratio 1.11
+   pairs agreeing at 3+ of places 0-4                0   permuted      0.8 +-   0.9   z -0.89   ratio 0.00
+Emerson, every second word, one alphabet per place (ratios show what plain text under one key looks like)
+   place 0                                         762   permuted    728.3 +-  22.8   z +1.48   ratio 1.05
+   place 1                                         796   permuted    777.3 +-  26.6   z +0.70   ratio 1.02
+   place 2                                         466   permuted    476.2 +-  16.7   z -0.61   ratio 0.98
+   place 3                                         206   permuted    194.4 +-  13.1   z +0.89   ratio 1.06
+   place 4                                         108   permuted    114.3 +-   9.7   z -0.65   ratio 0.94
+   place 5                                          71   permuted     60.8 +-   7.1   z +1.44   ratio 1.17
+   place 6                                          42   permuted     29.5 +-   5.8   z +2.16   ratio 1.42
+   place 7                                          20   permuted     12.0 +-   3.1   z +2.56   ratio 1.66
+   places 1-4, first runes equal                   491   permuted    445.0 +-  24.1   z +1.90   ratio 1.10
+      (pairs of places there)                     1490   permuted   1395.2 +-  58.0   z +1.63   ratio 1.07
+   places 1-4, first runes differ                 1085   permuted   1117.2 +-  28.8   z -1.12   ratio 0.97
+   place 1, first runes differ                     496   permuted    497.8 +-  21.2   z -0.09   ratio 1.00
+   place 2, first two runes differ                 282   permuted    292.9 +-  13.6   z -0.80   ratio 0.96
+   place 2, first rune or second rune equal        184   permuted    183.3 +-  11.5   z +0.06   ratio 1.00
+   pairs agreeing at 1 of places 0-4              1342   permuted   1341.4 +-  31.4   z +0.02   ratio 1.00
+   pairs agreeing at 2 of places 0-4               276   permuted    264.8 +-  12.8   z +0.88   ratio 1.04
+   pairs agreeing at 3+ of places 0-4              140   permuted    136.8 +-  10.3   z +0.31   ratio 1.02

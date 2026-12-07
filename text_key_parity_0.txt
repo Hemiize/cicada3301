@@ -1,0 +1,4 @@
+  Emerson, Essays, runes (rune spelling) (324772 elements) done, largest z so far 5.85  [760s]
+  Emerson, Essays, letters (340512 elements) done, largest z so far 5.85  [1543s]
+  Emerson, Essays, word prime sums (77939 elements) done, largest z so far 5.85  [1706s]
+  Emerson, Essays, word index sums (77939 elements) done, largest z so far 5.85  [1869s]

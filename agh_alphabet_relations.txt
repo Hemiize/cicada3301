@@ -1,0 +1,20 @@
+hot segments used (even-sum word index ranges): [(969, 980), (843, 858), (584, 592), (1392, 1400), (431, 440), (867, 881), (40, 48), (396, 401), (1176, 1184), (1116, 1125)] sizes [11, 15, 8, 8, 9, 14, 8, 5, 8, 9]
+A real hot segments: 330 against 325.9 ± 9.5, z +0.43, P 0.3503
+A planted English, relation 'step': 346 against 333.4 ± 10.1, z +1.25, P 0.1238
+A planted English, relation 'step': 267 against 261.3 ± 7.8, z +0.74, P 0.2475
+A planted English, relation 'step': 304 against 304.4 ± 8.2, z -0.05, P 0.5509
+A planted English, relation 'step': 290 against 297.6 ± 8.7, z -0.88, P 0.8263
+A planted English, relation 'step': 324 against 325.1 ± 9.7, z -0.11, P 0.5529
+   -> planted 'step': z +0.19 ± 0.74
+A planted English, relation 'none': 324 against 311.1 ± 8.7, z +1.48, P 0.0898
+A planted English, relation 'none': 311 against 311.8 ± 8.6, z -0.09, P 0.5729
+A planted English, relation 'none': 274 against 272.7 ± 8.1, z +0.17, P 0.4750
+A planted English, relation 'none': 287 against 289.2 ± 9.6, z -0.23, P 0.5968
+A planted English, relation 'none': 268 against 273.4 ± 9.5, z -0.57, P 0.7565
+   -> planted 'none': z +0.15 ± 0.70
+
+B real hot segments, all pairs: 45 pairs; P < 0.05: 3 (expected 2.2); P < 0.01: 0 (expected 0.45); mean z +0.46; largest z +1.96
+B planted related pairs (same alphabets up to one relabelling): z per pair [ 1.4  -0.55 -1.35 -0.26 -0.92]
+B planted related pairs (same alphabets up to one relabelling): z per pair [ 0.42  0.22 -0.71 -0.55 -1.04]
+B planted English, unrelated alphabets: 45 pairs; P < 0.05: 3 (expected 2.2); P < 0.01: 0 (expected 0.45); mean z +0.48; largest z +2.10
+B planted English, unrelated alphabets: 45 pairs; P < 0.05: 0 (expected 2.2); P < 0.01: 0 (expected 0.45); mean z -0.50; largest z +1.40

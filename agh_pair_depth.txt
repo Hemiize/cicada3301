@@ -1,0 +1,5 @@
+pairs inside 9 hot segments (exact-place MAP, G >= 5), places 0-4
+number of agreeing places:   0: 445 (perm 536.5 ± 7.2; English-under-key 464.5)  1: 129 (perm 54.1 ± 6.8; English-under-key 90.8)  2: 17 (perm 2.3 ± 1.5; English-under-key 18.2)  3: 2 (perm 0.1 ± 0.2; English-under-key 8.8)
+length of common prefix:     0: 537 (perm 572.5 ± 4.5; English 532.9)  1: 47 (perm 19.8 ± 4.4; English 30.1)  2: 7 (perm 0.7 ± 0.8; English 11.4)  3: 2 (perm 0.0 ± 0.2; English 8.2)
+(English column: English words of the same lengths taken in order from a passage, all under one key per place: the rate a fully hot segment would show)
+pairs agreeing at 3 or more of places 0-4: real 2; English-under-key 10.1 ± 4.5, share of English replicates with <= real: 0.003

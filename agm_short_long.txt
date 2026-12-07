@@ -1,0 +1,18 @@
+short even word vs longer even word, same place
+   short length 1:   22  null   14.6 ±  3.8  z +1.96
+   short length 2:  192  null  149.8 ± 11.9  z +3.54
+   place 0:  123  null   88.9 ±  9.0  z +3.77
+   place 1:   91  null   75.4 ±  8.7  z +1.79
+   short first:  109  null   82.0 ±  8.9  z +3.03
+   short second:  105  null   82.4 ±  9.2  z +2.47
+   g = 1:   25  null   27.1 ±  5.1  z -0.42
+   g = 2:   37  null   27.4 ±  5.4  z +1.78
+   g = 3:   48  null   27.9 ±  5.2  z +3.88
+   g = 4:   36  null   27.0 ±  5.1  z +1.77
+   g = 5:   41  null   27.8 ±  5.3  z +2.49
+   g = 6:   27  null   27.3 ±  5.1  z -0.05
+   matched runes at place 0: X:11 EA:9 A:8 I:8 G:6 T:6 H:6 W:5 OE:5 Y:5 IA:5 M:4
+   place-0 runes of 1-rune even words (n 43): I:5 T:5 Y:5 H:4 EA:4 G:3 TH:3 R:3 OE:3 L:2  IoCx29 1.80
+   place-0 runes of 2-rune even words (n 224): EA:13 EO:12 H:12 F:11 A:11 AE:11 X:10 N:9 I:9 S:9  IoCx29 0.99
+   place-0 runes of 1-rune odd words (n 40): P:5 M:5 N:4 W:4 O:3 J:3 B:3 U:3 NG:3 D:3  IoCx29 1.90
+   place-0 runes of 2-rune odd words (n 224): U:12 AE:12 T:11 J:11 M:11 A:11 H:10 E:10 L:10 O:9  IoCx29 0.99

@@ -1,0 +1,18 @@
+words inside hot segments: 175 of 2896 (6.0 %)
+quote section 8 runes 930-948: text words 362..366 (5 words); words in hot segments 0; hot segments within 10 words: []
+   ~AE-L-A-L-G-A  S-H-NG  ~L-TH-B  S-C-U-C-O-IA  L-C-J
+quote section 11 runes 1847-1866: text words 1221..1226 (6 words); words in hot segments 0; hot segments within 10 words: []
+   IA-E-O  ~N-W-IA  U-J-TH-EA  ~L-C-G-L-EO  OE-EA-EA-A  EO-X-Y-A
+quote section 15 runes 75-87: text words 2178..2180 (3 words); words in hot segments 0; hot segments within 10 words: []
+   ~EA-P-L  ~D-O-L-I-X-EA-NG-E-R  N-P-E-W-IA
+quote section 15 runes 171-229: text words 2201..2215 (15 words); words in hot segments 0; hot segments within 10 words: [(2221, 2234)]
+   ~F-D-R-EA-G  ~P-O-EO-O-M-EA-B  J-IA  S-M-F  T-F-AE-O  ~OE-C-L-D-IA-L  O-C-NG-U  P-W-T  G-C-S  ~U-OE-G-TH  F-X-F-T  C-S-X-OE  G-F-X-N-D  B-T-EA-IA  P-IA-EA-I-A
+quote section 15 runes 571-639: text words 2291..2304 (14 words); words in hot segments 0; hot segments within 10 words: []
+   F-C-TH-M-J-W-R-A-L  ~O-NG-R-U-P-R-OE-IA  ~C-X-R  ~EO-T-TH-N  R-EO-AE-D-OE-H  B-N-Y  F-IA-A-IA-E-AE-D-J-U-E  TH-R  O-EO-R-IA  ~Y-I-X-EO-H-O-EA  ~AE-H-IA-NG-EA-TH  ~N-Y  N-F-I-NG  T-H-W-AE
+quote section 15 runes 2882-2952: text words 2802..2816 (15 words); words in hot segments 0; hot segments within 10 words: [(2784, 2799)]
+   EA-X-Y-EO-R  O-P-S-C-AE-M-EO  N-J  ~E-F-S  ~E-F-A-NG  U-NG-J-EO-G-F-NG-R-I-TH  ~J-U-AE  Y-S-F-E-U-S-AE-Y-EA  ~I-T-OE-R-T-OE-O  ~G-N-H  ~D-M-O-C-D-E-T  W-X-D-L  ~O-AE-J  EO-U-B  ~M-T
+list item 1 of section 14 starts at text word 1976
+list item 2 of section 14 starts at text word 2006
+list item 3 of section 14 starts at text word 2026
+list item 4 of section 14 starts at text word 2051
+list item 5 of section 14 starts at text word 2070

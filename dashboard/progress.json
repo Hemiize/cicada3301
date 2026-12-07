@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Two subagents running (parity mechanism, hot-stretch solver); own track: the number tables as key material for the even-sum words",
-  "since": 1796630503.6812499
+  "text": "Hot stretches segmented (11, one certain); sharing turns out to be place by place. Parity-mechanism subagent still running",
+  "since": 1796632683.779316
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1229,9 +1229,14 @@
    "t": 1796630502.956255,
    "kind": "info",
    "text": "Two more Opus subagents started: one on why the five-cycle key goes with an even word sum, one on segmenting and reading the hot stretches"
+  },
+  {
+   "t": 1796632683.4341261,
+   "kind": "clue",
+   "text": "Hot-stretch subagent done: 11 segments by likelihood, no reading (solver has no power). New: the sharing between even-sum words is place by place, not whole-key"
   }
  ],
- "updated": 1796631436.5119085,
+ "updated": 1796632683.7793176,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2273,6 +2278,60 @@
    "tests": 9,
    "top": "815 vs 775 (z 1.5)",
    "control": "planted: 1,157 where chance gives 750",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Hot stretches: likelihood segmentation (subagent, checked)",
+   "tests": 2,
+   "top": "z +8.1 / +4.1",
+   "control": "permuted text; planted English",
+   "verdict": "positive",
+   "detail": "11 segments; section 14 segment alone at FDR 0.05, the rest real as a group"
+  },
+  {
+   "round": 14,
+   "what": "Hot stretches: dictionary solver with one substitution per place (subagent)",
+   "tests": 3,
+   "top": "no reading",
+   "control": "planted English: 16-28 % of words right, truth never the best reading",
+   "verdict": "open",
+   "detail": "Solver has no power at 8-15 words"
+  },
+  {
+   "round": 14,
+   "what": "Sharing between even-sum words: whole key or place by place",
+   "tests": 4,
+   "top": "0.22 pairs with 2+ agreeing places per pair with 1; English under one key 0.74",
+   "control": "Emerson under one key; planted whole-key stretches and per-place streams",
+   "verdict": "positive",
+   "detail": "Sharing is mostly at single places, not whole words"
+  },
+  {
+   "round": 14,
+   "what": "Key repeats at any distance or period (runes and words)",
+   "tests": 25000,
+   "top": "z 4.22",
+   "control": "expected largest 4.35",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Features of odd-sum words as key selectors for even-sum words",
+   "tests": 362,
+   "top": "z 4.28",
+   "control": "permuted largest 3.00 +- 0.44 (max 4.44); planted z 84",
+   "verdict": "negative",
+   "detail": "About 1 in 100, not counted"
+  },
+  {
+   "round": 14,
+   "what": "Deliberate balancing of the rune stream (block counts, gaps)",
+   "tests": 140,
+   "top": "within 1.9 sd",
+   "control": "chain with the same shortage of doubles",
    "verdict": "negative",
    "detail": ""
   }

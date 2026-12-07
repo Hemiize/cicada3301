@@ -1,0 +1,17 @@
+A. local changes applied to the real even-sum words (200 runs each)
+   1 change(s): echo 6.07 ± 0.43 %  (share now odd-sum 0.510)
+   2 change(s): echo 5.40 ± 0.52 %  (share now odd-sum 0.553)
+   3 change(s): echo 5.00 ± 0.57 %  (share now odd-sum 0.495)
+   real odd-sum words: 31/1051 = 2.95 %;  even-sum 73/1054
+   words of length >= 8, even: 52/736 = 7.07 %
+   words of length >= 8, odd: 24/681 = 3.52 %
+
+B. equal pairs at any two places (permutation invariant), by length
+   length >= 6: even 346/10686 = 3.24 % (boot sd 0.17); odd 280/10739 = 2.61 % (sd 0.14); shuffled, no doubles: 2.62 %
+      excess over shuffled: even +65.8, odd -1.6; five-apart excess of even words alone +36.6
+   length >= 8: even 223/6798 = 3.28 % (boot sd 0.22); odd 167/6251 = 2.67 % (sd 0.16); shuffled, no doubles: 2.75 %
+      excess over shuffled: even +36.0, odd -4.9; five-apart excess of even words alone +26.6
+
+C. odd-sum words: equal pairs per distance, excluding nothing, against shuffled-in-word null (runes of each word permuted, 500 runs)
+   even: d1: 30 (1.5±0.5)  d2: 126 (160.1±9.1)  d3: 97 (101.5±8.8)  d4: 70 (67.8±7.5)  d5: 73 (44.2±6.0)  d6: 17 (27.8±4.4)  d7: 15 (16.6±4.0)
+   odd: d1: 32 (0.0±0.0)  d2: 126 (146.9±8.2)  d3: 84 (89.8±8.3)  d4: 61 (58.2±7.4)  d5: 31 (35.3±5.7)  d6: 15 (20.7±4.3)  d7: 15 (11.9±3.5)

@@ -1,0 +1,52 @@
+exact-place model, MAP segments at penalty 4 nats; FDR = null segments per text with G >= x / real segments with G >= x
+   G >=  4: real  11   null  4.30   FDR 0.39
+   G >=  5: real   9   null  1.63   FDR 0.18
+   G >=  6: real   3   null  0.65   FDR 0.22
+   G >=  8: real   1   null  0.12   FDR 0.12
+   G >= 10: real   1   null  0.05   FDR 0.05
+
+* text words 1940..1955 (section 14), 11 even-sum words, G = 11.4, null per text >= this 0.02, sentences [121]
+   J-N  P-EO-B  TH-TH  [I-AE-L-S-NG-J-J-IA  ~OE-H-EO-U-L  I-R  IA-H-L-T-W-X-EO  R-T-EA  I-AE-L-M  I-R-G-T-EA  EO-OE-H-OE-C-S-T-N-O  I-R-G  ~W  ~D-U-Y-L-I-M-B-U  L-R  ~T-I-U  ~G-C-F-EO  L-EO-Y-T  T-AE-U]  AE-EA-EO-Y-N  ~U-W-NG-H  G-Y-R
+
+* text words 2353..2390 (section 15), 21 even-sum words, G = 7.4, null per text >= this 0.19, sentences [147, 148, 149]
+   EA-H-IA-R-EA-EA-X-S  ~F-N-Y-R-F |  ~A-N-IA-A-E-AE  [C-EO-I-NG  B-IA-D-EA-AE-B-EA-C-X-F  ~AE-T-I-R-A-M-O  ~L-X-S-A  ~B-O-P-AE-O-NG-H-EO-E-EO-AE  H-E-EO-EA  R-M-D  AE-EO-M |  ~N-N-Y-IA  R-N-M-EA  ~J-X-S-J  ~OE-E-B  ~T-H-N  F-A-F  B-N  O-N  E-S-T-B-W-IA |  H-T  O-OE-O  B-N-E-C-I-W-Y-OE  OE-O-B  S-E-O  AE-H-OE-F-AE-G-O-J  ~OE-B-H  C-E-I-L-AE-Y-L  ~U-L-I  ~N-OE-T  ~AE-P-OE-P-NG-M  C-U-I  ~Y-S-C-U-IA-EO-O  F-E  G-OE  ~H-AE  ~NG-F  ~M-F-NG-X-D-I  ~M-NG-Y-A-NG-F-X-I-OE-G-L  ~EO-O  AE-IA-T]  J-T-EA-U  G-TH-Y  TH-N-OE-Y-O-E-H
+
+* text words 1164..1177 (section 11), 8 even-sum words, G = 6.4, null per text >= this 0.46, sentences [71]
+   ~E-OE-O-P-L-O-G-I-OE-EA  ~D-E-C-M-I-Y  ~P-L  [I-W-S-J-W  ~OE-IA-A  ~TH-E-O-J-G-S-NG-Y-M-OE-H  ~M-F-TH-X-TH-AE-S-P-Y-O-F  P-OE-S-E-AE-EO-M-L-P-N  ~IA-F-C-N-O-J-S-IA  AE-J-TH-A-EA  P-H-S-OE  M-W  ~R-Y-I-U  X-W-S-R  D-P-TH-P-O  ~D-J-O  U-P-E-A-AE-X-AE]  ~T-R-OE-T-B  EA  ~AE-C-N
+
+* text words 1693..1720 (section 13), 14 even-sum words, G = 6.0, null per text >= this 0.65, sentences [102, 103, 104]
+   A-R  ~A-O-H |  M-E-AE-D-EA-I-M  [B-OE-N-C-O-R-X  ~S-W-AE  H-E  S-F-N  ~U-TH-OE-G-E-A-OE-EO-EO  ~TH-C-B-NG-T-X-IA-D  S-IA  ~O-F |  ~P-E-D-S-I  L-I-H-N-NG-R  ~H-P  ~EO-U-AE-D  L-H-X-C-P  I-M-X-C |  ~J-AE-N-D-S  T-L-IA-O-S-M  L-D-N  ~P-AE-T-G-P  ~AE-TH-J-M  ~B-H-O-H-I-G-H-C  ~L-W-S-R-EO-M-T  J-C-I  ~EA-TH-D  T-L  ~R-E-EA-B-A  B-F-B  I-B-IA-EO-T-Y  T-E-Y-C-R-S-F]  I-TH-A-X  ~A-Y-AE-EA  ~J
+
+* text words 96..110 (section 7), 8 even-sum words, G = 5.8, null per text >= this 0.78, sentences [7]
+   O-L-C  ~F-R-D-NG-E-U  ~D-C-L-EA-S-X-C-G-IA |  [W-S-TH  F-D-NG  ~I-IA-M-A-AE-G  W-S  N-D  ~C-P-TH-X-P-EA-EA  W-U  ~EA-W  F-W-J-Y  X-D-W-C-G-C-OE  ~D-X-OE  ~R-IA-G  ~N-P-A-Y-P  ~C-Y-H  F-E-J-EA-N]  ~OE-AE  ~U-A  H-R
+
+* text words 277..294 (section 8), 10 even-sum words, G = 5.4, null per text >= this 1.06, sentences [17, 18]
+   L-EO-T  X-T-Y  R-EO  [P-NG-EO-P-O-I-L-E-F  ~EO-AE-A  ~Y-NG-F-Y  F-D-N-L  ~X-T-N-AE-S |  ~I-O-C-U  Y-EA-N-T-G-C-A  ~X-IA-EO  TH-J-Y-J-L-OE-E-L  Y  P-IA  ~E-W-OE  ~EO-N-A  H-D-EO-S  TH-Y-EO-TH-J-TH-R-U  ~C-EA-A  U-J-IA-P  Y-AE-EO-S]  ~H-EA-T-Y-D-Y-AE-F-H-O  OE-M-X-OE-J-G  U-IA-R-IA-C
+
+* text words 850..858 (section 11), 9 even-sum words, G = 5.3, null per text >= this 1.23, sentences [58, 59]
+   ~R-B-I  ~D-IA-J-A-P-R-S  U-IA  [H-G  L-OE-F  H-G-AE-S |  P-W-G-G  M-OE-A-N-R  O-OE-D  G-OE-F-EA  IA-G-C  X-EA-F-L]  ~B-AE-P  ~O-J-P  J-M-EA
+
+* text words 390..408 (section 8), 10 even-sum words, G = 5.2, null per text >= this 1.35, sentences [23, 24, 25]
+   ~TH-P-A  IA-L-OE-W-IA-P  J-M  [G-B-P-S-N-EO  T-O-G-U-N-AE-E  ~N-Y-I-E  D-NG  D-NG  ~L-U-L-X  A-N-NG  ~EO-A-J  H  D-W-P-AE-W-AE  ~EO-I-L-NG  TH-N-C |  ~B-I-T  ~EA-C-O-EO-E-NG  ~C-H-OE-H-AE-J  OE-X  ~I-C-E-T-S-W-E-N-IA-Y-J-M  ~E-C-A |  D-O]  ~OE-T-TH-AE |  ~C-W-J  X-EA
+
+* text words 2872..2891 (section 15), 11 even-sum words, G = 5.1, null per text >= this 1.49, sentences [175]
+   E-L-R-EO-P-R-D-Y  ~X-D  NG-Y-P  [S-E-X-W  C-G-F-D-R-E  ~D-E-W-O-EO-OE  ~H-O-OE  B-S  H-EA-A-C-I-M-X-J-M-E  ~M-L  G-O-T-TH-X-E-EA-R-G-Y-NG  ~AE-M-I-W  S-B  ~X-M  ~S-EO-G-D-TH-AE  F-IA-A-B-C-U  ~W-R  B-EA-F-X-I-M-U-C-P-H-NG-L-EO  ~M-S-D-IA-P-F  B-H-EO-C  EO-E  ~EA-E-I-G-X-G-S  E-S-EO-TH-TH-E-S]  TH-OE  ~C-EA-I-M-C-X  ~D-J-U
+
+* text words 2775..2790 (section 15), 10 even-sum words, G = 4.6, null per text >= this 2.49, sentences [170, 171]
+   ~O-G-M-O  ~F-L-OE-NG-TH-EA  TH-Y-E-Y  [N-G-N |  ~IA-T  J-OE-N-I  ~S-OE  EA-TH-Y  S-B  ~AE-L-A-J-IA-E-G-X-IA-N-X-T  IA-B-H-L-G  ~U-TH-EA  U-N-I-O-M-EA-I-G  OE-TH-R-Y  ~B-E-EA-O-P  M-T-R-AE-U-H-I-NG  ~EO-C-F  J-N-R-G  OE-G-H-Y-H-EO-AE-EA-AE-Y]  ~U-M-P  X-I-U-N-O-OE-N  ~G-D-TH
+
+* text words 783..789 (section 9), 6 even-sum words, G = 4.4, null per text >= this 2.84, sentences [52, 53]
+   EA-G  ~C-B-S  W-N-H-E-NG-S  [O-IA-M-X-NG  X-TH  EA-D-C-B-G-X-W-NG-U  X-D-P |  X-IA-P-OE  ~N-IA-F-IA-U-S  X-A-E-H-R-Y-EA-EO]  ~B-OE  A-NG-IA  C-R-C-P-O-T
+
+model comparison: D = logZ(exact) - logZ(mod 5) (PEN 7)
+   real text: D = +5.42
+   planted M5 rep 0: D = +6.72
+   planted M5 rep 1: D = +6.44
+   planted M5 rep 2: D = +0.84
+   planted M5 rep 3: D = -4.73
+   planted M5: D = +2.32 ± 4.70
+   planted EXACT rep 0: D = +9.90
+   planted EXACT rep 1: D = +11.69
+   planted EXACT rep 2: D = +11.17
+   planted EXACT rep 3: D = +14.98
+   planted EXACT: D = +11.93 ± 1.87

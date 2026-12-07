@@ -1,0 +1,13 @@
+unread text: 362 class systems; largest z +4.28; null largest 3.00 +- 0.44 (largest 4.44); mean z +0.16, sd 1.05
+   z +4.28  prime sum mod 29 of the odd-sum word number = even-sum word number -3
+   z +3.44  index sum mod 11 of the last odd-sum word before
+   z +2.93  index sum mod 5 of the odd-sum word number = even-sum word number -1
+   z +2.93  index sum mod 10 of the odd-sum word number = even-sum word number -1
+   z +2.91  sum of the first five runes mod 29 of the last odd-sum word before
+   z +2.54  index sum mod 10 of the last odd-sum word before
+   z +2.54  index sum mod 5 of the last odd-sum word before
+   z +2.47  prime sum mod 29 of the odd-sum word number = even-sum word number +1
+control (keys picked by index sum mod 29 of the last odd-sum word before; parity labels as in the real text): 362 class systems; largest z +84.35; null largest 2.93 +- 0.31 (largest 3.81); mean z +1.60, sd 7.61
+   z +84.35  index sum mod 29 of the last odd-sum word before
+   z +84.35  index sum mod 58 of the last odd-sum word before
+   z +51.25  sum of the first five runes mod 29 of the last odd-sum word before

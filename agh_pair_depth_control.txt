@@ -1,0 +1,13 @@
+FULL rep 0: 17 segments picked, 210 words; pairs with 0/1/2/3+ agreeing places: 972 / 271 / 44 / 14;  3+ per 1-agreement 0.052
+FULL rep 1: 19 segments picked, 210 words; pairs with 0/1/2/3+ agreeing places: 842 / 219 / 47 / 39;  3+ per 1-agreement 0.178
+FULL rep 2: 17 segments picked, 198 words; pairs with 0/1/2/3+ agreeing places: 848 / 227 / 44 / 23;  3+ per 1-agreement 0.101
+FULL rep 3: 17 segments picked, 218 words; pairs with 0/1/2/3+ agreeing places: 1170 / 298 / 44 / 8;  3+ per 1-agreement 0.027
+FULL rep 4: 17 segments picked, 191 words; pairs with 0/1/2/3+ agreeing places: 793 / 211 / 35 / 12;  3+ per 1-agreement 0.057
+FULL: mean 3+ per 1-agreement 0.083 ± 0.053
+HALF rep 0: 8 segments picked, 85 words; pairs with 0/1/2/3+ agreeing places: 310 / 103 / 14 / 2;  3+ per 1-agreement 0.019
+HALF rep 1: 13 segments picked, 151 words; pairs with 0/1/2/3+ agreeing places: 681 / 195 / 23 / 6;  3+ per 1-agreement 0.031
+HALF rep 2: 10 segments picked, 110 words; pairs with 0/1/2/3+ agreeing places: 420 / 124 / 22 / 6;  3+ per 1-agreement 0.048
+HALF rep 3: 9 segments picked, 98 words; pairs with 0/1/2/3+ agreeing places: 403 / 124 / 17 / 4;  3+ per 1-agreement 0.032
+HALF rep 4: 12 segments picked, 134 words; pairs with 0/1/2/3+ agreeing places: 564 / 168 / 22 / 3;  3+ per 1-agreement 0.018
+HALF: mean 3+ per 1-agreement 0.030 ± 0.011
+real (agh_pair_depth.txt): 0/1/2/3+ = 445 / 129 / 17 / 2;  3+ per 1-agreement 0.016

@@ -1,0 +1,13 @@
+even words: 6463 runes, IoCx29 0.9992 (labels shuffled 0.9999 ± 0.0010); even runes 3413 odd runes 3050
+   place 0: n 1446 IoCx29 0.998
+   place 1: n 1403 IoCx29 0.993
+   place 2: n 1179 IoCx29 0.986
+   place 3: n 832 IoCx29 0.991
+   place 4: n 549 IoCx29 1.011
+odd words: 6493 runes, IoCx29 1.0003 (labels shuffled 0.9998 ± 0.0009); even runes 3327 odd runes 3166
+   place 0: n 1450 IoCx29 1.002
+   place 1: n 1410 IoCx29 0.995
+   place 2: n 1186 IoCx29 0.991
+   place 3: n 813 IoCx29 0.984
+   place 4: n 583 IoCx29 1.002
+doubles across word boundaries (left parity, right parity): EE: 7/730  EO: 3/713  OE: 7/712  OO: 6/732

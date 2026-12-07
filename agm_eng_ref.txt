@@ -1,0 +1,10 @@
+data/texts/emerson_essays1.txt
+   continuous text, letters d apart: d1: 3.00  d2: 4.56  d3: 6.67  d4: 6.52  d5: 6.48  d6: 6.84  d7: 6.84  d8: 6.72
+   IoC x29 all letters 1.97
+   IoC x29 by place from start: 0: 2.24  1: 2.79  2: 2.39  3: 2.22  4: 2.39  5: 2.30
+   IoC x29 by place from end:   0: 3.01  1: 2.33  2: 2.64  3: 1.95  4: 1.91  5: 1.92
+downloads/mabinogion/pg5160.txt
+   continuous text, letters d apart: d1: 3.19  d2: 4.58  d3: 6.43  d4: 6.68  d5: 6.58  d6: 6.92  d7: 6.94  d8: 6.69
+   IoC x29 all letters 2.00
+   IoC x29 by place from start: 0: 2.57  1: 3.26  2: 2.55  3: 2.17  4: 2.79  5: 2.51
+   IoC x29 by place from end:   0: 3.01  1: 2.55  2: 2.82  3: 2.18  4: 1.89  5: 1.88

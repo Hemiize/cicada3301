@@ -1,0 +1,15 @@
+real text, even-sum words, pairs up to 6 apart in one sentence, places 0-4:
+   both <= 5 runes         : 350 of 8138 (4.30 %); null 278.5 ± 16.3; z +4.39
+   one >= 6                : 298 of 7867 (3.79 %); null 268.9 ± 16.3; z +1.79
+   both >= 6               : 89 of 2170 (4.10 %); null 73.7 ± 8.6; z +1.77
+   q vs q+5 (cross-word)   : 279 of 7818 (3.57 %); null 268.9 ± 15.7; z +0.64
+planted control (M5 key, 13 stretches of 12 words, English words of the slot lengths):
+   both <= 5 runes         : 379 of 8138 (4.66 %); null 278.5 ± 14.6; z +6.87
+   one >= 6                : 323 of 7867 (4.11 %); null 270.3 ± 16.8; z +3.13
+   both >= 6               : 95 of 2170 (4.38 %); null 75.1 ± 8.5; z +2.32
+   q vs q+5 (cross-word)   : 304 of 7818 (3.89 %); null 268.7 ± 14.7; z +2.40
+planted control (EXACT key, 13 stretches of 12 words, English words of the slot lengths):
+   both <= 5 runes         : 353 of 8138 (4.34 %); null 279.9 ± 17.9; z +4.09
+   one >= 6                : 315 of 7867 (4.00 %); null 270.1 ± 17.0; z +2.64
+   both >= 6               : 100 of 2170 (4.61 %); null 72.9 ± 9.0; z +3.03
+   q vs q+5 (cross-word)   : 255 of 7818 (3.26 %); null 268.6 ± 16.4; z -0.83

@@ -1,0 +1,66 @@
+alpha per place class (fitted on English, segments of 12 words): [19.35 12.89 15.79 17.48 14.27]
+
+real text: 11 hot segments at penalty 4.0 nats
+   null 10: segments 3.9
+   null 20: segments 4.5
+   null 30: segments 4.6
+   null 40: segments 4.5
+   null 50: segments 4.4
+   null 60: segments 4.5
+   null 70: segments 4.3
+   null 80: segments 4.2
+   null 90: segments 4.4
+   null 100: segments 4.3
+null: hot segments per text 4.3 ± 2.1
+evidence threshold: real segments / null mean per text / FDR
+   G >=  4: real  11   null   4.31   FDR 0.39
+   G >=  6: real   3   null   0.81   FDR 0.27
+   G >=  8: real   1   null   0.13   FDR 0.13
+   G >= 10: real   1   null   0.01   FDR 0.01
+   G >= 12: real   0   null   0.00   FDR 0.00
+   G >= 15: real   0   null   0.00   FDR 0.00
+   G >= 20: real   0   null   0.00   FDR 0.00
+   G >= 25: real   0   null   0.00   FDR 0.00
+   G >= 30: real   0   null   0.00   FDR 0.00
+
+=== segments (sorted by evidence) ===
+
+* even words 969..979 = text words 1940..1955 (section 14), 11 even-sum words, G = 10.0 nats, null segments per text with G >= this: 0.01; sentences [121]
+   J-N  P-EO-B  TH-TH  [I-AE-L-S-NG-J-J-IA  ~OE-H-EO-U-L  I-R  IA-H-L-T-W-X-EO  R-T-EA  I-AE-L-M  I-R-G-T-EA  EO-OE-H-OE-C-S-T-N-O  I-R-G  ~W  ~D-U-Y-L-I-M-B-U  L-R  ~T-I-U  ~G-C-F-EO  L-EO-Y-T  T-AE-U]  AE-EA-EO-Y-N  ~U-W-NG-H  G-Y-R   (~ = odd-sum word, | = sentence end)
+
+* even words 843..857 = text words 1692..1720 (section 13), 15 even-sum words, G = 6.5 nats, null segments per text with G >= this: 0.56; sentences [102, 103, 104]
+   ~Y-X-N-T-AE-X-S-TH-A-W-M  A-R  ~A-O-H |  [M-E-AE-D-EA-I-M  B-OE-N-C-O-R-X  ~S-W-AE  H-E  S-F-N  ~U-TH-OE-G-E-A-OE-EO-EO  ~TH-C-B-NG-T-X-IA-D  S-IA  ~O-F |  ~P-E-D-S-I  L-I-H-N-NG-R  ~H-P  ~EO-U-AE-D  L-H-X-C-P  I-M-X-C |  ~J-AE-N-D-S  T-L-IA-O-S-M  L-D-N  ~P-AE-T-G-P  ~AE-TH-J-M  ~B-H-O-H-I-G-H-C  ~L-W-S-R-EO-M-T  J-C-I  ~EA-TH-D  T-L  ~R-E-EA-B-A  B-F-B  I-B-IA-EO-T-Y  T-E-Y-C-R-S-F]  I-TH-A-X  ~A-Y-AE-EA  ~J   (~ = odd-sum word, | = sentence end)
+
+* even words 584..591 = text words 1164..1177 (section 11), 8 even-sum words, G = 6.1 nats, null segments per text with G >= this: 0.73; sentences [71]
+   ~E-OE-O-P-L-O-G-I-OE-EA  ~D-E-C-M-I-Y  ~P-L  [I-W-S-J-W  ~OE-IA-A  ~TH-E-O-J-G-S-NG-Y-M-OE-H  ~M-F-TH-X-TH-AE-S-P-Y-O-F  P-OE-S-E-AE-EO-M-L-P-N  ~IA-F-C-N-O-J-S-IA  AE-J-TH-A-EA  P-H-S-OE  M-W  ~R-Y-I-U  X-W-S-R  D-P-TH-P-O  ~D-J-O  U-P-E-A-AE-X-AE]  ~T-R-OE-T-B  EA  ~AE-C-N   (~ = odd-sum word, | = sentence end)
+
+* even words 1392..1399 = text words 2784..2799 (section 15), 8 even-sum words, G = 5.6 nats, null segments per text with G >= this: 1.08; sentences [171]
+   ~AE-L-A-J-IA-E-G-X-IA-N-X-T  IA-B-H-L-G  ~U-TH-EA  [U-N-I-O-M-EA-I-G  OE-TH-R-Y  ~B-E-EA-O-P  M-T-R-AE-U-H-I-NG  ~EO-C-F  J-N-R-G  OE-G-H-Y-H-EO-AE-EA-AE-Y  ~U-M-P  X-I-U-N-O-OE-N  ~G-D-TH  ~IA-AE-W  ~D-OE-E-R  ~M-N-E-H-G-B-U-J  U-TH-M-E-D-NG  ~B-G-Y-R  E-I-U-J]  Y-IA-L-U  ~J-OE |  EA-X-Y-EO-R   (~ = odd-sum word, | = sentence end)
+
+* even words 431..439 = text words 850..858 (section 11), 9 even-sum words, G = 5.3 nats, null segments per text with G >= this: 1.43; sentences [58, 59]
+   ~R-B-I  ~D-IA-J-A-P-R-S  U-IA  [H-G  L-OE-F  H-G-AE-S |  P-W-G-G  M-OE-A-N-R  O-OE-D  G-OE-F-EA  IA-G-C  X-EA-F-L]  ~B-AE-P  ~O-J-P  J-M-EA   (~ = odd-sum word, | = sentence end)
+
+* even words 867..880 = text words 1742..1772 (section 13), 14 even-sum words, G = 5.2 nats, null segments per text with G >= this: 1.51; sentences [106, 107, 108, 109]
+   ~B-IA-D  E-R-O-H-Y-EA-P-TH  ~M-I-G-L  [W-X-AE |  F-D-N  ~J-OE  ~H-L-IA  ~M-E-G  ~OE-I-IA  ~H-OE-R-EO-W-Y-F  ~P  ~J-G-TH  A-B-NG  P-B-A-E  ~U-W-H-O-B-S-X  W-D |  TH-EO-R-E  ~J-N-D-NG-W-A  ~H-E-W  OE-IA-J-IA-OE-NG-J-X-L-J  D-X-OE-P  ~R-A-I-T-G-X-NG-EO  EA-M-O-L  TH-AE-W  ~AE-U-P-IA-C  ~W-NG-H-W-B-M-S-OE-E-I-IA  OE-W-TH-H-B  ~IA-R-T-TH-F  ~F-O-TH |  H-O-M-E-X-W-D-S-L-F-D  ~NG-B-EO-IA-L-A  ~W-D-N-AE-X-T-Y-M-G  TH-W-X-IA-TH  W-B-S-R-X-IA-X-A]  U-B-H-EA  W-NG-U-H-EO-NG-IA-EA-J  S-P-TH-T   (~ = odd-sum word, | = sentence end)
+
+* even words 40..47 = text words 96..110 (section 7), 8 even-sum words, G = 5.1 nats, null segments per text with G >= this: 1.74; sentences [7]
+   O-L-C  ~F-R-D-NG-E-U  ~D-C-L-EA-S-X-C-G-IA |  [W-S-TH  F-D-NG  ~I-IA-M-A-AE-G  W-S  N-D  ~C-P-TH-X-P-EA-EA  W-U  ~EA-W  F-W-J-Y  X-D-W-C-G-C-OE  ~D-X-OE  ~R-IA-G  ~N-P-A-Y-P  ~C-Y-H  F-E-J-EA-N]  ~OE-AE  ~U-A  H-R   (~ = odd-sum word, | = sentence end)
+
+* even words 396..400 = text words 784..789 (section 9), 5 even-sum words, G = 5.0 nats, null segments per text with G >= this: 1.86; sentences [52, 53]
+   ~C-B-S  W-N-H-E-NG-S  O-IA-M-X-NG  [X-TH  EA-D-C-B-G-X-W-NG-U  X-D-P |  X-IA-P-OE  ~N-IA-F-IA-U-S  X-A-E-H-R-Y-EA-EO]  ~B-OE  A-NG-IA  C-R-C-P-O-T   (~ = odd-sum word, | = sentence end)
+
+* even words 1176..1183 = text words 2354..2368 (section 15), 8 even-sum words, G = 4.5 nats, null segments per text with G >= this: 2.88; sentences [147, 148]
+   ~F-N-Y-R-F |  ~A-N-IA-A-E-AE  C-EO-I-NG  [B-IA-D-EA-AE-B-EA-C-X-F  ~AE-T-I-R-A-M-O  ~L-X-S-A  ~B-O-P-AE-O-NG-H-EO-E-EO-AE  H-E-EO-EA  R-M-D  AE-EO-M |  ~N-N-Y-IA  R-N-M-EA  ~J-X-S-J  ~OE-E-B  ~T-H-N  F-A-F  B-N  O-N]  E-S-T-B-W-IA |  H-T  O-OE-O   (~ = odd-sum word, | = sentence end)
+
+* even words 1116..1124 = text words 2221..2234 (section 15), 9 even-sum words, G = 4.4 nats, null segments per text with G >= this: 3.04; sentences [139]
+   O-N-T-L  C-A-NG  R-G-H-G  [J-W-F  ~A-U-EO  ~D-T-M-J-I  NG-AE  ~X-P-C-P-EA  OE-A-B-I-I-S  ~EO-G-H-S  EO-IA-B  F-W-NG  AE-A-F-O-Y-IA-A-N-H  B-TH-OE-EO-Y-OE-I-B  OE  ~O-S-W  D-C-F-A-I] |  ~X-T-OE-U-O-OE-TH-P-S-O  ~H-EO-TH-NG  ~T-EA-F-NG-EA   (~ = odd-sum word, | = sentence end)
+
+* even words 780..784 = text words 1566..1575 (section 13), 5 even-sum words, G = 4.0 nats, null segments per text with G >= this: 4.23; sentences [93]
+   OE-Y  ~B-TH-I-J-L-IA-NG-IA  ~W-J-AE  [S-M-A-IA-EA-EO-NG-T  ~TH-D-G  ~U-T-L-T-Y  U-NG  G-OE-A-T  ~J-TH-Y  ~AE-H-A  B-NG  ~TH-U-R-A-N-D  I-NG-AE]  ~L-AE-G  W-I-B-Y  N-AE-F   (~ = odd-sum word, | = sentence end)
+
+=== planted control: English (letter spelling, ~half the words kept) under five random place alphabets, put into the real sequence ===
+    4 planted words: found 17 %, evidence of the overlapping segment 0.8 ± 1.9 (median 0.0)
+    6 planted words: found 20 %, evidence of the overlapping segment 1.2 ± 2.6 (median 0.0)
+    8 planted words: found 47 %, evidence of the overlapping segment 3.7 ± 4.4 (median 0.0)
+   10 planted words: found 80 %, evidence of the overlapping segment 6.7 ± 4.5 (median 7.1)
+   15 planted words: found 93 %, evidence of the overlapping segment 10.0 ± 4.5 (median 10.6)

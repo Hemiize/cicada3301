@@ -1,0 +1,30 @@
+real excess: both <= 2: +2.0  one <= 2, other >= 3: +49.4  both 3-4: +23.3  both >= 3, one >= 5: +69.9  eq.len first place: +0.2  eq.len last place: -7.5   total(first four) +144.5
+   W: calibration step 0: total +178.9 -> f 0.162
+   W: calibration step 1: total +120.6 -> f 0.194
+   W: calibration step 2: total +178.6 -> f 0.157
+   W: calibration step 3: total +149.8 -> f 0.151
+   W: calibration step 4: total +175.9 -> f 0.124
+   W: calibration step 5: total +107.6 -> f 0.167
+== W (f 0.167): replicate mean ± sd and real z per class; Gaussian log-likelihood -23.13, Mahalanobis^2 17.09 (6 df)
+   both <= 2                   +8.3 ±   6.0   real    +2.0   z -1.07
+   one <= 2, other >= 3       +16.8 ±  13.4   real   +49.4   z +2.44
+   both 3-4                   +60.9 ±  22.5   real   +23.3   z -1.67
+   both >= 3, one >= 5        +86.7 ±  30.8   real   +69.9   z -0.55
+   eq.len first place         +14.0 ±   7.7   real    +0.2   z -1.79
+   eq.len last place          +16.2 ±   8.2   real    -7.5   z -2.89
+   S: calibration step 0: total +147.9 -> f 0.195
+   S: calibration step 1: total +121.7 -> f 0.232
+   S: calibration step 2: total +146.9 -> f 0.228
+   S: calibration step 3: total +151.6 -> f 0.218
+   S: calibration step 4: total +118.0 -> f 0.267
+   S: calibration step 5: total +146.1 -> f 0.264
+== S (f 0.264): replicate mean ± sd and real z per class; Gaussian log-likelihood -19.05, Mahalanobis^2 10.11 (6 df)
+   both <= 2                   +1.8 ±   4.3   real    +2.0   z +0.04
+   one <= 2, other >= 3       +26.7 ±  15.3   real   +49.4   z +1.48
+   both 3-4                   +33.6 ±  17.2   real   +23.3   z -0.60
+   both >= 3, one >= 5       +101.9 ±  31.6   real   +69.9   z -1.01
+   eq.len first place          +6.8 ±   7.1   real    +0.2   z -0.94
+   eq.len last place           +5.8 ±   6.3   real    -7.5   z -2.12
+log-likelihood ratio segments vs words: +4.08
+   W replicates: LLR(S vs W) mean -4.02, share >= real 0.000
+   S replicates: LLR(S vs W) mean +2.38, share >= real 0.158

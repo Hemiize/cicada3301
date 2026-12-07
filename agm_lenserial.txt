@@ -1,0 +1,11 @@
+real text
+   all words          n  2896  r -0.015 (shuffled sd 0.019, z -0.65)  chi2 z -0.05
+   even-sum words only n  1446  r -0.000 (shuffled sd 0.026, z +0.06)  chi2 z +1.28
+   odd-sum words only  n  1450  r +0.016 (shuffled sd 0.027, z +0.67)  chi2 z +2.47
+controls (Emerson, plain spelling)
+   in order           n  2896  r -0.111 (shuffled sd 0.019, z -5.88)  chi2 z +15.34
+   nulls at 50 % of slots: all n  2896  r -0.010 (shuffled sd 0.018, z -0.41)  chi2 z +3.59
+      real-word subsequence n  1448  r -0.159 (shuffled sd 0.026, z -6.12)  chi2 z +19.92
+      null subsequence      n  1448  r -0.005 (shuffled sd 0.026, z -0.09)  chi2 z -0.10
+   two streams interleaved: all n  2896  r -0.095 (shuffled sd 0.018, z -5.19)  chi2 z +7.05
+      stream A n  1448  r -0.141 (shuffled sd 0.027, z -5.20)  chi2 z +14.01

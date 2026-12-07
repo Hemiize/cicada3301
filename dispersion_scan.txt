@@ -1,0 +1,36 @@
+12956 runes; equal neighbours 0.66 %
+block size: chi-square z (negative = more even than chance) | distinct runes per block z
+   B =    5: chi-square   68784.4  z -1.85 | distinct 4.783  z +1.83
+   B =    8: chi-square   43322.5  z +0.97 | distinct 7.238  z -1.02
+   B =   10: chi-square   34453.4  z +0.07 | distinct 8.768  z -0.09
+   B =   14: chi-square   24634.0  z +0.35 | distinct 11.480  z -0.27
+   B =   15: chi-square   22858.4  z -0.31 | distinct 12.118  z +0.20
+   B =   20: chi-square   17121.4  z -0.19 | distinct 14.937  z +0.54
+   B =   25: chi-square   13669.7  z -0.39 | distinct 17.249  z +0.17
+   B =   28: chi-square   12227.7  z -0.14 | distinct 18.418  z -0.30
+   B =   29: chi-square   11760.0  z -0.42 | distinct 18.857  z +0.56
+   B =   30: chi-square   11375.9  z -0.38 | distinct 19.197  z +0.31
+   B =   40: chi-square    8561.7  z +0.01 | distinct 22.204  z +0.58
+   B =   50: chi-square    6772.3  z -0.90 | distinct 24.266  z +0.44
+   B =   58: chi-square    5863.0  z -0.48 | distinct 25.498  z +0.70
+   B =   87: chi-square    3884.7  z -0.43 | distinct 27.743  z -0.02
+   B =  100: chi-square    3338.3  z -1.00 | distinct 28.333  z +1.63
+   B =  116: chi-square    2898.5  z -0.47 | distinct 28.703  z +2.18
+   B =  145: chi-square    2261.2  z -1.45 | distinct 28.820  z -0.78
+   B =  200: chi-square    1660.6  z -0.65 | distinct 28.984  z +0.28
+   B =  290: chi-square    1104.2  z -1.25 | distinct 29.000  z +0.19
+   B =  400: chi-square     810.0  z -0.96 | distinct 29.000  z +nan
+   B =  580: chi-square     545.5  z -1.18 | distinct 29.000  z +nan
+   B = 1000: chi-square     299.9  z -0.83 | distinct 29.000  z +nan
+   section 7: 729 runes, chi-square 19.6 on 28
+   section 8: 1145 runes, chi-square 33.0 on 28
+   section 9: 1729 runes, chi-square 26.9 on 28
+   section 11: 1894 runes, chi-square 28.7 on 28
+   section 12: 1021 runes, chi-square 21.8 on 28
+   section 13: 1524 runes, chi-square 16.2 on 28
+   section 14: 1589 runes, chi-square 21.9 on 28
+   section 15: 3316 runes, chi-square 26.1 on 28
+gaps between equal runes, z by gap 1..60:
+   -0.0 -0.8 -0.2 +0.2 +1.5 +0.4 +0.3 -0.6 +0.8 -0.6 -2.5 +0.4 -0.5 +0.0 -1.1 -1.1 +0.0 +0.6 +0.7 -1.2 -0.5 +0.0 +1.1 +1.0 +0.9 +0.7 -0.7 +0.0 +0.4 -0.4 -0.0 -0.5 +1.8 -0.1 +1.6 +0.3 +1.5 -0.3 -0.6 -0.6 -0.3 -0.9 +0.4 -0.6 -0.1 -0.8 +1.2 -0.1 -0.6 -0.3 +0.9 -0.1 +0.8 +0.6 +0.6 -0.9 -2.2 -0.5 +0.5 +2.1
+   largest |z| 2.73; null largest |z| 2.82
+   mean gap variance: 748.0; null 765.2

@@ -1,0 +1,13 @@
+mod-5 classes: log evidence 20.68; null 11.64 ± 2.20; z +4.11
+exact place: log evidence 26.10; null 11.89 ± 1.75; z +8.12
+   text words 1940..1955 (section 14), 11 even-sum words, G 11.4
+   text words 2353..2390 (section 15), 21 even-sum words, G 7.4
+   text words 1164..1177 (section 11), 8 even-sum words, G 6.4
+   text words 1693..1720 (section 13), 14 even-sum words, G 6.0
+   text words 96..110 (section 7), 8 even-sum words, G 5.8
+   text words 277..294 (section 8), 10 even-sum words, G 5.4
+   text words 850..858 (section 11), 9 even-sum words, G 5.3
+   text words 390..408 (section 8), 10 even-sum words, G 5.2
+   text words 2872..2891 (section 15), 11 even-sum words, G 5.1
+   text words 2775..2790 (section 15), 10 even-sum words, G 4.6
+   text words 783..789 (section 9), 6 even-sum words, G 4.4

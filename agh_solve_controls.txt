@@ -1,0 +1,29 @@
+   example n=8: truth  THIS ISLAND A WHICH THE PLAIN WAS AS
+                best   THIS ENOUGH A WHICH THE DURNG WAS AN   (score -44.5, truth -49.7)
+   example n=8: truth  OF OF SPIRIT CROWD HOUR OR AN ETERNITY
+                best   OF OF MASTER GREAT WHAT OR TO ANYTHING   (score -43.9, truth -60.9)
+   example n=8: truth  ACT CONSECWENCES YOUR DOCTRINE ABLE SHOW FOLLOW US
+                best   OUR CONSECWENCES YOUR SOFTWARE ONLY PAGE FOLLOW IS   (score -53.0, truth -66.0)
+n = 8 words (10 plants, 90 s): words right 20 %, among linked words 20 %; truth = best in 0 %; best minus truth score 17.6 ± 12.8; constraint cost true 12.5, place-shuffled 13.5, z (shuffled minus true) +0.43 ± 1.73
+   example n=11: truth  TO HOW CWICC SET INFLICTION OF APPROACH NO US THEM ART
+                best   TO YOU CLICC HAD PRODUCTION OF APPROACH DO IS THAT AND   (score -63.8, truth -108.5)
+   example n=11: truth  PIGS THE WILL SINC AND COUERING WITH THEM AND THEY WILL
+                best   SIGN THE WITH LICE AND CONSUMNG WILL THEM AND THEY WITH   (score -63.2, truth -74.6)
+   example n=11: truth  AUOID THE AND RAYS OF SUN WHEREFORE IS JOURNEY AND WHO
+                best   TOTAL OUR THE FROM IS YOU CURRENTLY WE STARTED THE CUT   (score -65.6, truth -101.6)
+n = 11 words (7 plants, 69 s): words right 16 %, among linked words 15 %; truth = best in 0 %; best minus truth score 32.5 ± 23.0; constraint cost true 18.0, place-shuffled 26.9, z (shuffled minus true) +3.61 ± 2.62
+   example n=15: truth  THERE THAT COULD HE SHE SHOULD TACE THAT YEAR NURSED AT OF YEAR BY AS
+                best   WHERE WHAT STUDY HE THE THREAD WITH WHAT YEAR CALLED IN OF YEAR BY IS   (score -87.5, truth -126.6)
+C:\Users\<user>\AppData\Local\Programs\Python\Python314\Lib\site-packages\numpy\_core\fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+C:\Users\<user>\AppData\Local\Programs\Python\Python314\Lib\site-packages\numpy\_core\_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+C:\Users\<user>\AppData\Local\Programs\Python\Python314\Lib\site-packages\numpy\_core\_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+C:\Users\<user>\AppData\Local\Programs\Python\Python314\Lib\site-packages\numpy\_core\_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+C:\Users\<user>\AppData\Local\Programs\Python\Python314\Lib\site-packages\numpy\_core\_methods.py:211: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+   example n=15: truth  GOOD UNDERSTANDING THEY RESIGN THE OFFICES WHICH MAN AND ARE APPOINTED TO DISCHARGE AND PASSION
+                best   GOOD UNDERSTANDING THEM LESSON THE ODYSSEY WHICH CAN AND ARE APPOINTED TO DISCHARGE AND FASHION   (score -107.1, truth -111.9)
+n = 15 words (8 plants, 49 s): words right 28 %, among linked words 27 %; truth = best in 0 %; best minus truth score 10.5 ± 19.8; constraint cost true 34.8, place-shuffled nan, z (shuffled minus true) +nan ± nan

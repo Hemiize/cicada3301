@@ -1,0 +1,41 @@
+log evidence of the whole text against all-cold: free segments 20.68 nats, segments inside one sentence 12.82
+expected number of hot even-sum words: 106.9
+null (40 permutations): log evidence 11.64 ± 2.20 (largest 18.80); inside one sentence 6.60 ± 1.36; expected hot words 64.2 ± 11.6
+loss from restricting segments to one sentence: real 7.86, null 5.05 ± 1.42
+   (note: the permutation also moves words across sentences, so 'inside one sentence' on the null is the same restriction on random words)
+
+fraction of gaps between neighbouring even-sum words that cross a sentence end: 0.111
+MAP segments with G >= 4.5: gaps inside crossing a sentence end 0.000 (0 of 10); the gap just outside each edge 0.000 (0 of 2)
+sentence-restricted MAP: 1 segments, G: 1940-1955: 10.0
+
+=== top segments: per even-sum word P(hot), P(start here), P(end here), gain of the word given the segment words before it ===
+
+segment text words 1940..1955 (section 14), G = 10.0
+      1935 S-U-X                        P(hot) 0.04  start 0.03  end 0.00  word gain +0.00
+      1937 J-N                          P(hot) 0.11  start 0.08  end 0.00  word gain +0.00
+      1938 P-EO-B                       P(hot) 0.23  start 0.12  end 0.00  word gain +0.00
+      1939 TH-TH                        P(hot) 0.38  start 0.14  end 0.00  word gain +0.00
+   *  1940 I-AE-L-S-NG-J-J-IA           P(hot) 0.86  start 0.49  end 0.00  word gain +0.00
+   *  1942 I-R                          P(hot) 0.98  start 0.11  end 0.00  word gain +0.67
+   *  1943 IA-H-L-T-W-X-EO              P(hot) 0.98  start 0.01  end 0.00  word gain +0.11
+   *  1944 R-T-EA                       P(hot) 0.99  start 0.00  end 0.00  word gain -0.73
+   *  1945 I-AE-L-M                     P(hot) 0.99  start 0.00  end 0.00  word gain +3.12
+   *  1946 I-R-G-T-EA                   P(hot) 0.99  start 0.00  end 0.01  word gain +2.55
+   *  1947 EO-OE-H-OE-C-S-T-N-O         P(hot) 0.98  start 0.00  end 0.00  word gain -1.66
+   *  1948 I-R-G                        P(hot) 0.98  start 0.00  end 0.03  word gain +3.29
+   *  1951 L-R                          P(hot) 0.95  start 0.00  end 0.07  word gain +0.98
+   *  1954 L-EO-Y-T                     P(hot) 0.88  start 0.00  end 0.43  word gain +1.67
+   *  1955 T-AE-U                       P(hot) 0.45  start 0.00  end 0.39  word gain +0.00
+      1956 AE-EA-EO-Y-N                 P(hot) 0.07  start 0.00  end 0.04  word gain +0.00
+      1958 G-Y-R                        P(hot) 0.03  start 0.00  end 0.01  word gain +0.00
+      1964 N-AE                         P(hot) 0.03  start 0.00  end 0.01  word gain +0.00
+      1965 TH-U-EA-Y-AE                 P(hot) 0.02  start 0.00  end 0.01  word gain +0.00
+
+=== regions with P(hot) > 0.5 (posterior over all segmentations) ===
+   text words 785..787 (section 9), 3 even-sum words, mean P(hot) 0.57, max G of a segment inside 3.5
+   text words 851..856 (section 11), 6 even-sum words, mean P(hot) 0.52, max G of a segment inside 3.1
+   text words 1168..1177 (section 11), 7 even-sum words, mean P(hot) 0.57, max G of a segment inside 4.5
+   text words 1692..1720 (section 13), 15 even-sum words, mean P(hot) 0.72, max G of a segment inside 6.5
+   text words 1940..1954 (section 14), 10 even-sum words, mean P(hot) 0.96, max G of a segment inside 10.0
+   text words 2784..2792 (section 15), 6 even-sum words, mean P(hot) 0.58, max G of a segment inside 4.9
+words with P(hot) > 0.3: 92, > 0.5: 47, > 0.8: 10

@@ -1,0 +1,18 @@
+== odd-sum words
+   first rune, places 1-5           equal-indicator rate 3.505 % (pairs 79169), all pairs 3.422 %, ratio 1.024; surrogates 1.028 ± 0.018; z -0.23
+   last rune, places 0-4            equal-indicator rate 7.206 % (pairs 112495), all pairs 3.434 %, ratio 2.098; surrogates 2.115 ± 0.026; z -0.66
+   length, places 0-5               equal-indicator rate 3.430 % (pairs 550184), all pairs 3.433 %, ratio 0.999; surrogates 1.002 ± 0.006; z -0.62
+   first rune+length, places 1-5    equal-indicator rate 3.827 % (pairs 13666), all pairs 3.422 %, ratio 1.118; surrogates 1.080 ± 0.051; z +0.75
+   first two runes, places 2-6      equal-indicator rate 3.750 % (pairs 1600), all pairs 3.416 %, ratio 1.098; surrogates 1.073 ± 0.141; z +0.17
+== even-sum words
+   first rune, places 1-5           equal-indicator rate 3.562 % (pairs 77427), all pairs 3.419 %, ratio 1.042; surrogates 1.029 ± 0.019; z +0.68
+   last rune, places 0-4            equal-indicator rate 7.608 % (pairs 111405), all pairs 3.426 %, ratio 2.221; surrogates 2.140 ± 0.028; z +2.84
+   length, places 0-5               equal-indicator rate 3.422 % (pairs 548048), all pairs 3.426 %, ratio 0.999; surrogates 1.001 ± 0.007; z -0.34
+   first rune+length, places 1-5    equal-indicator rate 3.751 % (pairs 13411), all pairs 3.419 %, ratio 1.097; surrogates 1.081 ± 0.046; z +0.33
+   first two runes, places 2-6      equal-indicator rate 3.804 % (pairs 1656), all pairs 3.417 %, ratio 1.113; surrogates 1.068 ± 0.132; z +0.35
+== control: first rune selects the key (half the words), half random
+   first rune, places 1-5           equal-indicator rate 13.608 % (pairs 91063), all pairs 3.920 %, ratio 3.471; surrogates 1.018 ± 0.019; z +130.19
+   last rune, places 0-4            equal-indicator rate 14.139 % (pairs 115808), all pairs 4.083 %, ratio 3.463; surrogates 2.198 ± 0.027; z +46.31
+   length, places 0-5               equal-indicator rate 5.053 % (pairs 517341), all pairs 4.074 %, ratio 1.240; surrogates 1.001 ± 0.007; z +31.88
+   first rune+length, places 1-5    equal-indicator rate 30.086 % (pairs 19145), all pairs 3.920 %, ratio 7.674; surrogates 1.024 ± 0.042; z +159.53
+   first two runes, places 2-6      equal-indicator rate 37.827 % (pairs 8494), all pairs 3.740 %, ratio 10.115; surrogates 0.999 ± 0.129; z +70.73

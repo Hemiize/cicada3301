@@ -1,0 +1,20 @@
+real text: 7 stretches, 64 words; same place 94/782 (null 26.9, z +12.5); q vs q+5 10/241 (null 8.5 ± 2.9, z +0.52); excess-rate ratio cyc/same +0.07
+planted M5 rep 0: 15 stretches, 163 words; same place 292/2861 (null 98.8, z +21.4); q vs q+5 55/1007 (null 34.6 ± 5.7, z +3.58); excess-rate ratio cyc/same +0.30
+planted EXACT rep 0: 13 stretches, 135 words; same place 222/2018 (null 68.3, z +19.6); q vs q+5 29/561 (null 18.6 ± 4.4, z +2.38); excess-rate ratio cyc/same +0.24
+planted M5 rep 1: 14 stretches, 141 words; same place 266/2157 (null 73.9, z +23.1); q vs q+5 24/616 (null 21.5 ± 4.5, z +0.56); excess-rate ratio cyc/same +0.05
+planted EXACT rep 1: 14 stretches, 145 words; same place 272/2360 (null 81.8, z +24.9); q vs q+5 31/712 (null 24.5 ± 4.9, z +1.32); excess-rate ratio cyc/same +0.11
+planted M5 rep 2: 10 stretches, 95 words; same place 136/1209 (null 40.9, z +15.1); q vs q+5 24/363 (null 12.7 ± 3.6, z +3.14); excess-rate ratio cyc/same +0.40
+planted EXACT rep 2: 12 stretches, 114 words; same place 182/1578 (null 54.0, z +16.3); q vs q+5 25/522 (null 18.1 ± 3.6, z +1.95); excess-rate ratio cyc/same +0.16
+planted M5 rep 3: 13 stretches, 154 words; same place 328/3007 (null 103.8, z +21.0); q vs q+5 79/1414 (null 48.9 ± 7.0, z +4.33); excess-rate ratio cyc/same +0.29
+planted EXACT rep 3: 13 stretches, 129 words; same place 207/1732 (null 60.2, z +18.1); q vs q+5 21/546 (null 18.9 ± 3.9, z +0.55); excess-rate ratio cyc/same +0.05
+planted M5 rep 4: 15 stretches, 153 words; same place 272/2367 (null 81.0, z +20.8); q vs q+5 39/917 (null 31.5 ± 5.4, z +1.38); excess-rate ratio cyc/same +0.10
+planted EXACT rep 4: 15 stretches, 153 words; same place 260/2301 (null 79.8, z +21.4); q vs q+5 42/791 (null 27.3 ± 5.6, z +2.62); excess-rate ratio cyc/same +0.24
+planted M5 rep 5: 8 stretches, 91 words; same place 160/1528 (null 52.3, z +15.0); q vs q+5 36/528 (null 18.4 ± 4.4, z +3.97); excess-rate ratio cyc/same +0.47
+planted EXACT rep 5: 14 stretches, 139 words; same place 212/2142 (null 72.8, z +16.8); q vs q+5 23/606 (null 21.2 ± 4.3, z +0.42); excess-rate ratio cyc/same +0.05
+planted M5 rep 6: 13 stretches, 140 words; same place 252/2272 (null 78.2, z +22.1); q vs q+5 25/695 (null 24.1 ± 5.1, z +0.17); excess-rate ratio cyc/same +0.02
+planted EXACT rep 6: 12 stretches, 133 words; same place 244/2268 (null 77.3, z +21.4); q vs q+5 23/534 (null 18.3 ± 4.5, z +1.07); excess-rate ratio cyc/same +0.12
+planted M5 rep 7: 15 stretches, 149 words; same place 260/2289 (null 77.4, z +19.7); q vs q+5 42/776 (null 27.3 ± 5.5, z +2.70); excess-rate ratio cyc/same +0.24
+planted EXACT rep 7: 14 stretches, 141 words; same place 250/2177 (null 74.3, z +20.7); q vs q+5 28/974 (null 32.9 ± 5.8, z -0.85); excess-rate ratio cyc/same -0.06
+summary planted M5: q vs q+5 z +2.48 ± 1.48; ratio +0.23 ± 0.15
+summary planted EXACT: q vs q+5 z +1.18 ± 1.07; ratio +0.11 ± 0.10
+real: q vs q+5 z +0.52; ratio +0.07

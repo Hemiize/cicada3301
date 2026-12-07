@@ -1,0 +1,77 @@
+
+text words 1940..1955 (section 14), 11 even-sum words; cipher: I-AE-L-S-NG-J-J-IA  I-R  IA-H-L-T-W-X-EO  R-T-EA  I-AE-L-M  I-R-G-T-EA  EO-OE-H-OE-C-S-T-N-O  I-R-G  L-R  L-EO-Y-T  T-AE-U
+   constraint cost 34.3; place-shuffled 34.8 ± 4.8; z (shuffled minus real) +0.11; shuffles with no consistent reading 1 of 10
+     -86.7  TEACHING TH STARTED HIS TEAM THERE FOLLOWING THE OH ODOR NEW
+     -87.1  TEACHING TH STARTED YOU TEAM THERE BALTIMORE THE OH ODOR NEW
+     -87.3  TEACHING TH STARTED WAS TEAM THERE CORPORATE THE OH ODOR NEW
+     -87.7  TEACHING TH STARTED MAN TEAM THERE CORPORATE THE OH ODOR NEW
+     -87.7  TEACHING TH STARTED HIS TEAM THERE FOLLOWING THE OH ODOR GET
+
+text words 1692..1720 (section 13), 15 even-sum words; cipher: M-E-AE-D-EA-I-M  B-OE-N-C-O-R-X  H-E  S-F-N  S-IA  L-I-H-N-NG-R  L-H-X-C-P  I-M-X-C  T-L-IA-O-S-M  L-D-N  J-C-I  T-L  B-F-B  I-B-IA-EO-T-Y  T-E-Y-C-R-S-F
+   constraint cost 58.2; place-shuffled 61.1 ± 4.5; z (shuffled minus real) +0.65; shuffles with no consistent reading 0 of 10
+    -128.6  LEUITRA ORLEANS WE ALL AN SHARON SITES RATE GOSPEL SCL (TWO) GO OLD RUSTIC GENERAL
+    -128.9  LEUITRA ORLEANS BE ALL AN SHARON SITES RATE GOSPEL SCL (TWO) GO OLD RUSTIC GENERAL
+    -129.1  LEUITRA ORLEANS WE ALL AT SHARON SITES RATE GOSPEL SCL (TWO) GO OLD RUSTIC GENERAL
+    -129.4  LEUITRA ORLEANS HE ALL AN SHARON SITES RATE GOSPEL SCL (TWO) GO OLD RUSTIC GENERAL
+    -129.5  LEUITRA ORLEANS BE ALL AT SHARON SITES RATE GOSPEL SCL (TWO) GO OLD RUSTIC GENERAL
+
+text words 1164..1177 (section 11), 8 even-sum words; cipher: I-W-S-J-W  P-OE-S-E-AE-EO-M-L-P-N  AE-J-TH-A-EA  P-H-S-OE  M-W  X-W-S-R  D-P-TH-P-O  U-P-E-A-AE-X-AE
+   constraint cost 19.6; place-shuffled 18.8 ± 1.4; z (shuffled minus real) -0.53; shuffles with no consistent reading 0 of 10
+     -64.7  LEARN TRADEMARCS POINT THAT WE SEAL CLICC ILLNESS
+     -64.8  LEARN TRADEMARCS GOING THAT WE SEAL CLICC ILLNESS
+     -65.0  LEARN TRADEMARCS POINT THAT BE SEAL CLICC ILLNESS
+     -65.1  LEARN TRADEMARCS GOING THAT BE SEAL CLICC ILLNESS
+     -65.3  LEAST TRADEMARCS GOING THAT WE SEAL CLICC ILLNESS
+
+text words 2784..2799 (section 15), 8 even-sum words; cipher: U-N-I-O-M-EA-I-G  OE-TH-R-Y  M-T-R-AE-U-H-I-NG  J-N-R-G  OE-G-H-Y-H-EO-AE-EA-AE-Y  X-I-U-N-O-OE-N  U-TH-M-E-D-NG  E-I-U-J
+   constraint cost 26.5; place-shuffled 26.7 ± 2.9; z (shuffled minus real) +0.07; shuffles with no consistent reading 1 of 10
+     -73.4  STANDARD COME IMMATURE HTML CEREMONIAL PRODUCT SOURCE FROM
+     -73.7  STANDARD COME IMMATURE HTML CEREMONIAL PRODUCT SOCIAL FROM
+     -73.7  STANDARD CAME IMMATURE HTML CEREMONIAL PRODUCT SACRED FROM
+     -74.0  STANDARD COME IMMATURE HTML CEREMONIAL PROJECT SOURCE FROM
+     -74.2  STANDARD COME IMMATURE HTML CEREMONIAL PROJECT SOCIAL FROM
+
+text words 850..858 (section 11), 9 even-sum words; cipher: H-G  L-OE-F  H-G-AE-S  P-W-G-G  M-OE-A-N-R  O-OE-D  G-OE-F-EA  IA-G-C  X-EA-F-L
+   constraint cost 12.2; place-shuffled 13.9 ± 1.6; z (shuffled minus real) +1.02; shuffles with no consistent reading 0 of 10
+     -49.8  ON FOR ONLY (THAT) UOICE YOU MORE AND CARD
+     -50.0  ON FOR ONLY (WITH) UOICE YOU MORE AND PART
+     -50.2  ON FOR ONLY (THAT) UOICE YOU MORE AND HARD
+     -50.2  ON NOU ONLY (THAT) UOICE FOR YOUR AND HAUE
+     -50.2  IN FOR INTO (THAT) UOICE YOU MORE AND CARD
+
+text words 1742..1772 (section 13), 14 even-sum words; cipher: W-X-AE  F-D-N  A-B-NG  P-B-A-E  W-D  TH-EO-R-E  OE-IA-J-IA-OE-NG-J-X-L-J  D-X-OE-P  EA-M-O-L  TH-AE-W  OE-W-TH-H-B  H-O-M-E-X-W-D-S-L-F-D  TH-W-X-IA-TH  W-B-S-R-X-IA-X-A
+   no consistent reading
+
+text words 96..110 (section 7), 8 even-sum words; cipher: W-S-TH  F-D-NG  W-S  N-D  W-U  F-W-J-Y  X-D-W-C-G-C-OE  F-E-J-EA-N
+   constraint cost 11.3; place-shuffled 13.4 ± 3.0; z (shuffled minus real) +0.70; shuffles with no consistent reading 0 of 10
+     -45.8  AND FOR AN TO AS FREE JOURNEY FIELD
+     -45.8  AND FOR AN TO AS FROM JOURNEY FLOOR
+     -45.8  AND FOR AN TO AT FREE JOURNEY FIELD
+     -45.8  AND FOR AN TO AT FROM JOURNEY FLOOR
+     -46.1  AND FOR AN TO AM FREE JOURNEY FIELD
+
+text words 784..789 (section 9), 5 even-sum words; cipher: X-TH  EA-D-C-B-G-X-W-NG-U  X-D-P  X-IA-P-OE  X-A-E-H-R-Y-EA-EO
+   constraint cost 8.1; place-shuffled 9.1 ± 2.5; z (shuffled minus real) +0.38; shuffles with no consistent reading 0 of 10
+     -33.5  TO CHRISTMAS THE TREE TUNNELNG
+     -35.1  TO CHRISTMAS THE TEEN TUTORIAL
+     -35.2  TO CHRISTMAS THE TREC TUNNELNG
+     -35.3  TO CHRISTMAS THE TIED TUNNELNG
+     -35.6  TO CHRISTMAS THE TREO TUNNELNG
+
+text words 2354..2368 (section 15), 8 even-sum words; cipher: B-IA-D-EA-AE-B-EA-C-X-F  H-E-EO-EA  R-M-D  AE-EO-M  R-N-M-EA  F-A-F  B-N  O-N
+   constraint cost 18.8; place-shuffled 16.2 ± 2.6; z (shuffled minus real) -0.98; shuffles with no consistent reading 0 of 10
+     -53.6  SUCCESSFUL LINC BBC WHO BOOC (AND) SO TO
+     -53.8  SUPERSTORE LICE MAP HER MORE (AND) SO TO
+     -53.8  SUPERSTORE FREE MAP HER MORE (AND) SO TO
+     -54.1  CONNECTION PLAN BIN THE BEEN (AND) CE WE
+     -54.2  SUCCESSFUL PARC BBC WHO BOOC (AND) SO TO
+
+text words 2221..2234 (section 15), 9 even-sum words; cipher: J-W-F  NG-AE  OE-A-B-I-I-S  EO-IA-B  F-W-NG  AE-A-F-O-Y-IA-A-N-H  B-TH-OE-EO-Y-OE-I-B  OE  D-C-F-A-I
+   constraint cost 21.3; place-shuffled 22.9 ± 3.6; z (shuffled minus real) +0.44; shuffles with no consistent reading 2 of 10
+     -63.7  FOR (OF) EITHER BUT YOU DIRECTION ADJACENT E LARGE
+     -63.7  FOR (OF) WISHES ITS YOU DIRECTION ANTICWES W LARGE
+     -64.1  FOR (IS) EITHER BUT YOU DIRECTION ADJACENT E LARGE
+     -64.4  FOR (OF) EITHER BUT YOU DIRECTION CRESCENT E LARGE
+     -64.5  FOR (IS) EITHER OUT YOU DIRECTION ADJACENT E LARGE
+
+(words in brackets share no rune with any other word of the segment at the same place class: their reading is unconstrained)

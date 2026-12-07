@@ -1,0 +1,5 @@
+odd-sum words (len >= 7): 285 words; best transforms: c_j - 22 c_(j-1) 5.06 %; c_j - 12 c_(j-1) 4.91 %; c_j - 27 c_(j-1) 4.91 %; c_j - 3 c_(j-1) 4.75 %; c_j - 13 c_(j-2) 4.61 %
+   best of scan 5.06 %; surrogates' best 5.60 ± 0.51 % (max 7.49); P 0.930
+even-sum words (len >= 7): 274 words; best transforms: c_j - 28 c_(j-2) 5.99 %; c_j - 21 c_(j-1) 5.78 %; c_j - 4 c_(j-1) 5.47 %; c_j - 6 c_(j-2) 5.21 %; c_j - 16 c_(j-1) 5.17 %
+   best of scan 5.99 %; surrogates' best 5.52 ± 0.48 % (max 7.03); P 0.260
+control (feedback 7, 285 words): best c_j - 7 c_(j-1) 7.62 %

@@ -1,0 +1,4 @@
+real: 1 repeated even words (k <= 6, len >= 2); null 0.48 ± 0.68; excess +0.52
+   g 1 D-NG
+W: excess of repeated words +13.04 ± 4.98; share of replicates with excess <= real 0.000
+S: excess of repeated words +0.30 ± 0.80; share of replicates with excess <= real 0.588

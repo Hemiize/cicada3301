@@ -1,0 +1,2 @@
+even-sum words: same last rune, other places 0-4: 2771/77799 ratio 1.042; surrogates 1.016 ± 0.019; z +1.33
+odd-sum words: same last rune, other places 0-4: 2730/79094 ratio 1.005; surrogates 1.013 ± 0.020; z -0.40

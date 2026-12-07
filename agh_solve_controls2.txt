@@ -1,0 +1,14 @@
+   example n=11: truth  AT OF THE GATE WHO DESIRE TO COME IN DIDST INCWIRE
+                best   OF IS THE HAUE WHO ANNUAL TO MORE BE AGAIN BETWEEN   (score -60.6, truth -106.6)
+   example n=11: truth  AS A OF GOLD OF THE FACE UNTO WHO IT WAS
+                best   AN A OF HERE OF THE SAID YOUR WHO IS WAS   (score -52.8, truth -62.1)
+   example n=11: truth  THE YOUTHS FORTH AND THEM OF THE LADIES OF TO HIM
+                best   THE MONTHS NORTH HAS THEM OF THE WISHES OF TO AND   (score -58.0, truth -69.8)
+n = 11 words (10 plants, 85 s): words right 28 %, among linked words 30 %; truth = best in 0 %; best minus truth score 27.2 ± 21.7; constraint cost true 18.2, place-shuffled 26.7, z (shuffled minus true) +3.40 ± 3.63; shuffled versions with no consistent reading 12 %
+   example n=15: truth  THINC AM CWOTES SOME HE IS ASHAMED OF ROSE THESE ROSES MY WINDOW NO REFERENCE
+                best   GROUP AT EXISTS SOME HE IN ANSWERS OF CODE GREAT CODES BY WINDOW TO CELEBRATE   (score -105.3, truth -114.6)
+   example n=15: truth  NOW APPEALS THE IF BE ENOUGH TO DO AND I DONE DEFEND ME IT WILL
+                best   YOU FRIENDS THE OF IT MASTER TO SO FAX O SOME STRESS AT ON WITH   (score -89.9, truth -95.6)
+   example n=15: truth  HIM THIS SHALL THOU WILT NOW WIUES OF THE LORD WOULD BE WRONG THEE THY
+                best   NOT THAT CHRIS THIS DOOR HIS DOGMA OF THE WILL DIGIT IS DRIUE THEM THU   (score -100.0, truth -125.4)
+n = 15 words (8 plants, 95 s): words right 28 %, among linked words 24 %; truth = best in 0 %; best minus truth score 28.0 ± 26.6; constraint cost true 23.1, place-shuffled 37.8, z (shuffled minus true) +7.46 ± 6.54; shuffled versions with no consistent reading 12 %

@@ -1,0 +1,12 @@
+even-sum words:
+   touches first rune    29/ 396 =  7.32 %   English same split  6.16 %   chance 3.45 %
+   touches last rune     17/ 274 =  6.20 %   English same split  8.14 %   chance 3.45 %
+   touches neither       27/ 384 =  7.03 %   English same split  7.54 %   chance 3.45 %
+odd-sum words:
+   touches first rune     7/ 419 =  1.67 %   English same split  5.94 %   chance 3.45 %
+   touches last rune     11/ 285 =  3.86 %   English same split  6.89 %   chance 3.45 %
+   touches neither       13/ 347 =  3.75 %   English same split  7.29 %   chance 3.45 %
+even-sum words by start place j of the pair (counted from the word start / from the end):
+   from the start: 0: 29/396 (7.3 %, Eng 6.3 %)  1: 18/274 (6.6 %, Eng 8.2 %)  2: 11/176 (6.2 %, Eng 5.7 %)  3: 8/95 (8.4 %, Eng 8.2 %)  4: 3/57 (5.3 %, Eng 5.5 %)
+   from the end: 0: 25/396 (6.3 %, Eng 7.0 %)  1: 19/274 (6.9 %, Eng 6.8 %)  2: 13/176 (7.4 %, Eng 6.6 %)  3: 5/95 (5.3 %, Eng 6.6 %)  4: 7/57 (12.3 %, Eng 8.0 %)
+control (last rune free, chosen to make the sum even): touches first rune 7.08 %  touches last rune 4.56 %  touches neither 8.77 %

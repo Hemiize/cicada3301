@@ -1,0 +1,12 @@
+(1) rune stream, distances 1..12656: largest z +4.22 at 6002, +3.72 at 9428, +3.59 at 8686, +3.54 at 2039, +3.51 at 4908, +3.44 at 5850, +3.32 at 99, +3.27 at 11380; expected largest of 12656 looks about 4.35
+    distance 6,395: 199 of 6561 (z -1.84); 1,279: 437 of 11677 (z +1.74)
+(2) periods 2..6,500 (all multiples summed): largest z +4.15 at 6002, +3.90 at 3882, +3.20 at 539, +3.16 at 3084, +3.09 at 635, +3.09 at 345, +3.08 at 2165, +3.05 at 1905; expected largest about 4.19
+    period 1,279: z +1.20; 6,395: z -1.94; 5: z +0.54
+(3) all words, same place, by distance in words: distances 1..2802: largest z +3.21 at 375, +3.04 at 2550, +3.01 at 741, +2.98 at 1789, +2.93 at 2571, +2.92 at 1766; expected largest about 3.98
+    distance 1,432 words: 160 of 4687 (z -0.13)
+(3) even-sum words, distance counted in even-sum words: distances 1..1352: largest z +3.47 at 1145, +3.11 at 869, +2.87 at 2, +2.82 at 803, +2.81 at 3, +2.50 at 1009; expected largest about 3.80
+(3) odd-sum words, distance counted in odd-sum words: distances 1..1359: largest z +3.00 at 311, +2.95 at 902, +2.81 at 461, +2.79 at 1264, +2.75 at 774, +2.71 at 304; expected largest about 3.80
+    the pair is 712 odd-sum words apart: 75 of 2412 (z -0.91)
+    periods in all words: largest z +2.95 at 212, +2.93 at 1308, +2.83 at 631, +2.69 at 342, +2.68 at 125; expected largest about 3.81
+    periods in even-sum words: largest z +3.03 at 280, +2.68 at 35, +2.59 at 334, +2.34 at 704, +2.14 at 614; expected largest about 3.63
+    periods in odd-sum words: largest z +3.27 at 256, +2.93 at 158, +2.72 at 304, +2.70 at 316, +2.60 at 691; expected largest about 3.63
