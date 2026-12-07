@@ -1,2 +1,15 @@
   4848 streams, best -195.4 tau(n) - prevprime(composite_n)  off=218 c+1 s+1 shift=16 slip=1: JOEIAEOBEFICAIABENEODTHDICIATFTLBEXI|EATIULC  [303s]
   7488 streams, best -187.2 digrev(x div 2(rad(squarefree_n)))  off=121 c-1 s+1 shift=27 slip=1: SEOIAAGOALECLYWUROUEACUTPITHNGEDCNO|THIBL  [604s]
+  10512 streams, best -187.2 digrev(x div 2(rad(squarefree_n)))  off=121 c-1 s+1 shift=27 slip=1: SEOIAAGOALECLYWUROUEACUTPITHNGEDCNO|THIBL  [905s]
+
+11451 streams. Best per window (English about -151 +- 12, a hit about -170 or better):
+  sec 8 from 119 runes  :  -199.8  x div 2(n) + x^2(composite_n)[n+1]  off=158 c+1 s+1 shift=27 slip=0: MIFANEDPDSFMONFULWDLOCPONLAEMPN|ITMSTINGINLGYSTEIMMIIAAPLRYECIOR
+  sec 8 from 119 differences:  -197.7  x(x+1)/2(composite_n) - x-1(semiprime_n)[n+1]  off=200 c+1 s-1 shift=16 slip=2: OEONSALTHEDIGSTEGDOIALIATNFHWIGYTH|IABUFPLRNNFTECTLMMMMUMEEXTWTDDX
+  sec 8 from 812 runes  :  -187.2  digrev(x div 2(rad(squarefree_n)))  off=121 c-1 s+1 shift=27 slip=1: SEOIAAGOALECLYWUROUEACUTPITHNGEDCNO|THIBLSONSASDTSWIMAPEXIAPELEASNTRE
+  sec 8 from 812 differences:  -197.0  x(x+1)/2(squarefree_n) + pi(semiprime_n)[n+1]  off=66 c+1 s+1 shift=22 slip=2: NUFDUREATSCHEAJROPEITGTTHEMXSWEITH|AERECEXASBENOCOMGGWUYTHENIDEMPOF
+  sec 13 from 1433 runes:  -200.5  prime(composite_n) * prevprime(composite_n)[n+1]  off=30 c-1 s-1 shift=13 slip=1: RETHRANYSSELERRMNOUAXTEPUCORIABS|NYHEPANPFESWSGDCWTHSUCEOCEONGAYBSA
+  sec 13 from 1433 differences:  -197.3  x^2(gpf(digrev(semiprime_n)))  off=227 c+1 s+1 shift=6 slip=1: THOIUBNGNUOONGLTOSWWIMOTHBDCALNURF|HTHEWTITTOITITHANGTHLPPRDFTITSFWNA
+  sec 14 from 1468 runes:  -196.1  prime(p_n) * squarefree_n[n+1]  off=53 c-1 s+1 shift=0 slip=2: THELUPPLAWDNCAWNUGFPEOMOPCFITTST|HIEGLDEDUBEHOETEGECOPSNDCOSECAI
+  sec 14 from 1468 differences:  -194.0  nextprime(composite_n) * pi(semiprime_n)[n+1]  off=187 c+1 s+1 shift=2 slip=2: FOLORANDIFPYHAMDAUACGIBYEOOFSMP|EATEFMFIOENEASSARAMBDRRNDEOAEDIECWU
+  sec 15 from 3008 runes:  -197.7  nextprime(n) - prevprime(composite_n)[n+1]  off=285 c-1 s+1 shift=16 slip=0: PETXIGDRATLUTWUPESWIGFRATMBYGE|GICEIANSUBYUREAANLFLOPYOEUAUJAEYEAS
+  sec 15 from 3008 differences:  -198.0  digrev(n) * prevprime(composite_n)[n+1]  off=84 c+1 s+1 shift=9 slip=2: RININDGETOIOEBTOMPTCIFABAEMOCIDOE|OEFALAETETHJECURISUGUMOXTWFFFBLII

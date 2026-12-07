@@ -1,2 +1,15 @@
   4848 streams, best -194.9 phi(pi(rad(composite_n)))  off=33 c-1 s+1 shift=16 slip=2: CULGUGEARSAHEXSWHOBLTHEALYYCPFPI|EWRNISIMANRSIEIEPE  [304s]
   7488 streams, best -187.2 x-1(digrev(x div 2(squarefree_n)))  off=121 c-1 s+1 shift=28 slip=1: SEOIAAGOALECLYWUROUEACUTPITHNGEDCNO|THIBL  [604s]
+  10512 streams, best -187.2 x-1(digrev(x div 2(squarefree_n)))  off=121 c-1 s+1 shift=28 slip=1: SEOIAAGOALECLYWUROUEACUTPITHNGEDCNO|THIBL  [905s]
+
+11220 streams. Best per window (English about -151 +- 12, a hit about -170 or better):
+  sec 8 from 119 runes  :  -194.9  phi(pi(rad(composite_n)))  off=33 c-1 s+1 shift=16 slip=2: CULGUGEARSAHEXSWHOBLTHEALYYCPFPI|EWRNISIMANRSIEIEPEASHEEXNIMUARL
+  sec 8 from 119 differences:  -198.3  prevprime(semiprime_n) + gpf(composite_n)[n+1]  off=219 c+1 s+1 shift=15 slip=0: HNDECLTYSETOFATRNYRMJYUIBAENGPAP|WHOOAEHSPEFNGTHADOEFODDSANDRWINOEWW
+  sec 8 from 812 runes  :  -187.2  x-1(digrev(x div 2(squarefree_n)))  off=121 c-1 s+1 shift=28 slip=1: SEOIAAGOALECLYWUROUEACUTPITHNGEDCNO|THIBLSONSASDTSWIMAPEXIAPELEASNTRE
+  sec 8 from 812 differences:  -192.4  nextprime(sigma(phi(squarefree_n)))  off=276 c+1 s+1 shift=24 slip=1: DNGWNDITHMESTHERROUABUMPRWUIAWCIAEAO|SRSTEAIALWEDWMBTMEDERDTHEBETOREHE
+  sec 13 from 1433 runes:  -199.6  Omega(composite_n) * sigma(semiprime_n)[n+1]  off=71 c-1 s-1 shift=10 slip=1: EONODEYGCHMSEFTYEGBJFOLEARDACAEBY|WINGLEONIGSOMCINGCDELTCLSNGMMERCON
+  sec 13 from 1433 differences:  -194.7  digsum(n) - pi(n)[n+1]  off=153 c-1 s+1 shift=8 slip=0: OEINGERUAWIOFRAINHIRMBEHUMECCIXM|UROXEXTHANMJOSDNSNYOSPCONGSASYP
+  sec 14 from 1468 runes:  -190.6  nextprime(n) - rad(n) + squarefree_n  off=266 c-1 s+1 shift=27 slip=0: RSEUERSEANGSPINTSENUAGNCOEPBEYAEF|RRNTFOATPONRSSASNOBESCIADAAMWUC
+  sec 14 from 1468 differences:  -198.7  nextprime(digrev(x(x+1)/2(composite_n)))  off=40 c+1 s+1 shift=0 slip=1: EATARETHEDDOFDRDIALTHTHINGLAEDURDXEOWU|FSMYWIDASISIATOMOMBAENGSXTOGSEFNE
+  sec 15 from 3008 runes:  -194.0  x+1(semiprime_n) * gpf(composite_n)[n+1]  off=97 c-1 s+1 shift=2 slip=2: NSOPYEASNINUEWDURBNTHFDEOTPTCOCR|PLEASTHIGUIBUBADWETWNEAGEHPPPTACA
+  sec 15 from 3008 differences:  -192.6  digsum(composite_n) - x div 2(semiprime_n)[n+1]  off=69 c-1 s-1 shift=15 slip=1: YMESRYSTHWERSSEWFULCJUTRRMISMON|EOAEWUSHTEJHIJRULYIOURBJAGISORETH

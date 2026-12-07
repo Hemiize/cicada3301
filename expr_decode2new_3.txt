@@ -1,2 +1,15 @@
   4800 streams, best -194.3 sopfr(x(x+1)/2(sigma(semiprime_n)))  off=63 c-1 s-1 shift=22 slip=2: TYFRALEARAFDAEYAELLATETHEEPYSMAIF|OEIAOPP  [300s]
   7488 streams, best -194.3 sopfr(x(x+1)/2(sigma(semiprime_n)))  off=63 c-1 s-1 shift=22 slip=2: TYFRALEARAFDAEYAELLATETHEEPYSMAIF|OEIAOPP  [607s]
+  10512 streams, best -193.8 digrev(composite_n) - prime(p_n)[n+1]  off=192 c+1 s+1 shift=10 slip=2: NGEDJSWITBONTALFRONGSWSUALYMPEXS|GDSTR  [907s]
+
+11503 streams. Best per window (English about -151 +- 12, a hit about -170 or better):
+  sec 8 from 119 runes  :  -199.0  sigma(n) + nextprime(semiprime_n)[n+1]  off=27 c-1 s+1 shift=8 slip=1: ABUNFAEEAREUNEXAEPEATHESEWEMBUMEONGW|NGRSIMACHOMMHELIFGXSCEIEANYOXPEN
+  sec 8 from 119 differences:  -196.0  digsum(squarefree_n) * digsum(n)[n+1]  off=31 c-1 s-1 shift=8 slip=2: LTHCCCSTLENBAROWTUPLICOFEGFLUDE|PENPXEXCIMOCLFULIOJPGISFICLTLT
+  sec 8 from 812 runes  :  -194.8  lpf(n) + gpf(semiprime_n)[n+1]  off=166 c+1 s-1 shift=17 slip=0: JNGJIRFFTNORRTHEJERSUSCYEMPSTNDY|OETHDSRNYEAREESEUCHECOERANDUGHURRE
+  sec 8 from 812 differences:  -193.8  digrev(composite_n) - prime(p_n)[n+1]  off=192 c+1 s+1 shift=10 slip=2: NGEDJSWITBONTALFRONGSWSUALYMPEXS|GDSTRIANUESWHUBJEAHOGXRYNDLWEURL
+  sec 13 from 1433 runes:  -200.4  2x+1(semiprime_n) + x div 2(composite_n)[n+1]  off=249 c-1 s-1 shift=6 slip=1: BLJXTRGMALJAEOIGTREALYOHYFRRTXTE|EOAILESIMEEASATCRIFBYBERITHSXMEHO
+  sec 13 from 1433 differences:  -196.2  digsum(p_n) + digsum(n)[n+1]  off=95 c-1 s-1 shift=27 slip=0: XDINGCDDWOUMLPFPRTRTETTHEBNUGCIX|THALISOENEGGUTCENULTHRPPEATHDIOMAT
+  sec 14 from 1468 runes:  -197.2  2x+1(squarefree_n) + gpf(semiprime_n)[n+1]  off=114 c+1 s+1 shift=24 slip=2: GEATFEXCIAOETHYNOMEEIALFUFINGONULJOD|JEOJYYITHESFIMOTERHCIRTONYSSBUMA
+  sec 14 from 1468 differences:  -195.2  gpf(semiprime_n) + prime(p_n)[n+1]  off=6 c-1 s+1 shift=18 slip=2: IASEOLEATRTHITOHIINOETTDETHINGMANSCH|ADOSTEOJUHTUTIOTHUAMSRWINTFLTISU
+  sec 15 from 3008 runes:  -195.3  x+1(sopfr(rad(semiprime_n)))  off=83 c+1 s-1 shift=19 slip=1: AEHCELUSSTHICITHTHBDDDMOMALUMYSOEAEA|CRMAXDSITFALFFINGMOWYILATDIAAEOETT
+  sec 15 from 3008 differences:  -194.3  sopfr(x(x+1)/2(sigma(semiprime_n)))  off=63 c-1 s-1 shift=22 slip=2: TYFRALEARAFDAEYAELLATETHEEPYSMAIF|OEIAOPPRAXYSTELBEAFEAUTIAMPPMBITEC

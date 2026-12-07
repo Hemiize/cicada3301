@@ -3,3 +3,11 @@ control (phi(p_n) + sigma(n) from offset 123, negated, shift 5, one skipped key 
   pair 1201/5151: 1152 streams, best -195.7  [73s]
   pair 2401/5151: 2304 streams, best -195.1  [145s]
   pair 3601/5151: 3504 streams, best -195.1  [221s]
+  pair 4801/5151: 4656 streams, best -195.1  [295s]
+
+5003 streams. Best per section (English about -151 +- 12, a hit about -170 or better):
+  sec 8 from 119:  -199.0  x(x+1)/2(composite_n) - lpf(semiprime_n)  off=217 c-1 s-1 shift=2 slip=1: EOETHALCIOWARIATITOPEDAXODANGUNTHT|NGTTETIALBTOEMWTHELRINNGEOSEIRBENREW
+  sec 8 from 812:  -200.3  gpf(composite_n) - Omega(composite_n)  off=282 c+1 s-1 shift=16 slip=2: FRTUWCNDABEARTIMADNTWURPEAPTSIMR|XJMPUREASCOMPCLRIAEONGNECCEXTHORTTH
+  sec 13 from 1433:  -195.1  digrev(n) - lpf(squarefree_n)  off=160 c-1 s-1 shift=10 slip=1: THFBIOXESFWOIAENRSUTURTHALLNOPPLE|AEPLROBRENTIRRCUSSOUENTOEEOCINWITH
+  sec 14 from 1468:  -197.8  phi(composite_n) - lpf(composite_n)  off=275 c-1 s+1 shift=10 slip=1: JUEEAYHIFONWINGABYSEROGCIAHHAEGNCI|DEGRABEHXIAYYHACOEEAENSMEXPATONPEO
+  sec 15 from 3008:  -195.1  sigma(semiprime_n) - rad(semiprime_n)  off=83 c+1 s-1 shift=19 slip=1: AEHCELURSTHICITHTHBDDDMOMALUMYSOEAEA|CRMAXDSITFALFFINGMOWYILATDIAAEOETT

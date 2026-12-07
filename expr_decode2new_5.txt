@@ -1,2 +1,15 @@
   4800 streams, best -192.5 sigma(rad(2x+1(p_n)))  off=6 c+1 s+1 shift=23 slip=0: YSSHLUTEOPCTYATRMUMECUHJJEDSWA|EXTNLTNORSURDHOWPUEGCOBEW  [300s]
   7440 streams, best -192.5 sigma(rad(2x+1(p_n)))  off=6 c+1 s+1 shift=23 slip=0: YSSHLUTEOPCTYATRMUMECUHJJEDSWA|EXTNLTNORSURDHOWPUEGCOBEW  [601s]
+  10464 streams, best -192.5 sigma(rad(2x+1(p_n)))  off=6 c+1 s+1 shift=23 slip=0: YSSHLUTEOPCTYATRMUMECUHJJEDSWA|EXTNLTNORSURDHOWPUEGCOBEW  [904s]
+
+11468 streams. Best per window (English about -151 +- 12, a hit about -170 or better):
+  sec 8 from 119 runes  :  -192.5  sigma(rad(2x+1(p_n)))  off=6 c+1 s+1 shift=23 slip=0: YSSHLUTEOPCTYATRMUMECUHJJEDSWA|EXTNLTNORSURDHOWPUEGCOBEWWITJT
+  sec 8 from 119 differences:  -198.4  sigma(squarefree_n) - digsum(p_n)[n+1]  off=288 c-1 s+1 shift=2 slip=1: EGINDEDTHOEAXECNEESLSRUMANHONIMU|SSHEBALEMOEXTPHIOEOGRIEXIUNPEAETE
+  sec 8 from 812 runes  :  -198.6  x div 2(squarefree_n) + sigma(n)[n+1]  off=26 c-1 s-1 shift=9 slip=2: AEFEALBEGESARADFPSERDGIATTDOECCIR|SFBYYSCEASGIRAWSEAROEFSATORTCONIF
+  sec 8 from 812 differences:  -197.4  sopfr(squarefree_n) + digsum(semiprime_n)[n+1]  off=32 c+1 s+1 shift=7 slip=0: HEAGECPOOYYCOTYGNGNUITAIEEUOUDEN|NCIBCPYIDENTRONICTBLPLOGYTIALDD
+  sec 13 from 1433 runes:  -196.7  x div 2(p_n) * sopfr(n)[n+1]  off=263 c+1 s+1 shift=13 slip=2: WENPLAYLOEOJAUALATDSUSAFCWEAOEEAEAP|EOMOONDULEGEDTERADUBSRSCATCIACOE
+  sec 13 from 1433 differences:  -194.1  x div 2(x(x+1)/2(gpf(semiprime_n)))  off=140 c-1 s-1 shift=7 slip=0: PRTRTHPIOTOPSENAWATNOTHEINGEISNTHL|MBSSRCEXOEBTLXYXOTEAPEMAIDCWEAG
+  sec 14 from 1468 runes:  -196.1  prime(p_n) * rad(squarefree_n)[n+1]  off=53 c-1 s+1 shift=0 slip=2: THELUPPLAWDNCAWNUGFPEOMOPCFITTST|HIEGLDEDUBEHOETEGECOPSNDCOSECAI
+  sec 14 from 1468 differences:  -194.5  sopfr(squarefree_n) * prime(squarefree_n)[n+1]  off=140 c+1 s-1 shift=25 slip=1: BNLFPICITMIUABTUMLTWREYRLODCOR|UAEECTSSWHBYODCPEADEDOCDNCECASFW
+  sec 15 from 3008 runes:  -195.3  sopfr(rad(rad(semiprime_n)))  off=83 c+1 s-1 shift=18 slip=1: AEHCELUSSTHICITHTHBDDDMOMALUMYSOEAEA|CRMAXDSITFALFFINGMOWYILATDIAAEOETT
+  sec 15 from 3008 differences:  -196.9  nextprime(composite_n) * x(x+1)/2(semiprime_n)  off=256 c+1 s+1 shift=10 slip=1: IAFTEAXCOBURNIMTAPEXIECTAGNGPLMER|MDXRTHYFDGIUEUIOPYTHIRYFDESETHEDT

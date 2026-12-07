@@ -1,2 +1,15 @@
   4848 streams, best -195.3 x-1(sopfr(rad(semiprime_n)))  off=83 c+1 s-1 shift=17 slip=1: AEHCELUSSTHICITHTHBDDDMOMALUMYSOEAEA|CRMAXDSITFA  [304s]
   7536 streams, best -189.8 rad(n) - phi(composite_n)[n+1]  off=259 c-1 s-1 shift=19 slip=0: PAPYOALIOXEARNDYBETFHOCTEXPLCRI|LLMITCINGSNXT  [609s]
+  10560 streams, best -183.6 2x+1(composite_n) - x^2(n)[n+1]  off=154 c+1 s-1 shift=7 slip=0: HALELANNANSBIGUNYEDMETHOBOWOEUNT|LASIAECODSTA  [909s]
+
+11155 streams. Best per window (English about -151 +- 12, a hit about -170 or better):
+  sec 8 from 119 runes  :  -196.2  tau(semiprime_n) - digrev(squarefree_n)[n+1]  off=279 c+1 s+1 shift=25 slip=0: FREAAEISSPEYSERMNOAYWEJTWIAEPYWIT|INCTCIERWIEOOADEYNGSSTENTRMATWIW
+  sec 8 from 119 differences:  -197.7  x(x+1)/2(composite_n) - rad(semiprime_n)[n+1]  off=200 c+1 s-1 shift=15 slip=2: OEONSALTHEDIGSTEGDOIALIATNFHWIGYTH|IABUFPLRNNFTECTLMMMMUMEEXTWTDDX
+  sec 8 from 812 runes  :  -196.6  x div 2(semiprime_n) * x^2(n)[n+1]  off=238 c+1 s+1 shift=5 slip=0: NGDETFWALBBOEOGALFAYTWEHIORMESOT|MFSLAFFUYBATECOEATIMTURANLSGIRO
+  sec 8 from 812 differences:  -198.0  tau(semiprime_n) - digsum(composite_n)[n+1]  off=202 c-1 s+1 shift=3 slip=1: WFDOEWUREUIAULOANOAREDRTYDNTCTRC|EOIDIAGDGSELRTHNEDEFSEFSLTCSEBYEG
+  sec 13 from 1433 runes:  -197.5  composite_n - nextprime(n)[n+1]  off=274 c-1 s-1 shift=15 slip=1: EOYDURANCORYSGESIOLTYCPIEARNFFRI|ASNUCIPAYSTHPSHPYDSFUWANPNGJDAST
+  sec 13 from 1433 differences:  -196.0  pi(n) + prime(p_n) + nextprime(n)  off=116 c+1 s-1 shift=17 slip=1: NGLLYTHSROCHDEDPFOUENLEATAMHIAGUMD|OMLTAWEXRTROOSDWFSOMASCALOTHTOC
+  sec 14 from 1468 runes:  -197.4  2x+1(digsum(digsum(squarefree_n)))  off=297 c-1 s-1 shift=12 slip=0: YSMBONNIAEEONGBTBDENSULFHIDWHTTOS|THTHEPOULOSFFPFATULIPLPUMNGGENDPI
+  sec 14 from 1468 differences:  -189.8  rad(n) - phi(composite_n)[n+1]  off=259 c-1 s-1 shift=19 slip=0: PAPYOALIOXEARNDYBETFHOCTEXPLCRI|LLMITCINGSNXTIAEOBEOISDSWFWINGESBER
+  sec 15 from 3008 runes:  -183.6  2x+1(composite_n) - x^2(n)[n+1]  off=154 c+1 s-1 shift=7 slip=0: HALELANNANSBIGUNYEDMETHOBOWOEUNT|LASIAECODSTAGBITRMDIULFAISEMRMA
+  sec 15 from 3008 differences:  -191.0  digrev(composite_n) * gpf(n)[n+1]  off=157 c+1 s+1 shift=10 slip=0: EGCPINGEECDIFMACCALWWEONGSEDISSMA|ONFOPFHCHDLCDECONNDFLDOESHPYOWP

@@ -3,3 +3,12 @@ singles done: 1281 streams  [80s]
   pair 0/5151: 1281 streams, best -187.2  [80s]
   pair 1200/5151: 2433 streams, best -187.2  [152s]
   pair 2400/5151: 3585 streams, best -187.2  [225s]
+  pair 3600/5151: 4785 streams, best -187.2  [302s]
+  pair 4800/5151: 5985 streams, best -187.2  [364s]
+
+6328 streams. Best per section (English about -151 +- 12, a hit about -170 or better):
+  sec 8 from 119:  -198.6  sopfr(n) + sigma(semiprime_n)  off=200 c-1 s+1 shift=8 slip=0: YFXREGXNOFITOEEOEOJENNDTMACANINEL|SIAGATRSICORWTRFXRUIMEORFLADLNM
+  sec 8 from 812:  -187.2  digrev(x div 2(squarefree_n))  off=121 c-1 s+1 shift=27 slip=1: SEOIAAGOALECLYWUROUEACUTPITHNGEDCNO|THIBLSONSASDTSWIMAPEXIAPELEASNTRE
+  sec 13 from 1433:  -195.7  lpf(n) * squarefree_n  off=168 c-1 s+1 shift=10 slip=0: JUETESMAOERODTIMIPEOOFOALEFIOWFY|TISRGBJNCIEOHUINGPONSODWEOWGNEUTO
+  sec 14 from 1468:  -190.3  x(x+1)/2(n) - lpf(composite_n)  off=206 c+1 s+1 shift=24 slip=2: UIFRDABALITRCLYMTSSLEMNNEEOTHSUN|EDFIOPRCETUCRTISERINSDTHDISDPATH
+  sec 15 from 3008:  -194.5  2x+1(n) * digrev(p_n)  off=17 c-1 s+1 shift=15 slip=1: OTHABOUEOPPTREADYTFDDUNSAISWRPLEA|EOEOBIOFWEADGHYAREDIOLLERGICILTHPC

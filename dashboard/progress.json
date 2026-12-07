@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Prefix decode sweep on the five newly found titled starts (6 processes)",
-  "since": 1796604782.093375
+  "text": "Looking for the next untested family; all sweeps of the EA lead and the new starts are finished",
+  "since": 1796606348.6238904
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1011,9 +1011,19 @@
    "t": 1796604781.9742677,
    "kind": "neg",
    "text": "Formula keys on each section alone: 66,524 sequences, 641 million tests, largest 6.66 (planted key 14.6 per section)."
+  },
+  {
+   "t": 1796606312.8812237,
+   "kind": "neg",
+   "text": "All of OEIS as key in the step domain of the EA lead (factor, exponent, 28-step additive): real windows 5.7-6.0, shuffled 5.7-5.9, planted keys 7.0-7.4."
+  },
+  {
+   "t": 1796606348.0443559,
+   "kind": "neg",
+   "text": "The five newly found titled starts as key starts: 84,340 formula sequences, best -183.6 (gibberish). No shared key between the titled segments either."
   }
  ],
- "updated": 1796605438.542862,
+ "updated": 1796606348.6238918,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1574,6 +1584,42 @@
    "control": "z 1,431",
    "verdict": "negative",
    "detail": "linear_feedback_scan.py: covers running sums of the plaintext of any order up to 3 and cipher autokeys with multipliers"
+  },
+  {
+   "round": 14,
+   "what": "OEIS in the step domain of the EA lead (multiplying chain, key as factor)",
+   "tests": 2200000000,
+   "top": "5.98 (shuffled windows 5.92)",
+   "control": "7.00, readable",
+   "verdict": "negative",
+   "detail": "oeis_mult.py: 278,885 sequences, 5 key forms, offsets 0-10, 13 titled starts, 28 constants, 4 sign forms"
+  },
+  {
+   "round": 14,
+   "what": "OEIS in the step domain: key as exponent, and 28-step additive chain",
+   "tests": 2600000000,
+   "top": "5.73 (shuffled windows 5.68)",
+   "control": "7.2-7.4, readable",
+   "verdict": "negative",
+   "detail": "oeis_step28.py: 278,885 sequences mod 28, a / phi(a) / prime(a), offsets 0-10, 13 titled starts"
+  },
+  {
+   "round": 14,
+   "what": "Prefix decode sweeps (84,340 sequences) at the five new titled starts",
+   "tests": 8800000000,
+   "top": "-183.6",
+   "control": "-163; hit -170 or better",
+   "verdict": "negative",
+   "detail": "expr_decode_sweep.py / expr_decode2.py with the new starts; runes and differences"
+  },
+  {
+   "round": 14,
+   "what": "Depth between the 13 titled segments laid start on start",
+   "tests": 2028,
+   "top": "IoC 1.000, z 1.7",
+   "control": "1.09 on 300 runes",
+   "verdict": "negative",
+   "detail": "segment_depth.py: shifts -6..+6, runes and steps"
   }
  ]
 }

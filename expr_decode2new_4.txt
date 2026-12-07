@@ -1,2 +1,15 @@
   4800 streams, best -197.3 lpf(n) + x div 2(n)  off=248 c+1 s-1 shift=17 slip=0: PTTSBTFSELEATYBOGTHIOSIMECLNORDU|ETCIAYYOSDXSASWYNGTWTTI  [302s]
   7440 streams, best -192.0 phi(x+1(2x+1(semiprime_n)))  off=100 c+1 s+1 shift=3 slip=0: OEOEURDARWSUPPOEXTBOILYIDADOAPOSO|NGTHJANTLSCERAF  [606s]
+  10464 streams, best -191.9 prevprime(semiprime_n) * x div 2(n)[n+1]  off=107 c-1 s+1 shift=26 slip=0: FLONANEXBIALSRIAUNITRWGABJAURARE|FA  [909s]
+
+11187 streams. Best per window (English about -151 +- 12, a hit about -170 or better):
+  sec 8 from 119 runes  :  -196.7  prime(semiprime_n) * phi(n)[n+1]  off=195 c+1 s+1 shift=26 slip=0: EAITOENGSAXBIMEIMAANDOEMALIOARWUN|THINGLCECBOTTUARUFOCOCADOEBYAENMNS
+  sec 8 from 119 differences:  -197.7  x(x+1)/2(composite_n) - semiprime_n[n+1]  off=200 c+1 s-1 shift=15 slip=2: OEONSALTHEDIGSTEGDOIALIATNFHWIGYTH|IABUFPLRNNFTECTLMMMMUMEEXTWTDDX
+  sec 8 from 812 runes  :  -192.0  phi(x+1(2x+1(semiprime_n)))  off=100 c+1 s+1 shift=3 slip=0: OEOEURDARWSUPPOEXTBOILYIDADOAPOSO|NGTHJANTLSCERAFIFYYDERTIUIRIUMUOE
+  sec 8 from 812 differences:  -197.5  digsum(p_n) * x-1(composite_n)[n+1]  off=141 c-1 s+1 shift=1 slip=1: XXTRALTRPTYEADBLCINATFFBCTHEELTHE|EAMOXEAEATUHELICIFCRTHTHINGAEXPYCSLT
+  sec 13 from 1433 runes:  -199.0  Omega(n) * x+1(squarefree_n)[n+1]  off=38 c-1 s-1 shift=28 slip=0: ENRTSCXTFRUECSITHDPTYPTXTRCPLWA|FLITHTHOLFORCINGNGXTUMOCWETHYUMEAUREA
+  sec 13 from 1433 differences:  -194.9  pi(digrev(gpf(squarefree_n)))  off=196 c-1 s-1 shift=3 slip=0: RMBDPYSEASCHMIMPINGTLCNGJCYYEXTFEA|COGDASITUAROCPANULPRYYFFINGOEJIN
+  sec 14 from 1468 runes:  -197.6  2x+1(squarefree_n) * pi(composite_n)[n+1]  off=87 c-1 s-1 shift=6 slip=1: PRMMOWEIAWDUTENSMABABEEROETHLYFCC|FSTIEASEAETHEFAREORORSCOTHIAHTHORYPR
+  sec 14 from 1468 differences:  -191.9  prevprime(semiprime_n) * x div 2(n)[n+1]  off=107 c-1 s+1 shift=26 slip=0: FLONANEXBIALSRIAUNITRWGABJAURARE|FABYARASTHELJMEOGNEGENRDCHETHXAEA
+  sec 15 from 3008 runes:  -198.4  sigma(n) - digrev(n)[n+1]  off=247 c+1 s+1 shift=6 slip=0: OMAFOEYEATMJFEMEGNONECOUPRMOUEC|UIAAEAEWGRICELEOLOOEPRSELFTSPFJIGE
+  sec 15 from 3008 differences:  -198.2  sigma(squarefree_n) + x+1(squarefree_n)[n+1]  off=260 c-1 s+1 shift=9 slip=2: SPORLARDXAITHENASTHIJIALINGORBAEDU|IBOEITHETPERTXCIFTHANUEASABYEOCIPOS
