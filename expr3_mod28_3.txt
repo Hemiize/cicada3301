@@ -7,3 +7,18 @@
   6394 sequences tested, 2684 skipped  [4204s]
   7428 sequences tested, 2804 skipped  [4804s]
   8472 sequences tested, 2909 skipped  [5404s]
+  9907 sequences tested, 3020 skipped  [6005s]
+three-level, triple and pair sequences part 3/6: 9995 sequences (3025 skipped as too uneven or too short), laws R, A, E, D on sections 7-15 as one text, key classes mod 28, offsets 0-300: 12,033,980 tests in 4 cells; largest standardised scores:
+     6.00  section  0 law A test tab    lpf(composite_n) - 2x+1(semiprime_n)[n+1]  offset 19
+     5.47  section  0 law E test tab    tau(composite_n) * prime(p_n)[n+1]  offset 29
+     5.16  section  0 law E test tab    x(x+1)/2(squarefree_n) + sigma(squarefree_n)[n+1]  offset 137
+     5.08  section  0 law A test tab    Omega(composite_n) - prime(squarefree_n)  offset 265
+     5.04  section  0 law D test tab    x(x+1)/2(composite_n) + gpf(semiprime_n)[n+1]  offset 180
+     5.03  section  0 law R test tab    gpf(n) * nextprime(semiprime_n)[n+1]  offset 228
+     5.02  section  0 law A test tab    phi(squarefree_n) - prime(p_n)[n+1]  offset 37
+     4.99  section  0 law A test tab    2x+1(composite_n) - sigma(semiprime_n)  offset 3
+     4.99  section  0 law D test tab    composite_n - gpf(n) + sopfr(n)  offset 203
+     4.95  section  0 law A test tab    x^2(p_n) - prime(p_n)[n+1]  offset 244
+     4.95  section  0 law E test tab    x^2(x(x+1)/2(nextprime(p_n)))  offset 18
+     4.95  section  0 law E test tab    x^2(x(x+1)/2(lpf(p_n)))  offset 19
+[6050s]

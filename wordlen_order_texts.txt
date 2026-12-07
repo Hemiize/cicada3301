@@ -1,0 +1,13 @@
+Emerson, Essays I                    74894 words, mean 4.34: neighbour correlation -0.141; word before a stop +1.49, after -0.92   samples of 2,896 words: correlation -0.141 (sd 0.018, closest to zero -0.099)
+Mabinogion (English)                108207 words, mean 4.06: neighbour correlation -0.120; word before a stop +1.02, after -0.62   samples of 2,896 words: correlation -0.124 (sd 0.025, closest to zero -0.073)
+Blake, Marriage                       4663 words, mean 4.28: neighbour correlation -0.154; word before a stop +1.37, after -0.71
+Blake, Songs (verse)                  5650 words, mean 4.03: neighbour correlation -0.100; word before a stop +0.53, after -0.32
+Liber AL                             27936 words, mean 4.01: neighbour correlation +0.172; word before a stop +0.43, after -0.29   samples of 2,896 words: correlation +0.119 (sd 0.111, closest to zero +0.260)
+finnish_kalevala                     68508 words, mean 6.61: neighbour correlation +0.115; word before a stop +2.32, after -1.57   samples of 2,896 words: correlation +0.115 (sd 0.029, closest to zero +0.147)
+german_faust                         30970 words, mean 4.78: neighbour correlation -0.025; word before a stop +1.67, after +0.14   samples of 2,896 words: correlation -0.028 (sd 0.019, closest to zero +0.004)
+italian_dante                       102126 words, mean 3.97: neighbour correlation -0.148; word before a stop +1.89, after -0.47   samples of 2,896 words: correlation -0.149 (sd 0.023, closest to zero -0.085)
+latin_caesar                         20559 words, mean 6.00: neighbour correlation +0.013; word before a stop +1.66, after -1.17   samples of 2,896 words: correlation +0.012 (sd 0.029, closest to zero +0.044)
+latin_vergil                         63798 words, mean 5.76: neighbour correlation +0.023; word before a stop +0.35, after -1.03   samples of 2,896 words: correlation +0.021 (sd 0.018, closest to zero +0.050)
+oldenglish_beowulf                  130688 words, mean 4.18: neighbour correlation -0.045; word before a stop -1.08, after -0.67   samples of 2,896 words: correlation -0.040 (sd 0.062, closest to zero +0.094)
+spanish_quijote                     383641 words, mean 4.30: neighbour correlation -0.190; word before a stop +2.25, after -0.24   samples of 2,896 words: correlation -0.191 (sd 0.023, closest to zero -0.140)
+unsolved pages (for comparison): neighbour correlation -0.009 +- 0.019; word before a stop -0.24, after -0.07

@@ -1,0 +1,13 @@
+--- doubles kept as gaps: 12861 symbols
+1. x itself: IoC x 28 = 1.0011 (z +1.94)
+2. autokeys on x, largest z: x_i - x_(i-5) 1.002 (z +2.97); x_i - x_(i-49) 1.001 (z +2.42); x_i - x_(i-50) 1.001 (z +2.18); of 120
+3. cipher rune as key, largest z: x_i + c_(i-26) mod 29 1.002 (z +2.80); x_i + c_(i-26) 1.002 (z +2.68); x_i - c_(i-13) mod 29 1.001 (z +2.10); of 120
+4. repeating key mod 28, periods 1-1500, largest z: period 79 1.017 (z +3.40); period 440 1.039 (z +3.18); period 711 1.049 (z +3.13); period 1435 1.071 (z +3.10)
+5. running total of x as key: IoC 1.000 (z +0.64), with + 1.000 (z +0.65)
+--- doubles removed: 12861 symbols
+1. x itself: IoC x 28 = 1.0011 (z +1.94)
+2. autokeys on x, largest z: x_i - x_(i-5) 1.002 (z +2.72); x_i - x_(i-49) 1.001 (z +2.54); x_i + x_(i-47) 1.001 (z +2.41); of 120
+3. cipher rune as key, largest z: x_i + c_(i-26) mod 29 1.002 (z +4.15); x_i + c_(i-26) 1.002 (z +3.02); x_i - c_(i-9) mod 29 1.001 (z +2.38); of 120
+4. repeating key mod 28, periods 1-1500, largest z: period 1092 1.071 (z +3.59); period 766 1.052 (z +3.20); period 273 1.029 (z +3.07); period 1075 1.059 (z +2.99)
+5. running total of x as key: IoC 1.000 (z +0.64), with + 1.000 (z +0.65)
+control: English through the chain with a 37-long key: doubles 0.59 %, rune counts chi-square 31 on 28, column IoC at period 37: 1.779

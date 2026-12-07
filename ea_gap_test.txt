@@ -1,0 +1,7 @@
+doubles: 86, mean gap 151, sd 142 (a memoryless process has sd = mean), smallest gaps [np.int64(6), np.int64(7), np.int64(7), np.int64(10), np.int64(11), np.int64(11), np.int64(23), np.int64(26)], share of gaps under 30: 0.141 (memoryless: 0.180)
+EA: frequency 0.68 %, mean gap 146; in samples of 12,956 runes: count 89, gap sd / mean 1.02 (doubles 0.94), share of gaps under 30: 0.187 +- 0.039 (doubles 0.141)
+NG: frequency 0.60 %, mean gap 166; in samples of 12,956 runes: count 78, gap sd / mean 1.02 (doubles 0.94), share of gaps under 30: 0.187 +- 0.051 (doubles 0.141)
+X: frequency 0.18 %, mean gap 560; in samples of 12,956 runes: count 23, gap sd / mean 1.02 (doubles 0.94), share of gaps under 30: 0.059 +- 0.058 (doubles 0.141)
+J: frequency 0.12 %, mean gap 854; in samples of 12,956 runes: count 15, gap sd / mean 0.99 (doubles 0.94), share of gaps under 30: 0.051 +- 0.057 (doubles 0.141)
+IA: frequency 0.11 %, mean gap 890; in samples of 12,956 runes: count 15, gap sd / mean 1.03 (doubles 0.94), share of gaps under 30: 0.064 +- 0.066 (doubles 0.141)
+which rune is doubled (count per rune): [4, 2, 4, 4, 2, 1, 5, 6, 2, 4, 2, 4, 2, 1, 6, 3, 2, 0, 4, 2, 3, 2, 4, 2, 1, 7, 2, 2, 3] chi-square against flat 26.0 on 28

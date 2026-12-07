@@ -15,6 +15,13 @@ FILES = [
     ("blake_songs", "pg1934.txt", "https://www.gutenberg.org/cache/epub/1934/pg1934.txt", "Blake, Songs of Innocence and of Experience (Project Gutenberg)"),
     ("liber_al", "engccxx.htm", "https://www.sacred-texts.com/oto/engccxx.htm", "Liber AL vel Legis (sacred-texts.com)"),
     ("wordfreq", "count_1w.txt", "https://norvig.com/ngrams/count_1w.txt", "English word frequency list, 333,333 words (norvig.com)"),
+    ("lang_latin_caesar", "pg218.txt", "https://www.gutenberg.org/cache/epub/218/pg218.txt", "Latin sample text (Project Gutenberg 218)"),
+    ("lang_latin_vergil", "pg227.txt", "https://www.gutenberg.org/cache/epub/227/pg227.txt", "Latin sample text (Project Gutenberg 227)"),
+    ("lang_oldenglish_beowulf", "pg9700.txt", "https://www.gutenberg.org/cache/epub/9700/pg9700.txt", "Old English sample text (Project Gutenberg 9700)"),
+    ("lang_german_faust", "pg2229.txt", "https://www.gutenberg.org/cache/epub/2229/pg2229.txt", "German sample text (Project Gutenberg 2229)"),
+    ("lang_italian_dante", "pg1000.txt", "https://www.gutenberg.org/cache/epub/1000/pg1000.txt", "Italian sample text (Project Gutenberg 1000)"),
+    ("lang_spanish_quijote", "pg2000.txt", "https://www.gutenberg.org/cache/epub/2000/pg2000.txt", "Spanish sample text (Project Gutenberg 2000)"),
+    ("lang_finnish_kalevala", "pg7000.txt", "https://www.gutenberg.org/cache/epub/7000/pg7000.txt", "Finnish sample text (Project Gutenberg 7000)"),
 ]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; text-research-script)"}
 

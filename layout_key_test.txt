@@ -1,0 +1,19 @@
+layout class                       classes   runes: chi-square, shuffled, z      steps: chi-square, shuffled, z
+len,place                               66       1734     1818 +-  58  -1.45         1756     1757 +-  56  -0.02
+len,place from end                      66       1735     1818 +-  59  -1.41         1755     1754 +-  58  +0.01
+place,place from end                    64       1672     1766 +-  63  -1.48         1687     1700 +-  58  -0.23
+prev len,place                          75       1990     2069 +-  69  -1.15         1978     1995 +-  59  -0.30
+next len,place                          74       2011     2040 +-  64  -0.46         1994     1970 +-  63  +0.39
+prev len,len                            89       2299     2463 +-  71  -2.29         2344     2353 +-  69  -0.13
+len,next len (first rune)               32        895      874 +-  39  +0.54          843      848 +-  40  -0.13
+line length,place in line              110       3386     3055 +-  76  +4.34         2871     2947 +-  76  -1.00
+place in line                           24        771      642 +-  36  +3.63          587      622 +-  37  -0.96
+place from line end                     24        629      642 +-  35  -0.37          582      620 +-  36  -1.05
+word number in clause,place             82       2256     2267 +-  65  -0.17         2116     2190 +-  64  -1.15
+words left in clause,place              80       2140     2211 +-  64  -1.11         2066     2138 +-  62  -1.16
+word number in line,place               58       1614     1597 +-  57  +0.29         1529     1541 +-  56  -0.22
+len,place,prev len                     182       5141     5083 +-  97  +0.60         4734     4867 +-  90  -1.49
+runes since stop (to 40)                40       1111     1090 +-  46  +0.46          917     1054 +-  48  -2.87
+len only                                12        313      307 +-  25  +0.24          312      297 +-  26  +0.57
+clause length in words,len             111       2964     3091 +-  72  -1.75         3046     2952 +-  78  +1.21
+34 values: mean -0.30, sd 1.39, largest +4.34.  For scale: English under a key that depends only on the class gives z in the hundreds.

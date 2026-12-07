@@ -1,0 +1,70 @@
+22 constants computed to 223960 bits  [6s]
+check, pi decimals: 141592653589793238462643383279 | e: 718281828459045235360287471352 | sqrt 2: 414213562373095048801688724209 | ln 2: 693147180559945309417232121458
+  1 streams done (pi, base 29)  [50s]
+  2 streams done (pi, decimal triples mod 29, fraction, phase 1)  [69s]
+  3 streams done (pi, decimal triples mod 29, with integer part, phase 2)  [86s]
+  4 streams done (e, decimal pairs mod 29, fraction, phase 1)  [112s]
+  5 streams done (e, decimal triples mod 29, with integer part, phase 0)  [127s]
+  6 streams done (sqrt(2), decimal digits)  [159s]
+  7 streams done (sqrt(2), decimal pairs mod 29, with integer part, phase 0)  [187s]
+  8 streams done (sqrt(3), base 29)  [218s]
+  9 streams done (sqrt(3), decimal triples mod 29, fraction, phase 1)  [231s]
+  10 streams done (sqrt(3), decimal triples mod 29, with integer part, phase 2)  [244s]
+  11 streams done (sqrt(5), decimal pairs mod 29, fraction, phase 1)  [267s]
+  12 streams done (sqrt(5), decimal triples mod 29, with integer part, phase 0)  [281s]
+  13 streams done (sqrt(6), decimal digits)  [308s]
+  14 streams done (sqrt(6), decimal pairs mod 29, with integer part, phase 0)  [326s]
+  15 streams done (sqrt(7), base 29)  [349s]
+  16 streams done (sqrt(7), decimal triples mod 29, fraction, phase 1)  [360s]
+  17 streams done (sqrt(7), decimal triples mod 29, with integer part, phase 2)  [372s]
+  18 streams done (sqrt(11), decimal pairs mod 29, fraction, phase 1)  [392s]
+  19 streams done (sqrt(11), decimal triples mod 29, with integer part, phase 0)  [403s]
+  20 streams done (sqrt(13), decimal digits)  [427s]
+  21 streams done (sqrt(13), decimal pairs mod 29, with integer part, phase 0)  [448s]
+  22 streams done (sqrt(17), base 29)  [473s]
+  23 streams done (sqrt(17), decimal triples mod 29, fraction, phase 1)  [485s]
+  24 streams done (sqrt(17), decimal triples mod 29, with integer part, phase 2)  [496s]
+  25 streams done (sqrt(19), decimal pairs mod 29, fraction, phase 1)  [518s]
+  26 streams done (sqrt(19), decimal triples mod 29, with integer part, phase 0)  [529s]
+  27 streams done (sqrt(23), decimal digits)  [551s]
+  28 streams done (sqrt(23), decimal pairs mod 29, with integer part, phase 0)  [571s]
+  29 streams done (sqrt(29), base 29)  [596s]
+  30 streams done (sqrt(29), decimal triples mod 29, fraction, phase 1)  [608s]
+  31 streams done (sqrt(29), decimal triples mod 29, with integer part, phase 2)  [621s]
+  32 streams done (sqrt(3301), decimal pairs mod 29, fraction, phase 1)  [641s]
+  33 streams done (sqrt(3301), decimal triples mod 29, with integer part, phase 0)  [653s]
+  34 streams done (sqrt(1033), decimal digits)  [677s]
+  35 streams done (sqrt(1033), decimal pairs mod 29, with integer part, phase 0)  [696s]
+  36 streams done (phi, base 29)  [720s]
+  37 streams done (phi, decimal triples mod 29, fraction, phase 1)  [733s]
+  38 streams done (phi, decimal triples mod 29, with integer part, phase 2)  [745s]
+  39 streams done (ln 2, decimal pairs mod 29, fraction, phase 1)  [763s]
+  40 streams done (ln 2, decimal triples mod 29, with integer part, phase 0)  [773s]
+  41 streams done (ln 3, decimal digits)  [794s]
+  42 streams done (ln 3, decimal pairs mod 29, with integer part, phase 0)  [810s]
+  43 streams done (pi^2, base 29)  [833s]
+  44 streams done (pi^2, decimal triples mod 29, fraction, phase 1)  [844s]
+  45 streams done (pi^2, decimal triples mod 29, with integer part, phase 2)  [855s]
+  46 streams done (1/pi, decimal pairs mod 29, fraction, phase 1)  [873s]
+  47 streams done (1/pi, decimal triples mod 29, with integer part, phase 0)  [883s]
+  48 streams done (1/e, decimal digits)  [904s]
+  49 streams done (1/e, decimal pairs mod 29, with integer part, phase 0)  [919s]
+  50 streams done (sqrt(pi), base 29)  [936s]
+  51 streams done (sqrt(pi), decimal triples mod 29, fraction, phase 1)  [944s]
+  52 streams done (sqrt(pi), decimal triples mod 29, with integer part, phase 2)  [952s]
+
+52 streams, 29,028,351 tests. Largest standardised values (a true key gives 30 or more on a segment, hundreds on the whole text; noise maximum about 5.5):
+     8.07  section 8 from 812 (steps)  sqrt(13), decimal pairs mod 29, with integer part, phase 0  offset 4640
+     7.82  section 8 from 812 (steps)  sqrt(6), decimal pairs mod 29, with integer part, phase 0  offset 18771
+     7.61  section 8 from 812 (steps)  phi, decimal triples mod 29, with integer part, phase 2  offset 12833
+     7.61  section 8 from 812 (steps)  phi, decimal triples mod 29, fraction, phase 1  offset 12833
+     7.49  section 8 from 812 (steps)  1/e, decimal pairs mod 29, with integer part, phase 0  offset 1763
+     7.43  section 8 from 812 (steps)  sqrt(5), decimal pairs mod 29, fraction, phase 1  offset 18769
+     7.14  section 8 from 812 (steps)  sqrt(11), decimal pairs mod 29, fraction, phase 1  offset 20894
+     7.11  section 8 from 812 (steps)  sqrt(19), decimal pairs mod 29, fraction, phase 1  offset 10830
+     7.08  section 8 from 812 (steps)  sqrt(2), decimal pairs mod 29, with integer part, phase 0  offset 27422
+     6.78  section 8 from 812 (steps)  sqrt(pi), decimal triples mod 29, with integer part, phase 2  offset 20042
+     6.78  section 8 from 812 (steps)  sqrt(pi), decimal triples mod 29, fraction, phase 1  offset 20042
+     6.62  section 8 from 812 (steps)  sqrt(pi), base 29  offset 4756
+word drag, most words with a hit (noise 0-6, the right stream gives over 150): 9 [sqrt(23), decimal digits, rune p = c-k]; 8 [1/e, decimal digits, rune p = k-c]; 7 [sqrt(3301), decimal pairs mod 29, fraction, phase 1, letter p = c-k]; 7 [sqrt(3), base 29, letter p = -c-k]
+[952s]

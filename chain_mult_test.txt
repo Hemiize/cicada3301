@@ -1,0 +1,15 @@
+sections 7-15: 12956 runes
+1. pair tables against independence (z of the chi-square, 28 x 28 or 29 x 28 cells)
+   120 tables, mean z -0.08, sd 1.06; largest: (c_(i-41), step_i) +2.71; (step_(i-34), step_i) +2.57; (step_(i-27), step_i) +2.01; (c_(i-43), step_i) +1.92; (step_(i-25), step_i) +1.81
+   lag 1: (c_(i-1), step_i) +0.51; (step_(i-1), step_i) -1.27
+2. plaintext autokeys solved without the seed (flat = 1.00)
+   runes mod 29: 80 tests, mean z -0.02, sd 0.88; largest: a_i - a_(i-g), g = 10: IoC x 29 = 1.012 (z +2.53); a_i - a_(i-g), g = 22: IoC x 29 = 1.011 (z +1.53); a_i + a_(i-g), g = 33: IoC x 29 = 1.017 (z +1.40)
+   steps mod 29 (doubles kept as 0): 80 tests, mean z -1.27, sd 1.54; largest: a_i + a_(i-g), g = 15: IoC x 29 = 1.025 (z +3.09); a_i + a_(i-g), g = 18: IoC x 29 = 1.019 (z +2.09); a_i - a_(i-g), g = 3: IoC x 29 = 1.003 (z +1.30)
+   step - 1 mod 28 (runs between doubles): 80 tests, mean z -0.06, sd 1.03; largest: a_i + a_(i-g), g = 19: IoC x 28 = 1.054 (z +2.01); a_i - a_(i-g), g = 6: IoC x 28 = 1.020 (z +1.98); a_i - a_(i-g), g = 21: IoC x 28 = 1.035 (z +1.80)
+   dlog of step mod 28 (runs between doubles): 80 tests, mean z -0.11, sd 0.98; largest: a_i + a_(i-g), g = 11: IoC x 28 = 1.035 (z +1.75); a_i + a_(i-g), g = 21: IoC x 28 = 1.050 (z +1.72); a_i - a_(i-g), g = 16: IoC x 28 = 1.026 (z +1.51)
+controls (English, 12,956 runes):
+   (a) step = n(p_i) * n(p_(i-3)): doubles 1.17 %
+   dlog of step mod 28 (runs between doubles): 80 tests, mean z +0.19, sd 9.87; largest: a_i + a_(i-g), g = 3: IoC x 28 = 1.807 (z +85.89); a_i + a_(i-g), g = 1: IoC x 28 = 1.024 (z +4.55); a_i + a_(i-g), g = 32: IoC x 28 = 1.107 (z +3.11)
+       pair tables, largest: (step_(i-3), step_i) +25.53; (step_(i-1), step_i) +19.76; (step_(i-2), step_i) +12.29
+   (b) step = n(p_i) * n(c_(i-2)): doubles 0.59 %; pair tables, largest: (c_(i-2), step_i) +256.47; (step_(i-1), step_i) +0.50; (step_(i-4), step_i) +0.38
+   runes mod 29: 80 tests, mean z +4.70, sd 42.56; largest: a_i + a_(i-g), g = 7: IoC x 29 = 1.828 (z +382.88); a_i - a_(i-g), g = 15: IoC x 29 = 1.007 (z +3.21); a_i + a_(i-g), g = 10: IoC x 29 = 1.008 (z +2.92)

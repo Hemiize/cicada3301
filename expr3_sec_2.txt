@@ -17,3 +17,6 @@
   11955 sequences tested, 1814 skipped  [10206s]
   12510 sequences tested, 1814 skipped  [10806s]
   13081 sequences tested, 1831 skipped  [11407s]
+  13901 sequences tested, 1836 skipped  [12007s]
+  14794 sequences tested, 1856 skipped  [12607s]
+  15955 sequences tested, 1872 skipped  [13207s]

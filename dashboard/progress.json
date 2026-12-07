@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Testing whether the runes, or the never-zero steps between them, are digits of binary data (base 29 / base 28) instead of letters",
-  "since": 1796602118.1885607
+  "text": "Step-domain attacks on the EA lead; per-section formula pass still running",
+  "since": 1796603695.7619755
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -348,7 +348,7 @@
    "title": "Doubled runes are missing",
    "weight": 3,
    "weight_label": "certain",
-   "text": "Two equal runes in a row occur 86 times where chance gives 447. It holds inside words and across word, line and page breaks alike, and the survivors sit at random places. No ordinary cipher does that by itself."
+   "text": "Two equal runes in a row occur 86 times where chance gives 447, inside words and across breaks alike. New: 86 is what the rune EA alone would give. EA is the 29th rune; it makes up 0.67 % of the read pages, which predicts 87 ± 9 here. A cipher that multiplies (EA = 29 = 0) or has only 28 steps repeats the rune exactly there, and nowhere else."
   },
   {
    "id": "echo",
@@ -725,7 +725,7 @@
   {
    "n": 14,
    "title": "The key used in another way",
-   "outcome": "Twenty tests so far: digits, separators, windows, other moduli, 66,000 composed sequences, isomorphs - all negative. An independent audit confirmed every headline figure. Outside material (OEIS, three texts) is now being tested."
+   "outcome": "No plaintext. Firm: the layout carries no word order, yet is carefully composed. Lead: the 86 doubles equal the expected number of EA runes. Negative: word drag, OEIS, books, constants' digits, step-domain keys, 60,000 sequences mod 28."
   }
  ],
  "excluded": [
@@ -966,9 +966,44 @@
    "t": 1796602210.5668375,
    "kind": "neg",
    "text": "Runes or steps as digits of binary data (base 29 / base 28, six kinds of unit, both digit orders): bytes are even, no file signature, 88 statistics with largest z 3.9 (a 14-byte printable run that is junk)."
+  },
+  {
+   "t": 1796602474.651408,
+   "kind": "neg",
+   "text": "OEIS as keys (subagent, checked): 278,885 sequences x 15 shapes x 11 offsets on 128 windows, about 5 billion decodes; the control decodes section 16 from the raw runes, real maximum 5.66 against 5.44 for shuffled cipher text. One term per word and a null-tolerant decoder: also at noise."
+  },
+  {
+   "t": 1796602475.7965345,
+   "kind": "neg",
+   "text": "Books as word-value keys (Mabinogion, both Blake books, Liber AL, Emerson; subagent, checked): decode from every start word, one value per word, tableau-free tests, 18.7 million tests - all at noise, top values deciphered and found to be gibberish."
+  },
+  {
+   "t": 1796602787.3666117,
+   "kind": "neg",
+   "text": "The layout as key (rune counts by word length and place, neighbouring word lengths, place in line, word number in clause; 17 class functions, runes and steps): nothing beyond the known typesetting effect at line starts (wide runes wrap to the next line)."
+  },
+  {
+   "t": 1796603692.154738,
+   "kind": "clue",
+   "text": "The 86 doubles equal the expected number of EA runes: EA is 0.67 % of the read pages' plaintext (20 of 2,977), which predicts 87 ± 9. A multiplying step cipher (EA = 29 = 0) or a 28-step chain produces exactly this, with flat counts, and no free parameter."
+  },
+  {
+   "t": 1796603692.834372,
+   "kind": "neg",
+   "text": "Step-domain tests of the EA idea: autokeys, cipher rune as key, repeating keys to 1,500, pair tables to distance 60, plaintext autokeys without seed - all flat (controls 86 to 383)."
+  },
+  {
+   "t": 1796603693.1391575,
+   "kind": "neg",
+   "text": "Digits of 22 constants (pi, e, phi, roots) in 14 digit schemes as running keys: 308 streams, 170 million tests, nothing."
+  },
+  {
+   "t": 1796603693.802456,
+   "kind": "neg",
+   "text": "Formula keys with classes mod 28: 60,304 sequences, 72.6 million tests, largest 6.14 (planted key about 200)."
   }
  ],
- "updated": 1796602211.2059615,
+ "updated": 1796603695.7619781,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1020,7 +1055,7 @@
   "know": [
    "Sections 0-6 and 16-17 are read, and our code reproduces their text from the raw runes. Sections 7-15 (12,956 runes) are not read. Nobody has read them since 2014.",
    "All 29 runes are equally frequent. Whatever the key is, it behaves like random numbers; a key made of ordinary words is out.",
-   "A rune almost never follows itself: 86 times where chance gives 447, and this holds across word breaks just as inside words.",
+   "A rune almost never follows itself: 86 times where chance gives 447, across word breaks just as inside words. New: 86 is the number of EA runes an English text of this length holds (87 ± 9). A cipher with 28 steps, or one that multiplies with EA = 29 = 0, would repeat a rune exactly there.",
    "New: the word lengths are those of English words counted letter by letter, but their order carries nothing. The word before a full stop is not long, a long word is not followed by a short one, and no other distance shows the English pattern. On the read pages and in any English book these patterns are unmistakable.",
    "New: the layout itself is carefully made. 14 titled segments with drop caps and red titles (not 9), a numbered list, red lines, and 13 quotation marks that all sit exactly on word boundaries.",
    "A weaker lead: inside a word, a rune tends to come back five places later (z 3.3 against re-placed breaks). It is the only sign that the breaks matter to the runes at all."
@@ -1028,14 +1063,15 @@
   "out": [
    "Every repeating key (length 1 to 4,000), keys that restart per line, clause, page or section.",
    "Keys taken from the text itself: autokeys, the runes before or after, the line above, running totals, the book's own solved text.",
-   "About 70,000 number sequences (primes, totient, their combinations) used in ten different ways, more than a billion tests.",
+   "About 130,000 number sequences (primes, totient, their combinations, key classes mod 28) used in ten different ways, more than a billion tests; all of OEIS; the digits of pi, e, phi and 19 other constants.",
    "Hash chains, random generators, passphrases, the hidden image data, the two number squares.",
    "Matrix ciphers, moving-alphabet machines, disks, other reading orders, hidden-message walks."
   ],
   "open": [
-   "Two readings of the new finding. One: real text whose words stand in another order. If the shuffle came before the enciphering, the earlier key tests still count and the hidden text is word salad; if it came after, they were blind, and the new word drag is the right test. Two: the layout has nothing to do with the plaintext's words; then only tests on the bare rune stream count.",
-   "Word drag: every long cipher word slid along each candidate key at every offset. Running over 5,200 number sequences and five key texts.",
-   "The key most likely comes from outside the book (a published text or number list) or from a rule nobody has guessed. OEIS and four texts are downloaded; a subagent is testing them."
+   "Two readings of the word-order finding. One: real text whose words stand in another order. Two: the layout has nothing to do with the plaintext's words; then only tests on the bare rune stream count. The EA lead fits the second reading.",
+   "The word drag (every long cipher word slid along a key at every offset, word order irrelevant) is finished for 4,815 number streams, five key texts and the digits of 22 constants: nothing.",
+   "The step idea explains the doubles but the key behind it still looks like a pad: no repeating key, no autokey, no formula key shows in the step domain.",
+   "The key most likely comes from outside the book or from a rule nobody has guessed. OEIS (279,000 sequences) and four books are tested and out."
   ]
  },
  "asks": [],
@@ -1068,9 +1104,9 @@
    "id": "oeis",
    "name": "Outside material: OEIS and texts",
    "who": "subagent",
-   "status": "running",
-   "note": "All 402,428 OEIS sequences and three Cicada-linked texts (Mabinogion, Blake, Liber AL) as keys. Downloads finished and verified.",
-   "t": 1796598235.8631563
+   "status": "finished",
+   "note": "All negative, all controls found: 279k OEIS sequences x 15 shapes x 11 offsets on 128 windows (about 5 billion decodes), one term per word, a null-tolerant decoder, and four books as word-value keys.",
+   "t": 1796602474.0237324
   }
  ],
  "runs": {
@@ -1148,6 +1184,12 @@
    "title": "Word drag over number sequences",
    "what": "Every cipher word of 8 runes or more is slid along each candidate key stream at every offset and looked up in an English dictionary (60,000 words, both spellings, any constant shift). Works whatever order the words stand in, and with interrupters or nulls.",
    "control": "Emerson enciphered with the totient stream, words shuffled afterwards: 349 of 349 long words found; with 5 % damaged runes 226. Random key streams: about 1 word per variant, at most 5."
+  },
+  "const_digits": {
+   "total": null,
+   "title": "Digits of constants as running keys",
+   "what": "pi, e, phi, ln 2, ln 3, pi^2, 1/pi, 1/e, sqrt(pi) and 13 square roots; digits in base 29, base 28, base 10, decimal pairs and triples mod 29, bytes mod 29. Every key offset up to 30,000, whole text and every titled segment, runes and steps, any substitution table; plus the word drag.",
+   "control": "English under pi in base 29 at offset 4321 with 10 % fillers: z 208 on the whole text, 11.7 on a 700-rune segment; other offsets at most 3.9."
   }
  },
  "tests": [
@@ -1402,6 +1444,69 @@
    "control": "-",
    "verdict": "negative",
    "detail": "Whole text, sections, pages, lines, clauses, words; both digit orders; against random digit strings of the same lengths."
+  },
+  {
+   "round": 14,
+   "what": "OEIS sequences as keys: per rune, per word, null-tolerant",
+   "tests": 5000000000,
+   "top": "z 5.66 (noise 5.44)",
+   "control": "section 16 decoded; all planted keys rank 1st",
+   "verdict": "negative",
+   "detail": "Limit: the OEIS file holds about 60-110 terms per sequence, so only starts of sections and pages are covered."
+  },
+  {
+   "round": 14,
+   "what": "Books as word-value keys (Gematria sum / index sum per word)",
+   "tests": 18700000,
+   "top": "z 7.91 (tail of 5M)",
+   "control": "planted keys rank 1st, z 9-33",
+   "verdict": "negative",
+   "detail": ""
+  },
+  {
+   "round": 14,
+   "what": "Digits of constants as running keys (22 constants x 14 digit schemes)",
+   "tests": null,
+   "top": "running",
+   "control": "z 208 (whole text), 11.7 (700 runes)",
+   "verdict": "running",
+   "detail": "Tableau-free on runes and steps at every offset up to 30,000; word drag on each stream."
+  },
+  {
+   "round": 14,
+   "what": "Layout as the key: 17 layout class functions x runes / steps",
+   "tests": 34,
+   "top": "z +4.3 (line start, typesetting)",
+   "control": "English under a class key: z in the hundreds",
+   "verdict": "negative",
+   "detail": "The only outlier is the line-start effect explained in round 13."
+  },
+  {
+   "round": 14,
+   "what": "EA lead: 28-step / multiplying chain, simple keys in the step domain",
+   "tests": 2000,
+   "top": "z 3.6 of 1,500 periods; 2.7 of 120 pair tables; 3.1 of 320 autokeys",
+   "control": "25 to 383",
+   "verdict": "negative",
+   "detail": "chain28_test.py, chain_mult_test.py. The count match itself (86 vs 87 ± 9) stands as a lead."
+  },
+  {
+   "round": 14,
+   "what": "Digits of 22 constants as running keys (base 29, 28, 10, pairs, triples, bytes)",
+   "tests": 170479698,
+   "top": "whole text and long segments at noise; word drag at most 11 of 340",
+   "control": "208 whole text; drag over 150",
+   "verdict": "negative",
+   "detail": "const_digits.py. Values 8-10 on the 333-rune segment of section 8 are thin-table noise."
+  },
+  {
+   "round": 14,
+   "what": "Composed sequences, key classes mod 28 (runes and steps)",
+   "tests": 72606016,
+   "top": "6.14",
+   "control": "about 200",
+   "verdict": "negative",
+   "detail": "expr3 pass mod28, 60,304 sequences"
   }
  ]
 }
