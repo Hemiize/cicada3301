@@ -1226,7 +1226,7 @@
    "text": "Second sign for the parity lead: nearby even-sum words share runes at the same place (z 4.7, 0 of 2,000 deals); it sits in hot stretches such as I-R / I-R-G / I-R-G-T-EA in section 14"
   }
  ],
- "updated": 1796627231.659532,
+ "updated": 1796630098.6376338,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -2180,6 +2180,42 @@
    "control": "planted z 6.0; English stretches solved",
    "verdict": "negative",
    "detail": "hot_differences.py, hot_shift_search.py"
+  },
+  {
+   "round": 14,
+   "what": "Different hot stretches sharing a key (relabelling null)",
+   "tests": 253,
+   "top": "4 pairs below P 0.01 against 2.5 expected",
+   "control": "cold stretches the same",
+   "verdict": "negative",
+   "detail": "hot_cross2.py; first count was an artefact"
+  },
+  {
+   "round": 14,
+   "what": "Odd-sum words in hot stretches as displaced key (offset, added constant, reflection)",
+   "tests": 400,
+   "top": "largest z 2.2",
+   "control": "even-sum words as power check",
+   "verdict": "negative",
+   "detail": "hot_odd_variants.py"
+  },
+  {
+   "round": 14,
+   "what": "Hot stretches as shifted copies of one hidden alphabet",
+   "tests": 63,
+   "top": "z 0.1 to 2.0",
+   "control": "planted z 3.3 and 6.5",
+   "verdict": "negative",
+   "detail": "hot_align.py"
+  },
+  {
+   "round": 14,
+   "what": "Position on the page as trigger of hot stretches",
+   "tests": 500,
+   "top": "no dependence on page end, start or line",
+   "control": "permutation null",
+   "verdict": "negative",
+   "detail": "hot_page_position.py"
   }
  ]
 }

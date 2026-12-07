@@ -1,0 +1,43 @@
+words from the later word to the page end:
+                    0-2: 63 of 1641 (3.84 %); permuted 55.7 ± 7.3; z +0.99
+                    3-5: 59 of 1687 (3.50 %); permuted 58.0 ± 7.4; z +0.13
+                    6-9: 89 of 2150 (4.14 %); permuted 73.6 ± 8.9; z +1.73
+                  10-14: 129 of 2810 (4.59 %); permuted 96.2 ± 9.9; z +3.32
+                  15-19: 101 of 2726 (3.71 %); permuted 93.1 ± 9.5; z +0.83
+                  20-29: 205 of 5051 (4.06 %); permuted 173.5 ± 12.6; z +2.50
+                  30-39: 199 of 4766 (4.18 %); permuted 164.4 ± 12.1; z +2.87
+                    40+: 247 of 6858 (3.60 %); permuted 235.0 ± 14.9; z +0.81
+words from the earlier word to the page start:
+                    0-2: 55 of 1408 (3.91 %); permuted 48.3 ± 6.7; z +0.99
+                    3-5: 52 of 1450 (3.59 %); permuted 49.4 ± 7.0; z +0.37
+                    6-9: 82 of 2232 (3.67 %); permuted 76.6 ± 8.4; z +0.64
+                  10-14: 105 of 2439 (4.31 %); permuted 83.9 ± 8.9; z +2.38
+                  15-19: 118 of 2848 (4.14 %); permuted 97.8 ± 10.2; z +1.99
+                  20-29: 183 of 4747 (3.86 %); permuted 162.7 ± 12.9; z +1.58
+                  30-39: 181 of 4814 (3.76 %); permuted 165.1 ± 13.2; z +1.21
+                    40+: 316 of 7751 (4.08 %); permuted 265.7 ± 15.8; z +3.19
+same page:
+    across a page break: 152 of 3787 (4.01 %); permuted 130.4 ± 11.5; z +1.87
+              same page: 940 of 23902 (3.93 %); permuted 819.1 ± 27.9; z +4.33
+line on the page of the later word, from the end:
+                      0: 93 of 2326 (4.00 %); permuted 79.3 ± 8.7; z +1.58
+                      1: 91 of 2638 (3.45 %); permuted 90.5 ± 9.6; z +0.05
+                      2: 119 of 2574 (4.62 %); permuted 88.0 ± 9.3; z +3.31
+                      3: 124 of 2899 (4.28 %); permuted 99.6 ± 10.0; z +2.46
+                      4: 96 of 2607 (3.68 %); permuted 89.3 ± 9.5; z +0.70
+                      5: 105 of 2475 (4.24 %); permuted 84.9 ± 9.1; z +2.20
+                     6+: 464 of 12170 (3.81 %); permuted 417.9 ± 19.5; z +2.36
+line on the page of the earlier word, from the start:
+                      0: 87 of 2344 (3.71 %); permuted 80.5 ± 8.6; z +0.75
+                      1: 110 of 2759 (3.99 %); permuted 94.5 ± 9.6; z +1.62
+                      2: 89 of 2204 (4.04 %); permuted 75.5 ± 8.5; z +1.58
+                      3: 104 of 2684 (3.87 %); permuted 92.1 ± 9.6; z +1.23
+                      4: 111 of 2685 (4.13 %); permuted 92.4 ± 10.1; z +1.85
+                      5: 97 of 2458 (3.95 %); permuted 84.2 ± 8.9; z +1.44
+                     6+: 494 of 12555 (3.93 %); permuted 430.3 ± 20.2; z +3.15
+last page of a section:
+                     no: 946 of 24808 (3.81 %); permuted 851.1 ± 28.7; z +3.31
+                    yes: 146 of 2881 (5.07 %); permuted 98.4 ± 9.7; z +4.89
+per page (pairs with both words on the page): z of the coincidence count
+   +1.4 +2.0 +1.7 -0.5 +1.1 +0.9 +0.0 +3.7 -1.3 -0.9 -1.3 -0.6 +0.3 +0.9 +1.5 -0.4 +0.1 +2.4 -0.4 +0.2 +0.8 +0.4 +2.6 +0.1 +0.6 -0.4 -0.3 +1.6 +0.4 +1.0 +0.5 -0.2 +1.9 +0.4 -1.2 -0.7 -0.1 +3.6 -0.8 +1.6 +2.1 +0.9 -0.1 +1.6 -0.2 +3.3 +0.0 -0.4 +0.3 -0.2 +0.4 +0.5 +1.3 +1.1 -0.5 -0.6 -0.0
+   sd of z over pages 1.17 (permuted 0.99 ± 0.10); pages above z = 2: 6 (permuted 1.9); largest 3.68 (permuted 2.60 ± 0.67)

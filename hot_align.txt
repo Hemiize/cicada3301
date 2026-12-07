@@ -1,0 +1,11 @@
+63 units (stretch, place), 588 runes
+real text, one hidden alphabet for all places, shift only: sum of squares 31178; relabelled units 31167 ± 137 (largest 31432); z +0.08
+real text, one hidden alphabet for all places, shift or reflection: sum of squares 32410; relabelled units 32345 ± 175 (largest 32684); z +0.37
+real text, one hidden alphabet per place, shift only: sum of squares 7306; relabelled units 7246 ± 53 (largest 7350); z +1.13
+real text, one hidden alphabet per place, shift or reflection: sum of squares 7612; relabelled units 7529 ± 43 (largest 7624); z +1.96
+control (English, same word lengths, one hidden alphabet, a shift per stretch and place), shift only: sum of squares 29454; relabelled units 28807 ± 195 (largest 29360); z +3.31
+control (English, same word lengths, one hidden alphabet, a shift per stretch and place), shift or reflection: sum of squares 30592; relabelled units 30054 ± 176 (largest 30598); z +3.06
+control, searched per place, shift only: sum of squares 7196; relabelled units 6796 ± 61 (largest 6930); z +6.54
+control, searched per place, shift or reflection: sum of squares 7464; relabelled units 7116 ± 58 (largest 7220); z +5.97
+control 2 (English, one hidden alphabet per place), shift only: sum of squares 7170; relabelled units 6789 ± 61 (largest 6934); z +6.23
+control 2 (English, one hidden alphabet per place), shift or reflection: sum of squares 7356; relabelled units 7113 ± 78 (largest 7274); z +3.10

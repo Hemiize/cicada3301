@@ -1,0 +1,16 @@
+cut z = 3.0: 12 stretches, 85 odd-sum words inside, 539 runes of even-sum words
+   place offset b - a (odd word against the even-sum words of its stretch), z:
+      counted from the start: -4: +1.7  -3: +1.0  -2: -0.6  -1: -0.3  +0: +0.1  +1: -0.5  +2: -0.3  +3: -0.2  +4: +0.6
+      counted from the end: -4: +2.2  -3: +1.4  -2: -0.6  -1: +0.0  +0: -0.5  +1: -0.2  +2: +0.7  +3: -0.4  +4: -1.3
+   same place, no change (delta 0): 104 against 102.8 ± 12.1; z +0.10
+   best constant added per word (delta 1..28): 399 against 398.0 ± 8.2; z +0.12
+   best reflection 28 - c + delta per word: 390 against 401.8 ± 8.8; z -1.34
+   check with the even-sum words (each against the others of its stretch): delta 0 gives 332, the best other delta 558
+cut z = 2.5: 22 stretches, 193 odd-sum words inside, 1011 runes of even-sum words
+   place offset b - a (odd word against the even-sum words of its stretch), z:
+      counted from the start: -4: +1.5  -3: +1.4  -2: +0.3  -1: +0.2  +0: +0.1  +1: -0.6  +2: -0.7  +3: -1.0  +4: -0.3
+      counted from the end: -4: +0.6  -3: +1.7  -2: -0.4  -1: -1.2  +0: +0.2  +1: +0.8  +2: +0.7  +3: -0.0  +4: -1.5
+   same place, no change (delta 0): 247 against 246.1 ± 18.5; z +0.05
+   best constant added per word (delta 1..28): 908 against 913.9 ± 12.8; z -0.46
+   best reflection 28 - c + delta per word: 905 against 920.8 ± 12.8; z -1.23
+   check with the even-sum words (each against the others of its stretch): delta 0 gives 620, the best other delta 1042

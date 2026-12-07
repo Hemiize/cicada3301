@@ -1,0 +1,17 @@
+cut z = 3.0: 13 hot stretches, 134 even-sum words: 93-113, 283-297, 389-408, 779-794, 849-858, 1158-1179, 1539-1552, 1692-1706, 1937-1956, 2120-2135, 2349-2372, 2779-2790, 2873-2888
+   pairs of stretches: 78; pooled coincidences 830 against 881.2 ± 27.4; z mean -0.18, sd 1.32 (null sd 0.99 ± 0.08); largest z +4.13 (null largest 2.57 ± 0.48); pairs above z = 3: 3 (null 0.20)
+      z +4.1: stretch 2349-2372 with 2873-2888: 31 against 14.3
+      z +3.6: stretch 849-858 with 2873-2888: 18 against 8.2
+      z +3.3: stretch 1692-1706 with 2873-2888: 16 against 7.8
+      z +2.4: stretch 93-113 with 779-794: 19 against 11.5
+      z +2.4: stretch 1158-1179 with 2120-2135: 18 against 10.5
+      z +2.2: stretch 93-113 with 1539-1552: 15 against 8.5
+cut z = 2.5: 23 hot stretches, 237 even-sum words: 39-56, 93-113, 142-156, 277-297, 389-408, 779-794, 849-858, 927-949, 1158-1179, 1182-1209, 1360-1374, 1435-1449, 1539-1552, 1692-1716, 1937-1958, 2012-2030, 2120-2135, 2219-2230, 2349-2390, 2680-2689, 2725-2738, 2777-2799, 2873-2891
+   pairs of stretches: 253; pooled coincidences 2704 against 2776.3 ± 48.4; z mean -0.05, sd 1.49 (null sd 1.00 ± 0.05); largest z +5.12 (null largest 3.16 ± 0.48); pairs above z = 3: 7 (null 0.84)
+      z +5.1: stretch 39-56 with 1539-1552: 20 against 7.2
+      z +5.0: stretch 142-156 with 1539-1552: 23 against 8.3
+      z +4.8: stretch 849-858 with 2680-2689: 21 against 7.9
+      z +4.8: stretch 849-858 with 2725-2738: 20 against 7.9
+      z +4.5: stretch 2349-2390 with 2873-2891: 48 against 25.3
+      z +4.2: stretch 927-949 with 1937-1958: 21 against 9.3
+blocks of 8 even-sum words, all pairs of blocks at least 3 blocks apart (15753 pairs): mean 7.020 (null 7.028); variance 8.125 (null 7.708 ± 0.135); pairs with 14 or more: 302 (null 276.8 ± 15.9); largest 27 (null 20.9)

@@ -1,0 +1,32 @@
+hot stretches above z = 3.0: 12 stretches, 66 pairs; P below 0.05: 0 (expected 3.3); below 0.01: 0 (expected 0.7); below 0.001: 0 (expected 0.07); pooled real 737 against 819.6
+      P 0.0690: 1158-1179 with 2120-2135: 18 against 10.5 ± 4.4
+      P 0.0817: 93-113 with 779-794: 19 against 11.3 ± 4.8
+      P 0.0845: 93-113 with 1539-1552: 15 against 8.0 ± 4.2
+      P 0.1207: 849-858 with 2120-2135: 14 against 8.6 ± 4.0
+      P 0.1410: 93-113 with 2120-2135: 13 against 8.0 ± 3.9
+      P 0.1450: 779-794 with 2779-2799: 22 against 16.2 ± 4.9
+      P 0.2074: 849-858 with 2349-2372: 20 against 15.0 ± 5.8
+      P 0.2279: 389-408 with 1539-1552: 11 against 8.2 ± 4.2
+hot stretches above z = 2.5: 23 stretches, 253 pairs; P below 0.05: 9 (expected 12.7); below 0.01: 4 (expected 2.5); below 0.001: 0 (expected 0.25); pooled real 2611 against 2709.1
+      P 0.0027: 39-56 with 1539-1553: 23 against 8.4 ± 4.0
+      P 0.0035: 2349-2391 with 2873-2891: 48 against 27.4 ± 7.2
+      P 0.0037: 359-372 with 1692-1708: 21 against 8.7 ± 3.7
+      P 0.0092: 849-858 with 2725-2738: 20 against 8.1 ± 4.0
+      P 0.0247: 927-949 with 1937-1956: 21 against 9.0 ± 4.9
+      P 0.0275: 1833-1851 with 2349-2391: 36 against 21.5 ± 6.8
+      P 0.0307: 1539-1553 with 2219-2230: 16 against 8.2 ± 3.5
+      P 0.0375: 93-113 with 1729-1743: 16 against 7.6 ± 3.9
+hot stretches above z = 2.0: 34 stretches, 561 pairs; P below 0.05: 22 (expected 28.1); below 0.01: 3 (expected 5.6); below 0.001: 0 (expected 0.56); pooled real 8287 against 8453.1
+      P 0.0027: 140-156 with 1539-1553: 26 against 12.0 ± 4.3
+      P 0.0037: 39-56 with 1539-1553: 23 against 8.4 ± 4.2
+      P 0.0040: 2349-2392 with 2872-2891: 54 against 31.4 ± 7.7
+      P 0.0117: 233-249 with 2120-2137: 18 against 8.8 ± 3.5
+      P 0.0117: 1245-1258 with 2080-2104: 22 against 11.2 ± 4.0
+      P 0.0137: 351-374 with 1692-1720: 37 against 21.3 ± 6.1
+      P 0.0167: 1833-1851 with 2349-2392: 38 against 22.4 ± 6.6
+      P 0.0187: 1887-1899 with 2011-2030: 19 against 9.8 ± 3.8
+control: 23 cold stretches of 10 words: 23 stretches, 253 pairs; P below 0.05: 5 (expected 12.7); below 0.01: 3 (expected 2.5); below 0.001: 0 (expected 0.25); pooled real 2744 against 2816.8
+      P 0.0030: 190-211 with 1590-1612: 21 against 11.2 ± 3.0
+      P 0.0055: 573-586 with 990-1005: 19 against 10.4 ± 3.1
+      P 0.0077: 494-510 with 2553-2588: 22 against 12.2 ± 3.6
+all blocks of 8 even-sum words, pairs at least 3 blocks apart: 15753; P below 0.01: 102 (expected 158); P at the floor (1/601): 15 (expected 26)
