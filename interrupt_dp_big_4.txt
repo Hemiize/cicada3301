@@ -10,3 +10,34 @@
   4882 streams, best so far -393.6  [6007s]
   5354 streams, best so far -393.6  [6608s]
   5813 streams, best so far -393.6  [7209s]
+  6292 streams, best so far -393.6  [7809s]
+  6778 streams, best so far -393.6  [8410s]
+
+7095 streams. Best per window (control with fillers and skips -313, clean English -299, noise about -385 for 120 runes):
+  sec 7 from 0 runes                :  -394.7  pi(squarefree_n) + Omega(n)[n+1] end 393 t=21 c+1 s-1
+  sec 7 from 0 differences          :  -398.2  phi(n) * x(x+1)/2(composite_n)[n+1] end 391 t=28 c-1 s-1
+  sec 8 from 0 runes                :  -394.9  nextprime(p_n) + x+1(p_n) end 158 t=22 c+1 s+1
+  sec 8 from 0 differences          :  -398.3  nextprime(phi(digrev(squarefree_n))) end 396 t=4 c+1 s-1
+  sec 8 from 119 runes              :  -396.5  digsum(p_n) + pi(semiprime_n) end 299 t=26 c+1 s+1
+  sec 8 from 119 differences        :  -394.0  squarefree_n * gpf(squarefree_n) end 437 t=21 c+1 s+1
+  sec 8 from 812 runes              :  -396.2  tau(semiprime_n) * digrev(p_n)[n+1] end 139 t=24 c+1 s+1
+  sec 8 from 812 differences        :  -396.3  x div 2(semiprime_n) - x(x+1)/2(composite_n)[n+1] end 296 t=14 c-1 s+1
+  sec 9 from 0 runes                :  -394.1  digrev(n) + lpf(semiprime_n)[n+1] end 176 t=5 c+1 s-1
+  sec 9 from 0 differences          :  -395.0  x(x+1)/2(prime(sopfr(composite_n))) end 159 t=21 c+1 s+1
+  sec 11 from 0 runes               :  -397.9  x-1(semiprime_n) * x-1(squarefree_n) end 352 t=28 c+1 s+1
+  sec 11 from 0 differences         :  -398.6  digrev(semiprime_n) - Omega(squarefree_n) end 381 t=12 c-1 s-1
+  sec 12 from 0 runes               :  -395.9  x(x+1)/2(x(x+1)/2(phi(p_n))) end 419 t=8 c+1 s-1
+  sec 12 from 0 differences         :  -395.1  digsum(p_n) + rad(squarefree_n) end 318 t=24 c+1 s-1
+  sec 13 from 0 runes               :  -396.1  x(x+1)/2(squarefree_n) * x^2(n)[n+1] end 384 t=10 c-1 s+1
+  sec 13 from 0 differences         :  -398.0  rad(composite_n) + pi(composite_n)[n+1] end 342 t=12 c-1 s-1
+  sec 13 from 1433 runes            :  -293.1  pi(composite_n) * lpf(semiprime_n)[n+1] end 337 t=28 c-1 s+1
+  sec 13 from 1433 differences      :  -290.7  sigma(p_n) * digsum(composite_n)[n+1] end 300 t=12 c+1 s+1
+  sec 14 from 0 runes               :  -393.6  gpf(n) + 2x+1(p_n) end 149 t=2 c+1 s+1
+  sec 14 from 0 differences         :  -397.0  semiprime_n + phi(squarefree_n)[n+1] end 278 t=13 c+1 s-1
+  sec 14 from 1468 runes            :  -395.8  nextprime(digrev(rad(n))) end 392 t=5 c-1 s+1
+  sec 14 from 1468 differences      :  -396.9  phi(n) * prime(n) end 191 t=3 c+1 s-1
+  sec 15 from 0 runes               :  -393.9  sigma(semiprime_n) + phi(squarefree_n) end 247 t=18 c-1 s-1
+  sec 15 from 0 differences         :  -397.3  nextprime(digrev(sigma(n))) end 342 t=13 c+1 s-1
+  sec 15 from 3008 runes            :  -393.8  x(x+1)/2(n) + rad(n) - phi(composite_n) end 212 t=18 c+1 s+1
+  sec 15 from 3008 differences      :  -394.4  rad(composite_n) + x+1(squarefree_n)[n+1] end 317 t=25 c+1 s-1
+[8805s]

@@ -348,21 +348,28 @@
    "title": "Doubled runes are missing",
    "weight": 3,
    "weight_label": "certain",
-   "text": "Two equal runes in a row occur 86 times where chance gives 447, inside words and across breaks alike. New: 86 is what the rune EA alone would give. EA is the 29th rune; it makes up 0.67 % of the read pages, which predicts 87 ± 9 here. A cipher that multiplies (EA = 29 = 0) or has only 28 steps repeats the rune exactly there, and nowhere else."
+   "text": "Two equal runes in a row occur 86 times where chance gives 447, inside words and across breaks alike. The 86 that remain are spread evenly over all places of a word and over all 28 runes. 86 is also what the rune EA alone would give (87 ± 9), which pointed to a cipher that multiplies or has 28 steps; that idea has produced no decoder and no key shows in the step numbers."
   },
   {
    "id": "echo",
    "title": "Five-apart echo inside words",
-   "weight": 1,
-   "weight_label": "lead",
-   "text": "Inside one word a rune equals the rune five places later too often (104 of 2,105 pairs, strongest in 10-rune words), and not across word breaks. Tested since: no shared shift, no fixed alphabets behind it. With all the distances looked at, it may still be chance."
+   "weight": 2,
+   "weight_label": "strong",
+   "text": "Inside one word a rune equals the rune five places later too often (104 of 2,105 pairs, chance 73), and not across word breaks. New: repeated pairs of runes inside a word occur only at distance five (9 where chance gives 1.5, about 3 in 100,000), at no other distance; the eight words that carry them look like English words such as RESTORES or SENTIMENT under a five-step cycle. The echo is spread evenly over all sections. It is at about half the English strength. Tested since: a key added or multiplied in rune numbering is out even at half strength; one or two key values per word are out; neighbouring words share nothing. What fits: every place of a word has its own key value and place 6 returns to that of place 1, with scrambled alphabets."
+  },
+  {
+   "id": "repeat",
+   "title": "One repeated pair of words: D-J-U B-E-I",
+   "weight": 2,
+   "weight_label": "strong",
+   "text": "The six runes D-J-U B-E-I, with their word break, are the last two words of the whole unread text and also words 3 and 4 after the title of pages 27-32. Chance for such a repeat is about 3 in 100,000. It is not a repeating key (the two places are 6,395 runes apart and nothing else lines up at that distance), no near-repeats surround it, and no shift or multiply-and-shift turns it into English. Best reading: the same two plaintext words met the same key state twice."
   },
   {
    "id": "order",
-   "title": "Word order carries nothing",
+   "title": "Marks behave like text, word lengths do not",
    "weight": 3,
    "weight_label": "certain",
-   "text": "In English a sentence ends on a long word and a long word is followed by a short one. The read pages show both clearly; any 2,900 words of Emerson show them at 16 to 24 standard deviations. The unread pages show neither (z -1.2), at no distance and in no section. Either the words stand in another order than the text was written in, or the layout is not the plaintext's."
+   "text": "On the read pages a sentence ends on a long word (z +5.9; only 4 % end on a word of one or two runes) and starts with short ones. On the unread pages every position has the plain overall mix: 21 % of the sentences end on a short word, six even on a single rune. Yet the marks behave like real text: seven pairs of quotation marks sit on word breaks, every closing quote is followed by the full stop at once or after exactly two words (chance 2 in 10 million), and all four apostrophes stand one rune before the word end. Both are firm and not yet reconciled: either the words of each sentence stand in another order with the marks left in place, or the layout was composed to look like text."
   },
   {
    "id": "flat",
@@ -376,7 +383,7 @@
    "title": "A carefully made layout",
    "weight": 2,
    "weight_label": "strong",
-   "text": "14 segments open with a drop cap and a red title clause shaped like the titles of the read pages; there is a numbered list, red closing lines, and 13 quotation marks that all sit exactly on word boundaries (chance 0.22 each). The layout was composed, not strewn."
+   "text": "14 segments open with a drop cap and a red title clause shaped like the titles of the read pages; there is a numbered list, red closing lines, seven pairs of quotation marks and four apostrophes. The last segment (pages 54-55) has no full stop at all."
   },
   {
    "id": "lengths",
@@ -1177,9 +1184,14 @@
    "t": 1796613932.334489,
    "kind": "neg",
    "text": "The book's own runes as key in blocks of five per word (6.4 million alignments, forward and backward): at chance."
+  },
+  {
+   "t": 1796615467.8349855,
+   "kind": "neg",
+   "text": "Cipher-made key states with thousands of values, and pairs or triples of earlier cipher runes as key: both negative with strong controls."
   }
  ],
- "updated": 1796613932.3344917,
+ "updated": 1796615467.834988,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -1231,23 +1243,23 @@
   "know": [
    "Sections 0-6 and 16-17 are read, and our code reproduces their text from the raw runes. Sections 7-15 (12,956 runes) are not read. Nobody has read them since 2014.",
    "All 29 runes are equally frequent. Whatever the key is, it behaves like random numbers; a key made of ordinary words is out.",
-   "A rune almost never follows itself: 86 times where chance gives 447, across word breaks just as inside words. New: 86 is the number of EA runes an English text of this length holds (87 ± 9). A cipher with 28 steps, or one that multiplies with EA = 29 = 0, would repeat a rune exactly there.",
-   "New: the word lengths are those of English words counted letter by letter, but their order carries nothing. The word before a full stop is not long, a long word is not followed by a short one, and no other distance shows the English pattern. On the read pages and in any English book these patterns are unmistakable.",
-   "New: the layout itself is carefully made. 14 titled segments with drop caps and red titles (not 9), a numbered list, red lines, and 13 quotation marks that all sit exactly on word boundaries.",
-   "A weaker lead: inside a word, a rune tends to come back five places later (z 3.3 against re-placed breaks). It is the only sign that the breaks matter to the runes at all."
+   "A rune almost never follows itself: 86 times where chance gives 447, across word breaks just as inside words.",
+   "Inside a word, runes five places apart agree too often, and repeated pairs of runes occur only at that distance (9 against 1.5). The words matter to the cipher: each word seems to be enciphered with a short cycle of five alphabets of its own.",
+   "The marks are real text marks (quotes, apostrophes, full stops fit together), but the word lengths carry no order: sentences do not end on long words as they do on the read pages.",
+   "One pair of words, D-J-U B-E-I, stands twice: in the first sentence of pages 27-32 and as the very last words of the unread text."
   ],
   "out": [
    "Every repeating key (length 1 to 4,000), keys that restart per line, clause, page or section.",
-   "Keys taken from the text itself: autokeys, the runes before or after, the line above, running totals, the book's own solved text.",
-   "About 130,000 number sequences (primes, totient, their combinations, key classes mod 28) used in ten different ways, more than a billion tests; all of OEIS; the digits of pi, e, phi and 19 other constants.",
-   "Hash chains, random generators, passphrases, the hidden image data, the two number squares.",
-   "Matrix ciphers, moving-alphabet machines, disks, other reading orders, hidden-message walks."
+   "Keys taken from the text itself: autokeys, earlier cipher runes at any distance with any alphabets, the word before, running totals of the cipher, the book's own runes in blocks per word, the solved text.",
+   "About 130,000 number sequences (primes, totient, their combinations) used in a dozen ways including blocks of five per word, more than a billion tests; all of OEIS; the digits of pi, e, phi and 19 other constants.",
+   "Inside a word: one shift per word, one or two key values per word with any alphabets, a multiplier per word or per place, a key added or multiplied five apart (even at half strength), neighbouring words sharing alphabets.",
+   "Hash chains, random generators, passphrases, the hidden image data, the two number squares, matrix ciphers, moving-alphabet machines, other reading orders."
   ],
   "open": [
-   "Two readings of the word-order finding. One: real text whose words stand in another order. Two: the layout has nothing to do with the plaintext's words; then only tests on the bare rune stream count. The EA lead fits the second reading.",
-   "The word drag (every long cipher word slid along a key at every offset, word order irrelevant) is finished for 4,815 number streams, five key texts and the digits of 22 constants: nothing.",
-   "The step idea explains the doubles but the key behind it still looks like a pad: no repeating key, no autokey, no formula key shows in the step domain.",
-   "The key most likely comes from outside the book or from a rule nobody has guessed. OEIS (279,000 sequences) and four books are tested and out."
+   "The picture that fits everything so far: each word gets five fresh scrambled alphabets used in turn, plus a rule that avoids doubled runes. With truly fresh alphabets per word that is close to a one-time pad; it can only be read if the alphabets come from a rule or a source somebody can find.",
+   "Why the echo is at half strength: only part of the words keep the cycle, or something steps the cycle now and then. A decode that tolerates such steps is running over 84,000 formula sequences.",
+   "Why the word lengths carry no order although the marks are real.",
+   "What D-J-U B-E-I is, and why it closes the text."
   ]
  },
  "asks": [],
@@ -1944,6 +1956,24 @@
    "control": "planted z 257",
    "verdict": "negative",
    "detail": "All index laws of the five-cycle model, every offset, whole text and each section, any tableau."
+  },
+  {
+   "round": 14,
+   "what": "Key state with thousands of values from running totals of the cipher (exact or mod 30 to 3,400)",
+   "tests": 23676,
+   "top": "largest z 5.6, word-swapped null 4.3 to 5.1",
+   "control": "planted z 28 and 22",
+   "verdict": "negative",
+   "detail": "Runes sharing a running total would share an alphabet; nothing above a null that keeps words intact."
+  },
+  {
+   "round": 14,
+   "what": "Two or three earlier cipher runes as key, any tableau",
+   "tests": 245,
+   "top": "largest z 3.5, same in the null",
+   "control": "planted z 50 and 7.6",
+   "verdict": "negative",
+   "detail": "Classes from runes at two or three offsets before the rune, in the section and in the word."
   }
  ]
 }
