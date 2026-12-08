@@ -15,7 +15,8 @@ from words2 import rune_spell, text_words
 if __name__ == "__main__":
     steps = int(sys.argv[1]) if len(sys.argv) > 1 else 100000
     restarts = int(sys.argv[2]) if len(sys.argv) > 2 else 16
-    out = open(os.path.join(ROOT, "powermap_dict_anneal.txt"), "w", encoding="utf-8")
+    only = [int(v) for v in sys.argv[3].split(",")] if len(sys.argv) > 3 else None
+    out = open(os.path.join(ROOT, "powermap_dict_anneal.txt"), "a" if only else "w", encoding="utf-8")
 
     def Pr(*a):
         s = " ".join(str(x) for x in a); print(s, flush=True); out.write(s + "\n"); out.flush()
@@ -36,10 +37,12 @@ if __name__ == "__main__":
             continue
         toks.setdefault(len(r), []).append(np.asarray(r, dtype=int))
     exps = [e for e in range(2, 28) if np.gcd(e, 28) == 1]
+    if only:
+        exps = only
     for e in exps:
         G = np.array([pow(x, e, N) for x in range(N)])
         D = mapped(G)
-        if e == exps[0] or e == 17:
+        if e in (3, 17):
             A = rng.permutation(N); x = c0.copy(); flag = np.zeros(nw, bool)
             for t in range(nw):
                 l = int(L[t])

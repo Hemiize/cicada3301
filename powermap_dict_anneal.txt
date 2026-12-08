@@ -5,3 +5,13 @@ power  3: even-sum: best -1411.7, next -1422.5, words read without a mismatch 2 
 power  5: even-sum: best -1419.4, next -1426.4, words read without a mismatch 0 of 95 | odd-sum: best -1318.3, next -1326.8, words read without a mismatch 1 of 92 (STEDFASTLY)
 power  9: even-sum: best -1422.3, next -1422.6, words read without a mismatch 2 of 95 (LIMITATIAN, INSTRUCTED) | odd-sum: best -1318.8, next -1319.8, words read without a mismatch 1 of 92 (OBLIGATIAN)
 power 11: even-sum: best -1418.6, next -1421.5, words read without a mismatch 3 of 95 (DISCOUERNG, CHILDBIRTH, OPPRESSORS) | odd-sum: best -1316.2, next -1322.4, words read without a mismatch 1 of 92 (COMMANDED)
+words of 9+ runes; 100000 steps x 16 runs per case
+power 13: even-sum: best -1422.9, next -1423.3, words read without a mismatch 1 of 95 (SHIBBOLETH) | odd-sum: best -1313.9, next -1319.3, words read without a mismatch 0 of 92
+power 15: even-sum: best -1419.8, next -1423.1, words read without a mismatch 2 of 95 (PERENNIALS, INDEFINITE) | odd-sum: best -1322.8, next -1323.6, words read without a mismatch 1 of 92 (COLLECTIAN)
+
+planted, power 17: true alphabet scores -695.8; best run -1425.0; words read without a mismatch 1 of 95; runs that reach the true score: 0 of 16
+power 17: even-sum: best -1426.9, next -1428.2, words read without a mismatch 3 of 95 (POSSESSIAN, MAGNITUDE, ARTIFICIAL) | odd-sum: best -1320.6, next -1322.2, words read without a mismatch 0 of 92
+power 19: even-sum: best -1419.5, next -1421.4, words read without a mismatch 1 of 95 (POPULATIANS) | odd-sum: best -1307.8, next -1311.3, words read without a mismatch 2 of 92 (PENINSULA, DENTISTRY)
+power 23: even-sum: best -1417.7, next -1420.0, words read without a mismatch 2 of 95 (SECONDARY, BELIEUEST) | odd-sum: best -1312.4, next -1320.1, words read without a mismatch 1 of 92 (GWYDDELIAN)
+power 25: even-sum: best -1423.0, next -1424.0, words read without a mismatch 2 of 95 (SLAUGHTER, FIRSTBORN) | odd-sum: best -1312.5, next -1319.7, words read without a mismatch 4 of 92 (PREUENTIAN, REPROACHES, EXCEEDNGLY, FORECASTS)
+power 27: even-sum: best -1414.7, next -1415.5, words read without a mismatch 1 of 95 (MESHULLAM) | odd-sum: best -1316.1, next -1318.7, words read without a mismatch 0 of 92

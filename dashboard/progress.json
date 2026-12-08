@@ -5,8 +5,8 @@
  "status_text": "No plaintext yet. A solve is only claimed when code reproduces readable text from the raw runes.",
  "started": "2026-12-06",
  "now": {
-  "text": "Paused on request. Next: finish the power-map exponents, then run the exact search for one re-ordered alphabet on both sides",
-  "since": 1796659053.1068666
+  "text": "Paused on request (2026-12-08). Next: exact same-alphabet search with words chosen by length, 7 words, 3 skips",
+  "since": 1796690831.5270658
  },
  "runes_total": 12956,
  "runes_read": 0,
@@ -1376,7 +1376,7 @@
    "text": "Stopped on request at 16:57. Open: seven power-map exponents; exact search for one re-ordered alphabet on both sides (written, not run)."
   }
  ],
- "updated": 1796659053.1068683,
+ "updated": 1796690831.527067,
  "fingerprint": [
   [
    "Runes in sections 7-15",
@@ -3402,11 +3402,20 @@
   {
    "round": 14,
    "what": "Power map x^e before the shifts, any fixed alphabet after (dictionary-guided annealing)",
-   "tests": 3200000,
-   "top": "exponents 3, 5, 9, 11: even-sum best -1412 to -1422, odd-sum -1315 to -1319",
-   "control": "planted exponent 3 rebuilt, 95 of 95 words",
+   "tests": 7700000,
+   "top": "all 11 exponents at noise: even-sum best -1415 to -1427, odd-sum -1308 to -1323",
+   "control": "planted found for exponent 3 (95 of 95), missed for 17 (0 of 16 runs)",
+   "verdict": "negative",
+   "detail": "Soft: the search finds a planted alphabet only some of the time."
+  },
+  {
+   "round": 14,
+   "what": "One re-ordered alphabet on both sides, exact linear search over dictionary words (src/same_alphabet_dfs.py)",
+   "tests": null,
+   "top": "text: no consistent assignment in 6 sets of 5 words (1 skip)",
+   "control": "planted 1 found exactly (258 of 258); planted 2 missed (4 of its 6 search words were random stand-ins)",
    "verdict": "open",
-   "detail": "Stopped on request: exponents 13, 15, 17, 19, 23, 25, 27 not run."
+   "detail": "Not decisive yet: next run picks words by length, 7 words, 3 skips (stopped on request)."
   }
  ]
 }

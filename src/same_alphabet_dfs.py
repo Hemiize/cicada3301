@@ -26,6 +26,7 @@ from words2 import rune_spell, text_words
 from numba import njit, prange
 
 LAG = 5
+BYLEN = True      # pick the search words by number of equations (random words look strong by the candidate count)
 INV = np.zeros(N, np.int64)
 for a in range(1, N):
     INV[a] = pow(a, N - 2, N)
@@ -117,7 +118,7 @@ def _dfs(ROWS, NROW, START, COUNT, K, maxskip, first_choice, cap, INV):
     nxt[1] = -1
     while k >= 1:
         if k == K:
-            if rk[K] >= 27 and nf < cap:
+            if rk[K] >= 25 and nf < cap:
                 for j in range(K):
                     found[nf, j] = choice[j]
                 nf += 1
@@ -203,7 +204,7 @@ def solve(c, sel, D, names, Pr, K=5, maxskip=1, lmin=10, pool=None, cap=64, tag=
             continue
         r = int(np.median([q[2] for q in cand]))
         if r >= 3:
-            info.append((np.log(len(cand) + 1) / r, t, cand, r))
+            info.append(((-r, len(cand)) if BYLEN else np.log(len(cand) + 1) / r, t, cand, r))
     info.sort(key=lambda q: q[0])
     use = info[:K] if pool is None else [info[i] for i in pool]
     use.sort(key=lambda q: len(q[2]))
@@ -230,17 +231,21 @@ def solve(c, sel, D, names, Pr, K=5, maxskip=1, lmin=10, pool=None, cap=64, tag=
                 y, rows, _r = use[k][2][j]; guess.append(names[tuple(int(v) for v in y)])
                 for v in rows:
                     r = _insert(R, piv, r, v, INV)
-            if r != 27:
+            if r < 25:
                 continue
-            # the non-constant solution: set the one free rune besides the constant direction
             free = [j for j in range(N) if j not in set(piv[:r].tolist())]
-            pos = np.zeros(N, np.int64); pos[free[0]] = 0; pos[free[1]] = 1
-            for k in range(r):
-                pos[piv[k]] = (-(R[k, free[0]] * pos[free[0]] + R[k, free[1]] * pos[free[1]])) % N
-            if len(set(pos.tolist())) != N:
-                continue
-            m, reads = check(c, sel, D, names, pos)
-            res.append((m, pos, guess, reads))
+            # constant shift and scale are free: fix free[0] = 0, free[1] = 1, try every value of the others
+            import itertools
+            for rest in itertools.product(range(N), repeat=len(free) - 2):
+                pos = np.zeros(N, np.int64); pos[free[0]] = 0; pos[free[1]] = 1
+                for f, v in zip(free[2:], rest):
+                    pos[f] = v
+                for k in range(r):
+                    pos[piv[k]] = (-(R[k, free] * pos[free]).sum()) % N
+                if len(set(pos.tolist())) != N:
+                    continue
+                m, reads = check(c, sel, D, names, pos)
+                res.append((m, pos, guess, reads))
     res.sort(key=lambda q: -q[0])
     return res
 
@@ -275,6 +280,7 @@ if __name__ == "__main__":
         s = " ".join(str(x) for x in a); print(s, flush=True); out.write(s + "\n"); out.flush()
 
     rng = np.random.default_rng(53)
+    POOLS = [list(range(K)), list(range(1, K + 1))]
     beta = np.add.reduceat(c0, first) % 2
     sel = (beta == 0) if kind == "even" else (beta == 1) if kind == "odd" else np.ones(nw, bool)
     D, names = build_dictionary(top=200000)
@@ -300,7 +306,7 @@ if __name__ == "__main__":
         tm, _ = check(x, sel, D, names, iA)
         Pr(f"   the true order reads {tm} words of 7+ runes")
         best = None
-        for trial, pool in enumerate([None, list(range(K, 2 * K)), list(range(2 * K, 3 * K))]):
+        for trial, pool in enumerate(POOLS):
             res = solve(x, sel, D, names, Pr, K, maxskip, pool=pool, tag=f"set {trial + 1}: ")
             for m, pos, guess, reads in res[:2]:
                 Pr(f"      order found from {guess}: reads {m} words of 7+ runes")
@@ -310,7 +316,7 @@ if __name__ == "__main__":
 
     Pr("\n== the text")
     allres = []
-    for trial, pool in enumerate([None, list(range(K, 2 * K)), list(range(2 * K, 3 * K)), list(range(3 * K, 4 * K))]):
+    for trial, pool in enumerate(POOLS):
         res = solve(c0, sel, D, names, Pr, K, maxskip, pool=pool, tag=f"set {trial + 1}: ")
         for m, pos, guess, reads in res[:3]:
             Pr(f"      order from {guess}: reads {m} words of 7+ runes: " + ", ".join(f"{t}:{wd}" for t, wd in reads[:12]))

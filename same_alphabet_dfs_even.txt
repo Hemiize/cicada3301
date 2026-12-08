@@ -1,0 +1,5 @@
+kind even; 7 words in the search, 3 may be skipped; dictionary words by length: {7: 30574, 8: 26474, 9: 20500, 10: 14317, 11: 8825, 12: 5212, 13: 2935, 14: 1621}
+
+== planted 1: English words under one random order, 15 % of the words random runes
+   the true order reads 258 words of 7+ runes
+   set 1: words in the search (word, runes, candidates, equations each): 754 14 4 7; 2886 13 75 7; 1353 14 410 9; 2341 14 420 9; 2752 13 619 8; 512 12 1597 7; 2169 12 1731 7
