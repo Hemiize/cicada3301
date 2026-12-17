@@ -14,7 +14,10 @@ from urllib.parse import urlparse, parse_qs
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SRC = os.path.join(ROOT, "src")
-NOTE = r"C:\Claude\vault\Projects\cicada3301\cicada3301 Liber Primus Analysis.md"
+# The live analysis note (env CICADA_NOTE or a local Obsidian vault), else the public copy in docs/.
+NOTE = next((p for p in (os.environ.get("CICADA_NOTE"),
+                         r"C:\Claude\vault\Projects\cicada3301\cicada3301 Liber Primus Analysis.md")
+             if p and os.path.exists(p)), os.path.join(ROOT, "docs", "ANALYSIS.md"))
 PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8377
 _cache = {"t": 0.0, "live": None, "note_mt": None, "note": None}
 _lock = threading.Lock()

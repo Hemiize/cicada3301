@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 downloads/
 dashboard/downloads.json
+
+# Run leftovers
+*.err
+*.log
+*.npy
+shots/
